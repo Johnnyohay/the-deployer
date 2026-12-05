@@ -1,6 +1,6 @@
 import type { Desk } from "./store.ts";
 import type { Update } from "./schema.ts";
-import { tagOrganizations } from "./hf.ts";
+import { notANameRule, tagOrganizations } from "./hf.ts";
 
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 
@@ -20,7 +20,7 @@ export async function tagCompanies(desk: Desk, updates: Update[]): Promise<numbe
     return directory.find((d) => d.aliases.some((a) => n === a || n.startsWith(a + " ") || a.startsWith(n + " ")))?.name ?? org;
   };
 
-  const tags = await tagOrganizations(updates.map((u) => `${u.title}. ${u.body}`));
+  const tags = await tagOrganizations(updates.map((u) => `${u.title}. ${u.body}`), notANameRule(desk.pack.notNames));
   let gained = 0;
   updates.forEach((u, i) => {
     const before = u.companies.length;

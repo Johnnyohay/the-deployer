@@ -38,9 +38,17 @@ export async function embed(texts: string[], kind: "query" | "document" = "docum
 
 export const cosine = (a: number[], b: number[]) => a.reduce((s, x, i) => s + x * b[i], 0);
 
-// Organizations the tagger finds that are governments, militaries or publishers, not companies.
-const NOT_A_COMPANY =
-  /\b(Army|Navy|Air Force|Space Force|Marines?|Marine Corps|Coast Guard|Guard|Pentagon|Department|Ministry|DoD|DOD|DoW|DOW|Congress|Senate|House|Parliament|NATO|NASA|ESA|Command|Agency|Office|Administration|Government|Forces|DARPA|DIU|CDAO|SDA|GAO|CBO|CRS|White House|Kremlin|EU|UN|Reuters|Bloomberg|Breaking Defense|Defense News|DefenseScoop|Defense One|SpaceNews|C4ISRNET|USNI|CSIS|War Zone|Associated Press|AP|AUSA|Association|Institute|University|Council|Committee)\b/;
+// Organizations the tagger finds that are governments, publishers or institutions, not the
+// names a desk tracks. A pack adds its own subject's ones (topic.yaml notNames), e.g. a defense
+// desk lists its military branches and trade press.
+const NOT_A_NAME = String.raw`Department|Ministry|Congress|Senate|House|Parliament|Agency|Office|Administration|Government|Command|Forces|White House|Kremlin|EU|UN|Reuters|Bloomberg|Associated Press|AP|Association|Institute|University|Council|Committee`;
+
+/** The filter for one pack: the engine's list plus the pack's own words and pattern (case-sensitive). */
+export function notANameRule(extra?: { keywords: string[]; pattern?: string }): RegExp {
+  const esc = (w: string) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const words = [NOT_A_NAME, ...(extra?.keywords ?? []).map(esc)].join("|");
+  return new RegExp([`\\b(?:${words})\\b`, extra?.pattern].filter(Boolean).map((p) => `(?:${p})`).join("|"));
+}
 
 /**
  * The span as it is written in the text ("U . S . Army" → "U.S. Army"), or null when it
@@ -58,7 +66,7 @@ function inText(text: string, span: string): string | null {
  * Organization names mentioned in each text, split into likely companies and other bodies.
  * Uses bert-base-NER; word pieces ("Kong", "##sberg") are joined back into words.
  */
-export async function tagOrganizations(texts: string[]): Promise<{ orgs: string[]; companies: string[] }[]> {
+export async function tagOrganizations(texts: string[], notAName: RegExp = notANameRule()): Promise<{ orgs: string[]; companies: string[] }[]> {
   const model = await getTagger();
   const results: { orgs: string[]; companies: string[] }[] = [];
   for (const text of texts) {
@@ -86,7 +94,7 @@ export async function tagOrganizations(texts: string[]): Promise<{ orgs: string[
       .filter((s): s is string => !!s && s.length > 2);
     // Keep the longest form of a name ("Teledyne FLIR Defense", not also "Teledyne").
     const orgs = [...new Set(found)].filter((o, _, all) => !all.some((x) => x !== o && x.includes(o)));
-    results.push({ orgs, companies: orgs.filter((o) => !NOT_A_COMPANY.test(o)) });
+    results.push({ orgs, companies: orgs.filter((o) => !notAName.test(o)) });
   }
   return results;
 }

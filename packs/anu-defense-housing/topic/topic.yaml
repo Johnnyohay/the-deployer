@@ -189,3 +189,8 @@ ask:
 research:
   scope: "Find the significant developments across the whole defense-tech industry published since {{since}}. Cover every sector below, not only the famous companies: contracts and awards, funding rounds, policy and budget moves, technology milestones, deals and IPOs, earnings, lessons from conflicts, allies' and adversaries' moves, and notable research reports."
   preferredSources: Prefer primary sources (company, government and filing releases) and established outlets (Breaking Defense, DefenseScoop, Defense News, Reuters, Bloomberg, Air & Space Forces, USNI News, SpaceNews, think tanks). Use aggregator sites only when nothing better exists, and say so.
+
+# Organizations that are never a tracked company on a defense desk (military branches, agencies,
+# trade press), on top of the engine's own list of governments and publishers.
+notNames:
+  pattern: \b(?:Army|Navy|Air Force|Space Force|Marines?|Marine Corps|Coast Guard|Guard|Pentagon|DoD|DOD|DoW|DOW|NATO|NASA|ESA|DARPA|DIU|CDAO|SDA|GAO|CBO|CRS|Breaking Defense|Defense News|DefenseScoop|Defense One|SpaceNews|C4ISRNET|USNI|CSIS|War Zone|AUSA)\b

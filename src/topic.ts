@@ -63,7 +63,7 @@ const EntityKind = z.object({
 });
 
 const Topic = z.object({
-  domain: z.string().describe("A short phrase for what this desk covers, e.g. 'defense tech and US housing'"),
+  domain: z.string().describe("A short phrase for what this desk covers, e.g. 'retail, supply chains and geopolitics'"),
   audience: z.string().describe("Who reads it and why; every 'why it matters' is written for them"),
   vocab: Vocab,
   entityKinds: z.array(EntityKind).default([{ id: "company", label: "Company", plural: "Companies" }]),
@@ -73,6 +73,13 @@ const Topic = z.object({
   storyTypes: z.array(StoryType).default([]),
   defaultType: z.object({ name: z.string(), weight: z.number().min(0).default(1) }).default({ name: "News", weight: 1 }),
   noise: z.object(rule).default({ keywords: [] }).describe("Headlines matching this are dropped (personnel moves, webinars…)"),
+  notNames: z.object(rule).default({ keywords: [] })
+    .describe("Organizations and words that are never a tracked name for this subject (its government bodies, publishers, generic words), on top of the engine's own list. Matched case-sensitively."),
+  learn: z.object({
+    goal: z.string().default("").describe("What the person wants to be able to do or understand"),
+    level: z.enum(["beginner", "intermediate", "expert"]).default("beginner").describe("Where the learning path starts"),
+    modules: z.number().int().min(4).max(12).default(8).describe("How many modules the learning path has"),
+  }).prefault({}),
   collect: z.object({ lookbackDays: z.number().int().positive().default(3) }).default({ lookbackDays: 3 }),
   curate: z.object({ ideas: z.boolean().default(false).describe("Let the curator suggest ideas from the news each week") }).prefault({}),
   brief: z.object({
@@ -173,6 +180,7 @@ export async function loadTopic(): Promise<Topic> {
   topic.sectors.forEach((s) => compileRule(s, `topic/topic.yaml sector "${s.id}"`));
   topic.storyTypes.forEach((t) => compileRule(t, `topic/topic.yaml story type "${t.name}"`));
   compileRule(topic.noise, "topic/topic.yaml noise");
+  compileRule(topic.notNames, "topic/topic.yaml notNames");
   scopeRule(topic.scope);
   return topic;
 }
@@ -244,6 +252,7 @@ export interface PackInfo {
   audience: string;
   types: string[];
   ask: Topic["ask"];
+  notNames: Topic["notNames"];
 }
 
 export const packInfo = (topic: Topic, site: { name: string; owner: string; tagline: string }): PackInfo => ({
@@ -256,4 +265,5 @@ export const packInfo = (topic: Topic, site: { name: string; owner: string; tagl
   audience: topic.audience,
   types: typeNames(topic),
   ask: topic.ask,
+  notNames: topic.notNames,
 });
