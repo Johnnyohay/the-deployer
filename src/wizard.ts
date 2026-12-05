@@ -228,7 +228,9 @@ const s = await askJson(SourcesDraft, {
   system: "You know the best free, public news and data sources for any subject, and their RSS feeds. Name real publications only.",
   user: `Subject: ${o.domain}. Audience: ${o.audience}. Language/region: ${o.language}. Themes: ${sectors.map((x) => x.name).join("; ")}.\nThe person's request (it may name sources and channels they like; include those):\n"""\n${description.trim()}\n"""`,
 });
-const checked = await pool(s.publications, 8, async (p) => ({ p, feed: await discoverFeed(p) }));
+// The AI sometimes names a publication twice; check each one once.
+const publications = s.publications.filter((p, i, all) => all.findIndex((x) => x.name.toLowerCase() === p.name.toLowerCase()) === i);
+const checked = await pool(publications, 8, async (p) => ({ p, feed: await discoverFeed(p) }));
 const feeds: Feed[] = [];
 for (const { p, feed } of checked) {
   if (feed && !feeds.some((f) => "url" in f && f.url === feed.url)) feeds.push({ name: p.name, url: feed.url, tier: p.tier });
@@ -243,7 +245,7 @@ for (const { p } of noFeed.slice(0, 8)) {
   if (host && !siteFeeds.some((f) => f.name === p.name)) siteFeeds.push({ name: p.name, googleNews: `site:${host} (${topicWords(sectors)})`, tier: p.tier, lang: "en-US" });
 }
 const dead = noFeed.slice(8).map((c) => c.p.name);
-console.log(`    ${feeds.length} of ${s.publications.length} suggested sources have a working feed; ${siteFeeds.length} more come in through Google News${dead.length ? ` (left out: ${dead.join(", ")})` : ""}`);
+console.log(`    ${feeds.length} of ${publications.length} suggested sources have a working feed; ${siteFeeds.length} more come in through Google News${dead.length ? ` (left out: ${dead.join(", ")})` : ""}`);
 
 // A Google News search per theme: coverage for every theme, even with no dedicated feed.
 const lang = /^[a-z]{2}-[A-Z]{2}$/.test(o.language) ? o.language : "en-US";
