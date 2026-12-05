@@ -41,7 +41,9 @@ runs:
       run: |
         curl -fsSL https://ollama.com/install.sh | sh
         sudo systemctl stop ollama 2>/dev/null || true   # run our own, with the cached model folder
-        (OLLAMA_MODELS=$HOME/.ollama/models ollama serve > /tmp/ollama.log 2>&1 &)
+        # 16k tokens of working memory: Ask's answers carry tool results (stories, document
+        # passages), and Ollama's own default on a runner is too small for them.
+        (OLLAMA_MODELS=$HOME/.ollama/models OLLAMA_CONTEXT_LENGTH=16384 ollama serve > /tmp/ollama.log 2>&1 &)
         for i in $(seq 1 30); do curl -s localhost:11434/api/tags >/dev/null && break; sleep 1; done
         OLLAMA_MODELS=$HOME/.ollama/models ollama pull "${{ inputs.ollama-model }}"
         echo "OLLAMA_MODEL=${{ inputs.ollama-model }}" >> "$GITHUB_ENV"
