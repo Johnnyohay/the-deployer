@@ -14,14 +14,22 @@ import { slug } from "./store.ts";
 import { compileRule, loadSources, loadTopic, scopeRule } from "./topic.ts";
 import { runStep } from "./run-step.ts";
 import { draftScope, GENERIC } from "./scope.ts";
+import { withoutDocuments } from "./library.ts";
 
 const args = process.argv.slice(2);
 const opt = (name: string) => {
   const i = args.indexOf(`--${name}`);
   return i >= 0 ? args[i + 1] : undefined;
 };
-const request = opt("request") ?? (opt("from-file") ? await readFile(opt("from-file")!, "utf8") : args.filter((a) => !a.startsWith("--")).join(" "));
-if (!request.trim()) {
+const raw = opt("request") ?? (opt("from-file") ? await readFile(opt("from-file")!, "utf8") : args.filter((a) => !a.startsWith("--")).join(" "));
+// Documents and attachments go to the library (`deployer library --from-file`), not to the AI.
+const request = withoutDocuments(raw).replace(/^###[^\n]*\n+\s*_No response_\s*$/gim, "").trim();
+if (!request) {
+  if (raw.trim() && opt("from-file")) {
+    // An issue that only brings documents: nothing to change in the settings.
+    await writeFile("change-report.md", "No setting changes were asked for.\n");
+    process.exit(0);
+  }
   console.error('Say what to change: deployer change --request "also follow …, drop …"');
   process.exit(1);
 }
@@ -49,6 +57,7 @@ const Op = z.discriminatedUnion("op", [
   op("removeEntity", { name: z.string() }, "Stop tracking a name"),
   op("addNoise", { keywords: Words.min(1) }, "Drop headlines containing these phrases"),
   op("setIdeas", { wanted: z.boolean() }, "Turn suggested ideas on or off"),
+  op("setLearning", { goal: z.string().optional(), level: z.enum(["beginner", "intermediate", "expert"]).optional() }, "Change what the learning path aims for (the person's learning goal) or where it starts"),
 ]);
 type Op = z.infer<typeof Op>;
 const Plan = z.object({
@@ -203,6 +212,10 @@ for (const o of plan.ops as (Op & Record<string, any>)[]) {
     case "setIdeas":
       topic.curate = { ...(topic.curate ?? {}), ideas: !!o.wanted };
       done.push(o.wanted ? "Ideas turned on" : "Ideas turned off");
+      break;
+    case "setLearning":
+      topic.learn = { ...(topic.learn ?? {}), ...(o.goal ? { goal: o.goal } : {}), ...(o.level ? { level: o.level } : {}) };
+      done.push(`Learning path: ${[o.goal && `goal "${o.goal}"`, o.level && `starts at ${o.level}`].filter(Boolean).join(", ")} (redrawn on the next daily run)`);
       break;
   }
 }

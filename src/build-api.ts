@@ -74,6 +74,13 @@ export async function buildApi(desk: Desk): Promise<void> {
   // The data desk: one file with every series, so the Data page and Ask read the same numbers.
   const series = existsSync("data/series.json") ? JSON.parse(await readFile("data/series.json", "utf8")) : null;
   if (series) await put("series.json", series);
+  // The library (the person's own documents, as citable passages, for Ask) and the learning path.
+  const library = existsSync("data/library.json") ? (JSON.parse(await readFile("data/library.json", "utf8")) as { error?: string }[]) : [];
+  if (library.length) await put("library.json", library);
+  const learn = existsSync("data/learn.json") ? JSON.parse(await readFile("data/learn.json", "utf8")) : null;
+  if (learn) await put("learn.json", learn);
+  // The files themselves, so the Learn page can link to each one.
+  if (existsSync("library")) await cp("library", path.join("public", "library"), { recursive: true });
 
   // Settings from topic/*.yaml that the pages read (tabs, flags, defaults, custom attributes, requests).
   const site = await loadSiteConfig();
@@ -90,6 +97,7 @@ export async function buildApi(desk: Desk): Promise<void> {
     desks.splice(at, 0, { id: "stories", label: "All stories", page: "desk.html#updates", enabled: true }, { id: "themes", label: `By ${topic.vocab.theme.toLowerCase()}`, page: "desk.html#sectors", enabled: true });
   }
   if (series?.series?.length && !desks.some((d) => d.id === "data")) desks.splice(Math.max(0, desks.length - 1), 0, { id: "data", label: "Data", page: "data.html", enabled: true });
+  if ((learn?.modules?.length || library.length) && !desks.some((d) => d.id === "learn")) desks.splice(Math.max(0, desks.length - 1), 0, { id: "learn", label: "Learn", page: "learn.html", enabled: true });
   await put("config.json", {
     generatedAt,
     ...site,

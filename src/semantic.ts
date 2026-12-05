@@ -2,14 +2,14 @@ import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import type { Desk } from "./store.ts";
 import { cosine, embed, EMBED_MODEL } from "./hf.ts";
-import { slimUpdate } from "./kb.ts";
+import { cite, slimUpdate } from "./kb.ts";
 
 // Semantic index over everything in data/: each item's text is embedded with a local
-// Hugging Face model, so searches match meaning ("kamikaze drones" finds "loitering
-// munitions"). Vectors are cached by text hash in .hf-cache/, so only new or changed
+// Hugging Face model, so searches match meaning ("cheap flights" finds "low-cost
+// carriers"). Vectors are cached by text hash in .hf-cache/, so only new or changed
 // items are embedded on later runs; nothing here is committed to git.
 
-export const KINDS = ["update", "company", "research", "idea", "sector"] as const;
+export const KINDS = ["update", "company", "research", "idea", "sector", "passage"] as const;
 export type Kind = (typeof KINDS)[number];
 
 interface Doc {
@@ -34,6 +34,8 @@ function documents(desk: Desk): Doc[] {
     ...desk.research.map((r) => ({ kind: "research" as const, id: s(r.id), sectors: (r.sectors as string[]) ?? [], text: `${s(r.t)} (${s(r.who)}). ${s(r.why)}` })),
     ...desk.ideas.map((i) => ({ kind: "idea" as const, id: s(i.id), sectors: (i.sectors as string[]) ?? [], text: `${s(i.t)}. ${s(i.what)} ${s(i.why)}` })),
     ...desk.sectors.map((x) => ({ kind: "sector" as const, id: x.id, sectors: [x.id], text: `${x.name}. ${x.state} ${x.money}` })),
+    // The person's own documents, one item per passage, so a search lands on the right page.
+    ...(desk.library ?? []).flatMap((d) => d.passages.map((p) => ({ kind: "passage" as const, id: p.id, sectors: d.themes, text: `${d.title}. ${p.text}` }))),
   ];
 }
 
@@ -79,6 +81,11 @@ function payload(desk: Desk, kind: Kind, id: string): unknown {
     case "sector": {
       const x = desk.sectors.find((y) => y.id === id);
       return x && { id: x.id, name: x.name, state: x.state, money: x.money };
+    }
+    case "passage": {
+      const d = desk.library?.find((y) => id.startsWith(`${y.id}#`));
+      const p = d?.passages.find((y) => y.id === id);
+      return d && p && cite(d, p);
     }
   }
 }

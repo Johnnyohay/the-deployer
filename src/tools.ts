@@ -1,6 +1,6 @@
 import { z } from "zod/v4";
 import type { Desk } from "./store.ts";
-import { findCompanies, getBrief, getSector, listIdeas, overview, searchResearch, searchUpdates, upcomingEvents } from "./kb.ts";
+import { findCompanies, getBrief, searchLibrary, getSector, listIdeas, overview, searchResearch, searchUpdates, upcomingEvents } from "./kb.ts";
 import { searchPapers } from "./papers.ts";
 import { getMetro, housingOverview, rankMetros, searchHousingNews, searchVideos, SORTS } from "./housing-kb.ts";
 
@@ -184,6 +184,29 @@ export function toolSpecs(desk: Desk, opts: ToolOptions, onEvidence: (items: Evi
           if (!id) return json(series.map(summary));
           const x = series.find((s) => s.id === id)!;
           return json({ ...summary(x), readings: x.points.slice(-Math.min(Math.max(points ?? 24, 1), 120)) });
+        },
+      }),
+    );
+  }
+  const library = (desk.library ?? []).filter((d) => !d.error && d.passages.length);
+  if (library.length) {
+    tools.push(
+      spec({
+        name: "search_library",
+        description: `Search the person's own documents (${library.slice(0, 12).map((d) => `'${d.title}'`).join(", ")}${library.length > 12 ? `, and ${library.length - 12} more` : ""}): returns the best-matching passages, each with the citation to use, e.g. "[Title, p. 4]". Use it first for questions about what their material says, and to ground explanations in it. Cite passages exactly as given.`,
+        inputSchema: z.object({
+          query: z.string().describe("What to find, in a few words"),
+          theme: Sector.optional(),
+          doc: z.string().optional().describe("Only this document (its title or part of it)"),
+          limit: z.number().int().optional().describe("Default 8, max 25"),
+        }),
+        run: async (input) => {
+          const found = searchLibrary(library, input);
+          onEvidence(found.passages.map((p) => {
+            const d = library.find((x) => x.title === p.doc)!;
+            return { id: p.id, date: d.addedAt.slice(0, 10), title: p.cite, source: `${d.title} [library]${/^https?:/.test(d.source) ? ` ${d.source}` : ""}` };
+          }));
+          return json(found);
         },
       }),
     );

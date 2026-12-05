@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{name}}: Learn</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="desk.css">
+<style>
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.intro{font-size:17px;color:var(--ink-2);max-width:72ch;margin:0}
+.progress{font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+.meter{height:6px;background:var(--line);border-radius:999px;overflow:hidden;max-width:420px}
+.meter i{display:block;height:100%;background:var(--accent);width:0}
+.modules{display:grid;gap:12px;counter-reset:m}
+.module{background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.module.done{opacity:.72}
+.module>summary{list-style:none;cursor:pointer;padding:14px 16px;display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:start}
+.module>summary::-webkit-details-marker{display:none}
+.num{font-family:var(--display);font-weight:700;font-size:28px;line-height:1;color:var(--accent);min-width:1.6em}
+.module h3{margin:0;font-family:var(--display);font-weight:600;font-size:21px;letter-spacing:.02em;line-height:1.15}
+.goal{margin:2px 0 0;color:var(--ink-2);font-size:14.5px}
+.lvl{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--muted);white-space:nowrap}
+.body{padding:0 16px 18px;display:grid;gap:14px}
+.terms{display:flex;flex-wrap:wrap;gap:6px}
+.terms span{font-family:var(--mono);font-size:12px;background:var(--accent-soft);border-radius:4px;padding:2px 8px}
+.lesson p{margin:0 0 10px;max-width:72ch;line-height:1.6}
+.cite{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.wait{font-style:italic;color:var(--muted)}
+h4{margin:0 0 6px;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.reads{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.reads li{display:grid;gap:2px;font-size:14px}
+.reads .k{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.reads q{color:var(--ink-2);font-size:13.5px}
+.check details{border-top:1px solid var(--line);padding:8px 0}
+.check summary{cursor:pointer;font-weight:500}
+.check p{margin:6px 0 0;color:var(--ink-2)}
+.asks{display:flex;flex-wrap:wrap;gap:8px}
+.asks a{font-size:13.5px;border:1px solid var(--line);border-radius:999px;padding:4px 12px;text-decoration:none;color:var(--ink)}
+.asks a:hover{border-color:var(--accent)}
+.mark{justify-self:start;font-family:var(--mono);font-size:12px;background:none;border:1px solid var(--line);border-radius:4px;padding:4px 10px;color:var(--ink);cursor:pointer}
+.docs{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))}
+.doc{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;display:grid;gap:8px;align-content:start}
+.doc h3{margin:0;font-family:var(--display);font-weight:600;font-size:19px;line-height:1.2}
+.doc .meta{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.doc ul{margin:0;padding-left:18px;font-size:14px;color:var(--ink-2)}
+.doc p{margin:0;font-size:14.5px}
+.err{font-family:var(--mono);font-size:12px;color:#B91C1C}
+.how{font-size:14.5px;color:var(--ink-2);max-width:72ch}
+</style>
+</head>
+<body>
+<div class="banner">{{name}} // Learn // <span id="asof">Loading</span></div>
+<header class="top wrap">
+  <div class="eyebrow">Your course on the subject</div>
+  <h1>{{name}} <span>Learn</span></h1>
+  <p class="lede">A learning path on {{domain}}, from first principles to what is happening now. Lessons are written from your own documents first and the latest news second, and cite both. A new lesson is written, and the oldest one refreshed, on each daily run.</p>
+  <nav class="desks" id="desks" aria-label="Desks"></nav>
+</header>
+
+<main class="wrap" style="display:grid;gap:34px">
+<div id="offline" class="notice" hidden></div>
+
+<section style="display:grid;gap:14px" aria-labelledby="path-h">
+  <div class="bar"><h2 id="path-h" style="margin:0">The path</h2><span class="progress" id="progress"></span></div>
+  <div class="meter" aria-hidden="true"><i id="meter"></i></div>
+  <p class="intro" id="intro"></p>
+  <div class="modules" id="modules"></div>
+</section>
+
+<section style="display:grid;gap:14px" aria-labelledby="lib-h">
+  <div class="bar"><h2 id="lib-h" style="margin:0">Your library</h2><span class="progress" id="libcount"></span></div>
+  <p class="how">Your own material: PDFs, Word files, notes and saved pages. Add more by attaching files or pasting links in a <b>Change my setup</b> issue, or by uploading files to the <code>library/</code> folder of the repo. Anything you add is published with the site.</p>
+  <div class="docs" id="docs"></div>
+</section>
+</main>
+
+<footer class="wrap">Lessons are written by an AI from the material cited in them; check the source before relying on a claim. <a href="docs.html">How it works</a></footer>
+
+<script src="desk.js"></script>
+<script>
+const $=s=>document.querySelector(s), esc=DESK.esc;
+const ls={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+const LEVEL={basics:"Basics",core:"Core",deeper:"Deeper",now:"Now"};
+let P=null, L=[], done=new Set(JSON.parse(ls.get("desk-learn-done")||"[]"));
+
+// Escaped lesson text, in paragraphs, with [citations] set apart.
+const prose=t=>esc(t).split(/\n\s*\n/).map(p=>`<p>${p.replace(/\[([^\]]{2,140})\]/g,'<span class="cite">[$1]</span>')}</p>`).join("");
+const short=d=>d?new Date(d+(d.length===10?"T00:00:00Z":"")).toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"}):"";
+
+function reading(r){
+  const title=r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a>`:esc(r.title);
+  if(r.kind==="doc")return `<li><span class="k">Your document${r.page?` · p. ${r.page}`:""}</span>${title}${r.quote?`<q>${esc(r.quote)}…</q>`:""}</li>`;
+  if(r.kind==="video")return `<li><span class="k">Video · ${esc(r.source||"")}</span>${title}</li>`;
+  return `<li><span class="k">Story · ${esc(short(r.date))}${r.source?` · ${esc(r.source)}`:""}</span>${title}</li>`;
+}
+
+function module(m,i){
+  const isDone=done.has(m.id);
+  return `<details class="module${isDone?" done":""}" id="${esc(m.id)}"${location.hash.slice(1)===m.id?" open":""}>
+    <summary><span class="num">${i+1}</span><div><h3>${esc(m.title)}${isDone?" ✓":""}</h3><p class="goal">${esc(m.goal)}</p></div><span class="lvl">${esc(LEVEL[m.level]||m.level)}</span></summary>
+    <div class="body">
+      ${m.terms?.length?`<div class="terms">${m.terms.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}
+      <div class="lesson">${m.lesson?prose(m.lesson):`<p class="wait">This lesson is written on an upcoming daily run. The readings below are ready now.</p>`}</div>
+      ${m.readings?.length?`<div><h4>Readings</h4><ul class="reads">${m.readings.map(reading).join("")}</ul></div>`:""}
+      ${m.check?.length?`<div class="check"><h4>Check yourself</h4>${m.check.map(c=>`<details><summary>${esc(c.q)}</summary><p>${esc(c.a)}</p></details>`).join("")}</div>`:""}
+      ${m.ask?.length?`<div><h4>Ask about it</h4><div class="asks">${m.ask.map(q=>`<a href="app/?q=${encodeURIComponent(q)}">${esc(q)}</a>`).join("")}</div></div>`:""}
+      <button class="mark" data-id="${esc(m.id)}">${isDone?"Mark as not done":"Mark as done"}</button>
+      ${m.writtenAt?`<span class="cite">Written ${esc(short(m.writtenAt.slice(0,10)))}${m.by?` by ${esc(m.by)}`:""}</span>`:""}
+    </div>
+  </details>`;
+}
+
+function doc(d){
+  const size=[d.pages?`${d.pages} pages`:"",d.words?`${d.words.toLocaleString("en-US")} words`:"",d.kind==="link"?"link":"file"].filter(Boolean).join(" · ");
+  return `<article class="doc">
+    <h3><a href="${esc(d.source)}" target="_blank" rel="noopener">${esc(d.title)}</a></h3>
+    <div class="meta">${esc(size)}${d.themes?.length?` · ${esc(d.themes.join(", "))}`:""}</div>
+    ${d.error?`<div class="err">Couldn't read it: ${esc(d.error)}</div>`:""}
+    ${d.summary?`<p>${esc(d.summary)}</p>`:d.error?"":`<p class="wait">Summary on the next run.</p>`}
+    ${d.points?.length?`<ul>${d.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`:""}
+  </article>`;
+}
+
+function render(){
+  const mods=P?.modules||[];
+  const n=mods.filter(m=>done.has(m.id)).length;
+  $("#intro").textContent=P?.intro||(mods.length?"":"Your learning path is drawn on the next daily run.");
+  $("#progress").textContent=mods.length?`${n} of ${mods.length} done · ${mods.filter(m=>m.lesson).length} lessons written`:"";
+  $("#meter").style.width=mods.length?`${(n/mods.length)*100}%`:"0";
+  $("#modules").innerHTML=mods.map(module).join("");
+  $("#modules").querySelectorAll(".mark").forEach(b=>b.onclick=e=>{e.preventDefault();const id=b.dataset.id;done.has(id)?done.delete(id):done.add(id);ls.set("desk-learn-done",JSON.stringify([...done]));render();const el=document.getElementById(id);if(el)el.open=true;});
+  const ok=L.filter(d=>!d.error);
+  $("#libcount").textContent=L.length?`${ok.length} document${ok.length===1?"":"s"}${L.length>ok.length?` · ${L.length-ok.length} unreadable`:""}`:"";
+  $("#docs").innerHTML=L.map(doc).join("")||`<p class="status">No documents yet. The path is built from the news until you add some.</p>`;
+}
+
+(async()=>{
+  const CFG=await DESK.config();
+  DESK.renderDesks($("#desks"),CFG,"learn");
+  const get=f=>fetch("api/v1/"+f,{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const [p,l]=await Promise.all([get("learn.json"),get("library.json")]);
+  P=p; L=(l||[]).map(({passages,...d})=>d);
+  $("#asof").textContent=P?.builtAt?`Path drawn ${short(P.builtAt.slice(0,10))}`:"Not built yet";
+  if(!p&&!l){$("#offline").hidden=false;$("#offline").textContent="Nothing here yet: the learning path is drawn on the next daily run.";}
+  render();
+})();
+</script>
+</body>
+</html>

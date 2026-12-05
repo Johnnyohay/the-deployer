@@ -24,3 +24,12 @@ body:
   - type: textarea
     attributes:
       label: YouTube channels you like on this (optional)
+  - type: textarea
+    attributes:
+      label: What do you want to learn, or be able to do? (optional)
+      description: Your site includes a learning path, from the basics to what is happening now. Say where you're starting from.
+      placeholder: e.g. I'm new to logistics and want to understand how freight pricing works well enough to question our suppliers.
+  - type: textarea
+    attributes:
+      label: Documents to learn from (optional)
+      description: Drag in PDFs or Word files, or paste links to pages and reports. Lessons and Ask cite them. Anything here is published with your site.

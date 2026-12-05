@@ -4,6 +4,7 @@
  *   deployer init --pack my-desk --describe "Trends in retail, supply chain and geopolitics, for a retail strategy lead"
  *   deployer init --pack my-desk            (asks the questions in the terminal)
  *   deployer init --pack . --from-file issue.md   (the GitHub "Set me up" issue)
+ *   --learn "what I want to be able to do"        (the learning path's goal; optional)
  *
  * 1. Drafts the pack's ontology with an AI: what the subject is made of (themes with their
  *    keywords and why they matter, the kinds of things worth tracking, the kinds of events,
@@ -26,6 +27,7 @@ import { compileRule, feedUrl, loadTopic, loadSources, scopeRule, type Feed } fr
 import { slug } from "./store.ts";
 import { runStep } from "./run-step.ts";
 import { draftScope } from "./scope.ts";
+import { formAnswer, withoutDocuments } from "./library.ts";
 
 
 // ---- what the AI drafts (lenient; normalized into the pack schema below) ----
@@ -175,8 +177,13 @@ function run(command: string, env: Record<string, string> = {}) {
 
 const pack = process.cwd();
 const fromFile = opt("from-file");
-const description =
+const raw =
   opt("describe") ?? (fromFile ? await readFile(fromFile, "utf8") : process.env.DEPLOYER_DESCRIBE) ?? (process.stdin.isTTY ? await describeInteractively() : "");
+// Documents to learn from go to the library (`deployer library --from-file`), not into the drafts.
+const description = withoutDocuments(raw);
+// The learning goal, from the issue form's question or --learn; where the path starts, from its words.
+const learnGoal = (opt("learn") ?? formAnswer(raw, /What do you want to learn/)).replace(/\s+/g, " ").trim().slice(0, 300);
+const level = /\b(expert|advanced|deep dive|professional in)\b/i.test(learnGoal) ? "expert" : /\b(some background|intermediate|know the basics)\b/i.test(learnGoal) ? "intermediate" : "beginner";
 if (!description.trim()) {
   console.error("Describe what to follow: deployer init --describe \"…\" (or run it in a terminal to be asked).");
   process.exit(1);
@@ -294,6 +301,7 @@ const topic = {
   collect: { lookbackDays: 3 },
   curate: { ideas: o.ideas.wanted },
   brief: { title: o.briefTitle, stories: 5 },
+  learn: { goal: learnGoal, level, modules: 8 },
   ask: { intro: a.intro, rules: a.rules, examples: a.examples, modes },
 };
 const header = (what: string) => `# ${what}\n# Written by \`deployer init\` from your description; edit freely or open a "Change my setup" issue.\n# A mistake here stops the build with a message naming the line, so the site never breaks.\n\n`;

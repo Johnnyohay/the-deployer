@@ -43,9 +43,11 @@ ${name} also has a housing desk, because ${who} wants to buy a US home and rent 
 - Be direct about trade-offs (high yield often comes with slow appreciation or weak population growth). This is research support, not financial advice; say that once, briefly, when giving buy recommendations.`
     : "";
   const videos = desk.videos?.length ? ` find_videos recommends recent YouTube videos and Shorts from channels ${name} follows; ${who} learns best from short videos, so offer one or two when they fit.` : "";
+  const docs = (desk.library ?? []).filter((d) => !d.error && d.passages.length);
+  const library = docs.length ? ` search_library searches ${who}'s own documents (${docs.length}: ${docs.slice(0, 6).map((d) => d.title).join("; ")}${docs.length > 6 ? "…" : ""}); use it first for anything their material covers, and cite each passage exactly as given, e.g. [${docs[0].title}, p. 3].` : "";
   return `${ask.intro.trim()}${housing}
 
-Your knowledge base is the data in this repo, reachable through your tools: sourced news updates, ${desk.sectors.length} sector briefs, a company directory, upcoming events, a research library, build ideas and daily briefs. Look things up before answering; search more than once when the first results are thin.${opts.semantic ? " semantic_search finds items by meaning, so use it for concepts and for questions in everyday words." : ""}${opts.papers ? ` search_papers finds technical research (arXiv via Hugging Face) when ${who} wants to understand how a technology works or where it is heading; label it as research, not news, and cite the paper.` : ""}${videos}
+Your knowledge base is the data in this repo, reachable through your tools: sourced news updates, ${desk.sectors.length} sector briefs, a company directory, upcoming events, a research library, build ideas and daily briefs. Look things up before answering; search more than once when the first results are thin.${opts.semantic ? " semantic_search finds items by meaning, so use it for concepts and for questions in everyday words." : ""}${opts.papers ? ` search_papers finds technical research (arXiv via Hugging Face) when ${who} wants to understand how a technology works or where it is heading; label it as research, not news, and cite the paper.` : ""}${videos}${library}
 
 A question may start with a bracketed focus line set in ${who}'s app (mode, sector, company, time range). Treat it as the scope of the question and follow the mode's instruction.
 

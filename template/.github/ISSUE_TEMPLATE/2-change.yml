@@ -5,6 +5,8 @@ body:
   - type: textarea
     attributes:
       label: What should change?
-      placeholder: e.g. Also follow Mexico nearshoring. Drop the sustainability theme. I keep seeing sports stories, keep it to retail.
-    validations:
-      required: true
+      placeholder: e.g. Also follow Mexico nearshoring. Drop the sustainability theme. I keep seeing sports stories, keep it to retail. Make my learning path go deeper on customs and duties.
+  - type: textarea
+    attributes:
+      label: Documents to add (optional)
+      description: Drag in PDFs or Word files, or paste links to pages and reports, for your library and learning path. Anything here is published with your site.

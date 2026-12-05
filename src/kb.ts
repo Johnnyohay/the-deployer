@@ -1,5 +1,6 @@
 import type { Desk } from "./store.ts";
 import type { Update } from "./schema.ts";
+import type { LibraryDoc, Passage } from "./library.ts";
 
 // Read-only queries over the stored data. Shared by the ANU agent (src/agent.ts)
 // and the free command line (src/kb-cli.ts), so both answer from the same evidence.
@@ -127,3 +128,28 @@ export function getBrief(desk: Desk, date?: string) {
   const brief = date ? briefs.find((b) => b.date === date) : briefs[0];
   return brief ?? { error: `No brief for ${date}. Available: ${briefs.map((b) => b.date).join(", ")}` };
 }
+
+// ---- the library: the person's own documents (src/library.ts) ----
+
+const libWords = (q: string) => q.toLowerCase().split(/[^\p{L}\p{N}$.]+/u).filter((w) => w.length > 2);
+
+/** Passages that match the query best (share of query words found, then how often). */
+export function searchLibrary(docs: LibraryDoc[], f: { query?: string; theme?: string; doc?: string; limit?: number }) {
+  const q = libWords(f.query ?? "");
+  const pool = docs.filter((d) => !d.error && (!f.theme || d.themes.includes(f.theme)) && (!f.doc || d.id === f.doc || d.title.toLowerCase().includes(f.doc.toLowerCase())));
+  const hits = pool.flatMap((d) => d.passages.map((p) => {
+    const t = p.text.toLowerCase();
+    const found = q.filter((w) => t.includes(w));
+    return { d, p, s: q.length ? found.length / q.length + Math.min(found.reduce((n, w) => n + t.split(w).length - 1, 0), 20) / 200 : 0.5 };
+  })).filter((x) => x.s > 0.34 || !q.length).sort((a, b) => b.s - a.s);
+  return {
+    total: hits.length,
+    passages: hits.slice(0, Math.min(Math.max(f.limit ?? 8, 1), 25)).map(({ d, p }) => cite(d, p)),
+  };
+}
+
+/** One passage as Ask and the learning path show it, with the citation to use. */
+export function cite(d: LibraryDoc, p: Passage) {
+  return { id: p.id, doc: d.title, cite: `[${d.title}${p.page ? `, p. ${p.page}` : ""}]`, page: p.page, text: p.text, source: d.source };
+}
+

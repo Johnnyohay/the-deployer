@@ -29,9 +29,11 @@
     "@huggingface/transformers": "^4.3.1",
     "@vitejs/plugin-react": "^6.1.2",
     "fast-xml-parser": "^5.11.2",
+    "mammoth": "^1.13.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "tsx": "^4.23.15",
+    "unpdf": "^2.2.3",
     "vite": "^8.3.4",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"

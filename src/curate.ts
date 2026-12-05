@@ -10,6 +10,7 @@
  * - Ideas: a few grounded ideas a week, when the pack wants them (topic.yaml curate.ideas).
  * - Glossary: the terms a beginner needs (one-line definitions, a few longer lessons), started
  *   from the subject and then topped up weekly with terms the stories use but nobody defined.
+ * - Learning path: a course on the subject from the person's own documents and the news (learn.ts).
  *
  * Without an AI only momentum runs; everything else waits for the next run that has one.
  */
@@ -273,6 +274,16 @@ if (glossary.length) await writeFile("data/glossary.json", JSON.stringify(glossa
 for (const c of desk.companies) {
   const u = desk.updates.filter((x) => x.companies.includes(String(c.name))).sort((x, y) => y.d.localeCompare(x.d))[0];
   if (u) c.latest = `${u.d}: ${u.title}`;
+}
+
+// ---- learning path (data/learn.json): readings every run, a few lessons per run when an AI is on ----
+try {
+  const { updateLearningPath } = await import("./learn.ts");
+  // A few lessons per run, so a small model inside the job finishes in time; the rest follow daily.
+  const learned = await updateLearningPath(desk, ai, { maxLessons: Number(process.env.CURATE_LESSONS ?? 3), log: (m) => console.log(m) });
+  changes.push(...learned);
+} catch (err) {
+  console.warn(`learning path skipped: ${(err as Error).message.split("\n")[0]}`);
 }
 
 meta.curatedAt = new Date().toISOString();

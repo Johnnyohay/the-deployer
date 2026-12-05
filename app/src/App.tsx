@@ -39,6 +39,9 @@ const TOOL_LABELS: Record<string, string> = {
   semantic_search: "Searched by meaning",
   related_updates: "Found related stories",
   search_papers: "Searched AI research papers",
+  search_library: "Searched your documents",
+  get_data: "Read the numbers",
+  find_videos: "Looked for videos",
   web_search: "Searched the web",
 };
 

@@ -12,12 +12,14 @@ on:
         default: "3"
   push:
     branches: [main]
-    paths: ["topic/**", "site/**"]
+    paths: ["topic/**", "site/**", "library/**"]
 
 permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write
+  actions: read
 
 concurrency:
   group: daily
@@ -44,7 +46,7 @@ jobs:
     timeout-minutes: 90
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment-retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -58,17 +60,19 @@ jobs:
           LOOKBACK_DAYS: ${{ inputs.lookback || '3' }}
         run: deployer daily
 
-      - name: Rebuild the site from the new settings
+      - name: Rebuild the site from the new settings and documents
         if: github.event_name == 'push'
-        run: deployer build-api
+        run: |
+          deployer library || echo "::warning::Couldn't read the library"
+          deployer build-api
 
       - name: Save the new data
-        if: github.event_name != 'push'
         run: |
           git config user.name "deployer bot"
           git config user.email "actions@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "Daily refresh $(date -u +%F)"
+          git pull --rebase --autostash -q || true
           git push
 
       - run: deployer build-app
@@ -80,3 +84,47 @@ jobs:
           path: public
       - id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # GitHub's Pages service sometimes fails to find the upload ("Fetching artifact metadata
+      # failed"). Wait, upload again under a new name and deploy that, before calling it a failure.
+      - name: Wait before trying the deploy again
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 90
+      - if: steps.deployment.outcome == 'failure'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+          name: github-pages-retry
+      - id: deployment-retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-retry
+
+  # Three failed refreshes in a row open an issue (once); the next good run closes it.
+  health:
+    needs: [check, refresh]
+    if: always() && needs.check.outputs.ready == 'true' && github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RESULT: ${{ needs.refresh.result }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          open=$(gh issue list --label site-health --state open --json number --jq '.[0].number // empty')
+          if [ "$RESULT" = "success" ]; then
+            if [ -n "$open" ]; then gh issue close "$open" --comment "Fixed: today's refresh worked ($RUN_URL)."; fi
+            exit 0
+          fi
+          # This run failed; were the two refreshes before it failures too?
+          before=$(gh run list --workflow daily.yml -L 10 --json databaseId,event,conclusion \
+            --jq "[.[] | select(.databaseId != ${{ github.run_id }} and .event != \"push\" and .conclusion != \"\" and .conclusion != \"skipped\" and .conclusion != \"cancelled\")][:2] | map(.conclusion == \"failure\") | all")
+          if [ "$before" = "true" ] && [ -z "$open" ]; then
+            gh label create site-health --color B91C1C --description "The daily refresh keeps failing" --force >/dev/null
+            gh issue create --label site-health --title "The daily refresh failed 3 times in a row" \
+              --body "Your site still shows the last good refresh. Latest failed run: $RUN_URL. This often clears up by itself (GitHub or a source being down); this issue closes on the next good run. If it doesn't, open the run log and look for the first red step."
+          elif [ -n "$open" ]; then
+            gh issue comment "$open" --body "Still failing: $RUN_URL"
+          fi
