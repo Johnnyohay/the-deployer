@@ -72,13 +72,26 @@ export class LlmError extends Error {
 
 const MAX_WAITS = 4;
 
+// A small model on a CPU-only runner can take longer than Node's 5-minute wait for a reply's
+// first byte ("fetch failed"). Local models get their own client with no such limit; the
+// job's own timeout still bounds the run.
+let patient: ((url: string, init: RequestInit) => Promise<Response>) | undefined;
+async function slowFetch(url: string, init: RequestInit): Promise<Response> {
+  if (!patient) {
+    const { Agent, fetch: undiciFetch } = await import("undici");
+    const dispatcher = new Agent({ headersTimeout: 0, bodyTimeout: 0 });
+    patient = (u, i) => undiciFetch(u, { ...(i as object), dispatcher } as Parameters<typeof undiciFetch>[1]) as unknown as Promise<Response>;
+  }
+  return patient(url, init);
+}
+
 export async function chat(
   p: Provider,
   body: { messages: ChatMsg[]; tools?: ToolDef[]; json?: boolean; temperature?: number; reasoningEffort?: "low" | "medium" | "high" },
   opts: { signal?: AbortSignal; onWait?: (seconds: number) => void } = {},
 ): Promise<{ content: string; toolCalls: ToolCall[]; finishReason: string }> {
   for (let attempt = 0; ; attempt++) {
-    const res = await fetch(`${p.baseUrl}/chat/completions`, {
+    const res = await (p.id === "ollama" ? slowFetch : fetch)(`${p.baseUrl}/chat/completions`, {
       method: "POST",
       signal: opts.signal,
       headers: { "content-type": "application/json", ...(p.apiKey ? { authorization: `Bearer ${p.apiKey}` } : {}) },

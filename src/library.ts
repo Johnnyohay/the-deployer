@@ -81,7 +81,20 @@ async function readPdf(data: Uint8Array): Promise<{ title?: string; pages: strin
   const meta = await getMeta(pdf).catch(() => null);
   const t = String((meta?.info as Record<string, unknown> | undefined)?.Title ?? "").replace(/\s+/g, " ").trim();
   const title = t.length > 4 && t.length < 200 && !/^(untitled|microsoft|document\d*|slide\s*\d*)\b|\.(docx?|pdf|pptx?|indd)$/i.test(t) ? t : undefined;
-  return { title, pages: (text as string[]).map((x) => x.replace(/[ \t]+/g, " ").trim()) };
+  const pages = (text as string[]).map((x) => x.replace(/[ \t]+/g, " ").trim());
+  return { title: title ?? coverTitle(pages[0] ?? ""), pages };
+}
+
+/** A title from a short cover page: its first lines, up to about 80 characters ("Global Trade Outlook and Statistics April 2024"). */
+export function coverTitle(cover: string): string | undefined {
+  if (!cover || cover.length > 600) return undefined;
+  const lines = cover.split("\n").map((l) => l.trim()).filter((l) => /\p{L}{2}/u.test(l) && !/^(\p{Lu} ){3,}/u.test(l));
+  let out = "";
+  for (const l of lines) {
+    if (out && (out + " " + l).length > 80) break;
+    out = out ? `${out} ${l}` : l;
+  }
+  return out.length >= 6 ? out : undefined;
 }
 
 /** The text of one document, as pages (PDFs) or one block, plus a title when the file has one. */
@@ -287,7 +300,8 @@ export async function refreshLibrary(log: (msg: string) => void = console.log): 
         if (old && !old.error && old.hash === hashOf(data)) { docs.push(old); continue; }
       } else {
         // A link is read once; it is fetched again only after an error, or with --refresh-links.
-        if (old && !old.error && !process.argv.includes("--refresh-links")) { docs.push({ ...old, title: src.title ?? old.title }); continue; }
+        // (Also when the stored title is only the address: a newer reader may find a real one.)
+        if (old && !old.error && !process.argv.includes("--refresh-links") && !/^[^\s]*\/[^\s]*$/.test(old.title)) { docs.push({ ...old, title: src.title ?? old.title }); continue; }
         ({ data, type } = await fetchLink(src.source));
       }
       // Hash first: the PDF reader takes over (empties) the buffer it is given, so it gets a copy.

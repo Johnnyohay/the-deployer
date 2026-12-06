@@ -13,6 +13,13 @@ Example: "Trends in retail, supply chain and geopolitics" → a site with sector
 
 ---
 
+## Library, learning path and a fresh end-to-end run (2026-12-05)
+
+- **Library** (`src/library.ts`): PDFs, Word files, notes and links (issue attachments, pasted links, or `library/`) become citable passages; Ask has `search_library`. **Learning path** (`src/learn.ts`): the curator draws a course from the person's goal, documents and themes and writes 3 cited lessons per run; a Learn tab shows it.
+- **Reliability**: the template's daily run retries a failed Pages deploy once with a fresh upload (both November failures were GitHub's "Fetching artifact metadata failed"), and opens a site-health issue after 3 failed runs in a row. The in-job model now starts with a 16k context: Ask had failed on GitHub with "prompt longer than the context".
+- **Shelf Signal** got a data desk (7 FRED series and World Bank port traffic) and, from a "Change my setup" issue, a learning goal plus two reports (UNCTAD's Review of Maritime Transport, WTO's trade outlook: 547 passages).
+- **Fresh repo** [deployer-e2e](https://github.com/Johnnyohay/deployer-e2e) ("Grid Notes", climate tech), made with "Use this template" plus one "Set me up" issue, no key: setup took 17 minutes (reading and summarizing documents with the small model added about 7), the first refresh about 20. A link that refuses readers (IEA, 403) was reported in the reply, not fatal.
+
 ## Proven on GitHub (2026-11-05)
 
 Demo: [Johnnyohay/deployer-demo](https://github.com/Johnnyohay/deployer-demo), made with "Use this template" plus one "Set me up" issue, with no AI key (qwen3.5:4b runs inside the job): setup took 9 minutes, a daily refresh 10–18, and two "Change my setup" issues took about 4 minutes each. Found and fixed along the way:

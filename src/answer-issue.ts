@@ -31,7 +31,16 @@ const { name, domain } = desk.pack;
 const title = (process.env.ISSUE_TITLE ?? "").replace(/^\s*Ask\b[^:]*:\s*/i, "").trim();
 const body = process.env.ISSUE_BODY ?? "";
 const thread = JSON.parse(process.env.THREAD || "[]") as { author: string; body: string }[];
-const question = (body.split(/^---$/m)[0].trim() || title).trim();
+// The question is the title, the body or both: an issue's body can be the question itself (the
+// Ask form) or only context for the question in the title ("I'm comparing suppliers…").
+const bodyText = body.split(/^---$/m)[0].replace(/^###[^\n]*$/gm, "").replace(/^_No response_$/gm, "").trim();
+const norm = (x: string) => x.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+const question = (
+  title.length < 12 ? bodyText || title
+  : !bodyText || norm(bodyText).includes(norm(title)) ? bodyText || title
+  : norm(title).includes(norm(bodyText)) ? title
+  : `${title}\n\n${bodyText}`
+).trim();
 const focus = parseFocus(desk, body);
 
 // Earlier exchanges on this issue become the conversation history.

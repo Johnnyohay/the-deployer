@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { tidyLesson } from "../src/learn.ts";
-import { formAnswer, toPassages, withoutDocuments } from "../src/library.ts";
+import { coverTitle, formAnswer, toPassages, withoutDocuments } from "../src/library.ts";
 
 test("lessons: definition labels dropped, one block split into paragraphs", () => {
   const t = "TEU stands for Twenty-foot Equivalent Unit [Definitions on the site]. Port congestion delays ships [RMT 2024, p. 139]. Freight swings fast. ".repeat(6) + "The end [WTO, p. 4].";
@@ -24,4 +24,9 @@ test("passages keep their page and stay near the size limit", () => {
   const p = toPassages("doc-x", ["First page. ".repeat(200), "Second page has text that is long enough."], true);
   assert.ok(p.length >= 3 && p.every((x) => x.text.length <= 1300));
   assert.equal(p.at(-1)!.page, 2);
+});
+
+test("a PDF without a title takes one from its cover page", () => {
+  assert.equal(coverTitle("Global Trade Outlook\nand Statistics\nApril 2024"), "Global Trade Outlook and Statistics April 2024");
+  assert.equal(coverTitle("x".repeat(700)), undefined);
 });
