@@ -1,0 +1,4 @@
+# Your learning hub. Each subject lives in subjects/<id>/ and is added from the hub's home page
+# ("Learn something new"). Change the name and tagline here.
+name: My learning hub
+tagline: Everything I'm learning, refreshed every morning

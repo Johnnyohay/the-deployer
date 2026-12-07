@@ -23,7 +23,7 @@ const opt = (name: string) => {
 };
 const raw = opt("request") ?? (opt("from-file") ? await readFile(opt("from-file")!, "utf8") : args.filter((a) => !a.startsWith("--")).join(" "));
 // Documents and attachments go to the library (`deployer library --from-file`), not to the AI.
-const request = withoutDocuments(raw).replace(/^###[^\n]*\n+\s*_No response_\s*$/gim, "").trim();
+const request = withoutDocuments(raw).replace(/^###\s*Which subject[^\n]*\n[\s\S]*?(?=^###\s|$(?![\s\S]))/im, "").replace(/^###[^\n]*\n+\s*_No response_\s*$/gim, "").trim();
 if (!request) {
   if (raw.trim() && opt("from-file")) {
     // An issue that only brings documents: nothing to change in the settings.

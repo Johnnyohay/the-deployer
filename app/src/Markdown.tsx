@@ -1,17 +1,19 @@
 import { Fragment, type ReactNode } from "react";
 
 // Small renderer for the subset ANU writes: paragraphs, "- " bullets, numbered
-// lists, **bold**, [Source] tags and bare URLs. Everything is rendered as text nodes.
+// lists, **bold**, [text](links), [Source] tags and bare URLs. Everything is rendered as text nodes.
 
 function inline(text: string): ReactNode[] {
   const out: ReactNode[] = [];
-  const re = /(\*\*[^*]+\*\*|https?:\/\/[^\s)\]]+|\[[^\]]{2,60}\])/g;
+  const re = /(\[[^\]]{1,200}\]\(https?:\/\/[^)\s]+\)|\*\*[^*]+\*\*|https?:\/\/[^\s)\]]+|\[[^\]]{2,60}\])/g;
   let last = 0;
   let m: RegExpExecArray | null;
   while ((m = re.exec(text))) {
     if (m.index > last) out.push(text.slice(last, m.index));
     const tok = m[0];
-    if (tok.startsWith("**")) out.push(<strong key={m.index}>{tok.slice(2, -2)}</strong>);
+    const link = /^\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)$/.exec(tok);
+    if (link) out.push(<a key={m.index} href={link[2]} target="_blank" rel="noreferrer">{link[1]}</a>);
+    else if (tok.startsWith("**")) out.push(<strong key={m.index}>{tok.slice(2, -2)}</strong>);
     else if (tok.startsWith("http")) out.push(<a key={m.index} href={tok} target="_blank" rel="noreferrer">{new URL(tok).hostname.replace(/^www\./, "")}</a>);
     else out.push(<span key={m.index} className="src-tag">{tok.slice(1, -1)}</span>);
     last = m.index + tok.length;

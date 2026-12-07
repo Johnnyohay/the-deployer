@@ -11,7 +11,8 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 export const CORE_DIR = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 
 const COMMANDS: Record<string, { file: string; about: string }> = {
-  init: { file: "wizard.ts", about: "set up a new pack from a plain-English description" },
+  hub: { file: "hub.ts", about: "a hub of many subjects: list | init | propose | build-subject | remove | site" },
+  init: { file: "wizard.ts", about: "set up a pack from a plain-English description (--phase draft | sources | build)" },
   change: { file: "change.ts", about: "change a pack from a plain-English request" },
   daily: { file: "daily-run.ts", about: "the whole daily refresh: collect, videos, curate, build" },
   curate: { file: "curate.ts", about: "refresh theme briefs, momentum, events, directory and ideas" },
@@ -42,6 +43,7 @@ if (!command || !COMMANDS[command]) {
   process.exit(command ? 1 : 0);
 }
 if (command === "init") mkdirSync(pack, { recursive: true });
+else if (command === "hub") { /* a hub is a folder of subjects, not a pack */ }
 else if (!existsSync(path.join(pack, "topic", "topic.yaml"))) {
   console.error(`${pack} is not a pack: it has no topic/topic.yaml. Pass --pack <dir> or run this inside one.`);
   process.exit(1);

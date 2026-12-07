@@ -1,12 +1,21 @@
-name: Change my setup
-description: Add, drop or rename anything, in plain words.
-title: Change my setup
+name: Change a subject
+description: Add, drop or rename anything in one subject, in plain words.
+title: "Change: "
 body:
+  - type: input
+    id: subject
+    attributes:
+      label: Which subject
+      description: Its name or id, as on your hub's home page.
+    validations:
+      required: true
   - type: textarea
+    id: change
     attributes:
       label: What should change?
-      placeholder: e.g. Also follow Mexico nearshoring. Drop the sustainability theme. I keep seeing sports stories, keep it to retail. Make my learning path go deeper on customs and duties.
+      placeholder: e.g. Also follow export controls. Drop the memory theme. Make my learning path go deeper on lithography.
   - type: textarea
+    id: documents
     attributes:
-      label: Documents to add (optional)
-      description: Drag in PDFs or Word files, or paste links to pages and reports, for your library and learning path. Anything here is published with your site.
+      label: Documents to add
+      description: Drag in PDFs or Word files, or paste links. Anything here is published with your hub.

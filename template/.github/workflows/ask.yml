@@ -1,7 +1,8 @@
 name: Ask
 
-# Open an issue titled "Ask: <your question>" (or comment on one to follow up). The answer,
-# with its sources and a second-opinion fact check, arrives as a comment in a few minutes.
+# Open an issue titled "Ask: <your question>" (or comment on one to follow up), naming the
+# subject (or leave it empty with one subject). The answer comes from everything that subject
+# has collected, with its sources and a second-opinion fact check, as a comment.
 on:
   issues:
     types: [opened]
@@ -34,11 +35,23 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh api "repos/${{ github.repository }}/issues/${{ github.event.issue.number }}/comments" --paginate --jq '[.[] | {author: .user.login, body: .body}]' > "$RUNNER_TEMP/thread.json"
+      - name: Which subject
+        id: which
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          printf '%s\n' "$ISSUE_BODY" > "$RUNNER_TEMP/request.md"
+          if id=$(deployer hub resolve --from-file "$RUNNER_TEMP/request.md" 2> "$RUNNER_TEMP/why.txt"); then echo "id=$id" >> "$GITHUB_OUTPUT"
+          else { echo '<!-- ask-answer -->'; cat "$RUNNER_TEMP/why.txt"; echo; echo 'Edit the issue to name one, or open a new **Ask** with it.'; } > answer.md; fi
       - name: Answer
+        if: steps.which.outputs.id != ''
         env:
           ISSUE_TITLE: ${{ github.event.issue.title }}
           ISSUE_BODY: ${{ github.event.issue.body }}
-        run: THREAD="$(cat "$RUNNER_TEMP/thread.json")" deployer answer-issue
+          ID: ${{ steps.which.outputs.id }}
+        run: |
+          THREAD="$(cat "$RUNNER_TEMP/thread.json")" deployer answer-issue --pack "subjects/$ID"
+          mv "subjects/$ID/answer.md" answer.md
       - name: Post the answer
         env:
           GH_TOKEN: ${{ github.token }}

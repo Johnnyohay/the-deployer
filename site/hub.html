@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{name}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="desk.css">
+<style>
+main{display:grid;gap:40px;padding-bottom:60px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(38px,6vw,64px);line-height:.95;margin:8px 0 10px;letter-spacing:.01em}
+h2{font-family:var(--display);font-weight:600;font-size:26px;margin:0;letter-spacing:.02em}
+.top{padding-block:34px 10px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;display:grid;gap:10px;align-content:start;text-decoration:none;color:var(--ink)}
+.card:hover{border-color:var(--accent)}
+.card h3{margin:0;font-family:var(--display);font-weight:700;font-size:26px;line-height:1.05}
+.card .tag{color:var(--ink-2);font-size:14.5px;margin:0}
+.card .head{font-size:14.5px;margin:0;padding-left:10px;border-left:3px solid var(--accent)}
+.stats{display:flex;flex-wrap:wrap;gap:6px 14px;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;font-family:var(--mono);font-size:12px}
+.acts a{color:var(--muted)}
+.card.pending{border-style:dashed}
+.badge{justify-self:start;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:2px 9px}
+form{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px;display:grid;gap:16px;max-width:820px}
+label{display:grid;gap:6px;font-weight:500}
+label small{font-weight:400;color:var(--muted);font-size:13px}
+input,textarea{font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--ground);color:var(--ink)}
+textarea{min-height:76px;resize:vertical}
+.row{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+button.go{justify-self:start;font:600 15px var(--body);background:var(--accent);color:var(--accent-ink);border:0;border-radius:8px;padding:12px 18px;cursor:pointer}
+.steps{display:grid;gap:8px;margin:0;padding-left:20px;color:var(--ink-2);max-width:72ch}
+details summary{cursor:pointer;color:var(--muted);font-size:14px}
+.empty{padding:28px;border:1px dashed var(--line);border-radius:10px;color:var(--ink-2)}
+</style>
+</head>
+<body>
+<div class="banner">{{name}} // <span id="asof">Loading</span></div>
+<header class="top wrap">
+  <div class="eyebrow">Your subjects, refreshed every morning</div>
+  <h1>{{name}}</h1>
+  <p class="lede">{{tagline}}. Each subject is its own desk: a daily brief from the sources you chose, themes, data, a learning path from your documents, and answers to your questions.</p>
+</header>
+
+<main class="wrap">
+  <section style="display:grid;gap:14px" aria-labelledby="subj-h">
+    <h2 id="subj-h">Your subjects</h2>
+    <div class="grid" id="subjects"></div>
+  </section>
+
+  <section style="display:grid;gap:14px" aria-labelledby="new-h" id="new">
+    <h2 id="new-h">Learn something new</h2>
+    <ol class="steps">
+      <li>Say what you want to follow and learn. Send it, and GitHub opens with your answers filled in: press <b>Create</b>.</li>
+      <li>About 10 minutes later the request gets a checklist of sources, each checked against this week's news. Untick what you don't want, tick <b>Build</b>.</li>
+      <li>About 20 minutes after that, the new subject shows up here, and it refreshes itself every morning.</li>
+    </ol>
+    <form id="form">
+      <label>What do you want to follow and learn about?
+        <textarea id="what" required placeholder="e.g. how the semiconductor supply chain works, and who is winning in AI chips"></textarea></label>
+      <label>Who is it for, and what do you want from it? <small>Optional. Every "why it matters" is written for this.</small>
+        <textarea id="who" placeholder="e.g. I'm interviewing for strategy roles at chip companies and need to talk about it like an insider"></textarea></label>
+      <label>What do you want to be able to do, and where are you starting from? <small>Optional. Shapes the learning path.</small>
+        <textarea id="goal" placeholder="e.g. I'm new to hardware; I want to explain how a fab makes money and what limits supply"></textarea></label>
+      <details>
+        <summary>More options: a name, sources you trust, channels, documents</summary>
+        <div style="display:grid;gap:16px;margin-top:14px">
+          <div class="row">
+            <label>A name for this subject <small>Optional</small><input id="sname" placeholder="e.g. Chip Watch"></label>
+            <label>YouTube channels you like <small>Optional</small><input id="youtube" placeholder="e.g. Asianometry, TechTechPotato"></label>
+          </div>
+          <label>Sources you already read or trust <small>Optional. They're checked and offered first.</small>
+            <textarea id="sources" placeholder="e.g. SemiAnalysis, The Information, Nikkei Asia"></textarea></label>
+          <label>Documents to learn from <small>Optional. Links to reports, papers or pages, one per line. To add your own files, drag them into the GitHub page before pressing Create. Anything here is published with the site.</small>
+            <textarea id="docs" placeholder="https://…"></textarea></label>
+        </div>
+      </details>
+      <button class="go" type="submit">Continue on GitHub →</button>
+      <p class="status" id="formnote"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="wrap">Built and refreshed by <a href="https://github.com/Johnnyohay/the-deployer">The Deployer</a>. <span id="repo"></span></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const ago=d=>{if(!d)return"";const h=(Date.now()-Date.parse(d))/36e5;return h<1?"just now":h<24?`${Math.round(h)}h ago`:`${Math.round(h/24)}d ago`;};
+let HUB={};
+const issue=(template,title,fields)=>`https://github.com/${HUB.repo}/issues/new?template=${template}&title=${encodeURIComponent(title)}`+Object.entries(fields).map(([k,v])=>`&${k}=${encodeURIComponent(v)}`).join("");
+
+function card(s){
+  const L=s.lessons||{};
+  return `<article class="card">
+    <a href="${esc(s.id)}/" style="text-decoration:none;color:inherit;display:grid;gap:10px">
+      <h3>${esc(s.name)}</h3>
+      <p class="tag">${esc(s.tagline||s.domain)}</p>
+      ${s.headline?`<p class="head">${esc(s.headline)}</p>`:""}
+      <div class="stats"><span>${s.themes} themes</span><span>${s.stories} stories</span>${L.total?`<span>${L.written}/${L.total} lessons</span>`:""}${s.documents?`<span>${s.documents} documents</span>`:""}<span>${s.updatedAt?`updated ${esc(ago(s.updatedAt))}`:"first refresh running"}</span></div>
+    </a>
+    <div class="acts"><a href="${esc(s.id)}/">Open</a><a href="${esc(s.id)}/learn.html">Learn</a><a href="${esc(s.id)}/app/">Ask</a>${HUB.repo?`<a href="${esc(issue("2-change.yml",`Change: ${s.name}`,{subject:s.id}))}">Change</a><a href="${esc(issue("4-remove.yml",`Remove: ${s.name}`,{subject:s.id}))}">Remove</a>`:""}</div>
+  </article>`;
+}
+
+$("#form").onsubmit=e=>{
+  e.preventDefault();
+  if(!HUB.repo){$("#formnote").textContent="This hub doesn't know its GitHub repo yet; it fills in after its first build on GitHub.";return;}
+  const v=id=>$(id).value.trim();
+  const what=v("#what");
+  window.open(issue("1-learn.yml",`Learn: ${what.slice(0,90)}`,{what,who:v("#who"),goal:v("#goal"),name:v("#sname"),sources:v("#sources"),youtube:v("#youtube"),documents:v("#docs")}),"_blank","noopener");
+  $("#formnote").textContent="GitHub opened in a new tab with your answers: press Create there. The checklist of sources arrives on that page in about 10 minutes.";
+};
+
+(async()=>{
+  let body={subjects:[]};
+  try{const r=await fetch("hub.json",{cache:"no-cache"});if(r.ok)body=await r.json();}catch{}
+  HUB=body.hub||{};
+  const S=body.subjects||[];
+  $("#asof").textContent=`${S.length} subject${S.length===1?"":"s"}${body.generatedAt?` · built ${ago(body.generatedAt)}`:""}`;
+  $("#subjects").innerHTML=S.map(card).join("")+(body.pending||[]).map(p=>`<article class="card pending"><span class="badge">Waiting for you</span><h3>${esc(p.name)}</h3><p class="tag">Sources are proposed: tick the ones you want, then <b>Build</b>.</p>${p.issue&&HUB.repo?`<div class="acts"><a href="https://github.com/${esc(HUB.repo)}/issues/${esc(p.issue)}">Open the checklist →</a></div>`:""}</article>`).join("")
+    ||`<div class="empty">No subjects yet. Start with the form below.</div>`;
+  if(HUB.repo)$("#repo").innerHTML=`<a href="https://github.com/${esc(HUB.repo)}">Settings and history on GitHub</a>`;
+})();
+</script>
+</body>
+</html>

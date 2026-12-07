@@ -13,6 +13,19 @@ Example: "Trends in retail, supply chain and geopolitics" → a site with sector
 
 ---
 
+## The hub: one site, many subjects (2026-12-07)
+
+**Decision (Johnny, 2026-12-07):** one deployment per person, not one repo per subject. The template is a hub; each subject the person wants to follow and learn becomes its own ANU-style desk inside it. The person chooses the sources. Every phase runs on its own.
+
+- **Layout:** `hub.yaml` (name, tagline) and `subjects/<id>/` (a full pack: topic/, data/, library/). The site: the hub's home page at `/`, each subject at `/<id>/` with all its tabs and its Ask app, and a bar back to the hub on every page.
+- **Adding a subject** (home page form → a pre-filled "Learn:" issue):
+  1. `draft` (wizard phase 1): ontology, words, Ask modes, learning goal.
+  2. `sources` (phase 2): suggested publications (feed found, else a Google News search on their site), one Google News search per theme, YouTube channels, FRED series (each fetched to prove it exists and is current); every news source counted against this week's stories. Posted as a checklist.
+  3. The person unticks and ticks **Build** (editing the bot's comment starts the job): `build` (phase 3) writes the subject from the ticks, reads the request's documents, and starts its first refresh.
+- **Daily:** a job per subject (matrix, fail-fast off), one step per phase (news, videos, data, documents, curator and lessons); then one publish job builds the hub. Any subject or phase can be run by hand (workflow_dispatch: subject, phase).
+- **Requests:** Learn, Change (one subject), Ask (one subject; the website's Ask box sends the question here, pre-filled), Remove.
+- The two sample deployments (deployer-demo, deployer-e2e) are superseded; ANU stays the reference site.
+
 ## Library, learning path and a fresh end-to-end run (2026-12-05)
 
 - **Library** (`src/library.ts`): PDFs, Word files, notes and links (issue attachments, pasted links, or `library/`) become citable passages; Ask has `search_library`. **Learning path** (`src/learn.ts`): the curator draws a course from the person's goal, documents and themes and writes 3 cited lessons per run; a Learn tab shows it.

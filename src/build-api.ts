@@ -15,7 +15,8 @@ const escHtml = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<"
 
 /** Copies the pages and fills in {{name}}, {{tagline}} and {{domain}} from the pack. */
 async function buildPages(words: Record<string, string>) {
-  await cp(SITE_DIR, "public", { recursive: true });
+  // hub.html is the hub's home page (deployer hub site), not a subject's page.
+  await cp(SITE_DIR, "public", { recursive: true, filter: (src) => path.basename(src) !== "hub.html" });
   if (existsSync("site")) await cp("site", "public", { recursive: true });
   for (const file of (await readdir("public")).filter((f) => f.endsWith(".html"))) {
     const html = await readFile(path.join("public", file), "utf8");
@@ -116,6 +117,8 @@ export async function buildApi(desk: Desk): Promise<void> {
     },
     feeds: feeds.map((f) => ({ ...f, url: "url" in f ? f.url : undefined, feedUrl: feedUrl(f) })),
     health: existsSync("data/health.json") ? JSON.parse(await readFile("data/health.json", "utf8")) : null,
+    // Set when this subject is one of a hub's (deployer hub site): its name, repo and this subject's id.
+    hub: process.env.DEPLOYER_HUB ? JSON.parse(process.env.DEPLOYER_HUB) : null,
   });
 }
 

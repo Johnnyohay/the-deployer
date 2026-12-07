@@ -1,0 +1,181 @@
+name: Subjects
+
+# Requests from your hub, each a GitHub issue:
+#   "Learn: …"   phases 1-2: drafts the new subject and posts a checklist of its sources
+#   (tick Build on that checklist)   phase 3: builds the subject from the ticked sources
+#   "Change: …"  changes one subject in plain words
+#   "Remove: …"  deletes one subject
+on:
+  issues:
+    types: [opened]
+  issue_comment:
+    types: [edited]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+  pages: write
+
+concurrency:
+  group: subjects-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  ISSUE: ${{ github.event.issue.number }}
+
+jobs:
+  propose:
+    if: github.event_name == 'issues' && github.actor == github.repository_owner && startsWith(github.event.issue.title, 'Learn')
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Johnnyohay/the-deployer/.github/actions/setup@v0
+        with:
+          groq-key: ${{ secrets.GROQ_API_KEY }}
+      - name: Read the request
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: printf '%s\n' "$BODY" > "$RUNNER_TEMP/request.md"
+      - name: "Phases 1-2: draft the subject, find and check its sources"
+        run: deployer hub propose --from-file "$RUNNER_TEMP/request.md" --issue "$ISSUE" --owner "${{ github.repository_owner }}"
+      - name: Save the proposal
+        run: |
+          git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A subjects
+          git diff --cached --quiet || git commit -q -m "Proposal for #$ISSUE"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
+      - name: Post the checklist
+        run: |
+          { cat proposal.md; echo; echo "<!-- deployer-proposal subject=$(cat subject-id.txt) -->"; } > "$RUNNER_TEMP/reply.md"
+          gh issue comment "$ISSUE" --repo "${{ github.repository }}" --body-file "$RUNNER_TEMP/reply.md"
+      - name: Show it on the hub as waiting
+        run: gh workflow run daily.yml --repo "${{ github.repository }}" -f phase=publish
+      - name: Say what went wrong
+        if: failure()
+        run: gh issue comment "$ISSUE" --repo "${{ github.repository }}" --body "Couldn't propose this subject; see the [run log](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})."
+
+  build:
+    # Ticking Build on the checklist edits the bot's comment; that edit starts phase 3.
+    if: >-
+      github.event_name == 'issue_comment' && github.actor == github.repository_owner &&
+      github.event.comment.user.login == 'github-actions[bot]' &&
+      contains(github.event.comment.body, '<!-- deployer-proposal') && contains(github.event.comment.body, '- [x] **Build')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Which subject, and is it still waiting?
+        id: which
+        env:
+          COMMENT: ${{ github.event.comment.body }}
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          printf '%s\n' "$COMMENT" > "$RUNNER_TEMP/choices.md"
+          printf '%s\n' "$BODY" > "$RUNNER_TEMP/request.md"
+          id=$(grep -o 'deployer-proposal subject=[a-z0-9-]*' "$RUNNER_TEMP/choices.md" | head -1 | cut -d= -f2)
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+          if [ -n "$id" ] && [ -f "subjects/$id/topic/setup.json" ]; then echo "waiting=true" >> "$GITHUB_OUTPUT"; else echo "waiting=false" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.which.outputs.waiting == 'true'
+        uses: Johnnyohay/the-deployer/.github/actions/setup@v0
+        with:
+          groq-key: ${{ secrets.GROQ_API_KEY }}
+      - name: "Phase 3: build the subject from the ticked sources"
+        if: steps.which.outputs.waiting == 'true'
+        env:
+          ID: ${{ steps.which.outputs.id }}
+        run: |
+          deployer hub build-subject "$ID" --choose "$RUNNER_TEMP/choices.md"
+          mv setup-report.md "$RUNNER_TEMP/report.md"
+      - name: Add the documents from the request
+        if: steps.which.outputs.waiting == 'true'
+        env:
+          ID: ${{ steps.which.outputs.id }}
+        run: |
+          deployer library --pack "subjects/$ID" --from-file "$RUNNER_TEMP/request.md" || echo "::warning::Couldn't add the documents"
+          if [ -f "subjects/$ID/library-report.md" ]; then { echo; cat "subjects/$ID/library-report.md"; } >> "$RUNNER_TEMP/report.md"; rm "subjects/$ID/library-report.md"; fi
+      - name: Save the subject
+        if: steps.which.outputs.waiting == 'true'
+        run: |
+          git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A subjects
+          git diff --cached --quiet || git commit -q -m "Build ${{ steps.which.outputs.id }} (#$ISSUE)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
+      # GitHub Pages must be on once (source: GitHub Actions). Try; the reply says if it needs a click.
+      - name: Turn on GitHub Pages
+        id: pages
+        if: steps.which.outputs.waiting == 'true'
+        run: |
+          if gh api "repos/${{ github.repository }}/pages" >/dev/null 2>&1 || gh api -X POST "repos/${{ github.repository }}/pages" -f build_type=workflow >/dev/null 2>&1; then echo "on=yes" >> "$GITHUB_OUTPUT"; else echo "on=no" >> "$GITHUB_OUTPUT"; fi
+      - name: Start its first refresh
+        if: steps.which.outputs.waiting == 'true'
+        run: gh workflow run daily.yml --repo "${{ github.repository }}" -f subject="${{ steps.which.outputs.id }}" -f lookback=7
+      - name: Reply
+        if: steps.which.outputs.waiting == 'true' && always()
+        env:
+          PAGES_ON: ${{ steps.pages.outputs.on }}
+          ID: ${{ steps.which.outputs.id }}
+        run: |
+          url="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/"
+          {
+            if [ -f "$RUNNER_TEMP/report.md" ]; then cat "$RUNNER_TEMP/report.md"; else echo "Couldn't build this subject; see the [run log](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})."; fi
+            echo
+            echo "**On your hub:** ${url}${ID}/ (its first refresh takes about 20 minutes; watch Actions → Daily refresh)."
+            if [ "$PAGES_ON" != "yes" ]; then echo; echo "**One click needed:** Settings → Pages → Source: **GitHub Actions**. Then run Actions → Daily refresh → Run workflow."; fi
+          } > "$RUNNER_TEMP/reply.md"
+          gh issue comment "$ISSUE" --repo "${{ github.repository }}" --body-file "$RUNNER_TEMP/reply.md"
+          if [ -f "$RUNNER_TEMP/report.md" ]; then gh issue close "$ISSUE" --repo "${{ github.repository }}" || true; fi
+
+  change:
+    if: >-
+      github.event_name == 'issues' && github.actor == github.repository_owner &&
+      (startsWith(github.event.issue.title, 'Change') || startsWith(github.event.issue.title, 'Remove'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Johnnyohay/the-deployer/.github/actions/setup@v0
+        with:
+          groq-key: ${{ secrets.GROQ_API_KEY }}
+          ai: ${{ startsWith(github.event.issue.title, 'Change') }}
+      - name: Read the request
+        id: which
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          printf '%s\n' "$BODY" > "$RUNNER_TEMP/request.md"
+          echo "id=$(deployer hub resolve --from-file "$RUNNER_TEMP/request.md")" >> "$GITHUB_OUTPUT"
+      - name: Change the subject
+        if: startsWith(github.event.issue.title, 'Change')
+        env:
+          ID: ${{ steps.which.outputs.id }}
+        run: |
+          deployer change --pack "subjects/$ID" --from-file "$RUNNER_TEMP/request.md" --no-build
+          mv "subjects/$ID/change-report.md" "$RUNNER_TEMP/report.md"
+          deployer library --pack "subjects/$ID" --from-file "$RUNNER_TEMP/request.md" || echo "::warning::Couldn't add the documents"
+          if [ -f "subjects/$ID/library-report.md" ]; then { echo; cat "subjects/$ID/library-report.md"; } >> "$RUNNER_TEMP/report.md"; rm "subjects/$ID/library-report.md"; fi
+      - name: Remove the subject
+        if: startsWith(github.event.issue.title, 'Remove')
+        run: deployer hub remove "${{ steps.which.outputs.id }}" > "$RUNNER_TEMP/report.md"
+      - name: Save
+        run: |
+          git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A subjects
+          git diff --cached --quiet || git commit -q -m "${{ startsWith(github.event.issue.title, 'Change') && 'Change' || 'Remove' }} ${{ steps.which.outputs.id }} (#$ISSUE)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
+      - name: Refresh the hub
+        env:
+          TITLE: ${{ github.event.issue.title }}
+        run: |
+          if [[ "$TITLE" == Change* ]]; then gh workflow run daily.yml --repo "${{ github.repository }}" -f subject="${{ steps.which.outputs.id }}"
+          else gh workflow run daily.yml --repo "${{ github.repository }}" -f phase=publish; fi
+      - name: Reply
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/report.md" ]; then
+            gh issue comment "$ISSUE" --repo "${{ github.repository }}" --body-file "$RUNNER_TEMP/report.md" && gh issue close "$ISSUE" --repo "${{ github.repository }}"
+          else
+            gh issue comment "$ISSUE" --repo "${{ github.repository }}" --body "Couldn't do this; see the [run log](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})."
+          fi

@@ -1,0 +1,17 @@
+name: Remove a subject
+description: Delete a subject and everything it collected from your hub.
+title: "Remove: "
+body:
+  - type: input
+    id: subject
+    attributes:
+      label: Which subject
+    validations:
+      required: true
+  - type: checkboxes
+    id: sure
+    attributes:
+      label: Sure?
+      options:
+        - label: Delete this subject, its data and its documents
+          required: true

@@ -33,7 +33,7 @@ const body = process.env.ISSUE_BODY ?? "";
 const thread = JSON.parse(process.env.THREAD || "[]") as { author: string; body: string }[];
 // The question is the title, the body or both: an issue's body can be the question itself (the
 // Ask form) or only context for the question in the title ("I'm comparing suppliers…").
-const bodyText = body.split(/^---$/m)[0].replace(/^###[^\n]*$/gm, "").replace(/^_No response_$/gm, "").trim();
+const bodyText = body.split(/^---$/m)[0].replace(/^###\s*Which subject[^\n]*\n[\s\S]*?(?=^###\s|$(?![\s\S]))/im, "").replace(/^###[^\n]*$/gm, "").replace(/^_No response_$/gm, "").trim();
 const norm = (x: string) => x.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const question = (
   title.length < 12 ? bodyText || title

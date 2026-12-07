@@ -1,9 +1,15 @@
 name: Ask
-description: Ask a question; the answer comes from everything your site has collected.
+description: Ask a question; the answer comes from everything one subject has collected, with sources and a fact-check.
 title: "Ask: "
 body:
-  - type: textarea
+  - type: input
+    id: subject
     attributes:
-      label: Your question (put it in the title too)
+      label: Which subject
+      description: Its name or id. Leave empty if your hub has only one.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
     validations:
       required: true

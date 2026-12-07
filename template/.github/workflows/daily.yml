@@ -1,18 +1,28 @@
 name: Daily refresh
 
-# Every morning: collect the news, write the brief, let the curator update the briefs and
-# directory, rebuild the site and publish it on GitHub Pages. Edits to topic/ publish right away.
+# Every morning, each subject refreshes in its own job, one phase per step (news, videos, data,
+# documents, curator and lessons), so a subject or a phase that fails never stops the others.
+# Then the whole hub is rebuilt and published once. Run it by hand to refresh one subject or
+# run one phase: Actions → Daily refresh → Run workflow.
 on:
   schedule:
     - cron: "0 11 * * *" # 11:00 UTC (6 or 7 in the morning, New York time)
   workflow_dispatch:
     inputs:
+      subject:
+        description: "Which subject (its id), or all"
+        default: all
+      phase:
+        description: Which phase to run
+        type: choice
+        default: all
+        options: [all, collect, videos, data, documents, curate, publish]
       lookback:
-        description: Days of news to read (more on the first run)
+        description: Days of news to read (more on a subject's first run)
         default: "3"
   push:
     branches: [main]
-    paths: ["topic/**", "site/**", "library/**"]
+    paths: ["hub.yaml", "subjects/*/topic/**", "subjects/*/library/**", "subjects/*/site/**"]
 
 permissions:
   contents: write
@@ -26,56 +36,91 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # A repo that isn't set up yet (the template itself, or a fresh copy) skips the refresh
-  # instead of failing every morning; a skipped job counts as a successful run.
-  check:
+  plan:
     runs-on: ubuntu-latest
     outputs:
-      ready: ${{ steps.check.outputs.ready }}
+      subjects: ${{ steps.plan.outputs.subjects }}
+      refresh: ${{ steps.plan.outputs.refresh }}
     steps:
       - uses: actions/checkout@v4
-      - id: check
+      - id: plan
+        env:
+          WANT: ${{ inputs.subject || 'all' }}
+          PHASE: ${{ inputs.phase || 'all' }}
         run: |
-          if [ -f topic/topic.yaml ]; then echo "ready=true" >> "$GITHUB_OUTPUT"
-          else echo "ready=false" >> "$GITHUB_OUTPUT"; echo "::notice::Not set up yet. Open a 'Set me up' issue first; the daily refresh starts after that."; fi
+          all=$(for f in subjects/*/topic/topic.yaml; do [ -f "$f" ] && basename "$(dirname "$(dirname "$f")")"; done | jq -R . | jq -sc .)
+          if [ "$WANT" = "all" ]; then list="$all"; else list=$(jq -c --arg w "$WANT" '[.[] | select(. == $w)]' <<< "$all"); fi
+          echo "subjects=$list" >> "$GITHUB_OUTPUT"
+          # A push (edited settings) and the publish phase only rebuild the site.
+          if [ "$list" != "[]" ] && [ "$PHASE" != "publish" ] && [ "${{ github.event_name }}" != "push" ]; then echo "refresh=true" >> "$GITHUB_OUTPUT"; else echo "refresh=false" >> "$GITHUB_OUTPUT"; fi
+          echo "Subjects: $list"
 
   refresh:
-    needs: check
-    if: needs.check.outputs.ready == 'true'
+    needs: plan
+    if: needs.plan.outputs.refresh == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        subject: ${{ fromJSON(needs.plan.outputs.subjects) }}
+    env:
+      P: subjects/${{ matrix.subject }}
+      PHASE: ${{ inputs.phase || 'all' }}
+      LOOKBACK_DAYS: ${{ inputs.lookback || '3' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Johnnyohay/the-deployer/.github/actions/setup@v0
+        with:
+          groq-key: ${{ secrets.GROQ_API_KEY }}
+      - name: News (collect and sort today's stories)
+        if: env.PHASE == 'all' || env.PHASE == 'collect'
+        run: deployer collect --pack "$P"
+      - name: Videos
+        if: (env.PHASE == 'all' || env.PHASE == 'videos') && hashFiles(format('subjects/{0}/topic/videos.yaml', matrix.subject)) != ''
+        continue-on-error: true
+        run: deployer videos --pack "$P"
+      - name: Data (numbers)
+        if: (env.PHASE == 'all' || env.PHASE == 'data') && hashFiles(format('subjects/{0}/topic/series.yaml', matrix.subject)) != ''
+        continue-on-error: true
+        run: deployer series --pack "$P"
+      - name: Documents (your library)
+        if: env.PHASE == 'all' || env.PHASE == 'documents'
+        continue-on-error: true
+        run: deployer library --pack "$P"
+      - name: Curator and lessons (theme briefs, events, names, glossary, learning path)
+        if: env.PHASE == 'all' || env.PHASE == 'curate'
+        continue-on-error: true
+        run: deployer curate --pack "$P"
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A "$P/data"
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Refresh ${{ matrix.subject }} $(date -u +%F)"
+          # Subjects save in parallel: take the others' commits first, then push.
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && exit 0; sleep $((i * 7)); done
+          exit 1
+
+  publish:
+    needs: [plan, refresh]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url || steps.deployment-retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-
+        with:
+          ref: main
       - uses: Johnnyohay/the-deployer/.github/actions/setup@v0
         with:
-          groq-key: ${{ secrets.GROQ_API_KEY }}
-
-      - name: Refresh (news, videos, curator, site)
-        if: github.event_name != 'push'
-        env:
-          LOOKBACK_DAYS: ${{ inputs.lookback || '3' }}
-        run: deployer daily
-
-      - name: Rebuild the site from the new settings and documents
-        if: github.event_name == 'push'
-        run: |
-          deployer library || echo "::warning::Couldn't read the library"
-          deployer build-api
-
-      - name: Save the new data
-        run: |
-          git config user.name "deployer bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet || git commit -m "Daily refresh $(date -u +%F)"
-          git pull --rebase --autostash -q || true
-          git push
-
-      - run: deployer build-app
+          ai: "false"
+      - name: Build the hub (home page and every subject)
+        run: deployer hub site
       - uses: actions/configure-pages@v5
         with:
           enablement: true
@@ -103,14 +148,14 @@ jobs:
 
   # Three failed refreshes in a row open an issue (once); the next good run closes it.
   health:
-    needs: [check, refresh]
-    if: always() && needs.check.outputs.ready == 'true' && github.event_name != 'push'
+    needs: [plan, refresh, publish]
+    if: always() && github.event_name == 'schedule'
     runs-on: ubuntu-latest
     steps:
       - env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          RESULT: ${{ needs.refresh.result }}
+          RESULT: ${{ (needs.refresh.result == 'failure' || needs.publish.result == 'failure') && 'failure' || 'success' }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           open=$(gh issue list --label site-health --state open --json number --jq '.[0].number // empty')
@@ -118,13 +163,12 @@ jobs:
             if [ -n "$open" ]; then gh issue close "$open" --comment "Fixed: today's refresh worked ($RUN_URL)."; fi
             exit 0
           fi
-          # This run failed; were the two refreshes before it failures too?
-          before=$(gh run list --workflow daily.yml -L 10 --json databaseId,event,conclusion \
-            --jq "[.[] | select(.databaseId != ${{ github.run_id }} and .event != \"push\" and .conclusion != \"\" and .conclusion != \"skipped\" and .conclusion != \"cancelled\")][:2] | map(.conclusion == \"failure\") | all")
+          before=$(gh run list --workflow daily.yml --event schedule -L 10 --json databaseId,conclusion \
+            --jq "[.[] | select(.databaseId != ${{ github.run_id }} and .conclusion != \"\" and .conclusion != \"skipped\" and .conclusion != \"cancelled\")][:2] | map(.conclusion == \"failure\") | all")
           if [ "$before" = "true" ] && [ -z "$open" ]; then
             gh label create site-health --color B91C1C --description "The daily refresh keeps failing" --force >/dev/null
             gh issue create --label site-health --title "The daily refresh failed 3 times in a row" \
-              --body "Your site still shows the last good refresh. Latest failed run: $RUN_URL. This often clears up by itself (GitHub or a source being down); this issue closes on the next good run. If it doesn't, open the run log and look for the first red step."
+              --body "Your hub still shows the last good refresh. Latest failed run: $RUN_URL. This often clears up by itself (GitHub or a source being down); this issue closes on the next good run. If it doesn't, open the run log and look for the first red step."
           elif [ -n "$open" ]; then
             gh issue comment "$open" --body "Still failing: $RUN_URL"
           fi

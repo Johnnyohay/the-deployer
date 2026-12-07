@@ -21,12 +21,31 @@ function loadDesk(): Promise<Desk> {
 }
 
 const NO_MODEL =
-  "Asking isn't available on the website yet: right now there's no AI model that's free, online and needs no account. Everything else here (briefs, sectors, companies, research papers) works.";
+  "Asking isn't available on this page: right now there's no AI model that's free, online and needs no account. Everything else here (briefs, themes, names, research papers) works.";
 
-/** No free, account-free model is connected, so questions get a clear note instead of a detour. */
-// eslint-disable-next-line require-yield
-async function* ask(_body: AskRequest, _signal: AbortSignal): AsyncGenerator<AskEvent> {
-  yield { event: "error", data: { message: NO_MODEL } };
+// The site's settings (api/v1/config.json, next to the data): in a hub they name the GitHub repo
+// and this subject, so a question can go to the repo's Ask, answered there for free.
+let configPromise: Promise<{ hub?: { repo?: string; subject?: string } | null } | null> | null = null;
+const siteConfig = () =>
+  (configPromise ??= fetch(new URL("../api/v1/config.json", location.href).href, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+
+/** On the website there is no model in the page: the question goes to GitHub, where the hub's Ask answers it. */
+async function* ask(body: AskRequest, _signal: AbortSignal): AsyncGenerator<AskEvent> {
+  const hub = (await siteConfig())?.hub;
+  if (!hub?.repo) {
+    yield { event: "error", data: { message: NO_MODEL } };
+    return;
+  }
+  const q = body.question.trim();
+  const url = `https://github.com/${hub.repo}/issues/new?template=3-ask.yml&title=${encodeURIComponent(`Ask: ${q.slice(0, 200)}`)}&subject=${encodeURIComponent(hub.subject ?? "")}&question=${encodeURIComponent(q)}`;
+  yield { event: "start", data: { conversationId: "" } };
+  yield {
+    event: "text",
+    data: {
+      text: `This page has no AI of its own, so your question is answered on GitHub, from everything this subject has collected (news, data, your documents), with sources and a fact-check.\n\n[Send this question to GitHub →](${url})\n\nGitHub opens with the question filled in: press **Create**. The answer arrives as a comment, in about 10 minutes (2-3 with an AI key on the hub).`,
+    },
+  };
+  yield { event: "done", data: { stopReason: "end_turn", refusalCategory: null } };
 }
 
 export const browserApi: Api = {
@@ -42,7 +61,7 @@ export const browserApi: Api = {
         pack: { name: desk.pack.name, tagline: desk.pack.tagline, domain: desk.pack.domain, vocab: desk.pack.vocab },
       sources: Object.entries(SOURCES).map(([id, s]) => ({ id, label: s.label })),
       semantic: false,
-      engine: { engine: "github", model: "GitHub Models", label: "GitHub Models, answered on GitHub (free)", web: false },
+      engine: { engine: "github", model: "GitHub", label: "your hub on GitHub (free; answers arrive as a comment)", web: false },
       checker: null,
       brief: getBrief(desk) as Meta["brief"],
       upcoming: upcomingEvents(desk, { days: 60 }) as Meta["upcoming"],

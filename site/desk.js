@@ -26,5 +26,15 @@ window.DESK = window.ANU = (() => {
         .map((d) => `<a href="${esc(d.page)}"${d.id === current ? ' aria-current="page"' : ""}>${esc(d.label)}</a>`)
         .join("") + `<a class="ask" href="app/">Ask ${esc(cfg.site?.name || "")} →</a>`;
   }
+  // In a hub, every page of a subject gets a thin bar back to the hub's home page.
+  config().then((cfg) => {
+    if (!cfg.hub || document.querySelector(".hubbar")) return;
+    const bar = document.createElement("div");
+    bar.className = "hubbar";
+    bar.innerHTML = `<a href="../">← ${esc(cfg.hub.name || "All subjects")}</a><span>${esc(cfg.site?.name || "")}</span>`;
+    bar.style.cssText = "display:flex;justify-content:space-between;gap:12px;padding:6px 16px;font:500 12.5px/1.4 'IBM Plex Mono',ui-monospace,monospace;background:#111;color:#eee";
+    bar.querySelector("a").style.cssText = "color:#fff;text-decoration:none";
+    document.body.prepend(bar);
+  });
   return { config, flag, renderDesks, esc };
 })();

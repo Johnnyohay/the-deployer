@@ -5,6 +5,10 @@ inputs:
     description: A free Groq API key (console.groq.com). Without one, a small open model runs inside the job (slower).
     required: false
     default: ""
+  ai:
+    description: Set to "false" for steps that need no AI (building the site), to skip starting a model.
+    required: false
+    default: "true"
   ollama-model:
     description: The model to run inside the job when there is no key.
     required: false
@@ -30,13 +34,13 @@ runs:
 
     # No key: a free open model inside this job. Its weights are cached between runs.
     - name: Cache the local model
-      if: inputs.groq-key == ''
+      if: inputs.groq-key == '' && inputs.ai != 'false'
       uses: actions/cache@v4
       with:
         path: ~/.ollama/models
         key: ollama-${{ inputs.ollama-model }}
     - name: Start a local model (no Groq key set)
-      if: inputs.groq-key == ''
+      if: inputs.groq-key == '' && inputs.ai != 'false'
       shell: bash
       run: |
         curl -fsSL https://ollama.com/install.sh | sh

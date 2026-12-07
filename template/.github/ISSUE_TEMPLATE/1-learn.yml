@@ -1,0 +1,41 @@
+name: Learn something new
+description: Add a subject to your hub. You'll get a checklist of sources to choose from, then it's built.
+title: "Learn: "
+body:
+  - type: markdown
+    attributes:
+      value: Answer in your own words. In about 10 minutes this page gets a checklist of sources, each checked against this week's news. Untick what you don't want, tick **Build**, and the subject appears on your hub.
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you want to follow and learn about?
+      placeholder: e.g. how the semiconductor supply chain works, and who is winning in AI chips
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who is it for, and what do you want from it?
+      placeholder: e.g. I'm interviewing for strategy roles at chip companies and need to talk about it like an insider
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do you want to be able to do, and where are you starting from?
+      placeholder: e.g. I'm new to hardware; I want to explain how a fab makes money and what limits supply
+  - type: input
+    id: name
+    attributes:
+      label: A name for this subject
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources you already read or trust
+  - type: input
+    id: youtube
+    attributes:
+      label: YouTube channels you like
+  - type: textarea
+    id: documents
+    attributes:
+      label: Documents to learn from
+      description: Drag in PDFs or Word files, or paste links to reports and pages. Lessons and Ask cite them. Anything here is published with your hub.

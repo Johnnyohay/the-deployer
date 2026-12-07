@@ -1,8 +1,12 @@
 node_modules/
 public/
+.hub-cache/
 .hf-cache/
 logs/
 *.report.md
 setup-report.md
 change-report.md
+library-report.md
+proposal.md
+subject-id.txt
 answer.md
