@@ -76,7 +76,7 @@ const MAX_WAITS = 4;
 // first byte ("fetch failed"). Local models get their own client with no such limit; the
 // job's own timeout still bounds the run.
 let patient: ((url: string, init: RequestInit) => Promise<Response>) | undefined;
-async function slowFetch(url: string, init: RequestInit): Promise<Response> {
+export async function slowFetch(url: string, init: RequestInit): Promise<Response> {
   if (!patient) {
     const { Agent, fetch: undiciFetch } = await import("undici");
     const dispatcher = new Agent({ headersTimeout: 0, bodyTimeout: 0 });

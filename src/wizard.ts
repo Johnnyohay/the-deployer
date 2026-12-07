@@ -242,7 +242,7 @@ if (phase === "draft" || phase === "all") {
   // A name the person gave in the form wins over the drafted one.
   const givenName = opt("name") ?? (formAnswer(raw, /A name for/).split("\n")[0].trim() || undefined);
 
-  console.log("1/6 Drafting what your subject is made of…");
+  console.log("1/5 Drafting what your subject is made of…");
   const o: OntologyDraft = await askJson(OntologyDraft, {
     tier: "smart",
     system:
@@ -255,20 +255,7 @@ if (phase === "draft" || phase === "all") {
   const name = givenName ?? o.name;
   console.log(`    ${name}: ${sectors.length} ${o.vocab.themes.toLowerCase()} (${sectors.map((x) => x.name).join(", ")})`);
 
-  console.log("2/6 Drafting how Ask should help you…");
-  const a = await askJson(AskDraft, {
-    tier: "smart",
-    system: `You write the instructions for "${name}", an AI assistant that answers questions from a personal news desk on ${o.domain}, written for ${o.audience}.`,
-    user: `Themes: ${sectors.map((x) => x.name).join("; ")}. Tracked kinds: ${kinds.map((k) => k.plural).join(", ")}. The person's request:\n"""\n${description.trim()}\n"""`,
-  });
-  const modeIds = new Set<string>();
-  const modes = a.modes.map((m) => {
-    let id = camel(m.id);
-    while (modeIds.has(id)) id += "2";
-    modeIds.add(id);
-    return { id, label: m.label.replace(/[:\s]*\{\w+\}/g, "").trim(), instruction: m.instruction, suggest: m.suggest };
-  });
-  await saveState({ phase: "draft", description, learnGoal, level, owner, name, o, sectors, kinds, modes, ask: a });
+  await saveState({ phase: "draft", description, learnGoal, level, owner, name, o, sectors, kinds });
   console.log(`Drafted ${name}. Next: deployer init --phase sources`);
 }
 
@@ -280,7 +267,25 @@ if (phase === "sources" || phase === "all") {
   const sectors = st.sectors as { id: string; name: string; keywords: string[]; soWhat: string }[];
   const kinds = st.kinds as { id: string; label: string; plural: string }[];
 
-  console.log("3/6 Finding sources…");
+  // Everything below needs only phase 1's draft, so the AI writes it all at once.
+  console.log("2/5 Drafting sources, Ask, who to track and the numbers, all at once…");
+  const askP = askJson(AskDraft, {
+    tier: "smart",
+    system: `You write the instructions for "${name}", an AI assistant that answers questions from a personal news desk on ${o.domain}, written for ${o.audience}.`,
+    user: `Themes: ${sectors.map((x) => x.name).join("; ")}. Tracked kinds: ${kinds.map((k) => k.plural).join(", ")}. The person's request:\n"""\n${description.trim()}\n"""`,
+  });
+  const entitiesP = askJson(EntitiesDraft, {
+    tier: "smart",
+    system: "You list the key players and things a person following a subject should track. Only real, well-known ones; one factual line each.",
+    user: `Subject: ${o.domain}, for ${o.audience}. Kinds (use these ids): ${kinds.map((k) => `${k.id} (${k.plural})`).join(", ")}. Themes: ${sectors.map((x) => x.name).join("; ")}.`,
+  }).catch((err) => (console.warn(`    names skipped: ${(err as Error).message.split("\n")[0]}`), { entities: [] as z.infer<typeof EntitiesDraft>["entities"] }));
+  const seriesDraftP = askJson(SeriesDraft, {
+    tier: "smart",
+    system: "You know the public economic and industry data series on FRED (fred.stlouisfed.org) and their exact series codes. Suggest only series that really exist and are still updated.",
+    user: `Subject: ${o.domain}, for ${o.audience}. Themes: ${sectors.map((x) => x.name).join("; ")}. Suggest up to 8 FRED series that show what is happening in this subject.`,
+  }).catch(() => ({ series: [] as z.infer<typeof SeriesDraft>["series"] }));
+  askP.catch(() => {}); // awaited below; this only keeps an early failure from crashing first
+  const scopeP = draftScope(o.domain, sectors.map((x) => x.name)).catch(() => [] as string[]);
   const s = await askJson(SourcesDraft, {
     tier: "smart",
     system: "You know the best free, public news and data sources for any subject, and their RSS feeds. Name real publications only.",
@@ -310,10 +315,10 @@ if (phase === "sources" || phase === "all") {
   const gnQuery = (keywords: string[]) => keywords.slice(0, 5).map((k) => (k.includes(" ") ? `"${k}"` : k)).join(" OR ");
   const themeFeeds = (list: typeof sectors): Feed[] => list.map((x) => ({ name: `Google News: ${x.name}`, googleNews: gnQuery(x.keywords), tier: "news" as const, lang }));
   const noiseRe = compileRule({ keywords: clean(o.noise) }, "noise");
-  const scope = await draftScope(o.domain, sectors.map((x) => x.name)).catch(() => [] as string[]);
+  const scope = await scopeP;
   const scopeRe = scopeRule({ keywords: scope }) ?? /(?:)/;
 
-  console.log("4/6 Testing the keywords on this week's news…");
+  console.log("3/5 Testing the keywords on this week's news…");
   let cov = await coverage(sectors, [...feeds, ...siteFeeds, ...themeFeeds(sectors)], feedUrl, noiseRe, scopeRe);
   const weak = sectors.filter((x) => cov.counts[x.id] < 3);
   if (weak.length && cov.unmatched.length) {
@@ -330,12 +335,8 @@ if (phase === "sources" || phase === "all") {
   }
   console.log(`    ${cov.total} stories this week; per ${o.vocab.theme.toLowerCase()}: ${sectors.map((x) => `${x.name} ${cov.counts[x.id]}`).join(", ")}`);
 
-  console.log("5/6 Listing who and what to track, channels and numbers…");
-  const e = await askJson(EntitiesDraft, {
-    tier: "smart",
-    system: "You list the key players and things a person following a subject should track. Only real, well-known ones; one factual line each.",
-    user: `Subject: ${o.domain}, for ${o.audience}. Kinds (use these ids): ${kinds.map((k) => `${k.id} (${k.plural})`).join(", ")}. Themes: ${sectors.map((x) => x.name).join("; ")}.`,
-  }).catch((err) => (console.warn(`    skipped: ${(err as Error).message.split("\n")[0]}`), { entities: [] }));
+  console.log("4/5 Checking channels and numbers…");
+  const e = await entitiesP;
   const themeId = (n: string) => sectors.find((x) => x.name.toLowerCase() === n.toLowerCase())?.id;
   const entities = e.entities.map((x) => {
     const kind = kinds.find((k) => k.id === x.kind || k.label.toLowerCase() === x.kind.toLowerCase()) ?? kinds[0];
@@ -346,11 +347,7 @@ if (phase === "sources" || phase === "all") {
     .map(({ y, ch }) => ({ name: y.name, id: ch!.id, topic: themeId(y.theme) ?? sectors[0].id }));
   if (s.youtube.length) console.log(`    ${channels.length} of ${s.youtube.length} YouTube channels found`);
   // Numbers for the data desk: FRED series the AI suggests, each fetched to prove it exists and is current.
-  const sd = await askJson(SeriesDraft, {
-    tier: "smart",
-    system: "You know the public economic and industry data series on FRED (fred.stlouisfed.org) and their exact series codes. Suggest only series that really exist and are still updated.",
-    user: `Subject: ${o.domain}, for ${o.audience}. Themes: ${sectors.map((x) => x.name).join("; ")}. Suggest up to 8 FRED series that show what is happening in this subject.`,
-  }).catch(() => ({ series: [] }));
+  const sd = await seriesDraftP;
   const { fetchSeries } = await import("./series.ts");
   const fresh = new Date(Date.now() - 2 * 365 * 864e5).toISOString().slice(0, 10);
   const series = (await pool(sd.series, 4, async (x) => {
@@ -364,6 +361,15 @@ if (phase === "sources" || phase === "all") {
   })).filter((x): x is NonNullable<typeof x> => !!x).filter((x, i, all) => all.findIndex((y) => y.code === x.code) === i);
   if (sd.series.length) console.log(`    ${series.length} of ${sd.series.length} suggested data series exist and are current`);
 
+  const a = await askP;
+  const modeIds = new Set<string>();
+  const modes = a.modes.map((m) => {
+    let id = camel(m.id);
+    while (modeIds.has(id)) id += "2";
+    modeIds.add(id);
+    return { id, label: m.label.replace(/[:\s]*\{\w+\}/g, "").trim(), instruction: m.instruction, suggest: m.suggest };
+  });
+
   // Every source with this week's catch; the checklist ticks the ones that caught something.
   const all = [...feeds, ...siteFeeds, ...themeFeeds(sectors)];
   const candidates = {
@@ -371,7 +377,7 @@ if (phase === "sources" || phase === "all") {
     channels,
     series,
   };
-  await saveState({ ...st, phase: "sources", sectors, scope, cov: { total: cov.total, counts: cov.counts }, dead, entities, candidates });
+  await saveState({ ...st, phase: "sources", modes, ask: a, sectors, scope, cov: { total: cov.total, counts: cov.counts }, dead, entities, candidates });
   const tick = (on: boolean) => (on ? "x" : " ");
   const proposal = `## ${name}: choose your sources
 
@@ -415,7 +421,7 @@ if (phase === "build" || phase === "all") {
   const channels = cand.channels.filter((_, i) => on(`y${i}`, true));
   const series = cand.series.filter((_, i) => on(`d${i}`, true));
 
-  console.log("6/6 Writing your pack…");
+  console.log("5/5 Writing your pack…");
   const topic = {
     domain: o.domain,
     audience: o.audience,

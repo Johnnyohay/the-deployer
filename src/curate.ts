@@ -19,6 +19,7 @@ import { z } from "zod/v4";
 import { AiUnavailable, aiAvailable, askJson } from "./ai.ts";
 import { loadDesk, slug, type Desk } from "./store.ts";
 import { loadTopic } from "./topic.ts";
+import { AI_PARALLEL, pool } from "./pool.ts";
 
 const today = process.env.DESK_DATE ?? new Date().toISOString().slice(0, 10);
 const daysAgo = (n: number) => new Date(Date.parse(today) - n * 864e5).toISOString().slice(0, 10);
@@ -47,6 +48,8 @@ for (const s of desk.sectors) {
 }
 
 const ai = await aiAvailable();
+// Every AI job below is independent: they run AI_PARALLEL at a time, not one after another.
+const tasks: (() => Promise<void>)[] = [];
 if (!ai) console.log("No AI available: updated momentum only.");
 else {
   console.log(`Curating with ${ai}.`);
@@ -76,7 +79,7 @@ else {
     .sort((x, y) => Number(!!x.k.state) - Number(!!y.k.state) || y.fresh - x.fresh)
     .slice(0, MAX_THEME_BRIEFS);
   for (const { s, k, ups } of due) {
-    await step(`Brief for ${s.name}`, async () => {
+    tasks.push(() => step(`Brief for ${s.name}`, async () => {
       const b = await askJson(Brief, {
         system: `You write short, plain-language briefs on one part of ${domain} for ${audience}. Use only facts from the stories given; no filler, no hype, no advice disclaimers.`,
         user: `${vocab.theme}: ${s.name}\n${k.state ? `Previous brief (update it, keep what still holds): ${k.state} ${k.money ?? ""} ${k.watch ?? ""}\n` : ""}Latest stories:\n${ups.slice(0, 25).map(line).join("\n")}`,
@@ -84,13 +87,13 @@ else {
       Object.assign(k, b, { briefedAt: new Date().toISOString() });
       knowledge.set(s.id, k);
       changes.push(`rewrote the ${s.name} brief`);
-    });
+    }));
   }
 
   // ---- big picture ----
   const recent = desk.updates.filter((u) => u.d > daysAgo(14)).sort((x, y) => y.d.localeCompare(x.d));
   if (recent.length >= 8 && String(meta.pictureAt ?? "") < daysAgo(6)) {
-    await step("Big picture", async () => {
+    tasks.push(() => step("Big picture", async () => {
       const ids = desk.sectors.map((s) => s.id);
       const p = await askJson(
         z.object({
@@ -107,13 +110,13 @@ else {
       meta.forces = p.forces.map((f) => ({ ...f, s: f.s.filter((id) => ids.includes(id)) }));
       meta.pictureAt = new Date().toISOString();
       changes.push("refreshed the big picture");
-    });
+    }));
   }
 
   // ---- coming up ----
   const newStories = desk.updates.filter((u) => (u.addedAt ?? u.d).slice(0, 10) >= lastCurated).sort((x, y) => y.d.localeCompare(x.d)).slice(0, 40);
   if (newStories.length) {
-    await step("Coming up", async () => {
+    tasks.push(() => step("Coming up", async () => {
       const ids = desk.sectors.map((s) => s.id);
       const out = await askJson(
         z.object({
@@ -142,7 +145,7 @@ else {
       }
       desk.catalysts = desk.catalysts.filter((c) => c.d >= daysAgo(30));
       if (added) changes.push(`added ${added} upcoming events`);
-    });
+    }));
   }
 
   // ---- directory: names that keep showing up ----
@@ -151,7 +154,7 @@ else {
   for (const u of desk.updates.filter((x) => x.d > daysAgo(14))) for (const n of new Set([...(u.orgs ?? []), ...u.companies])) if (!tracked.has(n.toLowerCase())) counts.set(n, (counts.get(n) ?? 0) + 1);
   const candidates = [...counts.entries()].filter(([, n]) => n >= 3).sort((x, y) => y[1] - x[1]).slice(0, 12).map(([n]) => n);
   if (candidates.length) {
-    await step("Directory", async () => {
+    tasks.push(() => step("Directory", async () => {
       const kinds = desk.pack.entityKinds;
       const out = await askJson(
         z.object({ add: z.array(z.object({ name: z.string(), kind: z.string(), about: z.string(), sectors: z.array(z.string()) })) }),
@@ -167,12 +170,12 @@ else {
         tracked.add(x.name.toLowerCase());
         changes.push(`started tracking ${x.name}`);
       }
-    });
+    }));
   }
 
   // ---- ideas ----
   if (topic.curate.ideas && recent.length >= 8 && String(meta.ideasAt ?? "") < daysAgo(6)) {
-    await step("Ideas", async () => {
+    tasks.push(() => step("Ideas", async () => {
       const out = await askJson(
         z.object({ ideas: z.array(z.object({ t: z.string(), what: z.string().describe("2 sentences"), why: z.string().describe("Why now, citing the stories"), sectors: z.array(z.string()) })).min(2).max(3) }),
         {
@@ -185,7 +188,7 @@ else {
       desk.ideas = [...fresh, ...desk.ideas].slice(0, 12);
       meta.ideasAt = new Date().toISOString();
       changes.push(`added ${fresh.length} ${vocab.ideas.toLowerCase()}`);
-    });
+    }));
   }
 }
 
@@ -215,7 +218,7 @@ if (ai && (glossary.length === 0 || String(meta.glossaryAt ?? "") < daysAgo(6) |
       ...(withLong && words >= 40 && words <= 220 ? { long: x.long.trim() } : {}), by: ai, at: today });
     has.add(k);
   };
-  try {
+  tasks.push(async () => { try {
     if (glossary.length === 0) {
       // Day one: the basics of the subject, so the brief can teach from the first morning.
       const out = await askJson(z.object({ terms: z.array(TermOut).min(6).max(14) }), {
@@ -266,8 +269,9 @@ if (ai && (glossary.length === 0 || String(meta.glossaryAt ?? "") < daysAgo(6) |
   } catch (err) {
     if (err instanceof AiUnavailable) console.warn("Glossary skipped: no AI.");
     else console.warn(`Glossary skipped: ${(err as Error).message.split("\n")[0]}`);
-  }
+  } });
 }
+await pool(tasks, AI_PARALLEL, (t) => t());
 if (glossary.length) await writeFile("data/glossary.json", JSON.stringify(glossary, null, 2) + "\n");
 
 // Keep each tracked name's latest story line current (no AI).

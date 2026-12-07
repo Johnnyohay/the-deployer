@@ -1,9 +1,11 @@
 name: Daily refresh
 
-# Every morning, each subject refreshes in its own job, one phase per step (news, videos, data,
-# documents, curator and lessons), so a subject or a phase that fails never stops the others.
-# Then the whole hub is rebuilt and published once. Run it by hand to refresh one subject or
-# run one phase: Actions → Daily refresh → Run workflow.
+# Every morning, for each subject in its own job:
+#   1. gather  news, videos and numbers (no AI, about a minute), then the hub is published
+#   2. write   your documents, theme briefs, events, names, glossary and lessons (AI), then
+#              the hub is published again
+# A subject or a phase that fails never stops the others. Run it by hand to refresh one
+# subject or run one phase: Actions → Daily refresh → Run workflow.
 on:
   schedule:
     - cron: "0 11 * * *" # 11:00 UTC (6 or 7 in the morning, New York time)
@@ -32,48 +34,54 @@ permissions:
   actions: read
 
 concurrency:
-  group: daily
+  group: daily-${{ inputs.subject || 'all' }}
   cancel-in-progress: false
+
+env:
+  PHASE: ${{ inputs.phase || 'all' }}
 
 jobs:
   plan:
     runs-on: ubuntu-latest
     outputs:
       subjects: ${{ steps.plan.outputs.subjects }}
-      refresh: ${{ steps.plan.outputs.refresh }}
+      gather: ${{ steps.plan.outputs.gather }}
+      write: ${{ steps.plan.outputs.write }}
     steps:
       - uses: actions/checkout@v4
       - id: plan
         env:
           WANT: ${{ inputs.subject || 'all' }}
-          PHASE: ${{ inputs.phase || 'all' }}
+          EVENT: ${{ github.event_name }}
         run: |
           all=$(for f in subjects/*/topic/topic.yaml; do [ -f "$f" ] && basename "$(dirname "$(dirname "$f")")"; done | jq -R . | jq -sc .)
           if [ "$WANT" = "all" ]; then list="$all"; else list=$(jq -c --arg w "$WANT" '[.[] | select(. == $w)]' <<< "$all"); fi
           echo "subjects=$list" >> "$GITHUB_OUTPUT"
+          gather=false; write=false
           # A push (edited settings) and the publish phase only rebuild the site.
-          if [ "$list" != "[]" ] && [ "$PHASE" != "publish" ] && [ "${{ github.event_name }}" != "push" ]; then echo "refresh=true" >> "$GITHUB_OUTPUT"; else echo "refresh=false" >> "$GITHUB_OUTPUT"; fi
-          echo "Subjects: $list"
+          if [ "$list" != "[]" ] && [ "$EVENT" != "push" ]; then
+            case "$PHASE" in all) gather=true; write=true ;; collect|videos|data) gather=true ;; documents|curate) write=true ;; esac
+          fi
+          echo "gather=$gather" >> "$GITHUB_OUTPUT"; echo "write=$write" >> "$GITHUB_OUTPUT"
+          echo "Subjects: $list (gather $gather, write $write)"
 
-  refresh:
+  gather:
     needs: plan
-    if: needs.plan.outputs.refresh == 'true'
+    if: needs.plan.outputs.gather == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 20
     strategy:
       fail-fast: false
-      max-parallel: 4
       matrix:
         subject: ${{ fromJSON(needs.plan.outputs.subjects) }}
     env:
       P: subjects/${{ matrix.subject }}
-      PHASE: ${{ inputs.phase || 'all' }}
       LOOKBACK_DAYS: ${{ inputs.lookback || '3' }}
     steps:
       - uses: actions/checkout@v4
       - uses: Johnnyohay/the-deployer/.github/actions/setup@v0
         with:
-          groq-key: ${{ secrets.GROQ_API_KEY }}
+          ai: "false"
       - name: News (collect and sort today's stories)
         if: env.PHASE == 'all' || env.PHASE == 'collect'
         run: deployer collect --pack "$P"
@@ -85,6 +93,42 @@ jobs:
         if: (env.PHASE == 'all' || env.PHASE == 'data') && hashFiles(format('subjects/{0}/topic/series.yaml', matrix.subject)) != ''
         continue-on-error: true
         run: deployer series --pack "$P"
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A "$P/data"
+          git diff --cached --quiet && exit 0
+          git commit -q -m "News for ${{ matrix.subject }} $(date -u +%F)"
+          # Subjects save in parallel: take the others' commits first, then push.
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && exit 0; sleep $((i * 7)); done
+          exit 1
+
+  # The news is on the site within minutes; the AI's writing follows in the second publish.
+  publish-news:
+    needs: [plan, gather]
+    if: always() && needs.plan.outputs.write == 'true' && needs.gather.result == 'success'
+    uses: ./.github/workflows/publish.yml
+
+  write:
+    needs: [plan, gather]
+    if: always() && needs.plan.outputs.write == 'true' && needs.gather.result != 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        subject: ${{ fromJSON(needs.plan.outputs.subjects) }}
+    env:
+      P: subjects/${{ matrix.subject }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: Johnnyohay/the-deployer/.github/actions/setup@v0
+        with:
+          groq-key: ${{ secrets.GROQ_API_KEY }}
       - name: Documents (your library)
         if: env.PHASE == 'all' || env.PHASE == 'documents'
         continue-on-error: true
@@ -97,77 +141,27 @@ jobs:
         if: always()
         run: |
           git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
-          git add -A "$P/data"
+          git add -A "$P/data" "$P/library"
           git diff --cached --quiet && exit 0
-          git commit -q -m "Refresh ${{ matrix.subject }} $(date -u +%F)"
-          # Subjects save in parallel: take the others' commits first, then push.
+          git commit -q -m "Briefs and lessons for ${{ matrix.subject }} $(date -u +%F)"
           for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && exit 0; sleep $((i * 7)); done
           exit 1
 
   publish:
-    needs: [plan, refresh]
-    if: always() && needs.plan.result == 'success'
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url || steps.deployment-retry.outputs.page_url || steps.deployment-last.outputs.page_url }}
-    steps:
-      # A new hub's first commit runs before GitHub Pages is on: skip publishing, don't fail.
-      - name: Is GitHub Pages on?
-        id: pages
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if gh api "repos/${{ github.repository }}/pages" >/dev/null 2>&1; then echo "on=true" >> "$GITHUB_OUTPUT"
-          else echo "on=false" >> "$GITHUB_OUTPUT"; echo "::notice::GitHub Pages is off. Settings → Pages → Source: GitHub Actions, then run this workflow again."; fi
-      - uses: actions/checkout@v4
-        if: steps.pages.outputs.on == 'true'
-        with:
-          ref: main
-      - uses: Johnnyohay/the-deployer/.github/actions/setup@v0
-        if: steps.pages.outputs.on == 'true'
-        with:
-          ai: "false"
-      - name: Build the hub (home page and every subject)
-        if: steps.pages.outputs.on == 'true'
-        run: deployer hub site
-      - uses: actions/configure-pages@v5
-        if: steps.pages.outputs.on == 'true'
-      - uses: actions/upload-pages-artifact@v3
-        if: steps.pages.outputs.on == 'true'
-        with:
-          path: public
-      - id: deployment
-        if: steps.pages.outputs.on == 'true'
-        uses: actions/deploy-pages@v4
-        continue-on-error: true
-      # GitHub's artifact list can lag behind the upload ("Found 0 artifact(s)", "Fetching
-      # artifact metadata failed"), most on a new repo. Wait, then deploy the same upload again.
-      - name: Wait before trying the deploy again
-        if: steps.deployment.outcome == 'failure'
-        run: sleep 120
-      - id: deployment-retry
-        if: steps.deployment.outcome == 'failure'
-        uses: actions/deploy-pages@v4
-        continue-on-error: true
-      - name: Wait longer before the last try
-        if: steps.deployment.outcome == 'failure' && steps.deployment-retry.outcome == 'failure'
-        run: sleep 240
-      - id: deployment-last
-        if: steps.deployment.outcome == 'failure' && steps.deployment-retry.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+    needs: [plan, gather, write]
+    if: always() && needs.plan.result == 'success' && (needs.plan.outputs.write == 'true' || needs.plan.outputs.gather != 'true' || needs.gather.result == 'success')
+    uses: ./.github/workflows/publish.yml
 
   # Three failed refreshes in a row open an issue (once); the next good run closes it.
   health:
-    needs: [plan, refresh, publish]
+    needs: [plan, gather, write, publish]
     if: always() && github.event_name == 'schedule'
     runs-on: ubuntu-latest
     steps:
       - env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          RESULT: ${{ (needs.refresh.result == 'failure' || needs.publish.result == 'failure') && 'failure' || 'success' }}
+          RESULT: ${{ (needs.gather.result == 'failure' || needs.write.result == 'failure' || needs.publish.result == 'failure') && 'failure' || 'success' }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           open=$(gh issue list --label site-health --state open --json number --jq '.[0].number // empty')

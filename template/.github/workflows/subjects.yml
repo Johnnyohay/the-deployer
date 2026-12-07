@@ -78,10 +78,11 @@ jobs:
           id=$(grep -o 'deployer-proposal subject=[a-z0-9-]*' "$RUNNER_TEMP/choices.md" | head -1 | cut -d= -f2)
           echo "id=$id" >> "$GITHUB_OUTPUT"
           if [ -n "$id" ] && [ -f "subjects/$id/topic/setup.json" ]; then echo "waiting=true" >> "$GITHUB_OUTPUT"; else echo "waiting=false" >> "$GITHUB_OUTPUT"; fi
+      # Building needs no AI (the documents' summaries are written by the refresh), so no model starts here.
       - if: steps.which.outputs.waiting == 'true'
         uses: Johnnyohay/the-deployer/.github/actions/setup@v0
         with:
-          groq-key: ${{ secrets.GROQ_API_KEY }}
+          ai: "false"
       - name: "Phase 3: build the subject from the ticked sources"
         if: steps.which.outputs.waiting == 'true'
         env:
@@ -122,7 +123,7 @@ jobs:
           {
             if [ -f "$RUNNER_TEMP/report.md" ]; then cat "$RUNNER_TEMP/report.md"; else echo "Couldn't build this subject; see the [run log](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})."; fi
             echo
-            echo "**On your hub:** ${url}${ID}/ (its first refresh takes about 20 minutes; watch Actions → Daily refresh)."
+            echo "**On your hub:** ${url}${ID}/ (this week's news appears there in about 5 minutes; summaries and lessons follow)."
             if [ "$PAGES_ON" != "yes" ]; then echo; echo "**One click needed:** Settings → Pages → Source: **GitHub Actions**. Then run Actions → Daily refresh → Run workflow."; fi
           } > "$RUNNER_TEMP/reply.md"
           gh issue comment "$ISSUE" --repo "${{ github.repository }}" --body-file "$RUNNER_TEMP/reply.md"

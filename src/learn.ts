@@ -21,6 +21,7 @@ import type { Desk } from "./store.ts";
 import { loadLibrary, searchLibrary, type LibraryDoc } from "./library.ts";
 import { searchUpdates } from "./kb.ts";
 import { loadTopic, type Topic } from "./topic.ts";
+import { AI_PARALLEL, pool } from "./pool.ts";
 
 const LEARN_FILE = "data/learn.json";
 const LEVELS = ["basics", "core", "deeper", "now"] as const;
@@ -171,7 +172,7 @@ export async function updateLearningPath(desk: Desk, ai: string | null, opts: { 
     const stale = [...path.modules].filter((m) => m.lesson && String(m.writtenAt ?? "") < new Date(Date.now() - 7 * 864e5).toISOString()).sort((a, b) => String(a.writtenAt).localeCompare(String(b.writtenAt))).slice(0, 1);
     const todo = [...missing, ...stale].slice(0, Number(process.env.LEARN_LESSONS ?? opts.maxLessons ?? 12));
     let written = 0;
-    for (const m of todo) {
+    await pool(todo, AI_PARALLEL, async (m) => {
       const passages = m.readings.filter((r) => r.kind === "doc");
       const full = passages.map((r) => {
         const hit = searchLibrary(docs, { query: [m.title, ...m.terms].join(" "), doc: r.title, limit: 1 }).passages[0];
@@ -199,7 +200,7 @@ export async function updateLearningPath(desk: Desk, ai: string | null, opts: { 
       } catch (err) {
         log(`  lesson "${m.title}" skipped: ${(err as Error).message.split("\n")[0]}`);
       }
-    }
+    });
     if (written) changes.push(`wrote ${written} lesson${written === 1 ? "" : "s"}`);
   }
   await writeFile(LEARN_FILE, JSON.stringify(path, null, 1) + "\n");

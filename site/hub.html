@@ -54,8 +54,8 @@ details summary{cursor:pointer;color:var(--muted);font-size:14px}
     <h2 id="new-h">Learn something new</h2>
     <ol class="steps">
       <li>Say what you want to follow and learn. Send it, and GitHub opens with your answers filled in: press <b>Create</b>.</li>
-      <li>About 10 minutes later the request gets a checklist of sources, each checked against this week's news. Untick what you don't want, tick <b>Build</b>.</li>
-      <li>About 20 minutes after that, the new subject shows up here, and it refreshes itself every morning.</li>
+      <li>A few minutes later the request gets a checklist of sources, each checked against this week's news. Untick what you don't want, tick <b>Build</b>.</li>
+      <li>A few minutes after that, the new subject shows up here with this week's news; its summaries and lessons fill in right after. It refreshes itself every morning.</li>
     </ol>
     <form id="form">
       <label>What do you want to follow and learn about?
@@ -111,7 +111,7 @@ $("#form").onsubmit=e=>{
   const v=id=>$(id).value.trim();
   const what=v("#what");
   window.open(issue("1-learn.yml",`Learn: ${what.slice(0,90)}`,{what,who:v("#who"),goal:v("#goal"),name:v("#sname"),sources:v("#sources"),youtube:v("#youtube"),documents:v("#docs")}),"_blank","noopener");
-  $("#formnote").textContent="GitHub opened in a new tab with your answers: press Create there. The checklist of sources arrives on that page in about 10 minutes.";
+  $("#formnote").textContent="GitHub opened in a new tab with your answers: press Create there. The checklist of sources arrives on that page in a few minutes.";
 };
 
 (async()=>{

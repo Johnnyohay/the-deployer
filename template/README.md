@@ -6,7 +6,7 @@ One site for everything you want to follow and learn. Each subject gets its own 
 
 1. **Make your hub:** click **Use this template → Create a new repository** at the top of this page. Make it **public** (GitHub Pages and Actions are free for public repos). This is the only repo you need, however many subjects you add.
 2. **Switch on the site:** in your new repo, **Settings → Pages → Source: GitHub Actions**, then **Actions → Daily refresh → Run workflow**. Your hub's home page goes live at `https://<you>.github.io/<repo>/`.
-3. **Optional, recommended: a free AI key.** Create one at [console.groq.com/keys](https://console.groq.com/keys) (free, no card), then **Settings → Secrets and variables → Actions → New repository secret**, named `GROQ_API_KEY`. Without it everything still works, with a small free model inside GitHub: slower (a new subject takes about 30 minutes instead of 5) and less sharp.
+3. **Optional, recommended: a free AI key.** Create one at [console.groq.com/keys](https://console.groq.com/keys) (free, no card), then **Settings → Secrets and variables → Actions → New repository secret**, named `GROQ_API_KEY`. Without it everything still works, with a small free model inside GitHub: slower to write (summaries and lessons take minutes, not seconds) and less sharp.
 
 ## Add a subject
 

@@ -345,7 +345,8 @@ async function summarize(docs: LibraryDoc[], topic: Awaited<ReturnType<typeof lo
     summary: z.string().min(40).max(900).describe("2-4 plain sentences: what this document is and what it says"),
     points: z.array(z.string().min(10).max(300)).min(2).max(6).describe("The key points a learner should take from it, each one sentence"),
   });
-  for (const d of todo) {
+  const { AI_PARALLEL, pool } = await import("./pool.ts");
+  await pool(todo, AI_PARALLEL, async (d) => {
     // The opening and a sample from further in, so a long report isn't judged by its cover page.
     const p = d.passages;
     const sample = [...p.slice(0, 5), ...p.slice(5).filter((_, i, a) => i % Math.max(1, Math.floor(a.length / 4)) === 0).slice(0, 4)].map((x) => x.text).join("\n\n").slice(0, 9000);
@@ -358,7 +359,7 @@ async function summarize(docs: LibraryDoc[], topic: Awaited<ReturnType<typeof lo
     } catch (err) {
       log(`  summary of ${d.title} skipped: ${(err as Error).message.split("\n")[0]}`);
     }
-  }
+  });
 }
 
 // ---- search lives in kb.ts (it also runs in the browser); re-exported here ----

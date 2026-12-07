@@ -13,7 +13,7 @@
  * the output format, so even a small model can only answer in the right shape.
  */
 import { z } from "zod/v4";
-import { chat, PROVIDERS, type Provider } from "./llm.ts";
+import { chat, PROVIDERS, slowFetch, type Provider } from "./llm.ts";
 
 export type Tier = "smart" | "fast";
 const env = (k: string) => process.env[k] || undefined;
@@ -63,7 +63,8 @@ async function complete(p: Provider, messages: { role: "system" | "user" | "assi
   // Some models can't take a schema as the format; plain JSON mode still works, and the
   // reply is validated (and sent back to fix) the same way.
   for (const format of [schema, "json", undefined]) {
-    const res = await fetch(`${ollamaBase(p)}/api/chat`, {
+    // No 5-minute header timeout: with several requests queued, a small model can take longer to start answering.
+    const res = await slowFetch(`${ollamaBase(p)}/api/chat`, {
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({ model: p.model, messages, format, stream: false, think: false, options: { temperature, num_ctx: 16384 } }),
