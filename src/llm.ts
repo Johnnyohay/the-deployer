@@ -70,7 +70,7 @@ export class LlmError extends Error {
   }
 }
 
-const MAX_WAITS = 4;
+const MAX_WAITS = 12;
 
 // A small model on a CPU-only runner can take longer than Node's 5-minute wait for a reply's
 // first byte ("fetch failed"). Local models get their own client with no such limit; the
@@ -106,11 +106,18 @@ export async function chat(
     });
 
     if (res.status === 429 && attempt < MAX_WAITS) {
-      const header = Number(res.headers.get("retry-after"));
-      const seconds = Math.min(Number.isFinite(header) && header > 0 ? Math.ceil(header) : 15, 60);
-      opts.onWait?.(seconds);
-      await new Promise((r) => setTimeout(r, seconds * 1000));
-      continue;
+      const text = await res.clone().text();
+      // A per-minute cap clears in seconds: wait. A per-day cap doesn't: move on to the next model.
+      if (!/per day|TPD|RPD/i.test(text)) {
+        const header = Number(res.headers.get("retry-after"));
+        const fromText = Number(/try again in ([\d.]+)s/i.exec(text)?.[1]);
+        const base = Number.isFinite(header) && header > 0 ? header : Number.isFinite(fromText) && fromText > 0 ? fromText : 10;
+        // Spread the retries, so requests sent together don't all come back at the same moment.
+        const seconds = Math.min(Math.ceil(base) + Math.floor(Math.random() * 6), 60);
+        opts.onWait?.(seconds);
+        await new Promise((r) => setTimeout(r, seconds * 1000));
+        continue;
+      }
     }
     if (!res.ok) {
       const text = await res.text();

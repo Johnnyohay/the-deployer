@@ -19,7 +19,7 @@ export type Tier = "smart" | "fast";
 const env = (k: string) => process.env[k] || undefined;
 
 const GROQ: Record<Tier, string[]> = {
-  smart: ["openai/gpt-oss-120b", "llama-3.3-70b-versatile"],
+  smart: ["openai/gpt-oss-120b", "openai/gpt-oss-20b"],
   fast: ["openai/gpt-oss-20b", "llama-3.1-8b-instant", "openai/gpt-oss-120b"],
 };
 const GEMINI: Record<Tier, string[]> = { smart: ["gemini-2.5-flash"], fast: ["gemini-2.5-flash-lite", "gemini-2.5-flash"] };
