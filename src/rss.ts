@@ -34,13 +34,16 @@ export async function fetchFeed(name: string, url: string): Promise<FeedItem[]> 
     const res = await fetch(url, { headers: { "user-agent": "Mozilla/5.0 (anu news collector)" }, signal: AbortSignal.timeout(20000) });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const xml = parser.parse(await res.text());
-    const items = xml?.rss?.channel?.item ?? xml?.feed?.entry ?? [];
+    // RSS 2.0, Atom, and RSS 1.0 / RDF (used by journals: medRxiv, Nature, MDPI, The Lancet).
+    const items = xml?.rss?.channel?.item ?? xml?.feed?.entry ?? xml?.["rdf:RDF"]?.item ?? [];
     return (Array.isArray(items) ? items : [items]).flatMap((it: Record<string, unknown>) => {
       const links = Array.isArray(it.link) ? it.link : [it.link];
+      if (!links[0] && typeof it["@_rdf:about"] === "string") links[0] = it["@_rdf:about"];
       const alt = links.find((l) => typeof l === "string") ?? links.find((l) => (l as Record<string, string>)?.["@_rel"] === "alternate") ?? links[0];
       const link = typeof alt === "string" ? alt : (alt as Record<string, string>)?.["@_href"] ?? "";
-      const raw = (it.pubDate ?? it.published ?? it.updated ?? it["dc:date"]) as string | undefined;
-      const when = raw ? new Date(raw) : null;
+      const raw = (it.pubDate ?? it.published ?? it.updated ?? it["dc:date"] ?? it["prism:coverDate"] ?? it["prism:publicationDate"]) as string | undefined;
+      // Journal dates can be "2026-11-25-08:00" (date + offset, no time): keep the date part.
+      const when = raw ? (/^\d{4}-\d{2}-\d{2}-\d{2}:\d{2}$/.test(String(raw)) ? new Date(String(raw).slice(0, 10)) : new Date(raw)) : null;
       const title = strip(typeof it.title === "object" ? (it.title as Record<string, unknown>)?.["#text"] : it.title);
       if (!title || !/^https?:\/\//.test(link) || !when || isNaN(+when)) return [];
       const body = it.description ?? it.summary ?? it["content:encoded"] ?? it.content;

@@ -35,10 +35,12 @@ const fetchArticles = async (feed: (typeof FEEDS)[number]): Promise<Article[]> =
 const today = process.env.DESK_DATE ?? new Date().toISOString().slice(0, 10);
 const lookbackDays = Number(process.env.LOOKBACK_DAYS ?? topic.collect.lookbackDays);
 const since = new Date(Date.parse(today) - lookbackDays * 864e5).toISOString().slice(0, 10);
+const researchSince = new Date(Date.parse(today) - Math.max(lookbackDays, topic.collect.researchLookbackDays) * 864e5).toISOString().slice(0, 10);
+const sinceFor = (a: { source: { tier?: string } }) => (a.source.tier === "research" ? researchSince : since);
 
 const desk = await loadDesk();
 const perFeed = await Promise.all(FEEDS.map(fetchArticles));
-const articles = perFeed.flat().filter((a) => a.date >= since && a.date <= today);
+const articles = perFeed.flat().filter((a) => a.date >= sinceFor(a) && a.date <= today);
 console.log(`Fetched ${articles.length} recent articles from ${FEEDS.length} feeds.`);
 
 const knownUrls = new Set(desk.updates.map((u) => u.src?.u));
@@ -116,7 +118,7 @@ if (!desk.briefs.some((b) => b.date === today) && added.length) {
 desk.meta = { ...desk.meta, collectedAt: addedAt };
 
 // Source health: what each feed returned today, so dead or silent feeds can be spotted and replaced.
-const health = FEEDS.map((f, i) => ({ name: f.name, url: feedUrl(f), items: perFeed[i].length, recent: perFeed[i].filter((a) => a.date >= since).length }));
+const health = FEEDS.map((f, i) => ({ name: f.name, url: feedUrl(f), items: perFeed[i].length, recent: perFeed[i].filter((a) => a.date >= sinceFor(a)).length }));
 await mkdir("data", { recursive: true });
 await writeFile("data/health.json", JSON.stringify({ checkedAt: addedAt, feeds: health }, null, 1) + "\n");
 await saveDaily(desk, brief);

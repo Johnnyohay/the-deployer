@@ -80,7 +80,8 @@ const Topic = z.object({
     level: z.enum(["beginner", "intermediate", "expert"]).default("beginner").describe("Where the learning path starts"),
     modules: z.number().int().min(4).max(12).default(8).describe("How many modules the learning path has"),
   }).prefault({}),
-  collect: z.object({ lookbackDays: z.number().int().positive().default(3) }).default({ lookbackDays: 3 }),
+  // research feeds (journals, preprints) publish weekly or monthly issues: they get a longer window; a story is still added only once.
+  collect: z.object({ lookbackDays: z.number().int().positive().default(3), researchLookbackDays: z.number().int().positive().default(30) }).default({ lookbackDays: 3, researchLookbackDays: 30 }),
   curate: z.object({ ideas: z.boolean().default(false).describe("Let the curator suggest ideas from the news each week") }).prefault({}),
   brief: z.object({
     title: z.string(),
