@@ -4,6 +4,10 @@ name: Publish
 # refresh calls this twice: once as soon as the news is in, once after the AI has written.
 on:
   workflow_call:
+    inputs:
+      artifact:
+        type: string
+        default: github-pages
   workflow_dispatch:
 
 permissions:
@@ -48,10 +52,13 @@ jobs:
         if: steps.pages.outputs.on == 'true'
         with:
           path: public
+          name: ${{ inputs.artifact || 'github-pages' }}
       - id: deployment
         if: steps.pages.outputs.on == 'true'
         uses: actions/deploy-pages@v4
         continue-on-error: true
+        with:
+          artifact_name: ${{ inputs.artifact || 'github-pages' }}
       # GitHub's artifact list can lag behind the upload ("Found 0 artifact(s)", "Fetching
       # artifact metadata failed"), most on a new repo. Wait, then deploy the same upload again.
       - name: Wait before trying the deploy again
@@ -61,9 +68,13 @@ jobs:
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
         continue-on-error: true
+        with:
+          artifact_name: ${{ inputs.artifact || 'github-pages' }}
       - name: Wait longer before the last try
         if: steps.deployment.outcome == 'failure' && steps.deployment-retry.outcome == 'failure'
         run: sleep 240
       - id: deployment-last
         if: steps.deployment.outcome == 'failure' && steps.deployment-retry.outcome == 'failure'
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ inputs.artifact || 'github-pages' }}

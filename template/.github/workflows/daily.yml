@@ -109,6 +109,8 @@ jobs:
     needs: [plan, gather]
     if: always() && needs.plan.outputs.write == 'true' && needs.gather.result == 'success'
     uses: ./.github/workflows/publish.yml
+    with:
+      artifact: github-pages-news   # one run publishes twice: each upload needs its own name
 
   write:
     needs: [plan, gather]
@@ -141,7 +143,8 @@ jobs:
         if: always()
         run: |
           git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
-          git add -A "$P/data" "$P/library"
+          git add -A "$P/data"
+          if [ -d "$P/library" ]; then git add -A "$P/library"; fi   # a subject may have no documents
           git diff --cached --quiet && exit 0
           git commit -q -m "Briefs and lessons for ${{ matrix.subject }} $(date -u +%F)"
           for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && exit 0; sleep $((i * 7)); done
