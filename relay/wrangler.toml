@@ -1,5 +1,4 @@
 # The hub's relay (worker.js). Deploy: npx wrangler deploy (from this folder).
-# Then add the GitHub token: npx wrangler secret put GITHUB_TOKEN
 name = "deployer-relay"
 main = "worker.js"
 compatibility_date = "2026-12-01"
@@ -14,3 +13,8 @@ GOOGLE_CLIENT_ID = ""
 name = "LIMITER"
 namespace_id = "1001"
 simple = { limit = 6, period = 60 }
+
+# The request queue the hub's inbox workflow reads.
+[[kv_namespaces]]
+binding = "QUEUE"
+id = "562ab3341a534f549afa674753593a56"

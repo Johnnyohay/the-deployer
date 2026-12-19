@@ -5,8 +5,8 @@ name: Subjects
 #   (tick Build on that checklist)   phase 3: builds the subject from the ticked sources
 #   "Change: …"  changes one subject in plain words
 #   "Remove: …"  deletes one subject
-# Or from the hub's page, through its relay (relay/worker.js in The Deployer), for visitors
-# without GitHub: web-learn (phases 1-2), web-build (phase 3), web-daily (Google sign-in
+# Or from the hub's page, through its relay (relay/worker.js in The Deployer) and inbox.yml,
+# for visitors without GitHub: web-learn (phases 1-2), web-build (phase 3), web-daily (Google sign-in
 # turns on the subject's morning refresh). Their progress is in requests/<id>.json.
 on:
   issues:
@@ -147,6 +147,7 @@ jobs:
           PAYLOAD: ${{ toJSON(github.event.client_payload) }}
         run: |
           [[ "$RID" =~ ^[a-f0-9]{16}$ ]] || { echo "::error::Bad request id"; exit 1; }
+          if [ -f "requests/$RID.json" ]; then echo "::error::Request $RID was already taken"; exit 1; fi
           # The same answers the GitHub form gives, so drafting reads them the same way.
           jq -r '.fields as $f | [
             ["What do you want to follow and learn about?", $f.what],

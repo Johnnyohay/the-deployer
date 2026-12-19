@@ -1,0 +1,62 @@
+name: Inbox
+
+# Collects the requests visitors send from the hub's page (they wait at the hub's relay, see
+# relay/ in The Deployer) and starts each one here: web-learn, web-build or web-daily in
+# subjects.yml. Each run listens for about 5 minutes, checking every 10 seconds; a new run
+# starts every 5 minutes. Needs `relay:` in hub.yaml; without it this does nothing.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: inbox
+  cancel-in-progress: false
+
+jobs:
+  listen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: hub.yaml
+      - name: Where the relay is
+        id: relay
+        run: echo "url=$(grep -E '^relay:' hub.yaml 2>/dev/null | sed -E 's/^relay:[[:space:]]*"?([^"]*)"?.*/\1/' | sed 's:/*$::')" >> "$GITHUB_OUTPUT"
+      - name: Where the last run stopped
+        if: steps.relay.outputs.url != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: .inbox-cursor
+          key: inbox-${{ github.run_id }}
+          restore-keys: inbox-
+      - name: Listen
+        if: steps.relay.outputs.url != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELAY: ${{ steps.relay.outputs.url }}
+        run: |
+          cursor=$(cat .inbox-cursor 2>/dev/null || echo 0)
+          end=$((SECONDS + 290))
+          while [ $SECONDS -lt $end ]; do
+            if q=$(curl -sf --max-time 15 "$RELAY/queue"); then
+              while read -r item; do
+                [ -n "$item" ] || continue
+                at=$(jq -r .at <<< "$item")
+                jq '{event_type, client_payload}' <<< "$item" | gh api "repos/$GITHUB_REPOSITORY/dispatches" --input - \
+                  && echo "Started $(jq -r .event_type <<< "$item") for $(jq -r .client_payload.rid <<< "$item")" \
+                  && cursor=$at && echo "$cursor" > .inbox-cursor
+              done < <(jq -c --argjson c "$cursor" '[.[] | select(.at > $c)] | sort_by(.at) | .[]' <<< "$q")
+            fi
+            sleep 10
+          done
+      - name: Remember where this run stopped
+        if: always() && steps.relay.outputs.url != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .inbox-cursor
+          key: inbox-${{ github.run_id }}
