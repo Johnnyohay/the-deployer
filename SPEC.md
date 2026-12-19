@@ -50,6 +50,15 @@ Demo: [Johnnyohay/deployer-demo](https://github.com/Johnnyohay/deployer-demo), m
 - **Template repo** with issue-driven setup, change and Ask, plus a daily workflow; a shared composite action installs the engine at the same version, so user repos never need editing.
 - **Change of plan:** GitHub Models was retired on 2026-07-30. AI is now Groq (free key, recommended), Gemini, any OpenAI-compatible service, or with no key Ollama inside the job. ANU's own GitHub Ask depended on GitHub Models and needs the same switch.
 
+## Phase 6 result (2026-12-19)
+
+Done. ANU (github.com/Johnnyohay/anu) has no code of its own: it is `topic/`, `site/` (its own pages) and `data/`, and its workflows install the engine's `v0`.
+
+- **ANU's November brief logic moved in first.** Between Nov 19 and 24 ANU gained story ranking, event de-duplication, a filler filter, feed health, video picks and a so-what writer that rejects lines copying the lede or naming things the story doesn't say. The machinery is now the engine's (`classify.ts`, `brief.ts`, `why.ts`, `brief-videos.ts`, `feed-health.ts`, `names.ts`, `rules.ts`); everything about defense is in ANU's `topic.yaml`: scored sector rules with priorities, headline-only story types, rank adjustments, event keys, filler, ready lines and templates (`why.lines`, `why.drafts`), actors, buyers, program patterns, video names.
+- **Proof:** the golden test now runs ANU's 2026-12-18 data and that day's recorded feeds; the engine matches ANU's own output (63 new stories, the same 3 de-duplications, the same 5-story brief, the same feed health). ANU's 60 unit tests run against the engine with ANU's pack (`test/anu-brief.test.ts`). Rebuilt with the engine, ANU's pages are byte-identical.
+- **What every hub subject gains:** scored sectors (headline beats summary), de-duplication of the same event across feeds and against the last week, feed health with flags, a summary line naming the top stories' areas, and with a Groq key a so-what per story instead of the sector's general line (`why.fallback: sector` keeps that line when nothing better exists).
+- **Ask on a standalone site** (not in a hub) hands off to Claude with the evidence filled in, as ANU's did; in a hub it still goes to the hub's GitHub Ask.
+
 ## Phase 0 result (2026-11-04)
 
 Done. The engine is ANU's code with every domain-specific piece moved into `packs/anu-defense-housing`: 14 feeds, 20 sector rules and "why it matters" lines, 8 story types and weights, the noise filter, the brief title, the Ask persona, rules and 7 modes, the Claude research instructions and the tool examples. The sector and story-type lists are no longer constants; they are built from the pack.

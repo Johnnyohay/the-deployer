@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-05",
+  "title": "X-Bow’s sub-$100K Buckler drone killer passes three test flights",
+  "big": "21 new stories. The new stories are led by drones; the top five are about drones, budget and policy, ships, space, missiles and munitions.",
+  "stories": [
+    {
+      "tag": "Drones & air autonomy",
+      "h": "X-Bow’s sub-$100K Buckler drone killer passes three test flights",
+      "what": "X-Bow Systems' Buckler, a drone interceptor the company says costs less than $100,000, has flown three more successful test flights, the company said this week.",
+      "you": "",
+      "ref": "u-20261205-x-bow-s-sub-100k-buckler-drone-killer-passes-three"
+    },
+    {
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "Rheinmetall to build ATACMS missiles in Germany",
+      "what": "Lockheed Martin and Rheinmetall are moving ahead with plans to build ATACMS missiles in Germany, the first production line for the U.S.-designed ballistic missile outside the United States.",
+      "you": "",
+      "ref": "u-20261205-rheinmetall-to-build-atacms-missiles-in-germany"
+    },
+    {
+      "tag": "Maritime & undersea autonomy",
+      "h": "Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran",
+      "what": "The approximately 30 percent of ships using the Iran-specified route shows that companies and ships are willing to accept Tehran's system, now under the direction of the Persian Gulf Strait Authority, which often requires ships to provide information and…",
+      "you": "",
+      "ref": "u-20261204-nearly-a-third-of-ships-sailing-through-tehran-tol"
+    },
+    {
+      "tag": "Space",
+      "h": "L3Harris replaces space business chief after less than four months",
+      "what": "Dave Zack succeeds Lauren Barnes, who took over the business in August.",
+      "you": "",
+      "ref": "u-20261204-l3harris-replaces-space-business-chief-after-less-"
+    },
+    {
+      "tag": "Budget, policy & acquisition reform",
+      "h": "Pentagon Maps Out Deadlines for Autonomous Warfare Command",
+      "what": "Project Agincourt finalized its road map to give the U.S. Autonomous Warfare Command initial operational capability by Oct. 1.",
+      "you": "",
+      "ref": "u-20261204-pentagon-maps-out-deadlines-for-autonomous-warfare"
+    }
+  ],
+  "watch": {
+    "h": "Stopgap funding expires: FY27 appropriations or another CR",
+    "why": "December 11. Decides whether DAWG's $54.6B and Golden Dome's growth become real money."
+  },
+  "idea": {
+    "h": "Synthetic data and test & evaluation for autonomy",
+    "why": "Simulation and synthetic sensor data to train and certify autonomy when GPS is denied and radios are jammed. New autonomy policy (the June 2026 memo, CSIS definitions) means systems need verification evidence, and the new command gets test powers."
+  },
+  "clips": [],
+  "auto": true
+}

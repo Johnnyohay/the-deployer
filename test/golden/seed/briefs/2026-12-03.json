@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-03",
+  "title": "Bluehalo lands $100M AFRL contract for LOBO space research program",
+  "big": "55 new stories. The new stories are led by space; the top five are about cyber, the primes, sensors, space, missiles and munitions.",
+  "stories": [
+    {
+      "tag": "Space",
+      "h": "BlueHalo Lands $100M AFRL Contract for LOBO Space Research Program",
+      "what": "AeroVironment's unit has secured two initial task orders, with $1.7M obligated and work at Huntsville and Kirtland AFB through 2031.",
+      "you": "",
+      "ref": "u-20261203-bluehalo-lands-100m-afrl-contract-for-lobo-space-r"
+    },
+    {
+      "tag": "Incumbent primes",
+      "h": "Lockheed Martin Awarded $827M Navy eCASS Test Station Contract",
+      "what": "The eCASS contract includes calibration kits, technical data, sustainment services and production engineering changes through 2032.",
+      "you": "",
+      "ref": "u-20261203-lockheed-martin-awarded-827m-navy-ecass-test-stati"
+    },
+    {
+      "tag": "Sensing, ISR & quantum",
+      "h": "Sikorsky scores $1.8B Navy contract for advanced MH-60 helicopters tailored for Coast Guard",
+      "what": "The Navy has awarded Lockheed Martin-subsidiary Sikorsky a $1.8 billion deal for 25 MH-60R/CG advanced helicopters as the Coast Guard upgrades its fleet with next-generation digital avionics, radar suites and electro-optical sensors.",
+      "you": "The Navy has $1.8B on MH-60. A rival has to unseat that incumbent to win the next lot.",
+      "ref": "u-20261201-sikorsky-scores-1-8b-navy-contract-for-advanced-mh"
+    },
+    {
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "Anduril picks Ursa Major as second solid rocket motor source for mystery missile",
+      "what": "Under a multimillion dollar contract, Ursa will design and develop a mid-size solid rocket motor from scratch, the company's president told Breaking Defense.",
+      "you": "",
+      "ref": "u-20261203-anduril-picks-ursa-major-as-second-solid-rocket-mo"
+    },
+    {
+      "tag": "Cyber & information",
+      "h": "Summit 7 Forms Advisory Board to Support DIB Cybersecurity Work",
+      "what": "Summit 7 has formed a board that will meet quarterly to advise on DOW engagement, compliance, legal matters and technology strategy.",
+      "you": "",
+      "ref": "u-20261203-summit-7-forms-advisory-board-to-support-dib-cyber"
+    }
+  ],
+  "watch": {
+    "h": "Stopgap funding expires: FY27 appropriations or another CR",
+    "why": "December 11. Decides whether DAWG's $54.6B and Golden Dome's growth become real money."
+  },
+  "idea": {
+    "h": "Cross-vendor drone fleet operations",
+    "why": "Tracks inventory, firmware, battery health, losses and operator training for thousands of drones from many vendors. Drone Dominance buys from 11+ vendors and nobody manages the mixed fleet. At 200k units, logistics is the bottleneck."
+  },
+  "clips": [],
+  "auto": true
+}

@@ -5,6 +5,8 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { loadDesk, type Desk } from "./store.ts";
 import { FORMULA_FIELDS, loadRequests, loadSiteConfig, loadVideoConfig } from "./config.ts";
 import { feedUrl, loadSources, loadTopic, typeNames } from "./topic.ts";
+import { rules, useTopic } from "./rules.ts";
+import { selectBriefVideos } from "./brief-videos.ts";
 
 const API_DIR = path.join("public", "api", "v1");
 // The site's pages are part of the engine; each build copies them into the pack's public/.
@@ -44,7 +46,18 @@ async function put(file: string, value: unknown) {
 
 /** Writes the site's pages and the static JSON API that GitHub Pages serves under /api/v1/. */
 export async function buildApi(desk: Desk): Promise<void> {
-  const briefs = [...desk.briefs].sort((a, b) => b.date.localeCompare(a.date));
+  const topic = await loadTopic();
+  useTopic(topic);
+  // Clips for every brief are picked again from today's videos (topic.yaml brief.videos).
+  const videoRules = rules().brief.videos;
+  const briefs = [...desk.briefs].sort((a, b) => b.date.localeCompare(a.date)).map((b) => {
+    if (!videoRules || !desk.videos?.length) return b;
+    const { kept } = selectBriefVideos(
+      b.stories.map((s) => ({ title: s.h, body: `${s.what} ${s.you}`, sector: s.tag })),
+      desk.videos.filter((v) => !videoRules.topic || v.topic === videoRules.topic),
+    );
+    return { ...b, clips: kept.map((k) => ({ id: k.video.id, title: k.video.title, channel: k.video.channel, because: k.because })) };
+  });
   const updates = [...desk.updates].sort((a, b) => b.d.localeCompare(a.d));
   const generatedAt = new Date().toISOString();
 
@@ -87,7 +100,6 @@ export async function buildApi(desk: Desk): Promise<void> {
   const site = await loadSiteConfig();
   const video = existsSync("topic/videos.yaml") ? await loadVideoConfig() : { channels: [], match: {}, keepDays: 0 };
   const feeds = (await loadSources()).feeds;
-  const topic = await loadTopic();
   await buildPages({ name: site.site.name, tagline: site.site.tagline, domain: topic.domain });
   // The brief links to the full story list and the themes (desk.html), and a pack with series gets
   // a Data tab, even when its site.yaml predates them.

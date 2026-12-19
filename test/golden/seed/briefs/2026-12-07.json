@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-07",
+  "title": "Blue Origin raises more than $10 billion in first outside funding round",
+  "big": "16 new stories. The new stories are led by drones; the top five are about China, Russia and Iran, capital markets, ships, space, missiles and munitions.",
+  "stories": [
+    {
+      "tag": "Capital: VC, M&A & IPOs",
+      "h": "Blue Origin raises more than $10 billion in first outside funding round",
+      "what": "Blue Origin has taken the first outside investment in the company's history, raising more than $10 billion in a round that values the company at $140 billion.",
+      "you": "",
+      "ref": "u-20261207-blue-origin-raises-more-than-10-billion-in-first-o"
+    },
+    {
+      "tag": "Maritime & undersea autonomy",
+      "h": "BAE Wins Potential $133M Navy Contract for USS John P. Murtha Maintenance",
+      "what": "BAE's maritime solutions business will handle the San Antonio-class ship's docking availability in San Diego through August 2028.",
+      "you": "",
+      "ref": "u-20261207-bae-wins-potential-133m-navy-contract-for-uss-john"
+    },
+    {
+      "tag": "Space",
+      "h": "Dave Zack Named L3Harris Space Mission Systems President",
+      "what": "Dave Zack, who led mission avionics, has been named L3Harris SMS president to oversee the segment's strategy and program execution.",
+      "you": "",
+      "ref": "u-20261207-dave-zack-named-l3harris-space-mission-systems-pre"
+    },
+    {
+      "tag": "Adversaries: China, Russia, Iran",
+      "h": "Russia shows S-71 drone-missiles at China’s biggest airshow",
+      "what": "Russia has put numbers on its S-71 family of jet-powered strike weapons for the first time, showing two versions each of the S-71K and S-71M at Airshow China 2026 in Zhuhai, according to United Aircraft Corporation promo from the show.",
+      "you": "",
+      "ref": "u-20261207-russia-shows-s-71-drone-missiles-at-china-s-bigges"
+    },
+    {
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "U.S. Navy chief tours Blackbeard hypersonic missile maker",
+      "what": "Two of the U.S. Navy's most senior leaders toured the California headquarters of Castelion on Saturday, Dec. 5. The startup is building Blackbeard, a hypersonic missile the service plans to launch from its carrier jets. Chief of Naval Operations Adm.",
+      "you": "",
+      "ref": "u-20261207-u-s-navy-chief-tours-blackbeard-hypersonic-missile"
+    }
+  ],
+  "watch": {
+    "h": "Stopgap funding expires: FY27 appropriations or another CR",
+    "why": "December 11. Decides whether DAWG's $54.6B and Golden Dome's growth become real money."
+  },
+  "idea": {
+    "h": "GPS-denied navigation module ('Intel Inside' for drones)",
+    "why": "A small vision, inertial and terminal-guidance board any airframe maker can integrate; later, quantum-ready. Jamming is everywhere; most vendors can't build autonomy in-house. As airframes become commodities, the margin sits in components like this."
+  },
+  "clips": [],
+  "auto": true
+}

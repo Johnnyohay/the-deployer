@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-11",
+  "title": "Army awards L3Harris $6B radio contract modification for foreign partners",
+  "big": "59 new stories. The new stories are led by drones; the top five are about drones, allies, ground robots, budget and policy, the primes.",
+  "stories": [
+    {
+      "tag": "Incumbent primes",
+      "h": "Army Awards L3Harris $6B Radio Contract Modification for Foreign Partners",
+      "what": "The modification has raised the contract's total value to $9.8 billion, with orders for allied nations running through June 2031.",
+      "you": "",
+      "ref": "u-20261210-army-awards-l3harris-6b-radio-contract-modificatio"
+    },
+    {
+      "tag": "Allies & theaters",
+      "h": "BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
+      "what": "PARIS — BAE Systems won a ten-year contract to sustain the Royal Air Force's fleet of Eurofighter Typhoon jets, with the agreement valued at £3.85 billion (US$5 billion), following up on the company's previous decade-long contract to maintain the United…",
+      "you": "",
+      "ref": "u-20261211-bae-wins-10-year-3-85-billion-contract-to-sustain-"
+    },
+    {
+      "tag": "Drones & air autonomy",
+      "h": "U.S. Air Force finalizes $16.1 billion engine contract with 58 companies",
+      "what": "The U.S. Air Force has named 58 companies to its Advanced Propulsion Acquisition Contract, a multiple-award engine and propulsion vehicle with a combined ceiling of $16.1 billion that runs through Dec. 5, 2041. According to the U.S. Department of War's Dec.",
+      "you": "",
+      "ref": "u-20261210-u-s-air-force-finalizes-16-1-billion-engine-contra"
+    },
+    {
+      "tag": "Ground robotics",
+      "h": "U.S. Army secures a decade of Abrams production in $5.35 billion deal",
+      "what": "The U.S. Army has awarded General Dynamics Land Systems a contract worth up to $5.35 billion to continue producing M1A2 SEPv3 Abrams main battle tanks. The award carries the program into the next decade, with an estimated completion date of Dec. 8, 2036.",
+      "you": "",
+      "ref": "u-20261210-u-s-army-secures-a-decade-of-abrams-production-in-"
+    },
+    {
+      "tag": "Budget, policy & acquisition reform",
+      "h": "Classified briefing prompts lawmakers to back faster shift to quantum-resistant encryption",
+      "what": "Republicans and Democrats on the House Homeland Security Committee appeared to accept that U.S. institutions need to more quickly adopt the latest cryptographic security standards after a classified Wednesday briefing from OpenAI and Anthropic.",
+      "you": "",
+      "ref": "u-20261210-classified-briefing-prompts-lawmakers-to-back-fast"
+    }
+  ],
+  "watch": {
+    "h": "Stopgap funding expires: FY27 appropriations or another CR",
+    "why": "December 11. Decides whether DAWG's $54.6B and Golden Dome's growth become real money."
+  },
+  "idea": {
+    "h": "Tactical power and thermal systems for directed energy",
+    "why": "Batteries, power conditioning and cooling packs that let lasers and microwave weapons fire continuously on vehicles. Laser production has started (AeroVironment E-HEL) but fielding is slow (Iron Beam); power and cooling are the constraint."
+  },
+  "clips": [],
+  "auto": true
+}

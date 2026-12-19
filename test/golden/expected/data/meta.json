@@ -69,5 +69,16 @@
       ]
     }
   ],
-  "collectedAt": "2026-11-04T12:34:21.515Z"
+  "collectedAt": "2026-12-18T22:08:14.283Z",
+  "feedHealth": {
+    "checkedAt": "2026-12-18T22:08:14.283Z",
+    "flags": [
+      {
+        "name": "ExecutiveGov",
+        "flag": "0 items for 14 straight runs (offline test: no fixture for https://www.executivegov.com/feed/)"
+      }
+    ]
+  },
+  "week": "644 stories since 2026-12-04, led by drones (142), space (124), budget and policy (69).",
+  "weekAsOf": "2026-12-18"
 }

@@ -13,20 +13,71 @@ const TIERS = ["primary", "news", "research", "aggregator"] as const;
 export type Tier = (typeof TIERS)[number];
 
 // A rule matches text by plain keywords (whole words, any case) and/or a raw regex `pattern`.
+// `words` is a regex alternation matched as whole words, where a hyphen counts as part of the
+// word ("tank" does not match "anti-tank").
 const rule = {
   keywords: z.array(z.string().min(1)).default([]),
   pattern: z.string().optional().describe("A regular expression, matched case-insensitively"),
+  words: z.string().optional().describe("Alternatives as whole words, e.g. 'drones?|UAS'; a hyphen is part of a word"),
 };
-const hasRule = (r: { keywords: string[]; pattern?: string }) => r.keywords.length > 0 || !!r.pattern;
+const hasRule = (r: { keywords: string[]; pattern?: string; words?: string }) => r.keywords.length > 0 || !!r.pattern || !!r.words;
+
+// A scored rule: points when it matches the headline, fewer when only the summary.
+const ScoredRule = z.object({ ...rule, title: z.number().default(4), body: z.number().default(2) }).refine(hasRule, "give the rule some keywords, words or a pattern");
 
 const Sector = z.object({
   id: z.string().regex(/^[a-z][a-z0-9]*$/, "use lowercase letters and digits only, starting with a letter"),
   name: z.string(),
   ...rule,
+  rules: z.array(ScoredRule).optional().describe("Scored rules; without them, keywords/words/pattern score 4 in the headline and 2 in the summary"),
+  priority: z.number().default(0).describe("Breaks ties between sectors with the same score"),
+  short: z.string().optional().describe("A short lowercase label for the brief's summary line"),
+  shortAlt: z.object({ pattern: z.string(), label: z.string() }).optional().describe("Another short label, used when the day's top stories match the pattern"),
   soWhat: z.string().default("").describe("Why a story in this sector usually matters to the audience"),
-}).refine(hasRule, "give the sector some keywords or a pattern");
+}).refine((s) => hasRule(s) || !!s.rules?.length, "give the sector some keywords or a pattern");
 
 const StoryType = z.object({ name: z.string(), weight: z.number().min(0).default(1), ...rule }).refine(hasRule, "give the story type some keywords or a pattern");
+
+// A test on a story: a regex string (any case), or one that names where to look and whether case counts.
+const Matcher = z.union([
+  z.string(),
+  z.object({ pattern: z.string(), where: z.enum(["title", "text"]).default("text"), caseSensitive: z.boolean().default(false) }),
+]);
+const When = { all: z.array(Matcher).default([]), none: z.array(Matcher).default([]) };
+const Capture = z.union([z.string(), z.object({ pattern: z.string(), nth: z.number().int().min(1).default(1) })]);
+
+// How the free brief is put together. Every list is optional; an empty one changes nothing.
+const BriefRules = {
+  titleFrom: z.enum(["fixed", "lead"]).default("fixed").describe("fixed: brief.title every day; lead: the lead story's headline"),
+  properNouns: z.array(z.string()).default([]).describe("Words a sentence-cased headline keeps capitalized"),
+  titleFixes: z.array(z.object({ pattern: z.string(), replace: z.string() })).default([]),
+  furniture: z.string().default("full episode|headlines").describe("Show-episode words cut from a headline before comparing two stories"),
+  filler: z.array(Matcher).default([]).describe("Ceremonies, promos and show episodes: never a brief story"),
+  adjust: z.array(z.object({ points: z.number(), ...When })).default([]).describe("Points added to a story's rank when it matches"),
+  events: z.array(z.object({ key: z.string(), ...When, episode: z.string().optional() })).default([])
+    .describe("Stories that match the same event key are the same event, however differently they are headlined"),
+  sameDay: z.array(z.string()).default([]).describe("Two of today's stories that both match one of these are the same event"),
+  gists: z.array(z.object({ ...When, text: z.string() })).default([]),
+  videos: z.object({ topic: z.string().optional(), names: z.array(z.string()).default([]), ignore: z.array(z.string()).default([]) }).optional()
+    .describe("Clips shown with the brief must share one of these names with its stories"),
+};
+
+// How each story's "why it matters" line is written, from the story's own facts.
+const WhyRules = z.object({
+  fallback: z.enum(["sector", "none"]).default("sector").describe("When no line can be written: the sector's soWhat, or nothing"),
+  audience: z.string().optional().describe("Who the AI writes the line for; topic.audience when empty"),
+  copyFixes: z.array(z.object({ pattern: z.string(), replace: z.string() })).default([]),
+  actors: z.array(z.object({ pattern: z.string(), name: z.string() })).default([]).describe("Who acts, found in the headline"),
+  buyers: z.array(z.object({ pattern: z.string(), name: z.string() })).default([]),
+  programs: z.array(z.string()).optional().describe("Case-sensitive patterns whose first group is a program name"),
+  forbidden: z.array(z.object({ word: z.string(), inStory: z.string() })).default([]),
+  lines: z.array(z.object({ ...When, needs: z.array(z.string()).default([]), captures: z.record(z.string(), Capture).default({}), text: z.string() })).default([])
+    .describe("Ready lines for a recognized situation; {name} is a capture, [[…]] is dropped when a capture inside is missing"),
+  drafts: z.array(z.object({ ...When, needs: z.array(z.string()).default([]), group: z.string().optional(), captures: z.record(z.string(), Capture).default({}), text: z.string() })).default([])
+    .describe("Templates filled from the story: {who} {firm} {program} {money} {year} {buyers} and captures"),
+}).prefault({});
+export type WhyRules = z.infer<typeof WhyRules>;
+export type Matcher = z.infer<typeof Matcher>;
 
 const Mode = z.object({
   id: z.string().regex(/^[a-z][a-zA-Z0-9]*$/),
@@ -71,6 +122,7 @@ const Topic = z.object({
     .describe("The subject's core terms: when set, a story must contain at least one to be kept, so a theme keyword can't pull in news from another field"),
   sectors: z.array(Sector).min(1),
   storyTypes: z.array(StoryType).default([]),
+  typeFrom: z.enum(["text", "title"]).default("text").describe("Where story types are matched: headline and summary, or the headline only"),
   defaultType: z.object({ name: z.string(), weight: z.number().min(0).default(1) }).default({ name: "News", weight: 1 }),
   noise: z.object(rule).default({ keywords: [] }).describe("Headlines matching this are dropped (personnel moves, webinars…)"),
   notNames: z.object(rule).default({ keywords: [] })
@@ -86,7 +138,9 @@ const Topic = z.object({
   brief: z.object({
     title: z.string(),
     stories: z.number().int().min(1).max(10).default(5),
+    ...BriefRules,
   }),
+  why: WhyRules,
   ask: z.object({
     intro: z.string().describe("Who the assistant is and who it helps; the first lines of every answer's instructions"),
     rules: z.array(z.string()).default([]).describe("Extra answering rules for this subject"),
@@ -109,7 +163,7 @@ const Topic = z.object({
 // A feed is an RSS/Atom URL, or a Google News search (`googleNews: "query"`), which works
 // for any subject and covers sites that publish no feed of their own.
 const Feed = z.union([
-  z.object({ name: z.string(), url: z.url(), tier: z.enum(TIERS).default("news") }),
+  z.object({ name: z.string(), url: z.url(), tier: z.enum(TIERS).default("news"), wp: z.boolean().optional().describe("The URL is a WordPress posts API (wp-json), for sites whose RSS lags") }),
   z.object({ name: z.string(), googleNews: z.string().min(2), tier: z.enum(TIERS).default("news"), lang: z.string().default("en-US") }),
 ]);
 
@@ -145,13 +199,19 @@ export async function loadYaml<S extends z.ZodType>(file: string, schema: S): Pr
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 /** Turns a rule into one case-insensitive regex: keywords as whole words, plus the raw pattern. */
-export function compileRule(r: { keywords: string[]; pattern?: string }, where: string): RegExp {
+export function compileRule(r: { keywords: string[]; pattern?: string; words?: string }, where: string): RegExp {
   const parts = [];
   if (r.pattern) parts.push(r.pattern);
   if (r.keywords.length) parts.push(`\\b(?:${r.keywords.map(escape).join("|")})\\b`);
+  if (r.words) parts.push(`(?<![\\p{L}\\p{N}_-])(?:${r.words})(?![\\p{L}\\p{N}_-])`);
   const src = parts.length === 1 ? parts[0] : parts.map((p) => `(?:${p})`).join("|");
+  return toRegExp(src || "(?!)", where);
+}
+
+/** A case-insensitive regex; Unicode mode when the pattern uses \p{…} classes. */
+export function toRegExp(src: string, where: string, caseSensitive = false): RegExp {
   try {
-    return new RegExp(src || "(?!)", "i");
+    return new RegExp(src, (caseSensitive ? "" : "i") + (src.includes("\\p{") ? "u" : ""));
   } catch (err) {
     throw new Error(`${where}: pattern is not a valid regular expression. ${(err as Error).message}`);
   }
@@ -173,8 +233,8 @@ export function scopeRule(scope: { keywords: string[]; pattern?: string }): RegE
   return compileRule({ keywords: [], pattern: [scope.pattern, scope.keywords.length ? `\\b(?:${scope.keywords.map(eitherNumber).join("|")})\\b` : ""].filter(Boolean).map((p) => `(?:${p})`).join("|") }, "topic/topic.yaml scope");
 }
 
-export async function loadTopic(): Promise<Topic> {
-  const topic = await loadYaml("topic/topic.yaml", Topic);
+export async function loadTopic(file = "topic/topic.yaml"): Promise<Topic> {
+  const topic = await loadYaml(file, Topic);
   const ids = topic.sectors.map((s) => s.id);
   const dup = ids.find((id, i) => ids.indexOf(id) !== i);
   if (dup) throw new Error(`topic/topic.yaml: sector id "${dup}" is used twice.`);
@@ -238,7 +298,7 @@ export function seriesSourceUrl(s: SeriesSource): string {
 }
 
 /** Every story type name: the ruled ones in order, then the default. */
-export const typeNames = (t: Topic) => [...new Set([...t.storyTypes.map((s) => s.name), t.defaultType.name])];
+export const typeNames = (t: Topic) => [...new Set([...t.storyTypes.map((s) => s.name), t.defaultType.name])].filter(Boolean);
 export const typeWeights = (t: Topic): Record<string, number> =>
   Object.fromEntries([...t.storyTypes, t.defaultType].map((s) => [s.name, s.weight]));
 

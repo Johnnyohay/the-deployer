@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-06",
+  "title": "GOP will have to take ‘piecemeal’ approach on scaling $1.5T budget mountain",
+  "big": "11 new stories. The new stories are led by budget and policy; the top five are about drones, ground robots, budget and policy, space, missiles and munitions.",
+  "stories": [
+    {
+      "tag": "Budget, policy & acquisition reform",
+      "h": "GOP will have to take ‘piecemeal’ approach on scaling $1.5T budget mountain: Calvert",
+      "what": "To fully fund defense priorities leftover from the reconciliation request, we're going to have to make the arguments for other buckets of money down the road, said Rep. Ken Calvert, R-Calif.",
+      "you": "",
+      "ref": "u-20261206-gop-will-have-to-take-piecemeal-approach-on-scalin"
+    },
+    {
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "U.S. Air Force orders newest DJI drones for nuclear missile base",
+      "what": "The U.S. Air Force has opened a second purchase of Chinese-made DJI drones for F.E.",
+      "you": "",
+      "ref": "u-20261206-u-s-air-force-orders-newest-dji-drones-for-nuclear"
+    },
+    {
+      "tag": "Space",
+      "h": "Astronomers push back against orbital data center constellations",
+      "what": "Astronomers have sharply criticized SpaceX's plans to deploy a constellation of up to 1 million orbital data center satellites, but there may be little they can do to block it.",
+      "you": "",
+      "ref": "u-20261206-astronomers-push-back-against-orbital-data-center-"
+    },
+    {
+      "tag": "Drones & air autonomy",
+      "h": "India develops its own Shahed-type drone",
+      "what": "India's KAL, a one-way attack drone that its maker says can carry a 50 kg (110-pound) payload up to 1,000 km (620 miles) and navigate without satellite signals, has gone through a new round of flight tests at the Pokhran range in Rajasthan, the developer IG…",
+      "you": "",
+      "ref": "u-20261206-india-develops-its-own-shahed-type-drone"
+    },
+    {
+      "tag": "Ground robotics",
+      "h": "Russian empty tank depots are filling up again",
+      "what": "Russian storage bases that were picked nearly clean during the war in Ukraine are filling up again, with hundreds of new and refurbished tanks, infantry fighting vehicles and rocket launchers now visible on satellite images, according to open-source analysts…",
+      "you": "",
+      "ref": "u-20261206-russian-empty-tank-depots-are-filling-up-again"
+    }
+  ],
+  "watch": {
+    "h": "Stopgap funding expires: FY27 appropriations or another CR",
+    "why": "December 11. Decides whether DAWG's $54.6B and Golden Dome's growth become real money."
+  },
+  "idea": {
+    "h": "Bill-of-materials compliance and magnet sourcing",
+    "why": "Maps every part to its country of origin, flags NDAA, Blue UAS and the 2027 magnet ban, and finds compliant suppliers. The 1 Jan 2027 magnet ban and China's 10 Nov deadline hit hundreds of hardware vendors at once."
+  },
+  "clips": [],
+  "auto": true
+}

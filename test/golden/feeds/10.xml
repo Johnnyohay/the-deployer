@@ -1,120 +1,253 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cf="http://www.microsoft.com/schemas/rss/core/2005">
-  <channel>
-    <title>
-Department of War News Feed
-</title>
-    <link>
-https://www.war.gov/News/News-Stories/
-</link>
-    <description>
-Stories from around the Department of War.
-</description>
-    <language>en-us</language>
-    <pubDate>Tue, 03 Nov 2026 22:13:00 GMT</pubDate>
-    <lastBuildDate>Wed, 04 Nov 2026 12:14:26 GMT</lastBuildDate>
-    <atom:link href="www.war.gov?ContentType=1&amp;Site=945&amp;isdashboardselected=0&amp;max=10" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Operation Unified Resolve Sees 70% Drop in Rio Grande Valley Crossings</title>
-      <link>https://www.war.gov/News/News-Stories/Article/Article/4640814/operation-unified-resolve-sees-70-drop-in-rio-grande-valley-crossings/</link>
-      <description>Just 30 days after U.S. Northern Command and Joint Task Force Southern Border repositioned hundreds of service members to Texas' Rio Grande Valley, illegal crossings and suspicious activity in the sector have plummeted by about 70%.
-</description>
-      <pubDate>Tue, 03 Nov 2026 22:13:00 GMT</pubDate>
-      <dc:creator>Pentagon News</dc:creator>
-      <guid isPermaLink="false">https://www.war.gov/News/News-Stories/Article/Article/4640814/operation-unified-resolve-sees-70-drop-in-rio-grande-valley-crossings/</guid>
-      <enclosure url="https://media.defense.gov/2026/Nov/03/2004022714/825/780/0/260827-A-YB396-1096.JPG" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Army WCAP Women Wrestlers Help Team USA Capture World Title</title>
-      <link>https://www.war.gov/News/News-Stories/Article/Article/4640708/army-wcap-women-wrestlers-help-team-usa-capture-world-title/</link>
-      <description>Two women's freestyle wrestlers from the U.S. Army World Class Athlete Program helped Team USA secure its first world title since 1999 during the United World Wrestling Senior World Championships in Astana, Kazakhstan.
-</description>
-      <pubDate>Tue, 03 Nov 2026 20:59:00 GMT</pubDate>
-      <dc:creator>Stephen Warns, U.S. Army World Class Athlete Program</dc:creator>
-      <guid isPermaLink="false">https://www.war.gov/News/News-Stories/Article/Article/4640708/army-wcap-women-wrestlers-help-team-usa-capture-world-title/</guid>
-      <enclosure url="https://media.defense.gov/2026/Nov/03/2004022644/825/780/0/261029-A-QG562-9225.JPG" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Army Medical Center Tests Emergency Readiness During Mass Casualty Exercise</title>
-      <link>https://www.war.gov/News/News-Stories/Article/Article/4640590/army-medical-center-tests-emergency-readiness-during-mass-casualty-exercise/</link>
-      <description>Brooke Army Medical Center participated in an annual mass casualty exercise at Joint Base San Antonio-Fort Sam Houston, Texas, to test the hospital's emergency preparedness and response capabilities.
-</description>
-      <pubDate>Tue, 03 Nov 2026 19:18:00 GMT</pubDate>
-      <dc:creator>Rodolfo Arispe, Brooke Army Medical Center Public Affairs</dc:creator>
-      <guid isPermaLink="false">https://www.war.gov/News/News-Stories/Article/Article/4640590/army-medical-center-tests-emergency-readiness-during-mass-casualty-exercise/</guid>
-      <enclosure url="https://media.defense.gov/2026/Nov/03/2004022572/825/780/0/261021-D-IG299-9885.JPG" type="image/jpeg" />
-    </item>
-    <item>
-      <title>USS George Washington Sailors Vote While Deployed</title>
-      <link>https://www.war.gov/News/News-Stories/Article/Article/4639525/uss-george-washington-sailors-vote-while-deployed/</link>
-      <description>Sailors aboard the aircraft carrier USS George Washington, currently deployed to the U.S. 5th Fleet area of operations in the Middle East, recently voted during a voting rodeo event held in the ship's library.
-</description>
-      <pubDate>Mon, 02 Nov 2026 19:30:00 GMT</pubDate>
-      <dc:creator>Pentagon News</dc:creator>
-      <guid isPermaLink="false">https://www.war.gov/News/News-Stories/Article/Article/4639525/uss-george-washington-sailors-vote-while-deployed/</guid>
-      <enclosure url="https://media.defense.gov/2026/Nov/02/2004022149/825/780/0/261012-N-NO146-1087.JPG" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Idaho Army National Guard Conducts Remote Rescue Mission</title>
-      <link>https://www.war.gov/News/News-Stories/Article/Article/4639243/idaho-army-national-guard-conducts-remote-rescue-mission/</link>
-      <description>The Idaho Army National Guard assisted with a search and rescue mission near New Meadows, Idaho, marking the second time in as many months the team has supported local fire and emergency medical services in a remote part of the state.
-</description>
-      <pubDate>Mon, 02 Nov 2026 17:49:00 GMT</pubDate>
-      <dc:creator>Army Maj. Robert Taylor, Idaho National Guard</dc:creator>
-      <guid isPermaLink="false">https://www.war.gov/News/News-Stories/Article/Article/4639243/idaho-army-national-guard-conducts-remote-rescue-mission/</guid>
-      <enclosure url="https://media.defense.gov/2026/Nov/02/2004022024/825/780/0/261029-O-IB272-3444.JPG" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Coast Guard Cutter Stratton Returns Home After Lengthy Northern Patrol</title>
-      <link>https://www.war.gov/News/News-Stories/Article/Article/4638140/coast-guard-cutter-stratton-returns-home-after-lengthy-northern-patrol/</link>
-      <description>The crew of the Coast Guard cutter Stratton returned to their home port after a 103-day patrol in the Arctic and Bering Sea, where they worked to reinforce maritime safety, security and national sovereignty in one of the most demanding operating areas in the world.
-</description>
-      <pubDate>Fri, 30 Oct 2026 19:27:00 GMT</pubDate>
-      <dc:creator>U.S. Coast Guard Pacific Area</dc:creator>
-      <guid isPermaLink="false">https://www.war.gov/News/News-Stories/Article/Article/4638140/coast-guard-cutter-stratton-returns-home-after-lengthy-northern-patrol/</guid>
-      <enclosure url="https://media.defense.gov/2026/Oct/30/2004021666/825/780/0/260920-G-G0200-8001.JPG" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Western Hemisphere Nations Meet to Advance Anti-Cartel Campaign Plan</title>
-      <link>https://www.war.gov/News/News-Stories/Article/Article/4637181/western-hemisphere-nations-meet-to-advance-anti-cartel-campaign-plan/</link>
-      <description>Defense and security leaders from 19 Western Hemisphere nations worked on a campaign plan to dismantle transnational cartels and narco-terrorist networks during an Americas Counter Cartel Coalition forum in the Dominican Republic.
-</description>
-      <pubDate>Thu, 29 Oct 2026 20:56:17 GMT</pubDate>
-      <dc:creator>U.S. Southern Command Public Affairs</dc:creator>
-      <guid isPermaLink="false">https://www.war.gov/News/News-Stories/Article/Article/4637181/western-hemisphere-nations-meet-to-advance-anti-cartel-campaign-plan/</guid>
-      <enclosure url="https://media.defense.gov/2026/Oct/29/2004021235/825/780/0/261027-D-D0465-1014.JPG" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Assistant Secretary Says New Infrastructure Initiatives Are a 'National Calling'</title>
-      <link>https://www.war.gov/News/News-Stories/Article/Article/4637154/assistant-secretary-says-new-infrastructure-initiatives-are-a-national-calling/</link>
-      <description>The War Department embarked this year on new initiatives to strengthen the infrastructure of military installations and to build a new prototype American base, said Dale Marks, assistant secretary of war for energy, installations and environment.
-</description>
-      <pubDate>Thu, 29 Oct 2026 20:39:00 GMT</pubDate>
-      <dc:creator>Douglas E. Jessmer</dc:creator>
-      <guid isPermaLink="false">https://www.war.gov/News/News-Stories/Article/Article/4637154/assistant-secretary-says-new-infrastructure-initiatives-are-a-national-calling/</guid>
-      <enclosure url="https://media.defense.gov/2026/Oct/29/2004021206/825/780/0/261020-M-VO268-9451.JPG" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Marine Corps Base Hawaii Barracks Project Crosses Halfway Mark</title>
-      <link>https://www.war.gov/News/News-Stories/Article/Article/4637113/marine-corps-base-hawaii-barracks-project-crosses-halfway-mark/</link>
-      <description>Construction of two new barracks at Marine Corps Base Hawaii has passed the halfway mark, with structural work complete and crews installing building systems and finishing the interior.
-</description>
-      <pubDate>Thu, 29 Oct 2026 19:39:00 GMT</pubDate>
-      <dc:creator>Theanne Tangen, Naval Facilities Engineering Systems Command Hawaii</dc:creator>
-      <guid isPermaLink="false">https://www.war.gov/News/News-Stories/Article/Article/4637113/marine-corps-base-hawaii-barracks-project-crosses-halfway-mark/</guid>
-      <enclosure url="https://media.defense.gov/2026/Oct/29/2004021169/825/780/0/260101-N-N0363-1002.JPG" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Army Mountain Division Takes on Panamanian Jungle</title>
-      <link>https://www.war.gov/News/News-Stories/Article/Article/4636612/army-mountain-division-takes-on-panamanian-jungle/</link>
-      <description>Soldiers assigned to the 10th Mountain Division tackled Panama's challenging jungle terrain during a 12-day training course designed to strengthen unit cohesion, develop leaders and sharpen combat skills.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
 
+<channel>
+	<title>The Defence Blog – Military and Defense News</title>
+	<atom:link href="https://defence-blog.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://defence-blog.com</link>
+	<description>Independent defense news covering global security, weapons, and technology</description>
+	<lastBuildDate>Fri, 18 Dec 2026 10:21:12 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
 
-</description>
-      <pubDate>Thu, 29 Oct 2026 19:10:00 GMT</pubDate>
-      <dc:creator>Army Pfc. Carolyn Dodge</dc:creator>
-      <guid isPermaLink="false">https://www.war.gov/News/News-Stories/Article/Article/4636612/army-mountain-division-takes-on-panamanian-jungle/</guid>
-      <enclosure url="https://media.defense.gov/2026/Oct/29/2004021063/825/780/0/261022-A-LY455-1069.JPG" type="image/jpeg" />
-    </item>
-  </channel>
+<image>
+	<url>https://defence-blog.com/wp-content/uploads/2020/05/favicon-3.ico</url>
+	<title>The Defence Blog – Military and Defense News</title>
+	<link>https://defence-blog.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">147718623</site>	<item>
+		<title>U.S. Navy&#8217;s new ship buyer vows to &#8216;shock the system&#8217;</title>
+		<link>https://defence-blog.com/u-s-navys-new-ship-buyer-vows-to-shock-the-system/</link>
+		
+		<dc:creator><![CDATA[Emily Ryan Miller]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 10:21:12 +0000</pubDate>
+				<category><![CDATA[Naval Forces]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[PRESS RELEASES]]></category>
+		<category><![CDATA[Bath Iron Works]]></category>
+		<category><![CDATA[Fincantieri Marinette Marine]]></category>
+		<category><![CDATA[Jon Rucker]]></category>
+		<category><![CDATA[NAVY]]></category>
+		<category><![CDATA[Newport News Shipbuilding]]></category>
+		<category><![CDATA[PAE Maritime]]></category>
+		<category><![CDATA[USA]]></category>
+		<guid isPermaLink="false">https://defence-blog.com/?p=105428</guid>
+
+					<description><![CDATA[<img width="1400" height="966" src="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4103.jpg" class="attachment-full size-full wp-post-image" alt="" style="float:right; margin:0 0 10px 10px;" decoding="async" fetchpriority="high" srcset="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4103.jpg 1400w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4103-800x552.jpg 800w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4103-768x530.jpg 768w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4103-609x420.jpg 609w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4103-218x150.jpg 218w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4103-696x480.jpg 696w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4103-1068x737.jpg 1068w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4103-100x70.jpg 100w" sizes="(max-width: 1400px) 100vw, 1400px" />The U.S. Navy&#8217;s new chief buyer of surface warships told shipyard workers he plans to &#8220;shock the system&#8221; as he visited three of the country&#8217;s largest naval yards in his first weeks on the job, the Navy said in a release. Rear Adm. Jon Rucker, who leads the Portfolio Acquisition Executive Maritime, toured General Dynamics [&#8230;]]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">105428</post-id>	</item>
+		<item>
+		<title>U.S. Air Force to replace 1980s pilot helmet in $83.4M deal</title>
+		<link>https://defence-blog.com/u-s-air-force-to-replace-1980s-pilot-helmet-in-83-4m-deal/</link>
+		
+		<dc:creator><![CDATA[Emily Ryan Miller]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 10:13:38 +0000</pubDate>
+				<category><![CDATA[Air Forces]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[PRESS RELEASES]]></category>
+		<category><![CDATA[AFRL]]></category>
+		<category><![CDATA[AFWERX]]></category>
+		<category><![CDATA[F-22]]></category>
+		<category><![CDATA[LIFT Airborne Technologies]]></category>
+		<category><![CDATA[NGFWH]]></category>
+		<category><![CDATA[USA]]></category>
+		<category><![CDATA[USAF]]></category>
+		<guid isPermaLink="false">https://defence-blog.com/?p=105424</guid>
+
+					<description><![CDATA[<img width="1400" height="937" src="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4101.jpg" class="attachment-full size-full wp-post-image" alt="" style="float:right; margin:0 0 10px 10px;" decoding="async" srcset="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4101.jpg 1400w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4101-800x535.jpg 800w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4101-768x514.jpg 768w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4101-628x420.jpg 628w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4101-696x466.jpg 696w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4101-1068x715.jpg 1068w" sizes="(max-width: 1400px) 100vw, 1400px" />The U.S. Air Force&#8217;s next helmet for fighter pilots and other fixed-wing aircrew, which is due to replace a design from the 1980s under a contract worth up to $83.4 million, started as a project a team of acquisition officials picked minutes before a meeting in Washington, according to the Air Force Research Laboratory. &#8220;We [&#8230;]]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">105424</post-id>	</item>
+		<item>
+		<title>Albania signs deal to buy its first HIMARS rocket launchers</title>
+		<link>https://defence-blog.com/albania-signs-deal-to-buy-its-first-himars-rocket-launchers/</link>
+		
+		<dc:creator><![CDATA[Emily Ryan Miller]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 10:05:01 +0000</pubDate>
+				<category><![CDATA[Land Forces]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Albania]]></category>
+		<category><![CDATA[Army]]></category>
+		<category><![CDATA[Ermal Nufi]]></category>
+		<category><![CDATA[GMLRS]]></category>
+		<category><![CDATA[HIMARS]]></category>
+		<category><![CDATA[Lockheed Martin]]></category>
+		<category><![CDATA[USA]]></category>
+		<guid isPermaLink="false">https://defence-blog.com/?p=105420</guid>
+
+					<description><![CDATA[<img width="1400" height="934" src="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4099.jpg" class="attachment-full size-full wp-post-image" alt="" style="float:right; margin:0 0 10px 10px;" decoding="async" srcset="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4099.jpg 1400w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4099-800x534.jpg 800w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4099-768x512.jpg 768w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4099-630x420.jpg 630w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4099-696x464.jpg 696w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4099-1068x713.jpg 1068w" sizes="(max-width: 1400px) 100vw, 1400px" />Albania has signed a deal with the United States to buy HIMARS truck-mounted rocket launchers, giving one of NATO&#8217;s smallest militaries its first long-range precision artillery, the U.S. Embassy in Tirana announced on Thursday. U.S. Ambassador Eric Wendt joined Albanian Defense Minister Ermal Nufi for the signing of what the embassy called a Foreign Military [&#8230;]]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">105420</post-id>	</item>
+		<item>
+		<title>Canada buys 840 locally made FPV drones for $5.2M</title>
+		<link>https://defence-blog.com/canada-buys-840-locally-made-fpv-drones-for-5-2m/</link>
+		
+		<dc:creator><![CDATA[Emily Ryan Miller]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 09:59:25 +0000</pubDate>
+				<category><![CDATA[Land Forces]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[PRESS RELEASES]]></category>
+		<category><![CDATA[AVSS]]></category>
+		<category><![CDATA[Canada]]></category>
+		<category><![CDATA[Canadian Armed Forces]]></category>
+		<category><![CDATA[David McGuinty]]></category>
+		<category><![CDATA[Flying Beehive]]></category>
+		<category><![CDATA[FPV]]></category>
+		<category><![CDATA[FPV drone]]></category>
+		<guid isPermaLink="false">https://defence-blog.com/?p=105414</guid>
+
+					<description><![CDATA[<img width="1400" height="934" src="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4098.jpg" class="attachment-full size-full wp-post-image" alt="" style="float:right; margin:0 0 10px 10px;" decoding="async" loading="lazy" srcset="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4098.jpg 1400w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4098-800x534.jpg 800w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4098-768x512.jpg 768w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4098-630x420.jpg 630w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4098-696x464.jpg 696w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4098-1068x713.jpg 1068w" sizes="auto, (max-width: 1400px) 100vw, 1400px" />Canada will buy 840 Canadian-made first-person-view drones from a small New Brunswick company so its soldiers can test them in the field, Defence Minister David McGuinty announced on Thursday, in an order worth C$7.6 million (about $5.4 million). The contracts went to Fredericton-based Aerial Vehicle Safety Solutions Inc., known as AVSS, and the Department of [&#8230;]]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">105414</post-id>	</item>
+		<item>
+		<title>Jackal factory lined up to build British Army&#8217;s Patria 6&#215;6</title>
+		<link>https://defence-blog.com/jackal-factory-lined-up-to-build-british-armys-patria-6x6/</link>
+		
+		<dc:creator><![CDATA[Emily Ryan Miller]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 09:49:04 +0000</pubDate>
+				<category><![CDATA[Land Forces]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[PRESS RELEASES]]></category>
+		<category><![CDATA[Babcock]]></category>
+		<category><![CDATA[British Army]]></category>
+		<category><![CDATA[CAVS]]></category>
+		<category><![CDATA[Jackal]]></category>
+		<category><![CDATA[Patria]]></category>
+		<category><![CDATA[Patria 6x6]]></category>
+		<category><![CDATA[UK]]></category>
+		<guid isPermaLink="false">https://defence-blog.com/?p=105411</guid>
+
+					<description><![CDATA[<img width="1400" height="930" src="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4096.jpg" class="attachment-full size-full wp-post-image" alt="" style="float:right; margin:0 0 10px 10px;" decoding="async" loading="lazy" srcset="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4096.jpg 1400w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4096-800x531.jpg 800w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4096-768x510.jpg 768w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4096-632x420.jpg 632w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4096-696x462.jpg 696w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4096-1068x709.jpg 1068w" sizes="auto, (max-width: 1400px) 100vw, 1400px" />British defense company Babcock International plans to build Patria 6&#215;6 armored vehicles for the British Army at Devonport Royal Dockyard in Plymouth, the same site where it built hundreds of Jackal patrol vehicles for the war in Afghanistan, the company said in a release on Friday. Babcock said it would adapt existing buildings at Devonport [&#8230;]]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">105411</post-id>	</item>
+		<item>
+		<title>U.S. Army hands Dronebuster maker DZYNE $500M counter-drone deal</title>
+		<link>https://defence-blog.com/u-s-army-hands-dronebuster-maker-dzyne-500m-counter-drone-deal/</link>
+		
+		<dc:creator><![CDATA[Colton Jones]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 08:28:56 +0000</pubDate>
+				<category><![CDATA[Land Forces]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Army]]></category>
+		<category><![CDATA[Drone warfare]]></category>
+		<category><![CDATA[Dronebuster]]></category>
+		<category><![CDATA[DZYNE Technologies]]></category>
+		<category><![CDATA[JIATF-401]]></category>
+		<category><![CDATA[Ondas]]></category>
+		<category><![CDATA[USA]]></category>
+		<guid isPermaLink="false">https://defence-blog.com/?p=105405</guid>
+
+					<description><![CDATA[<img width="1400" height="934" src="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4094.jpg" class="attachment-full size-full wp-post-image" alt="" style="float:right; margin:0 0 10px 10px;" decoding="async" loading="lazy" srcset="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4094.jpg 1400w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4094-800x534.jpg 800w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4094-768x512.jpg 768w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4094-630x420.jpg 630w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4094-696x464.jpg 696w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4094-1068x713.jpg 1068w" sizes="auto, (max-width: 1400px) 100vw, 1400px" />The U.S. Army has given DZYNE Technologies a counter-drone contract with a ceiling of $500 million, opening a three-year channel through which the service can buy the company&#8217;s commercial systems for finding, tracking and defeating hostile drones, the U.S. Department of War announced on Dec. 17. The new award covers &#8220;commercial counter unmanned aircraft systems [&#8230;]]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">105405</post-id>	</item>
+		<item>
+		<title>British drone boat maker to invest $50M in new Florida plant</title>
+		<link>https://defence-blog.com/british-drone-boat-maker-to-invest-50m-in-new-florida-plant/</link>
+		
+		<dc:creator><![CDATA[Emily Ryan Miller]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 08:10:05 +0000</pubDate>
+				<category><![CDATA[Naval Forces]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[PRESS RELEASES]]></category>
+		<category><![CDATA[K3 SCOUT]]></category>
+		<category><![CDATA[Kraken Technology Group]]></category>
+		<category><![CDATA[U.S. Special Operations Command]]></category>
+		<category><![CDATA[UK]]></category>
+		<category><![CDATA[USA]]></category>
+		<category><![CDATA[USV]]></category>
+		<guid isPermaLink="false">https://defence-blog.com/?p=105401</guid>
+
+					<description><![CDATA[<img width="1400" height="933" src="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4092.jpg" class="attachment-full size-full wp-post-image" alt="" style="float:right; margin:0 0 10px 10px;" decoding="async" loading="lazy" srcset="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4092.jpg 1400w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4092-800x533.jpg 800w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4092-768x512.jpg 768w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4092-630x420.jpg 630w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4092-696x464.jpg 696w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4092-1068x712.jpg 1068w" sizes="auto, (max-width: 1400px) 100vw, 1400px" />British drone boat maker Kraken Technology Group has opened its first factory in the United States, a 65-acre waterfront site in Flagler Beach, Florida, where it plans to build uncrewed surface vessels for American defense and commercial customers and to hire more than 200 people over the next year, the company announced Thursday. The plant [&#8230;]]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">105401</post-id>	</item>
+		<item>
+		<title>Tanks fall down Russia&#8217;s shopping list, defense minister confirms</title>
+		<link>https://defence-blog.com/tanks-fall-down-russias-shopping-list-defense-minister-confirms/</link>
+		
+		<dc:creator><![CDATA[Dylan Malyasov]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 08:01:08 +0000</pubDate>
+				<category><![CDATA[Land Forces]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Andrei Belousov]]></category>
+		<category><![CDATA[Omsktransmash]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Russian Defense Ministry]]></category>
+		<category><![CDATA[tanks]]></category>
+		<category><![CDATA[UralVagonZavod]]></category>
+		<guid isPermaLink="false">https://defence-blog.com/?p=105398</guid>
+
+					<description><![CDATA[<img width="1400" height="933" src="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4091.jpg" class="attachment-full size-full wp-post-image" alt="" style="float:right; margin:0 0 10px 10px;" decoding="async" loading="lazy" srcset="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4091.jpg 1400w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4091-800x533.jpg 800w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4091-768x512.jpg 768w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4091-630x420.jpg 630w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4091-696x464.jpg 696w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4091-1068x712.jpg 1068w" sizes="auto, (max-width: 1400px) 100vw, 1400px" />Russia cut its purchases of some armored vehicles, artillery systems and ammunition this year, saving about 1.5 trillion rubles (roughly $18 billion), Defense Minister Andrei Belousov said at a year-end meeting of his ministry&#8217;s top leadership. The admission came a week after an open-source analyst who tracks Russian equipment through satellite images reported that most [&#8230;]]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">105398</post-id>	</item>
+		<item>
+		<title>Russia gets more Su-30SM2 fighter jets from Siberian factory</title>
+		<link>https://defence-blog.com/russia-gets-more-su-30sm2-fighter-jets-from-siberian-factory/</link>
+		
+		<dc:creator><![CDATA[Dylan Malyasov]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 07:52:04 +0000</pubDate>
+				<category><![CDATA[Air Forces]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Irkutsk Aviation Plant]]></category>
+		<category><![CDATA[Rostec]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Su-30]]></category>
+		<category><![CDATA[United Aircraft Corporation]]></category>
+		<category><![CDATA[USV]]></category>
+		<guid isPermaLink="false">https://defence-blog.com/?p=105395</guid>
+
+					<description><![CDATA[<img width="1400" height="932" src="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4090.jpg" class="attachment-full size-full wp-post-image" alt="" style="float:right; margin:0 0 10px 10px;" decoding="async" loading="lazy" srcset="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4090.jpg 1400w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4090-800x533.jpg 800w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4090-768x511.jpg 768w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4090-631x420.jpg 631w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4090-696x463.jpg 696w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4090-1068x711.jpg 1068w" sizes="auto, (max-width: 1400px) 100vw, 1400px" />Russia&#8217;s air force has received a new batch of Su-30SM2 fighter jets, and the state defense conglomerate Rostec says the upgraded planes have already proven themselves against one of Ukraine&#8217;s most troublesome weapons, the uncrewed drone boat. The jets were built by United Aircraft Corporation, part of Rostec, and delivered to the Russian Defense Ministry [&#8230;]]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">105395</post-id>	</item>
+		<item>
+		<title>Israel&#8217;s secretive rocket test leaves trail seen from Cyprus</title>
+		<link>https://defence-blog.com/israels-secretive-rocket-test-leaves-trail-seen-from-cyprus/</link>
+		
+		<dc:creator><![CDATA[Dylan Malyasov]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 07:44:33 +0000</pubDate>
+				<category><![CDATA[Land Forces]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[ballistic missile]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Israel Ministry of Defense]]></category>
+		<category><![CDATA[Jericho]]></category>
+		<category><![CDATA[missile test]]></category>
+		<category><![CDATA[Palmachim]]></category>
+		<category><![CDATA[Rocket]]></category>
+		<guid isPermaLink="false">https://defence-blog.com/?p=105391</guid>
+
+					<description><![CDATA[<img width="1400" height="876" src="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4089.jpg" class="attachment-full size-full wp-post-image" alt="" style="float:right; margin:0 0 10px 10px;" decoding="async" loading="lazy" srcset="https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4089.jpg 1400w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4089-800x501.jpg 800w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4089-768x481.jpg 768w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4089-671x420.jpg 671w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4089-696x435.jpg 696w, https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4089-1068x668.jpg 1068w" sizes="auto, (max-width: 1400px) 100vw, 1400px" />Israel test-fired a rocket from a base in central Israel early Friday, leaving a bright smoke trail across the morning sky that residents spotted from the coast to the Judean foothills, but the country&#8217;s Defense Ministry did not say what kind of weapon it was testing. In a brief statement posted in Hebrew on X [&#8230;]]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">105391</post-id>	</item>
+	</channel>
 </rss>

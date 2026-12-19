@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-14",
+  "title": "Blue flag exercise marks 50 years of command and control training",
+  "big": "12 new stories. Most came from drones and ships; the top five are about China, Russia and Iran, AI and software, drones, ships, space.",
+  "stories": [
+    {
+      "tag": "AI, software & command and control",
+      "h": "Blue Flag Exercise Marks 50 Years of Command and Control Training",
+      "what": "HURLBURT FIELD, Fla. —The Air Force's premier command-and-control training event, Blue Flag, marks 50 years of preparing commanders for operational-level warfighting this month.",
+      "you": "",
+      "ref": "u-20261214-blue-flag-exercise-marks-50-years-of-command-and-c"
+    },
+    {
+      "tag": "Drones & air autonomy",
+      "h": "U.S. Marines train with Rogue 1 kamikaze drone in California",
+      "what": "U.S. Marines from Fox Company, 2nd Battalion, 1st Marines trained with the Rogue 1 loitering munition on Dec. 9 at Marine Corps Base Camp Pendleton, California, during the 1st Marine Division's Exercise Steel Knight 26, according to the Marine Corps.",
+      "you": "",
+      "ref": "u-20261213-u-s-marines-train-with-rogue-1-kamikaze-drone-in-c"
+    },
+    {
+      "tag": "Maritime & undersea autonomy",
+      "h": "British startup’s undersea autonomy software wins NATO spot",
+      "what": "British subsea defense startup Ray Systems has been picked for NATO's 2027 Defence Innovation Accelerator for the North Atlantic cohort, where it will work to extend its NelsonOS autonomy software beyond the underwater vehicle it now runs on, the company said…",
+      "you": "",
+      "ref": "u-20261213-british-startup-s-undersea-autonomy-software-wins-"
+    },
+    {
+      "tag": "Space",
+      "h": "Kazakhstan signs the Artemis Accords",
+      "what": "Kazakhstan, the former Soviet republic that is home to the spaceport used for Russian missions to the International Space Station, is the latest nation to sign the U.S.-led Artemis Accords.",
+      "you": "",
+      "ref": "u-20261213-kazakhstan-signs-the-artemis-accords"
+    },
+    {
+      "tag": "Adversaries: China, Russia, Iran",
+      "h": "Record Russian airlift hits Kaliningrad days after Putin’s vow",
+      "what": "Russian military transport aircraft landed in Kaliningrad at a pace not seen in more than a year and a half of tracking this week, with at least 16 Il-76 and An-124 arrivals recorded between Dec.",
+      "you": "",
+      "ref": "u-20261213-record-russian-airlift-hits-kaliningrad-days-after"
+    }
+  ],
+  "watch": {
+    "h": "FY27 NDAA conference: robotics and autonomous systems combatant command",
+    "why": "Around December 15. Gives the Autonomous Warfare Command legal footing."
+  },
+  "idea": {
+    "h": "Cross-vendor drone fleet operations",
+    "why": "Tracks inventory, firmware, battery health, losses and operator training for thousands of drones from many vendors. Drone Dominance buys from 11+ vendors and nobody manages the mixed fleet. At 200k units, logistics is the bottleneck."
+  },
+  "clips": [],
+  "auto": true
+}

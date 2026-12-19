@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "title": "Pratt whitney books $2.5B Navy contract for F135 engine sustainment",
+  "big": "16 new stories. The new stories are led by space; the top five are about drones, allies, budget and policy, sensors, space.",
+  "stories": [
+    {
+      "tag": "Drones & air autonomy",
+      "h": "Pratt Whitney Books $2.5B Navy Contract for F135 Engine Sustainment",
+      "what": "NAVAIR has tapped the RTX unit for global F-35 engine repair, software, training and spares at 12 U.S. and allied sites.",
+      "you": "The Navy has $2.5B on F-35. A rival has to unseat that incumbent to win the next lot.",
+      "ref": "u-20261130-pratt-whitney-books-2-5b-navy-contract-for-f135-en"
+    },
+    {
+      "tag": "Space",
+      "h": "Kepler raises $430 million to expand optical data relay constellation",
+      "what": "Kepler Communications has raised $430 million to upgrade and expand its optical data relay constellation, the Canadian satellite operator announced Nov. 30.",
+      "you": "",
+      "ref": "u-20261130-kepler-raises-430-million-to-expand-optical-data-r"
+    },
+    {
+      "tag": "Budget, policy & acquisition reform",
+      "h": "Carahsoft Lands $414M DOW Salesforce Enterprise Contract",
+      "what": "Carahsoft has received a potential $413.8 million Navy contract to provide Salesforce products and services across DOW components.",
+      "you": "",
+      "ref": "u-20261130-carahsoft-lands-414m-dow-salesforce-enterprise-con"
+    },
+    {
+      "tag": "Allies & theaters",
+      "h": "Israeli-made smart sight heads to a new NATO country",
+      "what": "Smart Shooter has won a contract worth about $1.1 million to supply SMASH 3000 SA rifle sights to the defense ministry of a European NATO country, the Israeli company said Monday in a release sent to The Defence Blog.",
+      "you": "",
+      "ref": "u-20261130-israeli-made-smart-sight-heads-to-a-new-nato-count"
+    },
+    {
+      "tag": "Sensing, ISR & quantum",
+      "h": "Ukraine shows its Swedish-supplied radar aircraft for first time",
+      "what": "Ukraine's Air Force has released the first footage of its Swedish-supplied ASC 890 radar plane at work, eight months after the aircraft began flying combat missions against Russian attacks.",
+      "you": "",
+      "ref": "u-20261130-ukraine-shows-its-swedish-supplied-radar-aircraft-"
+    }
+  ],
+  "watch": {
+    "h": "Stopgap funding expires: FY27 appropriations or another CR",
+    "why": "December 11. Decides whether DAWG's $54.6B and Golden Dome's growth become real money."
+  },
+  "idea": {
+    "h": "Tactical power and thermal systems for directed energy",
+    "why": "Batteries, power conditioning and cooling packs that let lasers and microwave weapons fire continuously on vehicles. Laser production has started (AeroVironment E-HEL) but fielding is slow (Iron Beam); power and cooling are the constraint."
+  },
+  "clips": [],
+  "auto": true
+}

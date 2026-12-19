@@ -5,11 +5,8 @@
   "https://www.twz.com/feed": "03.xml",
   "https://www.airandspaceforces.com/feed/": "04.xml",
   "https://news.usni.org/feed": "05.xml",
-  "https://spacenews.com/feed/": "06.xml",
-  "https://www.c4isrnet.com/arc/outboundfeeds/rss/?outputType=xml": "07.xml",
-  "https://www.defenseone.com/rss/all/": "09.xml",
-  "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=10": "10.xml",
-  "https://www.csis.org/rss.xml": "11.xml",
-  "https://defence-blog.com/feed/": "12.xml",
-  "https://www.executivegov.com/feed/": "13.xml"
-}
+  "https://spacenews.com/wp-json/wp/v2/posts?per_page=15&_fields=date,link,title,excerpt": "06.xml",
+  "https://feeds.feedburner.com/govconwire": "07.xml",
+  "https://www.defenseone.com/rss/all/": "08.xml",
+  "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=10": "09.xml",
+  "https://defence-blog.com/feed/": "10.xml"}

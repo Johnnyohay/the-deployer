@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-09",
+  "title": "Spacex wins $93M Space Force task order to launch rocket lab satellites",
+  "big": "47 new stories. The new stories are led by space; the top five are about AI and software, drones, capital markets, missile defense, space.",
+  "stories": [
+    {
+      "tag": "Space",
+      "h": "SpaceX Wins $93M Space Force Task Order to Launch Rocket Lab Satellites",
+      "what": "SpaceX's Falcon 9 vehicle is set to launch Rocket Lab-built satellites in the first quarter of fiscal 2028.",
+      "you": "",
+      "ref": "u-20261208-spacex-wins-93m-space-force-task-order-to-launch-r"
+    },
+    {
+      "tag": "Capital: VC, M&A & IPOs",
+      "h": "Blue Origin Secures $10B, Valuation Tops $140B in First Funding Round",
+      "what": "Amazon, NVIDIA and OpenAI joined major investment firms in backing Blue Origin's oversubscribed Series A funding round.",
+      "you": "",
+      "ref": "u-20261208-blue-origin-secures-10b-valuation-tops-140b-in-fir"
+    },
+    {
+      "tag": "Drones & air autonomy",
+      "h": "Peru doubles F-16 order to 24 fighter jets in $1.5B deal",
+      "what": "Peru has doubled its order for Lockheed Martin's F-16 Block 70 fighter, signing a second contract for 12 more jets that brings its planned fleet to 24 aircraft. The second contract was signed on Monday, Dec.",
+      "you": "Lockheed Martin has $1.5B on F-16. A rival has to unseat that incumbent to win the next lot.",
+      "ref": "u-20261208-peru-doubles-f-16-order-to-24-fighter-jets-in-1-5b"
+    },
+    {
+      "tag": "Missile defense & Golden Dome",
+      "h": "New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods",
+      "what": "L3Harris has demonstrated a new anti-air interceptor with a radio frequency (RF) seeker that can be fired from 70mm rocket launchers. The seeker is designed to allow the missile to home in on targets itself and do so regardless of weather conditions.",
+      "you": "",
+      "ref": "u-20261209-new-radio-frequency-guided-anti-air-interceptor-fi"
+    },
+    {
+      "tag": "AI, software & command and control",
+      "h": "DOD buys Casepoint software products to enhance UAP disclosure",
+      "what": "The Pentagon is tapping into Casepoint's software products to process and declassify concealed government and military records on unidentified anomalous phenomena (UAP) under a new contract that's worth up to $4.9 million over five years.",
+      "you": "",
+      "ref": "u-20261208-dod-buys-casepoint-software-products-to-enhance-ua"
+    }
+  ],
+  "watch": {
+    "h": "Stopgap funding expires: FY27 appropriations or another CR",
+    "why": "December 11. Decides whether DAWG's $54.6B and Golden Dome's growth become real money."
+  },
+  "idea": {
+    "h": "Rare-earth-free drone motors",
+    "why": "Motors using ferrite or reluctance designs, or recycled magnets, for small drones and actuators. China controls heavy rare earths. A compliant motor is a chokepoint product every drone maker needs."
+  },
+  "clips": [],
+  "auto": true
+}
