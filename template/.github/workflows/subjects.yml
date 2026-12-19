@@ -216,6 +216,8 @@ jobs:
         env:
           ID: ${{ steps.which.outputs.id }}
         run: |
+          # The checklist the draft proposed is kept with the request (the subject's copy isn't saved).
+          [ -f "subjects/$ID/proposal.md" ] || jq -r .proposal "requests/$RID.json" > "subjects/$ID/proposal.md"
           deployer hub choose "$ID" --keep "$KEEP" --out "$RUNNER_TEMP/choices.md"
           deployer hub build-subject "$ID" --choose "$RUNNER_TEMP/choices.md"
           deployer library --pack "subjects/$ID" --from-file "requests/$RID.md" || echo "::warning::Couldn't add the documents"
