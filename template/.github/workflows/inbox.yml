@@ -2,15 +2,17 @@ name: Inbox
 
 # Collects the requests visitors send from the hub's page (they wait at the hub's relay, see
 # relay/ in The Deployer) and starts each one here: web-learn, web-build or web-daily in
-# subjects.yml. Each run listens for about 5 minutes, checking every 10 seconds; a new run
-# starts every 5 minutes. Needs `relay:` in hub.yaml; without it this does nothing.
+# subjects.yml. Each run listens for about 50 minutes, checking every 10 seconds, then starts
+# the next run itself; the schedule restarts it if the chain ever breaks. Free on a public
+# repository. Needs `relay:` in hub.yaml; without it this does nothing.
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: inbox
@@ -19,7 +21,7 @@ concurrency:
 jobs:
   listen:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 58
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,7 +43,7 @@ jobs:
           RELAY: ${{ steps.relay.outputs.url }}
         run: |
           cursor=$(cat .inbox-cursor 2>/dev/null || echo 0)
-          end=$((SECONDS + 290))
+          end=$((SECONDS + 3000))
           while [ $SECONDS -lt $end ]; do
             if q=$(curl -sf --max-time 15 "$RELAY/queue"); then
               while read -r item; do
@@ -54,6 +56,14 @@ jobs:
             fi
             sleep 10
           done
+      - name: Start the next run
+        if: success() && steps.relay.outputs.url != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Only if no other run is already waiting (the schedule may have queued one).
+          waiting=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow inbox.yml --status queued --json databaseId -q length)
+          [ "$waiting" = 0 ] && gh workflow run inbox.yml --repo "$GITHUB_REPOSITORY" || true
       - name: Remember where this run stopped
         if: always() && steps.relay.outputs.url != ''
         uses: actions/cache/save@v4
