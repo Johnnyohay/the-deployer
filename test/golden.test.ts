@@ -28,7 +28,8 @@ test("ANU pack reproduces ANU's daily collect", async () => {
   await cp(path.join(root, "packs", "anu-defense-housing", "site"), path.join(pack, "site"), { recursive: true });
   await cp(path.join(golden, "seed"), path.join(pack, "data"), { recursive: true });
   execFileSync(process.execPath, ["--import", path.join(root, "test", "mock-fetch.mjs"), "--import", "tsx", path.join(root, "src", "cli.ts"), "collect", "--pack", pack], {
-    env: { ...process.env, FIXTURE_DIR: path.join(golden, "feeds"), DESK_DATE: DATE, GROQ_API_KEY: "" },
+    // The expected output was made in New York time; SpaceNews' dates carry no zone, so a run elsewhere dates some stories a day apart.
+    env: { ...process.env, FIXTURE_DIR: path.join(golden, "feeds"), DESK_DATE: DATE, GROQ_API_KEY: "", TZ: "America/New_York" },
     stdio: "pipe",
   });
 
