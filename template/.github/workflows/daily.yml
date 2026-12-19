@@ -54,7 +54,14 @@ jobs:
           WANT: ${{ inputs.subject || 'all' }}
           EVENT: ${{ github.event_name }}
         run: |
-          all=$(for f in subjects/*/topic/topic.yaml; do [ -f "$f" ] && basename "$(dirname "$(dirname "$f")")"; done | jq -R . | jq -sc .)
+          # A subject added from the web is refreshed every morning only once its owner has signed in
+          # (topic/owner.json daily: true); by hand, any subject can be refreshed.
+          all=$(for f in subjects/*/topic/topic.yaml; do
+            [ -f "$f" ] || continue
+            d=$(dirname "$(dirname "$f")")
+            if [ "$EVENT" = schedule ] && [ "$(jq -r '.daily' "$d/topic/owner.json" 2>/dev/null)" = false ]; then continue; fi
+            basename "$d"
+          done | jq -R . | jq -sc .)
           if [ "$WANT" = "all" ]; then list="$all"; else list=$(jq -c --arg w "$WANT" '[.[] | select(. == $w)]' <<< "$all"); fi
           echo "subjects=$list" >> "$GITHUB_OUTPUT"
           gather=false; write=false

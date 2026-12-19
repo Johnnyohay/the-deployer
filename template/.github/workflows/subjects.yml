@@ -5,11 +5,16 @@ name: Subjects
 #   (tick Build on that checklist)   phase 3: builds the subject from the ticked sources
 #   "Change: …"  changes one subject in plain words
 #   "Remove: …"  deletes one subject
+# Or from the hub's page, through its relay (relay/worker.js in The Deployer), for visitors
+# without GitHub: web-learn (phases 1-2), web-build (phase 3), web-daily (Google sign-in
+# turns on the subject's morning refresh). Their progress is in requests/<id>.json.
 on:
   issues:
     types: [opened]
   issue_comment:
     types: [edited]
+  repository_dispatch:
+    types: [web-learn, web-build, web-daily]
 
 permissions:
   contents: write
@@ -18,7 +23,7 @@ permissions:
   pages: write
 
 concurrency:
-  group: subjects-${{ github.event.issue.number }}
+  group: subjects-${{ github.event.issue.number || github.event.client_payload.rid }}
   cancel-in-progress: false
 
 env:
@@ -128,6 +133,128 @@ jobs:
           } > "$RUNNER_TEMP/reply.md"
           gh issue comment "$ISSUE" --repo "${{ github.repository }}" --body-file "$RUNNER_TEMP/reply.md"
           if [ -f "$RUNNER_TEMP/report.md" ]; then gh issue close "$ISSUE" --repo "${{ github.repository }}" || true; fi
+
+  web-learn:
+    if: github.event_name == 'repository_dispatch' && github.event.action == 'web-learn'
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      RID: ${{ github.event.client_payload.rid }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the request
+        env:
+          PAYLOAD: ${{ toJSON(github.event.client_payload) }}
+        run: |
+          [[ "$RID" =~ ^[a-f0-9]{16}$ ]] || { echo "::error::Bad request id"; exit 1; }
+          # The same answers the GitHub form gives, so drafting reads them the same way.
+          jq -r '.fields as $f | [
+            ["What do you want to follow and learn about?", $f.what],
+            ["Who is it for, and what do you want from it?", $f.who],
+            ["What do you want to be able to do, and where are you starting from?", $f.goal],
+            ["A name for this subject", $f.name],
+            ["Sources you already read or trust", $f.sources],
+            ["YouTube channels you like", $f.youtube],
+            ["Documents to learn from", $f.documents]
+          ] | map("### \(.[0])\n\n\(if (.[1] // "") == "" then "_No response_" else .[1] end)\n") | join("\n")' <<< "$PAYLOAD" > "$RUNNER_TEMP/request.md"
+          mkdir -p requests
+          cp "$RUNNER_TEMP/request.md" "requests/$RID.md"
+          jq -n --argjson p "$PAYLOAD" '{stage: "draft", keyHash: $p.keyHash, what: $p.fields.what, at: (now | todate)}' > "requests/$RID.json"
+      - uses: Johnnyohay/the-deployer/.github/actions/setup@v0
+        with:
+          groq-key: ${{ secrets.GROQ_API_KEY }}
+      - name: "Phases 1-2: draft the subject, find and check its sources"
+        id: propose
+        run: deployer hub propose --from-file "$RUNNER_TEMP/request.md" --issue "web-$RID" --owner "${{ github.repository_owner }}"
+      - name: Save the proposal
+        if: always()
+        run: |
+          if [ "${{ steps.propose.outcome }}" = success ] && [ -f subject-id.txt ]; then
+            jq --arg id "$(cat subject-id.txt)" --rawfile p proposal.md '.stage = "choose" | .subject = $id | .proposal = $p' "requests/$RID.json" > "$RUNNER_TEMP/s.json"
+          else
+            jq '.stage = "failed"' "requests/$RID.json" > "$RUNNER_TEMP/s.json"
+            rm -rf subjects/.new-*   # a draft that didn't finish
+          fi
+          mv "$RUNNER_TEMP/s.json" "requests/$RID.json"
+          git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A subjects requests
+          git diff --cached --quiet || git commit -q -m "Proposal for web request $RID"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
+
+  web-build:
+    if: github.event_name == 'repository_dispatch' && github.event.action == 'web-build'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      RID: ${{ github.event.client_payload.rid }}
+      KEEP: ${{ github.event.client_payload.keep }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Which subject, and is it still waiting?
+        id: which
+        run: |
+          [[ "$RID" =~ ^[a-f0-9]{16}$ ]] && [[ "$KEEP" =~ ^[a-z0-9,]*$ ]] || { echo "::error::Bad request"; exit 1; }
+          id=$(jq -r '.subject // empty' "requests/$RID.json")
+          stage=$(jq -r '.stage' "requests/$RID.json")
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+          if [ "$stage" = choose ] && [ -n "$id" ] && [ -f "subjects/$id/topic/setup.json" ]; then echo "waiting=true" >> "$GITHUB_OUTPUT"; else echo "waiting=false" >> "$GITHUB_OUTPUT"; fi
+      - name: Say it's building
+        if: steps.which.outputs.waiting == 'true'
+        run: |
+          jq '.stage = "build"' "requests/$RID.json" > "$RUNNER_TEMP/s.json" && mv "$RUNNER_TEMP/s.json" "requests/$RID.json"
+          git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
+          git add requests && git commit -q -m "Building web request $RID"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
+      - if: steps.which.outputs.waiting == 'true'
+        uses: Johnnyohay/the-deployer/.github/actions/setup@v0
+        with:
+          ai: "false"
+      - name: "Phase 3: build the subject from the chosen sources"
+        id: build
+        if: steps.which.outputs.waiting == 'true'
+        env:
+          ID: ${{ steps.which.outputs.id }}
+        run: |
+          deployer hub choose "$ID" --keep "$KEEP" --out "$RUNNER_TEMP/choices.md"
+          deployer hub build-subject "$ID" --choose "$RUNNER_TEMP/choices.md"
+          deployer library --pack "subjects/$ID" --from-file "requests/$RID.md" || echo "::warning::Couldn't add the documents"
+          rm -f setup-report.md "subjects/$ID/library-report.md"
+          # Added from the web: its morning refresh starts once its owner signs in with Google.
+          echo '{"web": true, "daily": false}' > "subjects/$ID/topic/owner.json"
+      - name: Save the subject
+        if: steps.which.outputs.waiting == 'true' && always()
+        env:
+          ID: ${{ steps.which.outputs.id }}
+        run: |
+          stage=$([ "${{ steps.build.outcome }}" = success ] && echo live || echo failed)
+          git checkout -- "requests/$RID.json" 2>/dev/null || true
+          jq --arg s "$stage" '.stage = $s' "requests/$RID.json" > "$RUNNER_TEMP/s.json" && mv "$RUNNER_TEMP/s.json" "requests/$RID.json"
+          git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A subjects requests
+          git diff --cached --quiet || git commit -q -m "Build $ID (web request $RID)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
+          if [ "$stage" = live ]; then gh workflow run daily.yml --repo "${{ github.repository }}" -f subject="$ID" -f lookback=7; fi
+
+  web-daily:
+    if: github.event_name == 'repository_dispatch' && github.event.action == 'web-daily'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      RID: ${{ github.event.client_payload.rid }}
+      ID: ${{ github.event.client_payload.subject }}
+      OWNER: ${{ github.event.client_payload.owner }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Turn on the morning refresh
+        run: |
+          [[ "$RID" =~ ^[a-f0-9]{16}$ ]] && [[ "$ID" =~ ^[a-z0-9-]+$ ]] && [[ "$OWNER" =~ ^[a-f0-9]{64}$ ]] && [ -d "subjects/$ID" ] || { echo "::error::Bad request"; exit 1; }
+          jq -n --arg o "$OWNER" '{web: true, daily: true, owner: $o}' > "subjects/$ID/topic/owner.json"
+          jq '.daily = true' "requests/$RID.json" > "$RUNNER_TEMP/s.json" && mv "$RUNNER_TEMP/s.json" "requests/$RID.json"
+          git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A subjects requests
+          git diff --cached --quiet || git commit -q -m "Morning refresh on for $ID"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
+          gh workflow run daily.yml --repo "${{ github.repository }}" -f phase=publish
 
   change:
     if: >-

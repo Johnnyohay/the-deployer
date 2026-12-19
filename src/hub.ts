@@ -39,7 +39,7 @@ const opt = (name: string) => {
   return i >= 0 ? args[i + 1] : undefined;
 };
 
-export interface HubInfo { name: string; owner: string; tagline: string; repo: string }
+export interface HubInfo { name: string; owner: string; tagline: string; repo: string; relay: string; googleClientId: string }
 
 export async function loadHub(): Promise<HubInfo> {
   const file = existsSync(HUB_FILE) ? (parse(await readFile(HUB_FILE, "utf8")) ?? {}) : {};
@@ -49,6 +49,9 @@ export async function loadHub(): Promise<HubInfo> {
     owner: String(file.owner ?? repo.split("/")[0] ?? ""),
     tagline: String(file.tagline ?? "Everything I'm learning, refreshed every morning"),
     repo,
+    // The relay (relay/worker.js) lets visitors without GitHub add subjects; Google sign-in turns on their daily run.
+    relay: String(file.relay ?? ""),
+    googleClientId: String(file.googleClientId ?? ""),
   };
 }
 
@@ -103,6 +106,24 @@ async function buildSubject() {
   await rename(path.join(dir, "setup-report.md"), "setup-report.md").catch(() => {});
 }
 
+/**
+ * Writes the checklist a web request's choices stand for: the subject's proposal with only the
+ * sources in --keep ticked (their src markers, e.g. n0,y1,d2) and Build ticked, for build-subject --choose.
+ */
+async function choose() {
+  const id = args.find((a) => !a.startsWith("--") && a !== opt("keep") && a !== opt("out")) ?? fail("Which subject? deployer hub choose <id> --keep n0,y1 --out choices.md");
+  const keep = new Set((opt("keep") ?? "").split(",").map((k) => k.trim()).filter(Boolean));
+  const file = path.join(SUBJECTS, id!, "proposal.md");
+  if (!existsSync(file)) fail(`${id} has no proposal (subjects/${id}/proposal.md).`);
+  const out = (await readFile(file, "utf8")).split("\n").map((line) => {
+    const src = /<!-- src:([a-z]\d+) -->/.exec(line)?.[1];
+    if (src) return line.replace(/^- \[[ x]\]/, keep.has(src) ? "- [x]" : "- [ ]");
+    if (line.includes("<!-- build -->")) return line.replace(/^- \[[ x]\]/, "- [x]");
+    return line;
+  }).join("\n");
+  await writeFile(opt("out") ?? "choices.md", out);
+}
+
 async function remove() {
   const id = args.find((a) => !a.startsWith("--")) ?? fail("Which subject? deployer hub remove <id>");
   const dir = path.join(SUBJECTS, slug(id!));
@@ -134,6 +155,8 @@ async function summary(id: string) {
     lessons: { written: modules.filter((m) => m.lesson).length, total: modules.length },
     documents: library.filter((d) => !d.error).length,
     goal: String(topic.learn?.goal ?? ""),
+    // Added from the web: refreshed every morning only after its owner signs in with Google.
+    ...(await (async () => { const o = await read("topic/owner.json"); return { web: o?.web === true, daily: o?.daily !== false }; })()),
   };
 }
 
@@ -203,6 +226,9 @@ switch (command) {
     break;
   case "build-subject":
     await buildSubject();
+    break;
+  case "choose":
+    await choose();
     break;
   case "remove":
     await remove();

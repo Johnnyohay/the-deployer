@@ -149,6 +149,16 @@ footer.site{margin:64px 0 40px;color:var(--muted);font-size:13px;display:flex;ga
   .step .sub{display:none}
   .flow{padding:16px}
 }
+.pick{margin:4px 0 2px;display:grid;gap:14px}
+.pick h6{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.pick label{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1px solid var(--line);border-radius:10px;margin:0 0 6px;font-weight:500;cursor:pointer;transition:background .15s,border-color .15s}
+.pick label:has(input:checked){border-color:color-mix(in srgb,var(--accent) 45%,var(--line));background:color-mix(in srgb,var(--accent) 6%,var(--card))}
+.pick input{margin-top:3px;accent-color:var(--accent);width:16px;height:16px;flex:none}
+.pick small{display:block;color:var(--muted);font-weight:400;font-size:12.5px}
+.pick-foot{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.pick-foot .meta{color:var(--muted);font-size:13px}
+.daily{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:12px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,#0f9d8a 8%,var(--card));border:1px solid color-mix(in srgb,#0f9d8a 25%,var(--line))}
+.daily p{margin:0;flex:1;min-width:220px;font-size:14px}
 </style>
 </head>
 <body>
@@ -174,6 +184,11 @@ footer.site{margin:64px 0 40px;color:var(--muted);font-size:13px;display:flex;ga
   <section>
     <div class="sec-h"><h3>Your subjects</h3><span id="count"></span></div>
     <div class="grid" id="subjects"></div>
+  </section>
+
+  <section id="others-sec" hidden>
+    <div class="sec-h"><h3>Explore this hub</h3><span>Subjects other people follow; open any of them</span></div>
+    <div class="grid" id="others"></div>
   </section>
 
   <section id="how-sec">
@@ -216,7 +231,7 @@ footer.site{margin:64px 0 40px;color:var(--muted);font-size:13px;display:flex;ga
         <p class="hint">Optional. These are checked and offered first; you'll still choose every source.</p>
         <label>Sources you read <input id="sources" placeholder="e.g. SemiAnalysis, Nikkei Asia"></label>
         <label>YouTube channels <input id="youtube" placeholder="e.g. Asianometry"></label>
-        <label>Documents to learn from <small>Links, one per line. Published with the site.</small><textarea id="docs" placeholder="https://…"></textarea></label>
+        <label>Documents to learn from <small>Links, one per line. Anyone with the hub's link can see your subjects and documents.</small><textarea id="docs" placeholder="https://…"></textarea></label>
         <div class="review" id="review"></div>
       </div>
     </form>
@@ -234,36 +249,49 @@ const colorOf=i=>COLORS[i%COLORS.length];
 let HUB={},SUBJECTS=[];
 const issueUrl=(template,title,fields)=>`https://github.com/${HUB.repo}/issues/new?template=${template}&title=${encodeURIComponent(title)}`+Object.entries(fields).map(([k,v])=>`&${k}=${encodeURIComponent(v)}`).join("");
 
+/* ---------- This browser's own requests and subjects ---------- */
+// No accounts: what you add is remembered by this browser. The hub's owner opens the hub once with
+// #owner to mark their browser; their subjects (added on GitHub) then show as theirs.
+const STORE="hub-mine";
+const me=()=>{try{return{requests:[],subjects:[],owner:false,...JSON.parse(localStorage.getItem(STORE)||"{}")};}catch{return{requests:[],subjects:[],owner:false};}};
+const saveMe=m=>localStorage.setItem(STORE,JSON.stringify(m));
+if(location.hash==="#owner"){const m=me();m.owner=true;saveMe(m);history.replaceState(null,"",location.pathname);}
+const isMine=s=>{const m=me();return m.subjects.includes(s.id)||(m.owner&&!s.web);};
+
 /* ---------- Subjects ---------- */
 function card(s,i){
-  const L=s.lessons||{}, fresh=s.updatedAt&&Date.now()-Date.parse(s.updatedAt)<26*36e5;
+  const L=s.lessons||{}, fresh=s.updatedAt&&Date.now()-Date.parse(s.updatedAt)<26*36e5, owner=me().owner&&!s.web;
   return `<article class="card" style="--c:${colorOf(i)};--i:${i}">
     <div class="top"><div class="ico" aria-hidden="true">${esc((s.name||s.id).trim()[0]||"?").toUpperCase()}</div>
       <div><h4><a href="${esc(s.id)}/">${esc(s.name)}</a></h4><p class="tag">${esc(s.tagline||s.domain)}</p></div></div>
     ${s.headline?`<p class="head">${esc(s.headline)}</p>`:""}
     <div class="chips"><span class="chip">${s.stories} stories</span><span class="chip">${s.themes} themes</span>${L.total?`<span class="chip">${L.written}/${L.total} lessons</span>`:""}${s.documents?`<span class="chip">${s.documents} document${s.documents===1?"":"s"}</span>`:""}</div>
     <div class="foot">
-      <span class="fresh"><span class="dot ${fresh?"live":""}"></span>${s.updatedAt?`Updated ${esc(ago(s.updatedAt))}`:"First refresh running"}</span>
+      <span class="fresh"><span class="dot ${fresh&&s.daily!==false?"live":""}"></span>${s.daily===false?"Not refreshed daily yet":s.updatedAt?`Updated ${esc(ago(s.updatedAt))}`:"First refresh running"}</span>
       <span class="acts"><a href="${esc(s.id)}/learn.html">Learn</a><a href="${esc(s.id)}/app/">Ask</a>
-        ${HUB.repo?`<details class="more"><summary aria-label="More">•••</summary><div>
+        ${owner&&HUB.repo?`<details class="more"><summary aria-label="More">•••</summary><div>
           <a href="${esc(issueUrl("2-change.yml",`Change: ${s.name}`,{subject:s.id}))}" target="_blank" rel="noopener">Change it</a>
           <a class="del" href="${esc(issueUrl("4-remove.yml",`Remove: ${s.name}`,{subject:s.id}))}" target="_blank" rel="noopener">Remove</a></div></details>`:""}</span>
     </div></article>`;
 }
 function renderSubjects(){
-  $("#subjects").innerHTML=SUBJECTS.length?SUBJECTS.map(card).join(""):`<div class="empty"><p style="margin:0 0 14px">No subjects yet. Add your first one: it takes about 3 minutes.</p><button class="btn primary" data-new>＋ Learn something new</button></div>`;
-  $("#count").textContent=SUBJECTS.length?`${SUBJECTS.length} subject${SUBJECTS.length===1?"":"s"}`:"";
+  const idx=new Map(SUBJECTS.map((s,i)=>[s.id,i]));
+  const mineList=SUBJECTS.filter(isMine), others=SUBJECTS.filter(s=>!isMine(s));
+  $("#subjects").innerHTML=mineList.length?mineList.map(s=>card(s,idx.get(s.id))).join(""):`<div class="empty"><p style="margin:0 0 14px">Nothing here yet. Add your first subject: it takes about 3 minutes, and no account is needed.</p><button class="btn primary" data-new>＋ Learn something new</button></div>`;
+  $("#count").textContent=mineList.length?`${mineList.length} subject${mineList.length===1?"":"s"} · kept in this browser`:"";
+  $("#others-sec").hidden=!others.length;
+  $("#others").innerHTML=others.map(s=>card(s,idx.get(s.id))).join("");
   $$("[data-new]").forEach(b=>b.onclick=openDrawer);
 }
 document.addEventListener("click",e=>{$$("details.more[open]").forEach(d=>{if(!d.contains(e.target))d.open=false;});});
 
 /* ---------- The pipeline ---------- */
 const STEPS=[
-  {lbl:"Request",sub:"You press Create on GitHub"},
+  {lbl:"Request",sub:"You describe what to learn"},
   {lbl:"Draft",sub:"Themes and sources, checked against this week's news · ~1 min"},
-  {lbl:"Your turn",sub:"Tick the sources you want, then Build",you:true},
+  {lbl:"Your turn",sub:"Keep the sources you want, then Build",you:true},
   {lbl:"Build",sub:"Written from your choices · ~1 min"},
-  {lbl:"Live",sub:"On your hub; refreshes every morning"},
+  {lbl:"Live",sub:"On the hub; sign in to refresh it every morning"},
 ];
 function pipeline(at,{fail=false}={}){
   const pct=Math.min(at,4)/4*100;
@@ -276,14 +304,39 @@ function pipeline(at,{fail=false}={}){
 /* Looping demo of the process */
 let demoAt=0;
 function demo(){
-  const notes=["You describe what to learn, and press Create on GitHub.","The Deployer drafts the subject and checks every source it finds.","A checklist appears: untick what you don't want, tick Build.","The subject is written from your choices.","It's on your hub, and refreshes itself every morning."];
+  const notes=["You describe what you want to learn. No account needed.","The Deployer drafts the subject and checks every source it finds.","You see its sources here: keep the ones you want, press Build.","The subject is written from your choices.","It's live. Sign in with Google once to have it refreshed every morning."];
   $("#demo").innerHTML=`<div class="hd"><b>${notes[demoAt]}</b></div>${pipeline(demoAt)}`;
   demoAt=(demoAt+1)%5;
 }
 
-/* Live requests: open "Learn:" issues on the hub's repo, read from GitHub's public API */
-const API="https://api.github.com/repos/";
-async function gh(path){const r=await fetch(API+path,{headers:{accept:"application/vnd.github+json"}});if(r.status===403)throw new Error("limit");if(!r.ok)throw new Error(r.status);return r.json();}
+/* ---------- Live progress ---------- */
+// Read from GitHub's public API. Unchanged answers (304) don't count toward its hourly limit.
+const API="https://api.github.com/repos/", etags={}, cache={};
+async function gh(path,accept="application/vnd.github+json"){
+  const h={accept}; if(etags[path])h["if-none-match"]=etags[path];
+  const r=await fetch(API+path,{headers:h,cache:"no-store"});
+  if(r.status===304)return cache[path];
+  if(r.status===403||r.status===429)throw new Error("limit");
+  if(r.status===404)return null;
+  if(!r.ok)throw new Error(r.status);
+  const body=accept.includes("raw")?JSON.parse(await r.text()):await r.json();
+  etags[path]=r.headers.get("etag"); cache[path]=body; return body;
+}
+const WEB_AT={draft:1,choose:2,build:3,live:4,failed:-1};
+let web=[],issues=[],timer=null,limited=false;
+
+/* Requests from this browser, through the hub's relay. */
+async function pollWeb(){
+  const m=me(); let changed=false;
+  web=await Promise.all(m.requests.filter(r=>!r.done||Date.now()-r.done<15*6e4).map(async r=>{
+    const st=await gh(`${HUB.repo}/contents/requests/${r.rid}.json`,"application/vnd.github.raw+json").catch(e=>{if(e.message==="limit")limited=true;return undefined;});
+    if(st&&st.subject&&!m.subjects.includes(st.subject)&&st.stage==="live"){m.subjects.push(st.subject);changed=true;}
+    if(st&&(st.stage==="live"||st.stage==="failed")&&!r.done){r.done=Date.now();changed=true;}
+    return{r,st};
+  }));
+  if(changed){saveMe(m);refreshHub();}
+}
+/* The owner's requests made on GitHub (issues), shown only in the owner's browser. */
 function stageOf(issue,comments){
   const bot=comments.filter(c=>c.user&&c.user.login==="github-actions[bot]");
   if(bot.some(c=>/^Couldn't/i.test(c.body)))return{at:bot.some(c=>c.body.includes("<!-- deployer-proposal"))?3:1,fail:true};
@@ -292,36 +345,92 @@ function stageOf(issue,comments){
   if(!prop)return{at:1};
   return{at:/- \[x\] \*\*Build/i.test(prop.body)?3:2};
 }
-const STATUS=["Waiting for you to press Create on GitHub…","Drafting the subject and checking sources…","Your turn: the checklist is ready.","Building your subject…","Done: it's on your hub."];
-let tracked=[],timer=null,limited=false;
-const mine=()=>{try{return JSON.parse(localStorage.getItem("hub-request")||"null");}catch{return null;}};
+async function pollIssues(){
+  const list=((await gh(`${HUB.repo}/issues?state=all&per_page=12&sort=created&direction=desc`))||[]).filter(i=>!i.pull_request&&/^Learn:/i.test(i.title));
+  const recent=list.filter(i=>i.state==="open"||Date.now()-Date.parse(i.closed_at)<20*6e4).slice(0,4);
+  issues=await Promise.all(recent.map(async i=>({issue:i,...stageOf(i,i.comments?(await gh(`${HUB.repo}/issues/${i.number}/comments?per_page=30`))||[]:[])})));
+  if(issues.some(t=>t.at===4))refreshHub();
+}
 async function poll(){
   if(!HUB.repo||document.hidden)return;
-  try{
-    const issues=(await gh(`${HUB.repo}/issues?state=all&per_page=12&sort=created&direction=desc`)).filter(i=>!i.pull_request&&/^Learn:/i.test(i.title));
-    const recent=issues.filter(i=>i.state==="open"||Date.now()-Date.parse(i.closed_at)<20*6e4).slice(0,4);
-    tracked=await Promise.all(recent.map(async i=>({issue:i,...stageOf(i,i.comments?await gh(`${HUB.repo}/issues/${i.number}/comments?per_page=30`):[])})));
-    limited=false;
-  }catch(e){limited=e.message==="limit";}
+  limited=false;
+  try{ await pollWeb(); if(me().owner)await pollIssues(); }catch(e){limited=e.message==="limit";}
   renderProgress();
-  if(tracked.some(t=>t.at===4))refreshHub();
 }
+
+/* The sources checklist, from the drafted proposal: "**News** …" groups, "- [x] **Name** · details <!-- src:f0 -->" items. */
+function checklist(md){
+  const groups=[];let g=null;
+  for(const line of md.split("\n")){
+    const head=/^\*\*([^*]+)\*\*\s*(.*)$/.exec(line);
+    if(head){g={name:head[1],note:head[2].replace(/^\(|\)$/g,""),items:[]};groups.push(g);continue;}
+    const it=/^- \[( |x)\] \*\*(.+?)\*\*(.*?)<!-- src:([a-z]\d+) -->/.exec(line);
+    if(it&&g)g.items.push({on:it[1]==="x",name:it[2],detail:it[3].replace(/^\s*·\s*/,"").trim(),key:it[4]});
+  }
+  return groups.filter(g=>g.items.length);
+}
+function pickForm(rid,md){
+  const groups=checklist(md);
+  if(!groups.length)return`<p class="status">No sources were found for this one. Try describing it differently.</p>`;
+  return`<form class="pick" data-rid="${esc(rid)}">${groups.map(g=>`<div><h6>${esc(g.name)}</h6>${g.items.map(i=>`<label><input type="checkbox" value="${esc(i.key)}" ${i.on?"checked":""}><span>${esc(i.name)}${i.detail?`<small>${esc(i.detail)}</small>`:""}</span></label>`).join("")}</div>`).join("")}
+    <div class="pick-foot"><button class="btn primary" type="submit">Build it →</button><span class="meta">About a minute. You can leave this page; it keeps going.</span></div></form>`;
+}
+async function relay(path,body){
+  const r=await fetch(HUB.relay.replace(/\/$/,"")+path,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)});
+  const out=await r.json().catch(()=>({}));
+  if(!r.ok)throw new Error(out.error||`The hub couldn't take this (${r.status}).`);
+  return out;
+}
+document.addEventListener("submit",async e=>{
+  const f=e.target.closest(".pick"); if(!f)return; e.preventDefault();
+  const r=me().requests.find(x=>x.rid===f.dataset.rid); if(!r)return;
+  const keep=[...f.querySelectorAll("input:checked")].map(i=>i.value);
+  if(!keep.length){alert("Keep at least one source.");return;}
+  const btn=f.querySelector("button"); btn.disabled=true; btn.textContent="Starting…";
+  try{ await relay("/build",{rid:r.rid,key:r.key,keep}); const m=me(); m.requests.find(x=>x.rid===r.rid).building=Date.now(); saveMe(m); renderProgress(); setTimeout(poll,10000); }
+  catch(err){ btn.disabled=false; btn.textContent="Build it →"; alert(err.message); }
+});
+
+/* Google sign-in turns on the morning refresh of a subject added from this browser. */
+let gisLoaded=null;
+function loadGis(){return gisLoaded??=new Promise((ok,no)=>{const s=document.createElement("script");s.src="https://accounts.google.com/gsi/client";s.onload=ok;s.onerror=no;document.head.appendChild(s);});}
+async function googleButton(el,r){
+  if(!HUB.googleClientId){el.innerHTML=`<span class="meta">Daily refresh sign-in isn't switched on for this hub yet.</span>`;return;}
+  await loadGis();
+  google.accounts.id.initialize({client_id:HUB.googleClientId,callback:async({credential})=>{
+    el.innerHTML=`<span class="meta"><span class="spin"></span>Turning it on…</span>`;
+    try{ await relay("/daily",{rid:r.rid,key:r.key,credential}); const m=me(); m.requests.find(x=>x.rid===r.rid).daily=true; saveMe(m); renderProgress(); }
+    catch(err){ el.innerHTML=`<span class="meta">${esc(err.message)}</span>`; }
+  }});
+  google.accounts.id.renderButton(el,{theme:"outline",size:"large",text:"continue_with",shape:"pill"});
+}
+
+const STATUS=["Sending your request…","Drafting the subject and checking sources… about a minute","Your turn: keep the sources you want, then press Build.","Building your subject… about a minute","Done: it's on the hub."];
 function renderProgress(){
-  const req=mine();
-  // The request sent from this browser, until GitHub shows its issue.
-  const waiting=req&&Date.now()-req.at<30*6e4&&!tracked.some(t=>Date.parse(t.issue.created_at)>=req.at-6e4)?[{title:req.title,at:0,since:new Date(req.at).toISOString()}]:[];
-  const items=[...waiting,...tracked.filter(t=>t.at>=0).map(t=>({title:t.issue.title.replace(/^Learn:\s*/i,""),at:t.at,fail:t.fail,since:t.issue.created_at,url:t.issue.html_url}))];
+  const items=[];
+  for(const {r,st} of web){
+    const building=r.building&&(!st||st.stage==="choose");
+    const at=building?3:st?WEB_AT[st.stage]??1:Date.now()-r.at<5*6e4?0:1;
+    items.push({title:r.title,since:new Date(r.at).toISOString(),at:at<0?(st.subject?3:1):at,fail:at<0,r,st});
+  }
+  for(const t of issues)if(t.at>=0)items.push({title:t.issue.title.replace(/^Learn:\s*/i,""),at:t.at,fail:t.fail,since:t.issue.created_at,url:t.issue.html_url});
   $("#progress-sec").hidden=!items.length;
-  $("#progress").innerHTML=items.map(t=>{
-    const action=t.at===2?`<a class="btn primary" href="${esc(t.url)}" target="_blank" rel="noopener">Choose sources →</a>`
-      :t.url?`<a class="btn ghost" href="${esc(t.url)}" target="_blank" rel="noopener">Open on GitHub</a>`:"";
-    const msg=t.fail?"Something went wrong. Open the request on GitHub to see why.":STATUS[t.at];
+  $("#progress").innerHTML=items.map((t,n)=>{
+    const action=t.url?(t.at===2?`<a class="btn primary" href="${esc(t.url)}" target="_blank" rel="noopener">Choose sources →</a>`:`<a class="btn ghost" href="${esc(t.url)}" target="_blank" rel="noopener">Open on GitHub</a>`)
+      :t.at===4&&t.st?.subject?`<a class="btn primary" href="${esc(t.st.subject)}/">Open it →</a>`:t.r&&t.at!==2?`<button class="btn ghost" data-forget="${esc(t.r.rid)}">Hide</button>`:"";
+    const msg=t.fail?"Something went wrong on this one. Try again, maybe described a little differently.":STATUS[t.at];
+    const extra=t.r&&t.at===2&&t.st?.proposal?pickForm(t.r.rid,t.st.proposal)
+      :t.r&&t.at===4&&!t.r.daily&&!t.st?.daily?`<div class="daily"><p><b>Refresh it every morning?</b> Sign in with Google to turn on its daily run. Until then it keeps this week's news.</p><div data-g="${n}"></div></div>`
+      :t.r&&t.at===4?`<div class="daily"><p>✓ Refreshed every morning.</p></div>`:"";
     return `<div class="flow"><div class="hd"><b>${esc(t.title)}</b><span class="when">started ${esc(ago(t.since))}</span>${action}</div>${pipeline(t.at,{fail:t.fail})}
-      <p class="status">${t.at===1||t.at===3?'<span class="spin"></span>':""}${esc(msg)}${limited?" (Live status paused: GitHub's hourly limit. It resumes on its own.)":""}</p></div>`;
+      <p class="status">${t.at===1||t.at===3||t.at===0?'<span class="spin"></span>':""}${esc(msg)}${limited?" (Live status paused for a moment: GitHub's hourly limit. It resumes on its own.)":""}</p>${extra}</div>`;
   }).join("");
+  items.forEach((t,n)=>{const el=$(`[data-g="${n}"]`);if(el)googleButton(el,t.r).catch(()=>{el.textContent="Couldn't load Google sign-in.";});});
+  $$("[data-forget]").forEach(b=>b.onclick=()=>{const m=me();m.requests=m.requests.filter(x=>x.rid!==b.dataset.forget);saveMe(m);web=web.filter(w=>w.r.rid!==b.dataset.forget);renderProgress();});
   $("#how-sec").hidden=items.length>0;
   clearTimeout(timer);
-  if(items.some(t=>t.at<4&&!t.fail))timer=setTimeout(poll,15000);
+  if(items.some(t=>(t.at<4&&t.at!==2&&!t.fail)))timer=setTimeout(poll,limited?60000:10000);
+  else if(items.some(t=>t.at===2&&t.url))timer=setTimeout(poll,20000);
 }
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)poll();});
 
@@ -334,26 +443,32 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDrawer();});
 $("#newbtn").onclick=openDrawer;
 $$("[data-ex]").forEach(b=>b.onclick=()=>{$("#what").value=b.dataset.ex;$("#err0").hidden=true;$("#what").focus();});
 const v=id=>$(id).value.trim();
+const viaGitHub=()=>!HUB.relay;
 function show(n){
   pane=n;
   $$(".pane").forEach(p=>p.classList.toggle("on",+p.dataset.pane===n));
   $("#pbar").style.setProperty("--p",`${(n+1)/3*100}%`);
   $("#stepof").textContent=`Step ${n+1} of 3`;
   $("#back").style.visibility=n?"visible":"hidden";
-  $("#next").textContent=n===2?"Continue on GitHub →":"Next";
+  $("#next").textContent=n===2?(viaGitHub()?"Continue on GitHub →":"Start →"):"Next";
   if(n===2)$("#review").innerHTML=`<div><b>Learn</b>${esc(v("#what"))}</div>${v("#who")?`<div><b>For</b>${esc(v("#who"))}</div>`:""}${v("#goal")?`<div><b>Goal</b>${esc(v("#goal"))}</div>`:""}`;
 }
 $("#back").onclick=()=>show(Math.max(0,pane-1));
-$("#next").onclick=()=>{
-  if(pane===0&&!v("#what")){$("#err0").hidden=false;$("#what").focus();return;}
+$("#next").onclick=async()=>{
+  if(pane===0&&!v("#what")){$("#err0").textContent="Tell it what to follow first.";$("#err0").hidden=false;$("#what").focus();return;}
   if(pane<2)return show(pane+1);
   if(!HUB.repo){alertNote("This hub doesn't know its GitHub repo yet; it fills in after its first build on GitHub.");return;}
-  const what=v("#what"), title=`Learn: ${what.slice(0,90)}`;
-  window.open(issueUrl("1-learn.yml",title,{what,who:v("#who"),goal:v("#goal"),name:v("#sname"),sources:v("#sources"),youtube:v("#youtube"),documents:v("#docs")}),"_blank","noopener");
-  localStorage.setItem("hub-request",JSON.stringify({at:Date.now(),title:what.slice(0,90)}));
+  const what=v("#what"), fields={what,who:v("#who"),goal:v("#goal"),name:v("#sname"),sources:v("#sources"),youtube:v("#youtube"),documents:v("#docs")};
+  if(viaGitHub()){
+    window.open(issueUrl("1-learn.yml",`Learn: ${what.slice(0,90)}`,fields),"_blank","noopener");
+  }else{
+    const btn=$("#next"); btn.disabled=true; btn.textContent="Sending…";
+    try{ const {rid,key}=await relay("/learn",fields); const m=me(); m.requests.unshift({rid,key,title:(v("#sname")||what).slice(0,90),at:Date.now()}); saveMe(m); }
+    catch(err){ btn.disabled=false; show(2); alertNote(err.message); return; }
+    btn.disabled=false;
+  }
   closeDrawer(); $("#form").reset();
-  renderProgress(); $("#progress-sec").scrollIntoView({behavior:"smooth",block:"start"});
-  setTimeout(poll,8000);
+  await poll(); $("#progress-sec").scrollIntoView({behavior:"smooth",block:"start"});
 };
 function alertNote(t){$("#err0").textContent=t;$("#err0").hidden=false;show(0);}
 

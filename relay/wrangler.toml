@@ -1,0 +1,16 @@
+# The hub's relay (worker.js). Deploy: npx wrangler deploy (from this folder).
+# Then add the GitHub token: npx wrangler secret put GITHUB_TOKEN
+name = "deployer-relay"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+REPO = "Johnnyohay/learning-hub"
+ALLOWED_ORIGIN = "https://johnnyohay.github.io"
+GOOGLE_CLIENT_ID = ""
+
+# 6 requests a minute per visitor.
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+simple = { limit = 6, period = 60 }
