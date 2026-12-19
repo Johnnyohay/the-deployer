@@ -6,123 +6,371 @@
 <title>{{name}}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="desk.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>
-main{display:grid;gap:40px;padding-bottom:60px}
-h1{font-family:var(--display);font-weight:700;font-size:clamp(38px,6vw,64px);line-height:.95;margin:8px 0 10px;letter-spacing:.01em}
-h2{font-family:var(--display);font-weight:600;font-size:26px;margin:0;letter-spacing:.02em}
-.top{padding-block:34px 10px}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;display:grid;gap:10px;align-content:start;text-decoration:none;color:var(--ink)}
-.card:hover{border-color:var(--accent)}
-.card h3{margin:0;font-family:var(--display);font-weight:700;font-size:26px;line-height:1.05}
-.card .tag{color:var(--ink-2);font-size:14.5px;margin:0}
-.card .head{font-size:14.5px;margin:0;padding-left:10px;border-left:3px solid var(--accent)}
-.stats{display:flex;flex-wrap:wrap;gap:6px 14px;font-family:var(--mono);font-size:12px;color:var(--muted)}
-.acts{display:flex;flex-wrap:wrap;gap:8px;font-family:var(--mono);font-size:12px}
-.acts a{color:var(--muted)}
-.card.pending{border-style:dashed}
-.badge{justify-self:start;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:2px 9px}
-form{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px;display:grid;gap:16px;max-width:820px}
-label{display:grid;gap:6px;font-weight:500}
-label small{font-weight:400;color:var(--muted);font-size:13px}
-input,textarea{font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--ground);color:var(--ink)}
-textarea{min-height:76px;resize:vertical}
-.row{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-button.go{justify-self:start;font:600 15px var(--body);background:var(--accent);color:var(--accent-ink);border:0;border-radius:8px;padding:12px 18px;cursor:pointer}
-.steps{display:grid;gap:8px;margin:0;padding-left:20px;color:var(--ink-2);max-width:72ch}
-details summary{cursor:pointer;color:var(--muted);font-size:14px}
-.empty{padding:28px;border:1px dashed var(--line);border-radius:10px;color:var(--ink-2)}
+:root{
+  --bg:#f7f7f4;--surface:#fff;--ink:#1b1c20;--ink-2:#4a4d55;--muted:#7a7e87;--line:#e6e5df;--soft:#f0efea;
+  --accent:#4f46e5;--accent-ink:#fff;--ok:#16a34a;--warn:#d97706;--bad:#dc2626;
+  --r:14px;--shadow:0 1px 2px rgba(20,20,30,.04),0 4px 16px rgba(20,20,30,.05);--shadow-up:0 2px 4px rgba(20,20,30,.05),0 12px 32px rgba(20,20,30,.10);
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#111215;--surface:#1a1b20;--ink:#ecedf0;--ink-2:#b9bcc4;--muted:#868a94;--line:#2a2c33;--soft:#22242a;
+  --accent:#8b85ff;--accent-ink:#111215;--shadow:0 1px 2px rgba(0,0,0,.3);--shadow-up:0 12px 32px rgba(0,0,0,.45);
+}}
+*{box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{margin:0;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* Top bar */
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:14px;height:60px}
+.logo{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:15px}
+.bar h1{font-size:16px;font-weight:600;margin:0}
+.bar .meta{color:var(--muted);font-size:13px}
+.bar .sp{flex:1}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:10px;padding:10px 16px;font-weight:600;font-size:14px;text-decoration:none;transition:transform .15s,box-shadow .15s,background .15s}
+.btn.primary{background:var(--accent);color:var(--accent-ink);box-shadow:0 2px 8px color-mix(in srgb,var(--accent) 35%,transparent)}
+.btn.primary:hover{transform:translateY(-1px);box-shadow:0 6px 16px color-mix(in srgb,var(--accent) 40%,transparent)}
+.btn.ghost{background:var(--soft);color:var(--ink)}
+.btn.ghost:hover{background:var(--line)}
+
+/* Hero */
+.hero{padding:44px 0 8px}
+.hero h2{font-size:clamp(28px,4.4vw,42px);line-height:1.1;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+.hero p{color:var(--ink-2);font-size:17px;max-width:62ch;margin:0}
+section{margin-top:40px}
+.sec-h{display:flex;align-items:baseline;gap:10px;margin-bottom:14px}
+.sec-h h3{margin:0;font-size:18px;font-weight:600}
+.sec-h span{color:var(--muted);font-size:13.5px}
+
+/* Subject cards */
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
+.card{--c:#5b5bd6;position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:20px;display:flex;flex-direction:column;gap:12px;transition:transform .2s,box-shadow .2s,border-color .2s;animation:rise .5s both;animation-delay:calc(var(--i,0)*70ms)}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;border-radius:var(--r) var(--r) 0 0;background:var(--c)}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-up);border-color:color-mix(in srgb,var(--c) 40%,var(--line))}
+.card .top{display:flex;gap:12px;align-items:center}
+.ico{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:700;font-size:18px;color:var(--c);background:color-mix(in srgb,var(--c) 13%,transparent)}
+.card h4{margin:0;font-size:18px;font-weight:600;letter-spacing:-.01em}
+.card h4 a{text-decoration:none}
+.card h4 a::after{content:"";position:absolute;inset:0;border-radius:var(--r)}
+.card .tag{margin:2px 0 0;color:var(--muted);font-size:13.5px;line-height:1.35}
+.head{margin:0;font-size:14.5px;color:var(--ink-2);background:color-mix(in srgb,var(--c) 7%,transparent);border-left:3px solid var(--c);padding:10px 12px;border-radius:0 10px 10px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12.5px;color:var(--ink-2);background:var(--soft);border-radius:999px;padding:3px 10px}
+.foot{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:4px;position:relative;z-index:1}
+.fresh{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--muted)}
+.dot.live{background:var(--ok);box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 60%,transparent);animation:pulse 2.4s infinite}
+.acts{margin-left:auto;display:flex;gap:4px}
+.acts a,.more summary{font-size:13px;font-weight:500;text-decoration:none;color:var(--ink-2);padding:6px 10px;border-radius:8px;list-style:none;cursor:pointer}
+.acts a:hover,.more summary:hover{background:var(--soft);color:var(--ink)}
+.more{position:relative}
+.more summary::-webkit-details-marker{display:none}
+.more div{position:absolute;right:0;bottom:calc(100% + 6px);background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow-up);padding:6px;display:grid;min-width:150px;animation:pop .15s both}
+.more div a{padding:8px 10px}
+.more div a.del{color:var(--bad)}
+.empty{grid-column:1/-1;text-align:center;padding:48px 20px;border:1.5px dashed var(--line);border-radius:var(--r);color:var(--ink-2)}
+
+/* Pipeline (live tracker and the how-it-works demo) */
+.flow{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:20px 22px;animation:rise .45s both}
+.flow+.flow{margin-top:12px}
+.flow .hd{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.flow .hd b{font-size:15.5px;font-weight:600}
+.flow .hd .when{color:var(--muted);font-size:13px}
+.flow .hd a.btn{margin-left:auto;padding:8px 14px;font-size:13.5px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.track{position:absolute;left:10%;right:10%;top:17px;height:3px;background:var(--line);border-radius:3px;overflow:hidden}
+.track i{position:absolute;inset:0 auto 0 0;width:var(--p,0%);background:var(--accent);border-radius:3px;transition:width .8s cubic-bezier(.4,0,.2,1)}
+.track i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.65),transparent);animation:shimmer 1.6s infinite}
+.step{position:relative;display:grid;justify-items:center;align-content:start;gap:8px;text-align:center;padding:0 4px}
+.node{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--surface);border:2px solid var(--line);color:var(--muted);font-size:14px;font-weight:600;transition:all .35s;position:relative}
+.step.done .node{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);animation:popin .35s both}
+.step.now .node{border-color:var(--accent);color:var(--accent)}
+.step.now .node::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid color-mix(in srgb,var(--accent) 45%,transparent);animation:ring 1.6s infinite}
+.step.you.now .node{border-color:var(--warn);color:var(--warn)}
+.step.you.now .node::after{border-color:color-mix(in srgb,var(--warn) 45%,transparent)}
+.step.fail .node{border-color:var(--bad);color:var(--bad)}
+.step .lbl{font-size:13px;font-weight:600}
+.step .sub{font-size:12px;color:var(--muted);line-height:1.3;max-width:16ch}
+.step:not(.done):not(.now) .lbl{color:var(--muted)}
+.status{margin:16px 0 0;font-size:14px;color:var(--ink-2);display:flex;gap:8px;align-items:center}
+.spin{width:14px;height:14px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--accent);animation:spin .8s linear infinite;flex:none}
+.demo .hd b{font-weight:500;color:var(--ink-2)}
+
+/* Slide-over form */
+.scrim{position:fixed;inset:0;background:rgba(15,15,20,.35);opacity:0;pointer-events:none;transition:opacity .25s;z-index:9}
+.panel{position:fixed;top:0;right:0;bottom:0;width:min(520px,100%);background:var(--surface);z-index:10;transform:translateX(100%);visibility:hidden;transition:transform .35s cubic-bezier(.4,0,.2,1),visibility 0s .35s;display:flex;flex-direction:column}
+.open .scrim{opacity:1;pointer-events:auto}
+.open .panel{transform:none;visibility:visible;transition:transform .35s cubic-bezier(.4,0,.2,1);box-shadow:-20px 0 50px rgba(0,0,0,.12)}
+.panel header{display:flex;align-items:center;gap:10px;padding:18px 22px;border-bottom:1px solid var(--line)}
+.panel header b{font-size:16px}
+.x{margin-left:auto;border:0;background:var(--soft);width:32px;height:32px;border-radius:8px;font-size:18px;color:var(--ink-2)}
+.prog{height:3px;background:var(--line)}
+.prog i{display:block;height:100%;width:var(--p,33%);background:var(--accent);transition:width .4s}
+.body{flex:1;overflow:auto;padding:24px 22px}
+.pane{display:none;animation:slide .3s both}
+.pane.on{display:grid;gap:16px}
+.pane h5{margin:0;font-size:20px;font-weight:600;letter-spacing:-.01em}
+.pane p.hint{margin:-8px 0 0;color:var(--muted);font-size:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500}
+label small{font-weight:400;color:var(--muted)}
+input,textarea{font:inherit;font-size:15px;padding:11px 13px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);transition:border-color .15s,box-shadow .15s}
+input:focus,textarea:focus{outline:0;border-color:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 14%,transparent)}
+textarea{min-height:92px;resize:vertical}
+.ex{display:flex;flex-wrap:wrap;gap:6px}
+.ex button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 11px;font-size:12.5px;color:var(--ink-2);transition:all .15s}
+.ex button:hover{border-color:var(--accent);color:var(--accent)}
+.review{display:grid;gap:10px;background:var(--soft);border-radius:12px;padding:14px 16px;font-size:14px}
+.review div b{display:block;font-size:12px;color:var(--muted);font-weight:500;text-transform:uppercase;letter-spacing:.04em}
+.panel footer{display:flex;gap:10px;padding:16px 22px;border-top:1px solid var(--line)}
+.panel footer .sp{flex:1}
+.err{color:var(--bad);font-size:13.5px;margin:0}
+
+footer.site{margin:64px 0 40px;color:var(--muted);font-size:13px;display:flex;gap:14px;flex-wrap:wrap}
+
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:translateY(4px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes popin{0%{transform:scale(.6)}70%{transform:scale(1.12)}100%{transform:scale(1)}}
+@keyframes ring{0%{transform:scale(.85);opacity:1}100%{transform:scale(1.35);opacity:0}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 55%,transparent)}70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
+@keyframes shimmer{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes slide{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (max-width:640px){
+  .bar .meta{display:none}
+  #newbtn .t{display:none}
+  .wrap{padding:0 16px}
+  .step .sub{display:none}
+  .flow{padding:16px}
+}
 </style>
 </head>
 <body>
-<div class="banner">{{name}} // <span id="asof">Loading</span></div>
-<header class="top wrap">
-  <div class="eyebrow">Your subjects, refreshed every morning</div>
+<div class="bar"><div class="wrap">
+  <div class="logo" aria-hidden="true">✦</div>
   <h1>{{name}}</h1>
-  <p class="lede">{{tagline}}. Each subject is its own desk: a daily brief from the sources you chose, themes, data, a learning path from your documents, and answers to your questions.</p>
-</header>
+  <span class="meta" id="asof"></span>
+  <span class="sp"></span>
+  <button class="btn primary" id="newbtn" aria-label="Learn something new"><span aria-hidden="true">＋</span><span class="t">Learn something new</span></button>
+</div></div>
 
 <main class="wrap">
-  <section style="display:grid;gap:14px" aria-labelledby="subj-h">
-    <h2 id="subj-h">Your subjects</h2>
+  <div class="hero">
+    <h2>{{tagline}}</h2>
+    <p>Each subject is its own desk: a morning brief from the sources you chose, themes, data, a learning path and answers to your questions.</p>
+  </div>
+
+  <section id="progress-sec" hidden aria-live="polite">
+    <div class="sec-h"><h3>In progress</h3><span>Updates by itself, no need to refresh</span></div>
+    <div id="progress"></div>
+  </section>
+
+  <section>
+    <div class="sec-h"><h3>Your subjects</h3><span id="count"></span></div>
     <div class="grid" id="subjects"></div>
   </section>
 
-  <section style="display:grid;gap:14px" aria-labelledby="new-h" id="new">
-    <h2 id="new-h">Learn something new</h2>
-    <ol class="steps">
-      <li>Say what you want to follow and learn. Send it, and GitHub opens with your answers filled in: press <b>Create</b>.</li>
-      <li>A few minutes later the request gets a checklist of sources, each checked against this week's news. Untick what you don't want, tick <b>Build</b>.</li>
-      <li>A few minutes after that, the new subject shows up here with this week's news; its summaries and lessons fill in right after. It refreshes itself every morning.</li>
-    </ol>
-    <form id="form">
-      <label>What do you want to follow and learn about?
-        <textarea id="what" required placeholder="e.g. how the semiconductor supply chain works, and who is winning in AI chips"></textarea></label>
-      <label>Who is it for, and what do you want from it? <small>Optional. Every "why it matters" is written for this.</small>
-        <textarea id="who" placeholder="e.g. I'm interviewing for strategy roles at chip companies and need to talk about it like an insider"></textarea></label>
-      <label>What do you want to be able to do, and where are you starting from? <small>Optional. Shapes the learning path.</small>
-        <textarea id="goal" placeholder="e.g. I'm new to hardware; I want to explain how a fab makes money and what limits supply"></textarea></label>
-      <details>
-        <summary>More options: a name, sources you trust, channels, documents</summary>
-        <div style="display:grid;gap:16px;margin-top:14px">
-          <div class="row">
-            <label>A name for this subject <small>Optional</small><input id="sname" placeholder="e.g. Chip Watch"></label>
-            <label>YouTube channels you like <small>Optional</small><input id="youtube" placeholder="e.g. Asianometry, TechTechPotato"></label>
-          </div>
-          <label>Sources you already read or trust <small>Optional. They're checked and offered first.</small>
-            <textarea id="sources" placeholder="e.g. SemiAnalysis, The Information, Nikkei Asia"></textarea></label>
-          <label>Documents to learn from <small>Optional. Links to reports, papers or pages, one per line. To add your own files, drag them into the GitHub page before pressing Create. Anything here is published with the site.</small>
-            <textarea id="docs" placeholder="https://…"></textarea></label>
-        </div>
-      </details>
-      <button class="go" type="submit">Continue on GitHub →</button>
-      <p class="status" id="formnote"></p>
-    </form>
+  <section id="how-sec">
+    <div class="sec-h"><h3>How adding a subject works</h3><span>About 3 minutes, start to finish</span></div>
+    <div class="flow demo" id="demo"></div>
   </section>
+
+  <footer class="site"><span>Built and refreshed every morning by <a href="https://github.com/Johnnyohay/the-deployer">The Deployer</a></span><span id="repo"></span></footer>
 </main>
 
-<footer class="wrap">Built and refreshed by <a href="https://github.com/Johnnyohay/the-deployer">The Deployer</a>. <span id="repo"></span></footer>
+<div id="drawer">
+  <div class="scrim" data-close></div>
+  <aside class="panel" role="dialog" aria-modal="true" aria-labelledby="ptitle">
+    <header><b id="ptitle">Learn something new</b><span class="meta" id="stepof" style="color:var(--muted);font-size:13px"></span><button class="x" data-close aria-label="Close">×</button></header>
+    <div class="prog"><i id="pbar"></i></div>
+    <form class="body" id="form" novalidate>
+      <div class="pane on" data-pane="0">
+        <h5>What do you want to follow and learn?</h5>
+        <p class="hint">One or two sentences. Be as specific as you like.</p>
+        <textarea id="what" required placeholder="e.g. how the semiconductor supply chain works, and who is winning in AI chips"></textarea>
+        <div class="ex" aria-label="Examples">
+          <button type="button" data-ex="How the power grid is changing: storage, transmission and who pays">Power grid</button>
+          <button type="button" data-ex="Space launch and satellite constellations: who is winning and why">Space</button>
+          <button type="button" data-ex="AI regulation in the US and EU, and what it means for companies">AI policy</button>
+          <button type="button" data-ex="Climate tech startups: funding, technologies and what works">Climate tech</button>
+        </div>
+        <label>A short name <small>Optional</small><input id="sname" placeholder="e.g. Chip Watch"></label>
+        <p class="err" id="err0" hidden>Tell it what to follow first.</p>
+      </div>
+      <div class="pane" data-pane="1">
+        <h5>Who is it for?</h5>
+        <p class="hint">Optional, but it makes every "why it matters" and lesson fit you.</p>
+        <label>Who you are and what you want from it
+          <textarea id="who" placeholder="e.g. I'm interviewing for strategy roles at chip companies and need to talk about it like an insider"></textarea></label>
+        <label>Where you're starting from, and what you want to be able to do
+          <textarea id="goal" placeholder="e.g. I'm new to hardware; I want to explain how a fab makes money and what limits supply"></textarea></label>
+      </div>
+      <div class="pane" data-pane="2">
+        <h5>Anything you already trust?</h5>
+        <p class="hint">Optional. These are checked and offered first; you'll still choose every source.</p>
+        <label>Sources you read <input id="sources" placeholder="e.g. SemiAnalysis, Nikkei Asia"></label>
+        <label>YouTube channels <input id="youtube" placeholder="e.g. Asianometry"></label>
+        <label>Documents to learn from <small>Links, one per line. Published with the site.</small><textarea id="docs" placeholder="https://…"></textarea></label>
+        <div class="review" id="review"></div>
+      </div>
+    </form>
+    <footer><button class="btn ghost" id="back" type="button">Back</button><span class="sp"></span><button class="btn primary" id="next" type="button">Next</button></footer>
+  </aside>
+</div>
 
 <script>
-const $=s=>document.querySelector(s);
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
-const ago=d=>{if(!d)return"";const h=(Date.now()-Date.parse(d))/36e5;return h<1?"just now":h<24?`${Math.round(h)}h ago`:`${Math.round(h/24)}d ago`;};
-let HUB={};
-const issue=(template,title,fields)=>`https://github.com/${HUB.repo}/issues/new?template=${template}&title=${encodeURIComponent(title)}`+Object.entries(fields).map(([k,v])=>`&${k}=${encodeURIComponent(v)}`).join("");
+const ago=d=>{if(!d)return"";const m=(Date.now()-Date.parse(d))/6e4;return m<1?"just now":m<60?`${Math.round(m)} min ago`:m<1440?`${Math.round(m/60)}h ago`:`${Math.round(m/1440)}d ago`;};
+// A few muted colors, far apart: each subject keeps its own, in the order subjects were added.
+const COLORS=["#5b5bd6","#0f9d8a","#d9822b","#d6457a","#2b8fd9","#3f9d4b","#8e5bd6","#b45309"];
+const colorOf=i=>COLORS[i%COLORS.length];
+let HUB={},SUBJECTS=[];
+const issueUrl=(template,title,fields)=>`https://github.com/${HUB.repo}/issues/new?template=${template}&title=${encodeURIComponent(title)}`+Object.entries(fields).map(([k,v])=>`&${k}=${encodeURIComponent(v)}`).join("");
 
-function card(s){
-  const L=s.lessons||{};
-  return `<article class="card">
-    <a href="${esc(s.id)}/" style="text-decoration:none;color:inherit;display:grid;gap:10px">
-      <h3>${esc(s.name)}</h3>
-      <p class="tag">${esc(s.tagline||s.domain)}</p>
-      ${s.headline?`<p class="head">${esc(s.headline)}</p>`:""}
-      <div class="stats"><span>${s.themes} themes</span><span>${s.stories} stories</span>${L.total?`<span>${L.written}/${L.total} lessons</span>`:""}${s.documents?`<span>${s.documents} documents</span>`:""}<span>${s.updatedAt?`updated ${esc(ago(s.updatedAt))}`:"first refresh running"}</span></div>
-    </a>
-    <div class="acts"><a href="${esc(s.id)}/">Open</a><a href="${esc(s.id)}/learn.html">Learn</a><a href="${esc(s.id)}/app/">Ask</a>${HUB.repo?`<a href="${esc(issue("2-change.yml",`Change: ${s.name}`,{subject:s.id}))}">Change</a><a href="${esc(issue("4-remove.yml",`Remove: ${s.name}`,{subject:s.id}))}">Remove</a>`:""}</div>
-  </article>`;
+/* ---------- Subjects ---------- */
+function card(s,i){
+  const L=s.lessons||{}, fresh=s.updatedAt&&Date.now()-Date.parse(s.updatedAt)<26*36e5;
+  return `<article class="card" style="--c:${colorOf(i)};--i:${i}">
+    <div class="top"><div class="ico" aria-hidden="true">${esc((s.name||s.id).trim()[0]||"?").toUpperCase()}</div>
+      <div><h4><a href="${esc(s.id)}/">${esc(s.name)}</a></h4><p class="tag">${esc(s.tagline||s.domain)}</p></div></div>
+    ${s.headline?`<p class="head">${esc(s.headline)}</p>`:""}
+    <div class="chips"><span class="chip">${s.stories} stories</span><span class="chip">${s.themes} themes</span>${L.total?`<span class="chip">${L.written}/${L.total} lessons</span>`:""}${s.documents?`<span class="chip">${s.documents} document${s.documents===1?"":"s"}</span>`:""}</div>
+    <div class="foot">
+      <span class="fresh"><span class="dot ${fresh?"live":""}"></span>${s.updatedAt?`Updated ${esc(ago(s.updatedAt))}`:"First refresh running"}</span>
+      <span class="acts"><a href="${esc(s.id)}/learn.html">Learn</a><a href="${esc(s.id)}/app/">Ask</a>
+        ${HUB.repo?`<details class="more"><summary aria-label="More">•••</summary><div>
+          <a href="${esc(issueUrl("2-change.yml",`Change: ${s.name}`,{subject:s.id}))}" target="_blank" rel="noopener">Change it</a>
+          <a class="del" href="${esc(issueUrl("4-remove.yml",`Remove: ${s.name}`,{subject:s.id}))}" target="_blank" rel="noopener">Remove</a></div></details>`:""}</span>
+    </div></article>`;
+}
+function renderSubjects(){
+  $("#subjects").innerHTML=SUBJECTS.length?SUBJECTS.map(card).join(""):`<div class="empty"><p style="margin:0 0 14px">No subjects yet. Add your first one: it takes about 3 minutes.</p><button class="btn primary" data-new>＋ Learn something new</button></div>`;
+  $("#count").textContent=SUBJECTS.length?`${SUBJECTS.length} subject${SUBJECTS.length===1?"":"s"}`:"";
+  $$("[data-new]").forEach(b=>b.onclick=openDrawer);
+}
+document.addEventListener("click",e=>{$$("details.more[open]").forEach(d=>{if(!d.contains(e.target))d.open=false;});});
+
+/* ---------- The pipeline ---------- */
+const STEPS=[
+  {lbl:"Request",sub:"You press Create on GitHub"},
+  {lbl:"Draft",sub:"Themes and sources, checked against this week's news · ~1 min"},
+  {lbl:"Your turn",sub:"Tick the sources you want, then Build",you:true},
+  {lbl:"Build",sub:"Written from your choices · ~1 min"},
+  {lbl:"Live",sub:"On your hub; refreshes every morning"},
+];
+function pipeline(at,{fail=false}={}){
+  const pct=Math.min(at,4)/4*100;
+  return `<div class="steps"><div class="track"><i style="--p:${pct}%"></i></div>${STEPS.map((s,i)=>{
+    const cls=i<at||at>=4?"done":i===at?(fail?"fail":"now"):"";
+    return `<div class="step ${cls} ${s.you?"you":""}"><div class="node">${cls==="done"?"✓":fail&&i===at?"!":i+1}</div><div class="lbl">${s.lbl}</div><div class="sub">${s.sub}</div></div>`;
+  }).join("")}</div>`;
 }
 
-$("#form").onsubmit=e=>{
-  e.preventDefault();
-  if(!HUB.repo){$("#formnote").textContent="This hub doesn't know its GitHub repo yet; it fills in after its first build on GitHub.";return;}
-  const v=id=>$(id).value.trim();
-  const what=v("#what");
-  window.open(issue("1-learn.yml",`Learn: ${what.slice(0,90)}`,{what,who:v("#who"),goal:v("#goal"),name:v("#sname"),sources:v("#sources"),youtube:v("#youtube"),documents:v("#docs")}),"_blank","noopener");
-  $("#formnote").textContent="GitHub opened in a new tab with your answers: press Create there. The checklist of sources arrives on that page in a few minutes.";
-};
+/* Looping demo of the process */
+let demoAt=0;
+function demo(){
+  const notes=["You describe what to learn, and press Create on GitHub.","The Deployer drafts the subject and checks every source it finds.","A checklist appears: untick what you don't want, tick Build.","The subject is written from your choices.","It's on your hub, and refreshes itself every morning."];
+  $("#demo").innerHTML=`<div class="hd"><b>${notes[demoAt]}</b></div>${pipeline(demoAt)}`;
+  demoAt=(demoAt+1)%5;
+}
 
+/* Live requests: open "Learn:" issues on the hub's repo, read from GitHub's public API */
+const API="https://api.github.com/repos/";
+async function gh(path){const r=await fetch(API+path,{headers:{accept:"application/vnd.github+json"}});if(r.status===403)throw new Error("limit");if(!r.ok)throw new Error(r.status);return r.json();}
+function stageOf(issue,comments){
+  const bot=comments.filter(c=>c.user&&c.user.login==="github-actions[bot]");
+  if(bot.some(c=>/^Couldn't/i.test(c.body)))return{at:bot.some(c=>c.body.includes("<!-- deployer-proposal"))?3:1,fail:true};
+  if(issue.state==="closed")return{at:bot.some(c=>/is set up/i.test(c.body))?4:-1};
+  const prop=bot.find(c=>c.body.includes("<!-- deployer-proposal"));
+  if(!prop)return{at:1};
+  return{at:/- \[x\] \*\*Build/i.test(prop.body)?3:2};
+}
+const STATUS=["Waiting for you to press Create on GitHub…","Drafting the subject and checking sources…","Your turn: the checklist is ready.","Building your subject…","Done: it's on your hub."];
+let tracked=[],timer=null,limited=false;
+const mine=()=>{try{return JSON.parse(localStorage.getItem("hub-request")||"null");}catch{return null;}};
+async function poll(){
+  if(!HUB.repo||document.hidden)return;
+  try{
+    const issues=(await gh(`${HUB.repo}/issues?state=all&per_page=12&sort=created&direction=desc`)).filter(i=>!i.pull_request&&/^Learn:/i.test(i.title));
+    const recent=issues.filter(i=>i.state==="open"||Date.now()-Date.parse(i.closed_at)<20*6e4).slice(0,4);
+    tracked=await Promise.all(recent.map(async i=>({issue:i,...stageOf(i,i.comments?await gh(`${HUB.repo}/issues/${i.number}/comments?per_page=30`):[])})));
+    limited=false;
+  }catch(e){limited=e.message==="limit";}
+  renderProgress();
+  if(tracked.some(t=>t.at===4))refreshHub();
+}
+function renderProgress(){
+  const req=mine();
+  // The request sent from this browser, until GitHub shows its issue.
+  const waiting=req&&Date.now()-req.at<30*6e4&&!tracked.some(t=>Date.parse(t.issue.created_at)>=req.at-6e4)?[{title:req.title,at:0,since:new Date(req.at).toISOString()}]:[];
+  const items=[...waiting,...tracked.filter(t=>t.at>=0).map(t=>({title:t.issue.title.replace(/^Learn:\s*/i,""),at:t.at,fail:t.fail,since:t.issue.created_at,url:t.issue.html_url}))];
+  $("#progress-sec").hidden=!items.length;
+  $("#progress").innerHTML=items.map(t=>{
+    const action=t.at===2?`<a class="btn primary" href="${esc(t.url)}" target="_blank" rel="noopener">Choose sources →</a>`
+      :t.url?`<a class="btn ghost" href="${esc(t.url)}" target="_blank" rel="noopener">Open on GitHub</a>`:"";
+    const msg=t.fail?"Something went wrong. Open the request on GitHub to see why.":STATUS[t.at];
+    return `<div class="flow"><div class="hd"><b>${esc(t.title)}</b><span class="when">started ${esc(ago(t.since))}</span>${action}</div>${pipeline(t.at,{fail:t.fail})}
+      <p class="status">${t.at===1||t.at===3?'<span class="spin"></span>':""}${esc(msg)}${limited?" (Live status paused: GitHub's hourly limit. It resumes on its own.)":""}</p></div>`;
+  }).join("");
+  $("#how-sec").hidden=items.length>0;
+  clearTimeout(timer);
+  if(items.some(t=>t.at<4&&!t.fail))timer=setTimeout(poll,15000);
+}
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)poll();});
+
+/* ---------- The form ---------- */
+let pane=0;
+function openDrawer(){ $("#drawer").classList.add("open"); show(0); setTimeout(()=>$("#what").focus(),300); }
+function closeDrawer(){ $("#drawer").classList.remove("open"); }
+$$("[data-close]").forEach(b=>b.onclick=closeDrawer);
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDrawer();});
+$("#newbtn").onclick=openDrawer;
+$$("[data-ex]").forEach(b=>b.onclick=()=>{$("#what").value=b.dataset.ex;$("#err0").hidden=true;$("#what").focus();});
+const v=id=>$(id).value.trim();
+function show(n){
+  pane=n;
+  $$(".pane").forEach(p=>p.classList.toggle("on",+p.dataset.pane===n));
+  $("#pbar").style.setProperty("--p",`${(n+1)/3*100}%`);
+  $("#stepof").textContent=`Step ${n+1} of 3`;
+  $("#back").style.visibility=n?"visible":"hidden";
+  $("#next").textContent=n===2?"Continue on GitHub →":"Next";
+  if(n===2)$("#review").innerHTML=`<div><b>Learn</b>${esc(v("#what"))}</div>${v("#who")?`<div><b>For</b>${esc(v("#who"))}</div>`:""}${v("#goal")?`<div><b>Goal</b>${esc(v("#goal"))}</div>`:""}`;
+}
+$("#back").onclick=()=>show(Math.max(0,pane-1));
+$("#next").onclick=()=>{
+  if(pane===0&&!v("#what")){$("#err0").hidden=false;$("#what").focus();return;}
+  if(pane<2)return show(pane+1);
+  if(!HUB.repo){alertNote("This hub doesn't know its GitHub repo yet; it fills in after its first build on GitHub.");return;}
+  const what=v("#what"), title=`Learn: ${what.slice(0,90)}`;
+  window.open(issueUrl("1-learn.yml",title,{what,who:v("#who"),goal:v("#goal"),name:v("#sname"),sources:v("#sources"),youtube:v("#youtube"),documents:v("#docs")}),"_blank","noopener");
+  localStorage.setItem("hub-request",JSON.stringify({at:Date.now(),title:what.slice(0,90)}));
+  closeDrawer(); $("#form").reset();
+  renderProgress(); $("#progress-sec").scrollIntoView({behavior:"smooth",block:"start"});
+  setTimeout(poll,8000);
+};
+function alertNote(t){$("#err0").textContent=t;$("#err0").hidden=false;show(0);}
+
+/* ---------- Load ---------- */
+async function refreshHub(){
+  try{const r=await fetch("hub.json",{cache:"no-cache"});if(!r.ok)return;const body=await r.json();
+    HUB=body.hub||{};SUBJECTS=body.subjects||[];
+    $("#asof").textContent=body.generatedAt?`Built ${ago(body.generatedAt)}`:"";
+    renderSubjects();
+    if(HUB.repo)$("#repo").innerHTML=`<a href="https://github.com/${esc(HUB.repo)}">Settings and history on GitHub</a>`;
+  }catch{}
+}
 (async()=>{
-  let body={subjects:[]};
-  try{const r=await fetch("hub.json",{cache:"no-cache"});if(r.ok)body=await r.json();}catch{}
-  HUB=body.hub||{};
-  const S=body.subjects||[];
-  $("#asof").textContent=`${S.length} subject${S.length===1?"":"s"}${body.generatedAt?` · built ${ago(body.generatedAt)}`:""}`;
-  $("#subjects").innerHTML=S.map(card).join("")+(body.pending||[]).map(p=>`<article class="card pending"><span class="badge">Waiting for you</span><h3>${esc(p.name)}</h3><p class="tag">Sources are proposed: tick the ones you want, then <b>Build</b>.</p>${p.issue&&HUB.repo?`<div class="acts"><a href="https://github.com/${esc(HUB.repo)}/issues/${esc(p.issue)}">Open the checklist →</a></div>`:""}</article>`).join("")
-    ||`<div class="empty">No subjects yet. Start with the form below.</div>`;
-  if(HUB.repo)$("#repo").innerHTML=`<a href="https://github.com/${esc(HUB.repo)}">Settings and history on GitHub</a>`;
+  await refreshHub();
+  if(!SUBJECTS.length)renderSubjects();
+  demo(); setInterval(demo,2600);
+  poll();
 })();
 </script>
 </body>
