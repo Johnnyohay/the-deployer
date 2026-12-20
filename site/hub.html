@@ -161,6 +161,14 @@ footer.site{margin:64px 0 40px;color:var(--muted);font-size:13px;display:flex;ga
 .daily p{margin:0;flex:1;min-width:220px;font-size:14px}
 .grokhelp{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:2px 0 12px;padding:10px 12px;border:1px dashed var(--line);border-radius:12px}
 .grokhelp span{color:var(--muted);font-size:13px;flex:1;min-width:180px}
+.q{margin:0 0 16px}.q>b{display:block;font-size:13.5px;margin:0 0 8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 13.5px/1.2 inherit;cursor:pointer;transition:all .15s}
+.opts button:hover{border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+.opts button.on{background:color-mix(in srgb,var(--accent) 12%,var(--card));border-color:var(--accent);color:var(--accent)}
+.opts button.on::before{content:"✓ "}
+.more-text{margin:4px 0 12px;border-top:1px solid var(--line);padding-top:10px}
+.more-text summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:14px;margin-bottom:8px}
 </style>
 </head>
 <body>
@@ -221,20 +229,34 @@ footer.site{margin:64px 0 40px;color:var(--muted);font-size:13px;display:flex;ga
         <p class="err" id="err0" hidden>Tell it what to follow first.</p>
       </div>
       <div class="pane" data-pane="1">
-        <h5>Who is it for?</h5>
-        <p class="hint">Optional, but it makes every "why it matters" and lesson fit you.</p>
-        <label>Who you are and what you want from it
-          <textarea id="who" placeholder="e.g. I'm interviewing for strategy roles at chip companies and need to talk about it like an insider"></textarea></label>
-        <label>Where you're starting from, and what you want to be able to do
-          <textarea id="goal" placeholder="e.g. I'm new to hardware; I want to explain how a fab makes money and what limits supply"></textarea></label>
+        <h5>Make it about you</h5>
+        <p class="hint">Tap what fits. Everything is optional, and you can pick more than one.</p>
+        <div class="q"><b>I am…</b><div class="opts" data-group="role">
+          <button type="button">A student</button><button type="button">Job hunting or interviewing</button><button type="button">Working in this field</button><button type="button">An investor</button><button type="button">A founder or builder</button><button type="button">A manager deciding things</button><button type="button">Just curious</button></div></div>
+        <div class="q"><b>I want to…</b><div class="opts" data-group="goal">
+          <button type="button">Understand the basics</button><button type="button">Talk about it like an insider</button><button type="button">Prepare for interviews</button><button type="button">Make investment decisions</button><button type="button">Track companies and competitors</button><button type="button">Spot trends early</button><button type="button">Stay current in 5 minutes a day</button></div></div>
+        <div class="q"><b>I know…</b><div class="opts one" data-group="level">
+          <button type="button" data-v="I'm new to it">Nothing yet</button><button type="button" data-v="I know the basics">The basics</button><button type="button" data-v="I'm an expert">A lot (expert)</button></div></div>
+        <details class="more-text"><summary>Add your own words</summary>
+          <label>Who you are and what you want from it
+            <textarea id="who" placeholder="e.g. I'm interviewing for strategy roles at chip companies"></textarea></label>
+          <label>What you want to be able to do
+            <textarea id="goal" placeholder="e.g. explain how a fab makes money and what limits supply"></textarea></label>
+        </details>
       </div>
       <div class="pane" data-pane="2">
-        <h5>Anything you already trust?</h5>
-        <p class="hint">Optional. These are checked and offered first; you'll still choose every source.</p>
+        <h5>What should it read?</h5>
+        <p class="hint">Tap the kinds of sources you like. You'll still see and choose every source before it's built.</p>
+        <div class="q"><b>Kinds of sources</b><div class="opts" data-group="kinds">
+          <button type="button" class="on">News sites</button><button type="button" class="on">Expert analysis and newsletters</button><button type="button">Research and reports</button><button type="button" class="on">YouTube explainers</button><button type="button">Official and government data</button><button type="button">Company announcements</button></div></div>
+        <div class="q"><b>Tone</b><div class="opts one" data-group="tone">
+          <button type="button" class="on" data-v="plain and simple">Plain and simple</button><button type="button" data-v="detailed and technical">Detailed and technical</button><button type="button" data-v="business and money focused">Business and money</button></div></div>
         <div class="grokhelp"><button type="button" class="btn ghost" id="grokfollow">Ask Grok who to follow →</button><span>Opens Grok on your account with your subject filled in; paste the good ones below.</span></div>
-        <label>Sources you read <input id="sources" placeholder="e.g. SemiAnalysis, Nikkei Asia"></label>
-        <label>YouTube channels <input id="youtube" placeholder="e.g. Asianometry"></label>
-        <label>Documents to learn from <small>Links, one per line. Anyone with the hub's link can see your subjects and documents.</small><textarea id="docs" placeholder="https://…"></textarea></label>
+        <details class="more-text"><summary>Name sources, channels or documents</summary>
+          <label>Sources you read <input id="sources" placeholder="e.g. SemiAnalysis, Nikkei Asia"></label>
+          <label>YouTube channels <input id="youtube" placeholder="e.g. Asianometry"></label>
+          <label>Documents to learn from <small>Links, one per line. Anyone with the hub's link can see your subjects and documents.</small><textarea id="docs" placeholder="https://…"></textarea></label>
+        </details>
         <div class="review" id="review"></div>
       </div>
     </form>
@@ -447,6 +469,17 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDrawer();});
 $("#newbtn").onclick=openDrawer;
 $$("[data-ex]").forEach(b=>b.onclick=()=>{$("#what").value=b.dataset.ex;$("#err0").hidden=true;$("#what").focus();});
 const v=id=>$(id).value.trim();
+// Choice chips: tap to select; groups marked "one" keep a single choice.
+document.addEventListener("click",e=>{const b=e.target.closest(".opts button");if(!b)return;const g=b.parentElement;
+  if(g.classList.contains("one"))g.querySelectorAll("button").forEach(x=>x!==b&&x.classList.remove("on"));
+  b.classList.toggle("on");});
+const picked=g=>$$(`.opts[data-group="${g}"] button.on`).map(b=>b.dataset.v||b.textContent.trim());
+const resetOpts=()=>$$(".opts button").forEach(b=>b.classList.toggle("on",b.hasAttribute("data-default")));
+$$(".opts button.on").forEach(b=>b.setAttribute("data-default",""));
+// What the form sends: the tapped choices in words, then anything typed.
+const who=()=>[picked("role").length?`I am ${picked("role").join(", ").toLowerCase()}.`:"",v("#who")].filter(Boolean).join(" ");
+const goal=()=>[picked("level")[0]?`${picked("level")[0]}.`:"",picked("goal").length?`I want to ${picked("goal").join(", ").toLowerCase()}.`:"",v("#goal")].filter(Boolean).join(" ");
+const sources=()=>[v("#sources"),picked("kinds").length?`Prefer: ${picked("kinds").join(", ").toLowerCase()}.`:"",picked("tone").length?`Write it ${picked("tone")[0]}.`:""].filter(Boolean).join(" ");
 const viaGitHub=()=>!HUB.relay;
 function show(n){
   pane=n;
@@ -455,7 +488,7 @@ function show(n){
   $("#stepof").textContent=`Step ${n+1} of 3`;
   $("#back").style.visibility=n?"visible":"hidden";
   $("#next").textContent=n===2?(viaGitHub()?"Continue on GitHub →":"Start →"):"Next";
-  if(n===2)$("#review").innerHTML=`<div><b>Learn</b>${esc(v("#what"))}</div>${v("#who")?`<div><b>For</b>${esc(v("#who"))}</div>`:""}${v("#goal")?`<div><b>Goal</b>${esc(v("#goal"))}</div>`:""}`;
+  if(n===2)$("#review").innerHTML=`<div><b>Learn</b>${esc(v("#what"))}</div>${who()?`<div><b>For</b>${esc(who())}</div>`:""}${goal()?`<div><b>Goal</b>${esc(goal())}</div>`:""}`;
 }
 $("#grokfollow").onclick=()=>GROK.open(GROK.prompts.follow({},v("#what")||"(the subject I describe next)"));
 $("#back").onclick=()=>show(Math.max(0,pane-1));
@@ -463,7 +496,7 @@ $("#next").onclick=async()=>{
   if(pane===0&&!v("#what")){$("#err0").textContent="Tell it what to follow first.";$("#err0").hidden=false;$("#what").focus();return;}
   if(pane<2)return show(pane+1);
   if(!HUB.repo){alertNote("This hub doesn't know its GitHub repo yet; it fills in after its first build on GitHub.");return;}
-  const what=v("#what"), fields={what,who:v("#who"),goal:v("#goal"),name:v("#sname"),sources:v("#sources"),youtube:v("#youtube"),documents:v("#docs")};
+  const what=v("#what"), fields={what,who:who(),goal:goal(),name:v("#sname"),sources:sources(),youtube:v("#youtube"),documents:v("#docs")};
   if(viaGitHub()){
     window.open(issueUrl("1-learn.yml",`Learn: ${what.slice(0,90)}`,fields),"_blank","noopener");
   }else{
@@ -472,7 +505,7 @@ $("#next").onclick=async()=>{
     catch(err){ btn.disabled=false; show(2); alertNote(err.message); return; }
     btn.disabled=false;
   }
-  closeDrawer(); $("#form").reset();
+  closeDrawer(); $("#form").reset(); resetOpts();
   await poll(); $("#progress-sec").scrollIntoView({behavior:"smooth",block:"start"});
 };
 function alertNote(t){$("#err0").textContent=t;$("#err0").hidden=false;show(0);}
