@@ -230,6 +230,9 @@ jobs:
           ID: ${{ steps.which.outputs.id }}
         run: |
           stage=$([ "${{ steps.build.outcome }}" = success ] && echo live || echo failed)
+          # A second Build click can start a second run; it must not mark a finished subject failed.
+          git fetch -q origin main
+          if [ "$stage" = failed ] && [ "$(git show origin/main:"requests/$RID.json" | jq -r .stage)" = live ]; then echo "Already built by another run."; exit 0; fi
           git checkout -- "requests/$RID.json" 2>/dev/null || true
           jq --arg s "$stage" '.stage = $s' "requests/$RID.json" > "$RUNNER_TEMP/s.json" && mv "$RUNNER_TEMP/s.json" "requests/$RID.json"
           git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"

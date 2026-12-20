@@ -414,7 +414,9 @@ document.addEventListener("submit",async e=>{
   const keep=[...f.querySelectorAll("input:checked")].map(i=>i.value);
   if(!keep.length){alert("Keep at least one source.");return;}
   const btn=f.querySelector("button"); btn.disabled=true; btn.textContent="Starting…";
-  try{ await relay("/build",{rid:r.rid,key:r.key,keep}); const m=me(); m.requests.find(x=>x.rid===r.rid).building=Date.now(); saveMe(m); renderProgress(); setTimeout(poll,10000); }
+  try{ await relay("/build",{rid:r.rid,key:r.key,keep}); const m=me(); m.requests.find(x=>x.rid===r.rid).building=Date.now(); saveMe(m);
+    // Show it at once: the list on screen is redrawn from `web`, so mark it there too.
+    web.forEach(w=>{if(w.r.rid===r.rid)w.r.building=Date.now();}); renderProgress(); setTimeout(poll,8000); }
   catch(err){ btn.disabled=false; btn.textContent="Build it →"; alert(err.message); }
 });
 
@@ -436,7 +438,7 @@ const STATUS=["Sending your request…","Drafting the subject and checking sourc
 function renderProgress(){
   const items=[];
   for(const {r,st} of web){
-    const building=r.building&&(!st||st.stage==="choose");
+    const building=r.building&&(!st||st.stage==="choose"||st.stage==="build");
     const at=building?3:st?WEB_AT[st.stage]??1:Date.now()-r.at<5*6e4?0:1;
     items.push({title:r.title,since:new Date(r.at).toISOString(),at:at<0?(st.subject?3:1):at,fail:at<0,r,st});
   }
