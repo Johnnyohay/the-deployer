@@ -80,6 +80,7 @@ h4{margin:0 0 6px;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;
 <footer class="wrap">Lessons are written by an AI from the material cited in them; check the source before relying on a claim. <a href="docs.html">How it works</a></footer>
 
 <script src="desk.js"></script>
+<script src="grok.js"></script>
 <script>
 const $=s=>document.querySelector(s), esc=DESK.esc;
 const ls={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
@@ -107,6 +108,7 @@ function module(m,i){
       ${m.readings?.length?`<div><h4>Readings</h4><ul class="reads">${m.readings.map(reading).join("")}</ul></div>`:""}
       ${m.check?.length?`<div class="check"><h4>Check yourself</h4>${m.check.map(c=>`<details><summary>${esc(c.q)}</summary><p>${esc(c.a)}</p></details>`).join("")}</div>`:""}
       ${m.ask?.length?`<div><h4>Ask about it</h4><div class="asks">${m.ask.map(q=>`<a href="app/?q=${encodeURIComponent(q)}">${esc(q)}</a>`).join("")}</div></div>`:""}
+      ${window.GROK?`<div><h4>Practice with Grok</h4>${GROK.button("Quiz me",`data-grok="quiz" data-m="${esc(m.id)}"`)}${GROK.button("Explain it simply",`data-grok="explain" data-m="${esc(m.id)}"`)}</div>`:""}
       <button class="mark" data-id="${esc(m.id)}">${isDone?"Mark as not done":"Mark as done"}</button>
       ${m.writtenAt?`<span class="cite">Written ${esc(short(m.writtenAt.slice(0,10)))}${m.by?` by ${esc(m.by)}`:""}</span>`:""}
     </div>
@@ -124,6 +126,7 @@ function doc(d){
   </article>`;
 }
 
+document.addEventListener("click",e=>{const b=e.target.closest("[data-grok]");if(!b)return;const m=(P?.modules||[]).find(x=>x.id===b.dataset.m);if(m)GROK.run(b.dataset.grok,m);});
 function render(){
   const mods=P?.modules||[];
   const n=mods.filter(m=>done.has(m.id)).length;

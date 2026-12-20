@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-hub="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -159,6 +159,8 @@ footer.site{margin:64px 0 40px;color:var(--muted);font-size:13px;display:flex;ga
 .pick-foot .meta{color:var(--muted);font-size:13px}
 .daily{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:12px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,#0f9d8a 8%,var(--card));border:1px solid color-mix(in srgb,#0f9d8a 25%,var(--line))}
 .daily p{margin:0;flex:1;min-width:220px;font-size:14px}
+.grokhelp{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:2px 0 12px;padding:10px 12px;border:1px dashed var(--line);border-radius:12px}
+.grokhelp span{color:var(--muted);font-size:13px;flex:1;min-width:180px}
 </style>
 </head>
 <body>
@@ -229,6 +231,7 @@ footer.site{margin:64px 0 40px;color:var(--muted);font-size:13px;display:flex;ga
       <div class="pane" data-pane="2">
         <h5>Anything you already trust?</h5>
         <p class="hint">Optional. These are checked and offered first; you'll still choose every source.</p>
+        <div class="grokhelp"><button type="button" class="btn ghost" id="grokfollow">Ask Grok who to follow →</button><span>Opens Grok on your account with your subject filled in; paste the good ones below.</span></div>
         <label>Sources you read <input id="sources" placeholder="e.g. SemiAnalysis, Nikkei Asia"></label>
         <label>YouTube channels <input id="youtube" placeholder="e.g. Asianometry"></label>
         <label>Documents to learn from <small>Links, one per line. Anyone with the hub's link can see your subjects and documents.</small><textarea id="docs" placeholder="https://…"></textarea></label>
@@ -239,6 +242,7 @@ footer.site{margin:64px 0 40px;color:var(--muted);font-size:13px;display:flex;ga
   </aside>
 </div>
 
+<script src="grok.js"></script>
 <script>
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
@@ -453,6 +457,7 @@ function show(n){
   $("#next").textContent=n===2?(viaGitHub()?"Continue on GitHub →":"Start →"):"Next";
   if(n===2)$("#review").innerHTML=`<div><b>Learn</b>${esc(v("#what"))}</div>${v("#who")?`<div><b>For</b>${esc(v("#who"))}</div>`:""}${v("#goal")?`<div><b>Goal</b>${esc(v("#goal"))}</div>`:""}`;
 }
+$("#grokfollow").onclick=()=>GROK.open(GROK.prompts.follow({},v("#what")||"(the subject I describe next)"));
 $("#back").onclick=()=>show(Math.max(0,pane-1));
 $("#next").onclick=async()=>{
   if(pane===0&&!v("#what")){$("#err0").textContent="Tell it what to follow first.";$("#err0").hidden=false;$("#what").focus();return;}

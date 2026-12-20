@@ -187,6 +187,7 @@ async function site() {
   const page = (await readFile(path.join(CORE, "site", "hub.html"), "utf8")).replace(/\{\{(name|tagline)\}\}/g, (_, k: "name" | "tagline") => esc(hub[k]));
   await writeFile(path.join("public", "index.html"), page);
   await cp(path.join(CORE, "site", "desk.css"), path.join("public", "desk.css"));
+  await cp(path.join(CORE, "site", "grok.js"), path.join("public", "grok.js"));
   console.log(`Hub site: ${subjects.length} subject${subjects.length === 1 ? "" : "s"} in public/${failed.length ? `; couldn't build ${failed.join(", ")}` : ""}.`);
   if (failed.length && !subjects.length) process.exit(1);
 }
