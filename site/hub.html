@@ -349,13 +349,14 @@ async function gh(path,accept="application/vnd.github+json"){
   etags[path]=r.headers.get("etag"); cache[path]=body; return body;
 }
 const WEB_AT={draft:1,choose:2,build:3,live:4,failed:-1};
-let web=[],issues=[],timer=null,limited=false;
+let web=[],issues=[],timer=null,limited=false,lastIssues=0;
 
 /* Requests from this browser, through the hub's relay. */
 async function pollWeb(){
   const m=me(); let changed=false;
   web=await Promise.all(m.requests.filter(r=>!r.done||Date.now()-r.done<15*6e4).map(async r=>{
-    const st=await gh(`${HUB.repo}/contents/requests/${r.rid}.json`,"application/vnd.github.raw+json").catch(e=>{if(e.message==="limit")limited=true;return undefined;});
+    // Raw files have no hourly limit (the API's 60 an hour ran out while waiting); ?t= skips their cache.
+    const st=await fetch(`https://raw.githubusercontent.com/${HUB.repo}/main/requests/${r.rid}.json?t=${Date.now()}`,{cache:"no-store"}).then(x=>x.ok?x.json():null).catch(()=>undefined);
     if(st&&st.subject&&!m.subjects.includes(st.subject)&&st.stage==="live"){m.subjects.push(st.subject);changed=true;}
     if(st&&(st.stage==="live"||st.stage==="failed")&&!r.done){r.done=Date.now();changed=true;}
     return{r,st};
@@ -380,7 +381,7 @@ async function pollIssues(){
 async function poll(){
   if(!HUB.repo||document.hidden)return;
   limited=false;
-  try{ await pollWeb(); if(me().owner)await pollIssues(); }catch(e){limited=e.message==="limit";}
+  try{ await pollWeb(); if(me().owner&&Date.now()-lastIssues>6e4){lastIssues=Date.now();await pollIssues();} }catch(e){limited=e.message==="limit";}
   renderProgress();
 }
 
@@ -455,7 +456,7 @@ function renderProgress(){
   $$("[data-forget]").forEach(b=>b.onclick=()=>{const m=me();m.requests=m.requests.filter(x=>x.rid!==b.dataset.forget);saveMe(m);web=web.filter(w=>w.r.rid!==b.dataset.forget);renderProgress();});
   $("#how-sec").hidden=items.length>0;
   clearTimeout(timer);
-  if(items.some(t=>(t.at<4&&t.at!==2&&!t.fail)))timer=setTimeout(poll,limited?60000:10000);
+  if(items.some(t=>(t.at<4&&t.at!==2&&!t.fail)))timer=setTimeout(poll,8000);
   else if(items.some(t=>t.at===2&&t.url))timer=setTimeout(poll,20000);
 }
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)poll();});
