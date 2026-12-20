@@ -357,6 +357,11 @@ async function pollWeb(){
   web=await Promise.all(m.requests.filter(r=>!r.done||Date.now()-r.done<15*6e4).map(async r=>{
     // Raw files have no hourly limit (the API's 60 an hour ran out while waiting); ?t= skips their cache.
     const st=await fetch(`https://raw.githubusercontent.com/${HUB.repo}/main/requests/${r.rid}.json?t=${Date.now()}`,{cache:"no-store"}).then(x=>x.ok?x.json():null).catch(()=>undefined);
+    // Built is not yet published: wait until the subject's page answers before calling it live.
+    if(st&&st.stage==="live"&&st.subject&&!r.published){
+      const up=await fetch(`${st.subject}/api/v1/all.json?t=${Date.now()}`,{method:"HEAD",cache:"no-store"}).then(x=>x.ok).catch(()=>false);
+      if(up){r.published=true;changed=true;}else st.stage="build",st.publishing=true;
+    }
     if(st&&st.subject&&!m.subjects.includes(st.subject)&&st.stage==="live"){m.subjects.push(st.subject);changed=true;}
     if(st&&(st.stage==="live"||st.stage==="failed")&&!r.done){r.done=Date.now();changed=true;}
     return{r,st};
@@ -447,7 +452,7 @@ function renderProgress(){
   $("#progress").innerHTML=items.map((t,n)=>{
     const action=t.url?(t.at===2?`<a class="btn primary" href="${esc(t.url)}" target="_blank" rel="noopener">Choose sources →</a>`:`<a class="btn ghost" href="${esc(t.url)}" target="_blank" rel="noopener">Open on GitHub</a>`)
       :t.at===4&&t.st?.subject?`<a class="btn primary" href="${esc(t.st.subject)}/">Open it →</a>`:t.r&&t.at!==2?`<button class="btn ghost" data-forget="${esc(t.r.rid)}">Hide</button>`:"";
-    const msg=t.fail?"Something went wrong on this one. Try again, maybe described a little differently.":STATUS[t.at];
+    const msg=t.fail?"Something went wrong on this one. Try again, maybe described a little differently.":t.st?.publishing?"Built, with this week's news. Putting it on the hub… under a minute":STATUS[t.at];
     const extra=t.r&&t.at===2&&t.st?.proposal?pickForm(t.r.rid,t.st.proposal)
       :t.r&&t.at===4&&!t.r.daily&&!t.st?.daily?`<div class="daily"><p><b>Refresh it every morning?</b> Sign in with Google to turn on its daily run. Until then it keeps this week's news.</p><div data-g="${n}"></div></div>`
       :t.r&&t.at===4?`<div class="daily"><p>✓ Refreshed every morning.</p></div>`:"";

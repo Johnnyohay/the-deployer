@@ -20,12 +20,30 @@ runs:
       with:
         node-version: 22
 
-    - name: Install the Deployer engine
+    # The engine is installed once per engine version and then restored from the cache
+    # (about 25 seconds saved on every job).
+    - name: Which engine version
+      id: engine
       shell: bash
       run: |
         ref="${{ github.action_ref }}"
-        npm install -g --no-fund --no-audit "github:Johnnyohay/the-deployer#${ref:-main}"
-        deployer >/dev/null
+        sha=$(git ls-remote https://github.com/Johnnyohay/the-deployer.git "${ref:-main}" "refs/tags/${ref:-main}^{}" | tail -1 | cut -f1)
+        echo "sha=${sha:-${ref:-main}}" >> "$GITHUB_OUTPUT"
+    - name: Restore the engine
+      id: cache
+      uses: actions/cache@v4
+      with:
+        path: ~/.deployer
+        key: deployer-${{ runner.os }}-node22-${{ steps.engine.outputs.sha }}
+    - name: Install the Deployer engine
+      if: steps.cache.outputs.cache-hit != 'true'
+      shell: bash
+      run: npm install --prefix ~/.deployer --no-fund --no-audit --no-save "github:Johnnyohay/the-deployer#${{ steps.engine.outputs.sha }}"
+    - name: Put it on the PATH
+      shell: bash
+      run: |
+        echo "$HOME/.deployer/node_modules/.bin" >> "$GITHUB_PATH"
+        "$HOME/.deployer/node_modules/.bin/deployer" >/dev/null
 
     - name: Use Groq
       if: inputs.groq-key != ''

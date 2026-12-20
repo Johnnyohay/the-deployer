@@ -18,7 +18,7 @@ on:
         description: Which phase to run
         type: choice
         default: all
-        options: [all, collect, videos, data, documents, curate, publish]
+        options: [all, collect, videos, data, documents, curate, write, publish]
       lookback:
         description: Days of news to read (more on a subject's first run)
         default: "3"
@@ -67,7 +67,7 @@ jobs:
           gather=false; write=false
           # A push (edited settings) and the publish phase only rebuild the site.
           if [ "$list" != "[]" ] && [ "$EVENT" != "push" ]; then
-            case "$PHASE" in all) gather=true; write=true ;; collect|videos|data) gather=true ;; documents|curate) write=true ;; esac
+            case "$PHASE" in all) gather=true; write=true ;; collect|videos|data) gather=true ;; documents|curate|write) write=true ;; esac
           fi
           echo "gather=$gather" >> "$GITHUB_OUTPUT"; echo "write=$write" >> "$GITHUB_OUTPUT"
           echo "Subjects: $list (gather $gather, write $write)"
@@ -139,11 +139,11 @@ jobs:
         with:
           groq-key: ${{ secrets.GROQ_API_KEY }}
       - name: Documents (your library)
-        if: env.PHASE == 'all' || env.PHASE == 'documents'
+        if: env.PHASE == 'all' || env.PHASE == 'documents' || env.PHASE == 'write'
         continue-on-error: true
         run: deployer library --pack "$P"
       - name: Curator and lessons (theme briefs, events, names, glossary, learning path)
-        if: env.PHASE == 'all' || env.PHASE == 'curate'
+        if: env.PHASE == 'all' || env.PHASE == 'curate' || env.PHASE == 'write'
         continue-on-error: true
         run: deployer curate --pack "$P"
       - name: Save

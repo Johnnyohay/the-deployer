@@ -224,6 +224,11 @@ jobs:
           rm -f setup-report.md "subjects/$ID/library-report.md"
           # Added from the web: its morning refresh starts once its owner signs in with Google.
           echo '{"web": true, "daily": false}' > "subjects/$ID/topic/owner.json"
+          # This week's news, videos and numbers now, in this job (no separate run to wait for).
+          LOOKBACK_DAYS=7 deployer collect --pack "subjects/$ID"
+          [ -f "subjects/$ID/topic/videos.yaml" ] && { deployer videos --pack "subjects/$ID" || echo "::warning::Videos failed"; }
+          [ -f "subjects/$ID/topic/series.yaml" ] && { deployer series --pack "subjects/$ID" || echo "::warning::Numbers failed"; }
+          true
       - name: Save the subject
         if: steps.which.outputs.waiting == 'true' && always()
         env:
@@ -239,7 +244,11 @@ jobs:
           git add -A subjects requests
           git diff --cached --quiet || git commit -q -m "Build $ID (web request $RID)"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
-          if [ "$stage" = live ]; then gh workflow run daily.yml --repo "${{ github.repository }}" -f subject="$ID" -f lookback=7; fi
+          # The news is in already: publish now; the AI's writing (lessons, theme briefs) follows.
+          if [ "$stage" = live ]; then
+            gh workflow run publish.yml --repo "${{ github.repository }}"
+            gh workflow run daily.yml --repo "${{ github.repository }}" -f subject="$ID" -f phase=write
+          fi
 
   web-daily:
     if: github.event_name == 'repository_dispatch' && github.event.action == 'web-daily'
