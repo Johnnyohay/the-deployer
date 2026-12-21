@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-12",
+  "title": "Today's Grid Watch Briefing",
+  "big": "2 new stories since the last brief. The busiest areas: storage and grid modernization.",
+  "stories": [
+    {
+      "tag": "Grid Modernization",
+      "h": "Hanoi Power Sector: Accelerating Digitalization and Building a Smart Grid",
+      "what": "Hanoi Power Sector: Accelerating Digitalization and Building a Smart Grid",
+      "you": "Modern grid tech improves reliability, a critical factor for continuous‑run semiconductor lines",
+      "ref": "u-20261212-hanoi-power-sector-accelerating-digitalization-and"
+    },
+    {
+      "tag": "Storage",
+      "h": "France Battery Storage Market Advances on Ancillary Services and Flexibility Demand - News and Statistics",
+      "what": "France Battery Storage Market Advances on Ancillary Services and Flexibility Demand - News and Statistics",
+      "you": "Storage smooths intermittency and can lower electricity tariffs for energy‑intensive fabs",
+      "ref": "u-20261211-france-battery-storage-market-advances-on-ancillar"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "Secure Chip IP for Smart‑Grid Cybersecurity",
+    "why": "Position our next‑generation ASICs as the de‑facto security layer for emerging smart‑grid control networks. By integrating hardware‑rooted encryption and intrusion‑detection directly into power‑electronics chips, we create a differentiated moat for utilities upgrading their cyber defenses. The Smart Grid Cybersecurity market is projected to hit US$41.18 B (2026‑12‑09 openPR story), signalling a rapid spend surge as utilities harden digital substations. Coupling this with the heightened investor focus on GRID ETFs (2026‑12‑09 Yahoo Finance) makes security‑first silicon a timely revenue driver."
+  },
+  "auto": true
+}

@@ -1,0 +1,131 @@
+[
+  {
+    "term": "Advanced Lithography",
+    "aliases": [],
+    "topic": "main",
+    "short": "The process of using extreme ultraviolet light to print transistors smaller than 7 nanometers, which is the primary bottleneck for making modern AI chips.",
+    "long": "Advanced lithography refers to semiconductor manufacturing techniques that use wavelengths shorter than visible light, typically in the extreme ultraviolet (EUV) spectrum, to pattern circuit designs. This technology is critical because it allows engineers to shrink transistors to sizes below 7 nanometers, enabling billions of logic and memory transistors on a single die. For AI hardware economics, this matters because smaller transistors increase computational density per watt, directly determining the performance-to-cost ratio of data center accelerators. Without access to these machines, foundries cannot manufacture the high-performance chips required for large language models, creating a supply bottleneck that limits global AI adoption.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-07"
+  },
+  {
+    "term": "Chip Design & NPU",
+    "aliases": [],
+    "topic": "main",
+    "short": "The engineering phase where architects create custom circuits for neural processing units, focusing on efficiency rather than raw speed.",
+    "long": "Chip design and NPU refer to the creation of custom integrated circuits specifically optimized for artificial intelligence workloads. Unlike general-purpose CPUs, NPUs (Neural Processing Units) are architected to execute matrix multiplication operations with extreme energy efficiency. In the context of AI hardware economics, this distinction is vital because training and inference models require massive parallel processing power that traditional architectures cannot deliver efficiently. Designing an NPU involves complex trade-offs between area, power consumption, and latency, directly influencing the total cost of ownership for cloud providers deploying large-scale generative AI systems.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-07"
+  },
+  {
+    "term": "Foundry Economics",
+    "aliases": [],
+    "topic": "main",
+    "short": "The financial model where companies pay others to manufacture chips, relying on high volume and low defect rates to remain profitable.",
+    "long": "Foundry economics describes the business model where design houses outsource chip fabrication to specialized factories like TSMC or Samsung. Profitability in this sector depends heavily on yield rate—the percentage of wafers that produce functional chips—and the ability to scale production volume. As technology nodes shrink, manufacturing costs per wafer rise due to equipment complexity and material scarcity. For a strategy candidate, understanding foundry economics is essential because it explains why chip prices fluctuate: when demand exceeds capacity, foundries raise prices; when they optimize yields or expand capacity, prices stabilize or drop, impacting the margin structures of all semiconductor stakeholders.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-07"
+  },
+  {
+    "term": "Supply Chain Logistics",
+    "aliases": [],
+    "topic": "main",
+    "short": "The complex network of moving raw silicon and finished chips across borders, often disrupted by geopolitical tensions.",
+    "long": "Supply chain logistics in semiconductors involves the movement of raw materials like polysilicon and silicon wafers through a multi-tiered global network to reach final assembly. This process spans continents, involving specialized transport for fragile wafers and strict regulatory compliance at every stage. Geopolitical tensions frequently disrupt these flows, forcing companies to diversify suppliers or accept higher inventory costs. Understanding this logistics layer is crucial because delays in material delivery can halt entire production lines, causing shortages of critical components like memory or logic chips that underpin modern digital infrastructure and economic stability.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-07"
+  },
+  {
+    "term": "Geopolitics & Export Controls",
+    "aliases": [
+      "Export Control Lists"
+    ],
+    "topic": "main",
+    "short": "Government regulations that restrict the sale of advanced chip technology to specific countries, creating market fragmentation.",
+    "long": "Geopolitics and export controls refer to government-imposed restrictions on transferring semiconductor technology and equipment to foreign nations. These measures aim to prevent adversaries from acquiring cutting-edge capabilities but often result in fragmented global markets. For AI hardware economics, this creates a dual reality where advanced nodes are available only in permitted regions while others rely on older, less efficient technologies. Companies must navigate these complex regulatory landscapes, which can increase costs through the need for redundant supply chains or limit their ability to serve international clients with state-of-the-art products.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-07"
+  },
+  {
+    "term": "Equipment & Materials",
+    "aliases": [],
+    "topic": "main",
+    "short": "The specialized machinery and rare chemicals required to manufacture chips, which are often scarce and expensive.",
+    "long": "Equipment and materials encompass the specialized capital goods and chemical inputs necessary for semiconductor fabrication, such as lithography scanners and high-purity gases. These items represent a significant portion of total investment costs and are frequently subject to global shortages due to limited production capacity. In the context of supply bottlenecks, delays in acquiring new equipment or sourcing specific materials can stall fab expansions indefinitely. Understanding this sector is vital for strategy candidates because it highlights the physical constraints on scaling AI hardware; even with perfect demand forecasts, manufacturers cannot build more chips without access to these critical, often geopolitically sensitive, inputs.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-07"
+  },
+  {
+    "term": "AI Demand Drivers",
+    "aliases": [],
+    "topic": "main",
+    "short": "The specific applications and user behaviors that create the massive surge in demand for high-performance computing power.",
+    "long": "AI demand drivers are the specific use cases and market forces pushing the need for increased computational capacity, primarily driven by generative AI models. Applications ranging from large language models to real-time video analysis require immense processing power that traditional servers cannot provide efficiently. This surge has created a structural imbalance where supply growth lags behind demand expansion, leading to elevated prices and long lead times. For strategy candidates, identifying these drivers is essential for forecasting future market trends, as shifts in consumer behavior or new model architectures can suddenly alter the economic viability of existing hardware investments.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-07"
+  },
+  {
+    "term": "Competitive Landscape",
+    "aliases": [],
+    "topic": "main",
+    "short": "The rivalry between major players like TSMC and Samsung, dictating technology roadmaps and pricing power.",
+    "long": "The competitive landscape in semiconductors describes the intense rivalry between leading foundries and design houses for market dominance and technological leadership. This competition drives innovation but also creates volatility, as companies race to secure contracts for next-generation nodes. For AI hardware economics, understanding this dynamic is key because it influences technology adoption rates and pricing; a shift in market share can alter the availability of specific process nodes or change the cost structure for customers. Strategy candidates must analyze these competitive forces to anticipate how supply constraints might be resolved through new partnerships or technological breakthroughs.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-07"
+  },
+  {
+    "term": "GPU",
+    "aliases": [],
+    "topic": "main",
+    "short": "A specialized processor that accelerates graphics rendering and parallel compute tasks, essential for AI training workloads.",
+    "long": "A Graphics Processing Unit (GPU) is a chip designed to handle many calculations simultaneously, making it far more efficient than a CPU for tasks that can be parallelized. In semiconductor manufacturing, GPUs drive demand for advanced process nodes because AI models require massive matrix multiplications that benefit from the GPU's thousands of cores. Fab capacity constraints, such as limited lithography equipment, can bottleneck GPU supply, pushing up prices and influencing the timing of AI product rollouts. Understanding GPU economics helps a strategy candidate gauge how silicon shortages translate into higher AI hardware costs and delayed deployments for cloud providers and enterprise customers.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-14"
+  },
+  {
+    "term": "H100",
+    "aliases": [
+      "NVIDIA H100"
+    ],
+    "topic": "main",
+    "short": "A high‑performance AI accelerator chip that uses the latest process technology to deliver unprecedented training speed.",
+    "long": "The H100 is a flagship AI accelerator built on a cutting‑edge semiconductor process, offering tensor cores optimized for large‑scale deep‑learning workloads. Its architecture delivers multiple teraflops of performance per watt, making it a preferred choice for data‑center operators scaling generative AI services. Because the H100 consumes advanced packaging and high‑volume wafer capacity, any fab bottleneck—such as limited EUV tool availability—directly impacts its production cadence. Consequently, supply constraints can cause lead‑time extensions and premium pricing, which ripple through AI service costs and influence strategic decisions about in‑house versus outsourced compute resources.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-14"
+  },
+  {
+    "term": "AWS",
+    "aliases": [],
+    "topic": "main",
+    "short": "A leading cloud platform that rents compute, storage, and AI services to enterprises and developers worldwide.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-14",
+    "long": "Amazon Web Services (AWS) is a global cloud platform that offers on‑demand compute, storage, networking, and AI services through a pay‑as‑you‑go model. A concrete example is a startup that spins up a fleet of EC2 GPU instances on AWS to train a large language model instead of buying its own servers. For a semiconductor strategy candidate, AWS matters because its elastic demand signals capacity utilization trends for silicon foundries—cloud providers order massive volumes of CPUs, GPUs, and accelerators, shaping fab load forecasts, wafer pricing, and the economics of building new capacity."
+  },
+  {
+    "term": "IP",
+    "aliases": [],
+    "topic": "main",
+    "short": "Reusable design blocks or patents that semiconductor firms license to speed up chip development and reduce engineering risk.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-14",
+    "long": "In the semiconductor industry, IP (intellectual property) refers to reusable design blocks—such as processor cores, memory controllers, or interface protocols—that are licensed from a IP vendor or owned in‑house. A concrete example is the ARM Cortex‑A78 CPU core, which smartphone makers license and integrate into their SoCs rather than designing a core from scratch. IP matters to the reader because it reduces engineering risk, shortens time‑to‑market, and spreads R&D costs across many customers, directly influencing fab economics: the more IP‑rich a design, the more predictable the mask set and wafer volume, affecting fab utilization and pricing."
+  },
+  {
+    "term": "NASDAQ",
+    "aliases": [],
+    "topic": "main",
+    "short": "A major U.S. stock exchange where many technology companies list their shares, reflecting market sentiment on semiconductor trends.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-14",
+    "long": "NASDAQ is a U.S. electronic stock exchange where many technology and semiconductor companies list their shares, providing a transparent market for buying and selling equity. For instance, Nvidia trades under the ticker NVDA on NASDAQ, and its stock price reacts to announcements about new GPU architectures and fab capacity constraints. Understanding NASDAQ matters to a strategy candidate because equity market movements reflect investor sentiment on supply‑chain health, demand cycles, and capital‑intensive fab investments, offering real‑time signals that can be incorporated into competitive analysis and forecasting of semiconductor industry dynamics."
+  },
+  {
+    "term": "NYSE",
+    "aliases": [],
+    "topic": "main",
+    "short": "Another primary U.S. stock exchange, often used as a benchmark for broader market movements affecting chip makers.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-14"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-09",
+  "title": "Today's pharma and drug briefing",
+  "big": "45 new stories since the last brief. The busiest areas: antimicrobial resistance and shortages.",
+  "stories": [
+    {
+      "tag": "Safety & Recalls",
+      "h": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
+      "what": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
+      "you": "Highlights risks to patients and potential market impact for the product.",
+      "ref": "u-20261208-gland-pharma-ltd-issues-voluntary-nationwide-recal"
+    },
+    {
+      "tag": "Shortages",
+      "h": "Ask Your Pharmacist: Finding alternatives when there's a drug shortage",
+      "what": "Ask Your Pharmacist: Finding alternatives when there's a drug shortage",
+      "you": "Impacts hospital inventory and patient care, indicating risk of treatment delays.",
+      "ref": "u-20261208-ask-your-pharmacist-finding-alternatives-when-ther"
+    },
+    {
+      "tag": "Antimicrobial Resistance",
+      "h": "Nigeria, WHO to Conduct National Survey on Antimicrobial Resistance",
+      "what": "Nigeria, WHO to Conduct National Survey on Antimicrobial Resistance",
+      "you": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+      "ref": "u-20261208-nigeria-who-to-conduct-national-survey-on-antimicr"
+    },
+    {
+      "tag": "Company Activity",
+      "h": "STAT+: The U.K. struck a drug pricing deal with the U.S. One European country thinks it was a lousy one",
+      "what": "Why Sweden thinks the U.K.'s deal on drug prices with the U.S. could backfire.",
+      "you": "Signals strategic moves that reshape the competitive landscape.",
+      "ref": "u-20261208-stat-the-u-k-struck-a-drug-pricing-deal-with-the-u"
+    },
+    {
+      "tag": "Clinical Evidence",
+      "h": "NovaBiotics announces positive phase 3 clinical trial results for NM002 (Nylexa®) in critically ill patients with severe pneumonia",
+      "what": "NovaBiotics announces positive phase 3 clinical trial results for NM002 (Nylexa®) in critically ill patients with severe pneumonia",
+      "you": "Provides insight into therapeutic value and potential shifts in prescribing.",
+      "ref": "u-20261202-novabiotics-announces-positive-phase-3-clinical-tr"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "",
+    "why": ""
+  },
+  "auto": true
+}

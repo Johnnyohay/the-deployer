@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-15",
+  "title": "BAE systems lands $421M Air Force IFF contract for F-16s",
+  "big": "52 new stories. The new stories are led by drones; the top five are about drones, counter-drone, allies, missile defense, space.",
+  "stories": [
+    {
+      "tag": "Drones & air autonomy",
+      "h": "BAE Systems Lands $421M Air Force IFF Contract for F-16s",
+      "what": "Work runs at Greenlawn, New York, through December 2037, with $22.5 million in fiscal 2027 aircraft procurement funds obligated.",
+      "you": "",
+      "ref": "u-20261214-bae-systems-lands-421m-air-force-iff-contract-for-"
+    },
+    {
+      "tag": "Counter-drone & directed energy",
+      "h": "D-Fend Solutions Wins $200M JIATF 401 Counter-Drone IDIQ Contract",
+      "what": "D-Fend Solutions will add radio frequency cyber-takeover drone defense to JIATF 401's marketplace under a firm-fixed-price award.",
+      "you": "",
+      "ref": "u-20261214-d-fend-solutions-wins-200m-jiatf-401-counter-drone"
+    },
+    {
+      "tag": "Missile defense & Golden Dome",
+      "h": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
+      "what": "VIENNA — The NATO Support and Procurement Agency has awarded COMLOG, a German-based joint venture of Raytheon and MBDA Deutschland, a €2.42 billion ($2.6 billion) contract to produce Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sweden,…",
+      "you": "MBDA Deutschland has $2.6B on GEM-T. A rival has to unseat that incumbent to win the next lot.",
+      "ref": "u-20261215-four-european-nations-order-patriot-interceptors-w"
+    },
+    {
+      "tag": "Allies & theaters",
+      "h": "Planet expands European footprint with new military contract",
+      "what": "WASHINGTON — Planet Labs' recent 450 million euro ($483 million) contract from an undisclosed European government customer will expand its operational footprint in Europe, the company said in its third quarter earnings report.",
+      "you": "",
+      "ref": "u-20261214-planet-expands-european-footprint-with-new-militar"
+    },
+    {
+      "tag": "Space",
+      "h": "One Stop Systems buys satellite computing firm NOVI Space for $32 million",
+      "what": "The acquisition gives the defense computing firm OSS a foothold in the military space market.",
+      "you": "",
+      "ref": "u-20261214-one-stop-systems-buys-satellite-computing-firm-nov"
+    }
+  ],
+  "watch": {
+    "h": "FY27 NDAA conference: robotics and autonomous systems combatant command",
+    "why": "Around December 15. Gives the Autonomous Warfare Command legal footing."
+  },
+  "idea": {
+    "h": "Counter-drone detection for critical infrastructure",
+    "why": "Sensor fusion and attribution software (RF, radar, acoustic, camera) for bases, data centers, stadiums, prisons and utilities. $14.4B FY27 counter-UAS line plus the base-defense pilot. Commercial sites legally can only detect and report drones, so software is what they buy."
+  },
+  "clips": [],
+  "auto": true
+}

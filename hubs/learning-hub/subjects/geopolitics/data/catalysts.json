@@ -1,0 +1,14 @@
+[
+  {
+    "id": "c-20261221-week-of-december-21-panama-canal-ship-traffic",
+    "d": "2026-12-21",
+    "approx": false,
+    "title": "Week of December 21 Panama Canal ship traffic",
+    "why": "Shows projected shipping volume and demand for the canal in the coming week.",
+    "sectors": [
+      "maritimeroutes",
+      "logisticsinfrastructure"
+    ],
+    "ref": "u-20261219-ship-traffic-through-the-panama-canal-week-of-dece"
+  }
+]

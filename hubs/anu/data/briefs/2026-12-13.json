@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-13",
+  "title": "Northrop grumman gets $86.9M for columbia, dreadnought missile launchers",
+  "big": "7 new stories. The new stories are led by missile defense; the top five are about counter-drone, missile defense, sensors, space, missiles and munitions.",
+  "stories": [
+    {
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "Northrop Grumman gets $86.9M for Columbia, Dreadnought missile launchers",
+      "what": "The U.S. Navy has awarded Northrop Grumman $86.9 million to keep building missile launcher hardware for the U.S. Columbia-class and British Dreadnought-class ballistic missile submarines, with work running through Jan. 8, 2032.",
+      "you": "",
+      "ref": "u-20261212-northrop-grumman-gets-86-9m-for-columbia-dreadnoug"
+    },
+    {
+      "tag": "Sensing, ISR & quantum",
+      "h": "U.S. Army awards University of Kansas $27.8M for MIMO radar research",
+      "what": "The U.S. Army has awarded the University of Kansas Center for Research a contract worth up to $27.8 million for fundamental research and development services supporting electromagnetic spectrum sensing, direction finding and multiple-input, multiple-output…",
+      "you": "",
+      "ref": "u-20261212-u-s-army-awards-university-of-kansas-27-8m-for-mim"
+    },
+    {
+      "tag": "Counter-drone & directed energy",
+      "h": "U.S. Army awards D-Fend $200 million for drone-hijacking defense tech",
+      "what": "The U.S. Army has awarded D-Fend Solutions a contract worth up to $200 million for its radio-frequency cyber takeover counter-drone technology, which seizes control of hostile drones and lands them rather than jamming or shooting them down.",
+      "you": "",
+      "ref": "u-20261212-u-s-army-awards-d-fend-200-million-for-drone-hijac"
+    },
+    {
+      "tag": "Space",
+      "h": "NASA and Northrop to develop SLS kick stage",
+      "what": "NASA and Northrop Grumman will develop a kick stage for the Space Launch System to enable future Orion missions to enter a low orbit around the moon.",
+      "you": "",
+      "ref": "u-20261212-nasa-and-northrop-to-develop-sls-kick-stage"
+    },
+    {
+      "tag": "Missile defense & Golden Dome",
+      "h": "Golden Dome funding request left out of shutdown deal",
+      "what": "The stopgap bill keeps the Pentagon funded through March 19 but leaves major Space Force investments dependent on existing appropriations and an unresolved fiscal 2027 budget.",
+      "you": "",
+      "ref": "u-20261212-golden-dome-funding-request-left-out-of-shutdown-d"
+    }
+  ],
+  "watch": {
+    "h": "FY27 NDAA conference: robotics and autonomous systems combatant command",
+    "why": "Around December 15. Gives the Autonomous Warfare Command legal footing."
+  },
+  "idea": {
+    "h": "Resilient mesh datalinks for swarms",
+    "why": "Low-probability-of-intercept mesh radios that keep swarms coordinated under jamming. Autonomy at scale needs links that survive. Fiber works for one drone, not a swarm."
+  },
+  "clips": [],
+  "auto": true
+}

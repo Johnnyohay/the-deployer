@@ -1,0 +1,76 @@
+[
+  {
+    "id": "i-20261217-transmission-upgrade-edge-computing-chips",
+    "t": "Transmission‑Upgrade Edge Computing Chips",
+    "what": "Position our next‑gen power‑management silicon as the de‑facto standard for new transmission projects, offering sub‑microsecond latency and built‑in redundancy for real‑time line monitoring. Highlight how our chips can be pre‑qualified for upcoming upgrades like MidAmerican Energy’s Buena Vista County project and National Grid’s Palmer‑to‑Ware line.",
+    "why": "A wave of transmission upgrades is being announced (MidAmerican Energy, National Grid, Kumasi, Kincardine) all within Dec 16‑17, creating immediate demand for smarter, more reliable line‑side electronics. These projects cite reliability and capacity expansion, directly aligning with our high‑performance, low‑power ASICs.",
+    "sectors": [
+      "transmission",
+      "gridmodernization",
+      "faboperations"
+    ],
+    "at": "2026-12-17"
+  },
+  {
+    "id": "i-20261217-battery-storage-power-conversion-platforms",
+    "t": "Battery‑Storage Power‑Conversion Platforms",
+    "what": "Introduce a modular power‑conversion platform that integrates AI‑driven state‑of‑charge forecasting and grid‑service participation, targeting large‑scale storage like France’s ancillary‑service batteries and China’s 100 MW/400 MWh vanadium flow plant. Emphasize the chip’s ability to handle high‑frequency charge‑discharge cycles while maintaining efficiency at scale.",
+    "why": "Recent announcements (France battery storage market growth, Marwynn’s solar‑plus‑storage PPA in Grenada, China’s grid‑forming vanadium flow battery) signal a rapid expansion of utility‑scale storage, demanding smarter converters and control silicon now.",
+    "sectors": [
+      "storage",
+      "energyitconvergence",
+      "chipsupplychain"
+    ],
+    "at": "2026-12-17"
+  },
+  {
+    "id": "i-20261217-smart-grid-cybersecurity-ai-edge-chips",
+    "t": "Smart‑Grid Cybersecurity & AI Edge Chips",
+    "what": "Develop a hardened AI edge processor optimized for smart‑grid cybersecurity workloads, enabling on‑device threat detection and rapid response without cloud latency. Position it as essential for projects highlighted in the Smart Grid Cybersecurity market forecast and AI‑driven grid pilots in Australia and Canada.",
+    "why": "The smart‑grid cybersecurity market is projected to hit $41 B (Dec 9) and AI‑centric grid initiatives are gaining traction (Canada smart‑grid investment, AI smart‑grid Australia Dec 8), creating a timely niche for secure, low‑power AI chips that can be produced in our fab’s next capacity expansion.",
+    "sectors": [
+      "gridmodernization",
+      "regulationpolicy",
+      "faboperations"
+    ],
+    "at": "2026-12-17"
+  },
+  {
+    "id": "i-20261210-secure-chip-ip-for-smart-grid-cybersecurity",
+    "t": "Secure Chip IP for Smart‑Grid Cybersecurity",
+    "what": "Position our next‑generation ASICs as the de‑facto security layer for emerging smart‑grid control networks. By integrating hardware‑rooted encryption and intrusion‑detection directly into power‑electronics chips, we create a differentiated moat for utilities upgrading their cyber defenses.",
+    "why": "The Smart Grid Cybersecurity market is projected to hit US$41.18 B (2026‑12‑09 openPR story), signalling a rapid spend surge as utilities harden digital substations. Coupling this with the heightened investor focus on GRID ETFs (2026‑12‑09 Yahoo Finance) makes security‑first silicon a timely revenue driver.",
+    "sectors": [
+      "energyitconvergence",
+      "chipsupplychain",
+      "regulationpolicy",
+      "faboperations"
+    ],
+    "at": "2026-12-10"
+  },
+  {
+    "id": "i-20261210-align-fab-capacity-with-grid-scale-storage-expansi",
+    "t": "Align Fab Capacity with Grid‑Scale Storage Expansion",
+    "what": "Scale fab output to meet the growing demand for high‑power, low‑latency chips that manage grid‑forming batteries and renewable‑integration inverters. Targeting the 100 MW/400 MWh vanadium flow battery in China (2026‑12‑04 PV Magazine) and OX2’s 1.1 GWh Finnish wind‑plus‑storage project (2026‑12‑03 Renewables Now) ensures a pipeline of volume orders.",
+    "why": "These projects illustrate a wave of multi‑gigawatt storage deployments that require advanced SiC and GaN power devices, while Brazil’s BRL 84 M transmission upgrade (2026‑12‑08 ad‑hoc‑news) underscores global grid reinforcement spending. Early fab reservation positions us ahead of the capacity crunch as utilities scramble for reliable power‑electronics.",
+    "sectors": [
+      "storage",
+      "transmission",
+      "faboperations",
+      "chipsupplychain"
+    ],
+    "at": "2026-12-10"
+  },
+  {
+    "id": "i-20261210-leverage-smart-grid-esg-funds-to-finance-fab-expan",
+    "t": "Leverage Smart‑Grid ESG Funds to Finance Fab Expansion",
+    "what": "Tie upcoming fab investments to ESG‑linked financing by highlighting our role in enabling clean‑grid technologies. Use the strong trading volume of the First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF (GRID) (2026‑12‑09 MarketBeat, 2026‑12‑08 Business Insider) as a market validation point for investors.",
+    "why": "The surge in GRID ETF activity reflects capital flowing into smart‑grid infrastructure, while Saudi Arabia’s 2026 Smart Grid rollout (2026‑12‑09 Hitachi Energy) signals policy support in a high‑growth region. Aligning fab funding with these ESG narratives unlocks lower‑cost capital and strategic partnerships.",
+    "sectors": [
+      "financingmarket",
+      "regulationpolicy",
+      "energyitconvergence"
+    ],
+    "at": "2026-12-10"
+  }
+]

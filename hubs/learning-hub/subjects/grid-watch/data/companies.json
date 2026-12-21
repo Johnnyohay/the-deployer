@@ -1,0 +1,247 @@
+[
+  {
+    "id": "pjm-interconnection",
+    "name": "PJM Interconnection",
+    "kind": "gridoperator",
+    "type": "Grid Operator",
+    "sectors": [
+      "transmission",
+      "gridmodernization",
+      "regulationpolicy"
+    ],
+    "about": "Regional transmission organization coordinating electricity movement across 13 states and D.C., managing the largest wholesale electricity market in the U.S.",
+    "aliases": [
+      "PJM"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "california-independent-system-operator",
+    "name": "California Independent System Operator",
+    "kind": "gridoperator",
+    "type": "Grid Operator",
+    "sectors": [
+      "transmission",
+      "storage",
+      "gridmodernization"
+    ],
+    "about": "Operates the high‑voltage grid in California, integrating large amounts of renewable generation and demand response.",
+    "aliases": [
+      "CAISO"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "electric-reliability-council-of-texas",
+    "name": "Electric Reliability Council of Texas",
+    "kind": "gridoperator",
+    "type": "Grid Operator",
+    "sectors": [
+      "transmission",
+      "regulationpolicy",
+      "gridmodernization"
+    ],
+    "about": "Manages Texas's isolated electric grid, notable for its deregulated market and recent reliability challenges.",
+    "aliases": [
+      "ERCOT"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "duke-energy",
+    "name": "Duke Energy",
+    "kind": "utility",
+    "type": "Utility",
+    "sectors": [
+      "generation",
+      "transmission",
+      "storage",
+      "financingmarket"
+    ],
+    "about": "One of the largest U.S. electric utilities, operating a diverse generation fleet and investing in battery storage projects.",
+    "aliases": [
+      "DUK"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "nextera-energy",
+    "name": "NextEra Energy",
+    "kind": "utility",
+    "type": "Utility",
+    "sectors": [
+      "generation",
+      "storage",
+      "gridmodernization",
+      "financingmarket"
+    ],
+    "about": "Leading renewable energy producer and utility, owner of Florida Power & Light, heavily expanding solar and wind capacity.",
+    "aliases": [
+      "NEE"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "southern-company",
+    "name": "Southern Company",
+    "kind": "utility",
+    "type": "Utility",
+    "sectors": [
+      "generation",
+      "transmission",
+      "regulationpolicy"
+    ],
+    "about": "Major southeastern U.S. utility with significant nuclear and coal assets, navigating decarbonization policies.",
+    "aliases": [
+      "SO"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "taiwan-semiconductor-manufacturing-company",
+    "name": "Taiwan Semiconductor Manufacturing Company",
+    "kind": "chipmaker",
+    "type": "Chipmaker",
+    "sectors": [
+      "faboperations",
+      "chipsupplychain",
+      "energyitconvergence"
+    ],
+    "about": "World's largest dedicated semiconductor foundry, operating multiple advanced fabs with high electricity demand.",
+    "aliases": [
+      "TSM",
+      "TSMC"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "intel-corporation",
+    "name": "Intel Corporation",
+    "kind": "chipmaker",
+    "type": "Chipmaker",
+    "sectors": [
+      "faboperations",
+      "chipsupplychain",
+      "energyitconvergence"
+    ],
+    "about": "Leading integrated device manufacturer expanding its own fabs in the U.S. to reduce supply chain reliance.",
+    "aliases": [
+      "INTC"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "samsung-electronics",
+    "name": "Samsung Electronics",
+    "kind": "chipmaker",
+    "type": "Chipmaker",
+    "sectors": [
+      "faboperations",
+      "chipsupplychain",
+      "energyitconvergence"
+    ],
+    "about": "Global electronics giant with semiconductor fabs in South Korea and the U.S., investing in advanced process nodes.",
+    "aliases": [
+      "SSNLF",
+      "Samsung"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "tsmc-fab-12-arizona",
+    "name": "TSMC Fab 12 (Arizona)",
+    "kind": "fab",
+    "type": "Fabrication Plant",
+    "sectors": [
+      "faboperations",
+      "energyitconvergence",
+      "financingmarket"
+    ],
+    "about": "TSMC's 300 mm wafer fab in Arizona, slated to begin production in 2024, representing a major U.S. chip manufacturing investment.",
+    "aliases": [
+      "TSMC Arizona"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "intel-fab-42-ohio",
+    "name": "Intel Fab 42 (Ohio)",
+    "kind": "fab",
+    "type": "Fabrication Plant",
+    "sectors": [
+      "faboperations",
+      "energyitconvergence",
+      "financingmarket"
+    ],
+    "about": "Intel's 2 nm‑capable fab in Ohio, part of a $20 B investment to boost U.S. advanced‑node capacity.",
+    "aliases": [
+      "Intel Ohio"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "samsung-austin-semiconductor",
+    "name": "Samsung Austin Semiconductor",
+    "kind": "fab",
+    "type": "Fabrication Plant",
+    "sectors": [
+      "faboperations",
+      "energyitconvergence",
+      "financingmarket"
+    ],
+    "about": "Samsung's 300 mm fab in Austin, Texas, focusing on 5 nm and advanced packaging technologies.",
+    "aliases": [
+      "SAS",
+      "Samsung Austin"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "federal-energy-regulatory-commission",
+    "name": "Federal Energy Regulatory Commission",
+    "kind": "regulator",
+    "type": "Regulator",
+    "sectors": [
+      "regulationpolicy",
+      "financingmarket",
+      "gridmodernization"
+    ],
+    "about": "U.S. agency overseeing interstate electricity transmission, market rules, and reliability standards.",
+    "aliases": [
+      "FERC"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "north-american-electric-reliability-corporation",
+    "name": "North American Electric Reliability Corporation",
+    "kind": "regulator",
+    "type": "Regulator",
+    "sectors": [
+      "regulationpolicy",
+      "gridmodernization",
+      "transmission"
+    ],
+    "about": "Ensures reliability of the bulk power system across North America through mandatory standards.",
+    "aliases": [
+      "NERC"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "european-commission-directorate-general-for-energy",
+    "name": "European Commission Directorate‑General for Energy",
+    "kind": "regulator",
+    "type": "Regulator",
+    "sectors": [
+      "regulationpolicy",
+      "gridmodernization",
+      "energyitconvergence"
+    ],
+    "about": "EU body shaping energy policy, grid integration, and semiconductor supply‑chain initiatives across member states.",
+    "aliases": [
+      "EC Energy"
+    ],
+    "latest": ""
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-28",
+  "title": "Argentina to get israeli ATMOS truck-mounted artillery",
+  "big": "7 new stories. Most came from ships and submarines, plus missiles and munitions; the top five are about ships and submarines, plus missiles and munitions.",
+  "stories": [
+    {
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "Argentina to get Israeli ATMOS truck-mounted artillery",
+      "what": "Argentina's army is getting Israeli truck-mounted artillery. The Ministry of Defense said the Argentine Army will add the ATMOS 155mm L52 howitzer made by Elbit Systems, after test-firing the competing systems with live ammunition.",
+      "you": "",
+      "ref": "u-20261128-argentina-to-get-israeli-atmos-truck-mounted-artil"
+    },
+    {
+      "tag": "Maritime & undersea autonomy",
+      "h": "Canada’s coast guard gets its first Arctic patrol ship",
+      "what": "The Canadian Coast Guard took delivery of CCGS Donjek on Friday in Halifax, the first of two Arctic and Offshore Patrol Ships built for the service by Irving Shipbuilding, the federal government said in a release.",
+      "you": "",
+      "ref": "u-20261128-canada-s-coast-guard-gets-its-first-arctic-patrol-"
+    },
+    {
+      "tag": "Drones & air autonomy",
+      "h": "Canada’s CU179 Peregrine drone spotted testing off Nanaimo",
+      "what": "A helicopter drone broadcasting the callsign NOMAD01 looped back and forth over the water off Nanoose Bay, British Columbia, on Friday at a ground speed of 11 knots (about 20 km/h), according to flight-tracking data shared by tech journalist Peter Vogel.",
+      "you": "",
+      "ref": "u-20261128-canada-s-cu179-peregrine-drone-spotted-testing-off"
+    },
+    {
+      "tag": "Maritime & undersea autonomy",
+      "h": "Putin raises flag on Russia’s first Zircon-armed submarine",
+      "what": "Russia has commissioned the Perm, a nuclear-powered attack submarine that Moscow says is the first to carry the Zircon hypersonic cruise missile as standard armament.",
+      "you": "",
+      "ref": "u-20261128-putin-raises-flag-on-russia-s-first-zircon-armed-s"
+    },
+    {
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "Missile wreck in Yemen looks like Saudi DF-15A, analyst says",
+      "what": "The burned-out remains of a large ballistic missile found in northern Yemen may have been fired by Saudi Arabia, not the Houthis, a weapons analyst said. Local residents reported the wreckage on Friday in the Barat al-Anan district of Al-Jawf Governorate.",
+      "you": "",
+      "ref": "u-20261128-missile-wreck-in-yemen-looks-like-saudi-df-15a-ana"
+    }
+  ],
+  "watch": {
+    "h": "Stopgap funding expires: FY27 appropriations or another CR",
+    "why": "December 11. Decides whether DAWG's $54.6B and Golden Dome's growth become real money."
+  },
+  "idea": {
+    "h": "Rare-earth-free drone motors",
+    "why": "Motors using ferrite or reluctance designs, or recycled magnets, for small drones and actuators. China controls heavy rare earths. A compliant motor is a chokepoint product every drone maker needs."
+  },
+  "clips": [],
+  "auto": true
+}

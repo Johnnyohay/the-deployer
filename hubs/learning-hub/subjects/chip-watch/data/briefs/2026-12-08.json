@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-08",
+  "title": "Today in chip manufacturing, AI demand and supply chains",
+  "big": "19 new stories since the last brief. The busiest areas: ai demand drivers and equipment & materials.",
+  "stories": [
+    {
+      "tag": "Chip Design & NPU",
+      "h": "Top 5 AI Accelerator and Custom-Silicon Leaders: Nvidia (NASDAQ:NVDA), Broadcom (NASDAQ:AVGO), AMD (NASDAQ:AMD), Marvell Technology (NASDAQ:MRVL), Astera Labs (NASDAQ:ALAB), Which Stands Out for Canadian Investors?",
+      "what": "Top 5 AI Accelerator and Custom-Silicon Leaders: Nvidia (NASDAQ:NVDA), Broadcom (NASDAQ:AVGO), AMD (NASDAQ:AMD), Marvell Technology (NASDAQ:MRVL), Astera Labs (NASDAQ:ALAB), Which Stands Out for Canadian Investors?",
+      "you": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+      "ref": "u-20261207-top-5-ai-accelerator-and-custom-silicon-leaders-nv"
+    },
+    {
+      "tag": "Equipment & Materials",
+      "h": "New Street upgrades ASML, Applied Materials, Lam and KLA to Buy within two minutes",
+      "what": "New Street upgrades ASML, Applied Materials, Lam and KLA to Buy within two minutes",
+      "you": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+      "ref": "u-20261207-new-street-upgrades-asml-applied-materials-lam-and"
+    },
+    {
+      "tag": "AI Demand Drivers",
+      "h": "Nvidia’s $89 billion in bets on four AI companies could boost chip demand but also expose it to AI-cycle risks.",
+      "what": "Nvidia’s $89 billion in bets on four AI companies could boost chip demand but also expose it to AI-cycle risks.",
+      "you": "This sector connects the final user (AI models) back to the hardware they need.",
+      "ref": "u-20261206-nvidia-s-89-billion-in-bets-on-four-ai-companies-c"
+    },
+    {
+      "tag": "Geopolitics & Export Controls",
+      "h": "Nvidia chip sellers prioritise US buyers amid tightening China restrictions",
+      "what": "Nvidia chip sellers prioritise US buyers amid tightening China restrictions",
+      "you": "This sector explains how political borders dictate who can access the world's best chips.",
+      "ref": "u-20261208-nvidia-chip-sellers-prioritise-us-buyers-amid-tigh"
+    }
+  ],
+  "watch": {
+    "h": "Huawei Ascend 960DT & 980 Launch",
+    "why": "Around January 1. First commercial availability of high-bandwidth AI accelerators designed to outpace NVIDIA Rubin."
+  },
+  "idea": {
+    "h": "AI Demand Drivers",
+    "why": "Shift capital allocation from pure data center real estate to 'Terafab-style' vertical integration, targeting the $100B+ infrastructure needs of hyperscalers like Amazon and Meta. With AWS cutting build times from 30 months to roughly 12 months due to supply constraints, the industry is pivoting toward custom silicon (Trainium, TPU) and on-site manufacturing capabilities to match AI compute velocity."
+  },
+  "auto": true
+}

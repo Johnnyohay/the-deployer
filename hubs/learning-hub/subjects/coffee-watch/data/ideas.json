@@ -1,0 +1,38 @@
+[
+  {
+    "id": "i-20261219-track-coffee-futures-volatility-and-currency-impac",
+    "t": "Track coffee futures volatility and currency impacts",
+    "what": "Set up a real‑time watch on Arabica futures price movements and USD strength, using technical alerts for resistance breaks and open‑interest shifts. Pair this with short‑covering signals to anticipate price rebounds before they hit broader markets.",
+    "why": "Dollar weakness spurred short covering in coffee futures (2026-12-17) and futures have slipped to three‑year lows in London and New York with declining open interest (2026-12-13, 2026-12-14). These combined signals suggest a near‑term price swing that can be leveraged for timing purchases or speculative trades.",
+    "sectors": [
+      "beanprices",
+      "bigroasters",
+      "supplychainlogistics"
+    ],
+    "at": "2026-12-19"
+  },
+  {
+    "id": "i-20261219-evaluate-climate-related-supply-risks-in-key-growi",
+    "t": "Evaluate climate‑related supply risks in key growing regions",
+    "what": "Map recent wildlife‑related incidents and climate stressors on coffee farms, then model their potential impact on yield and price volatility. Use this analysis to diversify sourcing or negotiate risk‑adjusted contracts with growers.",
+    "why": "A wild elephant killed a coffee plantation worker in Kodagu, highlighting increasing human‑wildlife conflict (2026-12-15, 2026-12-14). Simultaneously, Brazil’s Arabica harvest is progressing slowly, indicating broader climate pressures on supply (2026-12-14). These events signal rising climate and safety risks for production.",
+    "sectors": [
+      "climateweather",
+      "coffeeproduction",
+      "sustainabilitycertificat"
+    ],
+    "at": "2026-12-19"
+  },
+  {
+    "id": "i-20261219-study-roaster-diversification-into-food-service-co",
+    "t": "Study roaster diversification into food‑service concepts",
+    "what": "Analyze Third Wave Coffee’s expansion into dessert brands and its FY28 profitability roadmap to gauge how specialty roasters are integrating verticals beyond beans. Apply insights to identify emerging consumer trends and partnership opportunities.",
+    "why": "Third Wave Coffee is scaling a dessert brand and launching it in Mumbai (2026-12-17), signaling a strategic shift toward integrated café‑dessert experiences. This move reflects broader specialty coffee trends and consumer demand for experiential offerings (2026-12-15 national consumption rise).",
+    "sectors": [
+      "bigroasters",
+      "specialtycoffeetrends",
+      "consumerdemandconsumptio"
+    ],
+    "at": "2026-12-19"
+  }
+]

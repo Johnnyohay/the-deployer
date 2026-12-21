@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-15",
+  "title": "Today's pharma and drug briefing",
+  "big": "4 new stories since the last brief. The busiest areas: antimicrobial resistance and company activity.",
+  "stories": [
+    {
+      "tag": "Shortages",
+      "h": "Canada Menopause Drug Shortage Forces Patients to Ration Care",
+      "what": "Canada Menopause Drug Shortage Forces Patients to Ration Care",
+      "you": "Impacts hospital inventory and patient care, indicating risk of treatment delays.",
+      "ref": "u-20261213-canada-menopause-drug-shortage-forces-patients-to-"
+    },
+    {
+      "tag": "Company Activity",
+      "h": "STAT+: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more",
+      "what": "AstraZeneca is nearing a deal to acquire Rhythm Pharmaceuticals, which would complement its ongoing development efforts for anti-obesity GLP-1 drugs",
+      "you": "Signals strategic moves that reshape the competitive landscape.",
+      "ref": "u-20261214-stat-pharmalittle-we-re-reading-about-a-nearing-as"
+    },
+    {
+      "tag": "Antimicrobial Resistance",
+      "h": "New research fund opens to tackle Asia-Pacific health security on antimicrobial resistance",
+      "what": "New research fund opens to tackle Asia-Pacific health security on antimicrobial resistance",
+      "you": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+      "ref": "u-20261215-new-research-fund-opens-to-tackle-asia-pacific-hea"
+    },
+    {
+      "tag": "Antimicrobial Resistance",
+      "h": "International workshop tackles antimicrobial resistance with AI and big data",
+      "what": "International workshop tackles antimicrobial resistance with AI and big data",
+      "you": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+      "ref": "u-20261214-international-workshop-tackles-antimicrobial-resis"
+    }
+  ],
+  "watch": {
+    "h": "2027 DTP Marketing Trends webinar",
+    "why": "January 20. Provides insights into DTP marketing strategies for upcoming product launches."
+  },
+  "idea": {
+    "h": "Pricing Deal Impact Tracker",
+    "why": "Build a weekly pricing index that compares UK generic injectable price changes against US reference pricing after the UK‑US drug pricing deal announced on 2026‑12‑08. Overlay the index with volume data to spot price‑sensitive therapeutic classes and forecast margin shifts. The STAT story on 2026‑12‑08 reports the UK struck a controversial pricing deal with the US, prompting concerns about back‑fire effects; analysts need real‑time data to gauge how the agreement reshapes generic injectable pricing in Europe and North America."
+  },
+  "auto": true
+}

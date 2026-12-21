@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-01",
+  "title": "Startup tied to Donald Trump Jr. could get historic $15B Pentagon loan",
+  "big": "41 new stories. The new stories are led by drones; the top five are about AI and software, budget and policy, ships, space, missiles and munitions.",
+  "stories": [
+    {
+      "tag": "Budget, policy & acquisition reform",
+      "h": "Startup tied to Donald Trump Jr. could get historic $15B Pentagon loan",
+      "what": "In what would rank among the largest government loans in U.S. history, the Pentagon is considering extending $15 billion to a California-based startup with financial ties to Donald Trump Jr., according to interviews and records reviewed by ProPublica.",
+      "you": "",
+      "ref": "u-20261130-startup-tied-to-donald-trump-jr-could-get-historic"
+    },
+    {
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay",
+      "what": "General Atomics' YFQ-42A Vengeance Collaborative Combat Aircraft (CCA) drone has let loose its first weapon.",
+      "you": "",
+      "ref": "u-20261201-yfq-42a-vengeance-fires-its-first-missile-and-did-"
+    },
+    {
+      "tag": "Space",
+      "h": "Space Force wants commercial weather data. Congress should say yes.",
+      "what": "When I served as a Green Beret, the weather forecast was some of the most important intelligence we had — and the one we trusted least.",
+      "you": "",
+      "ref": "u-20261130-space-force-wants-commercial-weather-data-congress"
+    },
+    {
+      "tag": "Maritime & undersea autonomy",
+      "h": "George Washington Carrier Strike Group Now in the South China Sea",
+      "what": "Nimitz-class aircraft carrier USS George Washington (CVN-73) transits the Singapore Strait, Nov. 29, 2026. US Navy photo.",
+      "you": "",
+      "ref": "u-20261130-george-washington-carrier-strike-group-now-in-the-"
+    },
+    {
+      "tag": "AI, software & command and control",
+      "h": "Palantir’s $300 million Poland deal expands military AI footprint",
+      "what": "Proliferation of satellite imagery and other intelligence sources is fueling demand for automated analysis.",
+      "you": "",
+      "ref": "u-20261130-palantir-s-300-million-poland-deal-expands-militar"
+    }
+  ],
+  "watch": {
+    "h": "Stopgap funding expires: FY27 appropriations or another CR",
+    "why": "December 11. Decides whether DAWG's $54.6B and Golden Dome's growth become real money."
+  },
+  "idea": {
+    "h": "Ukraine-to-NATO technology licensing bridge",
+    "why": "Licenses combat-proven Ukrainian designs (ground robots, interceptors, software) and handles compliance and US or EU production. About 300 Ukrainian ground-drone firms and 500 FPV makers are looking for export routes; Brave1 is certifying exports."
+  },
+  "clips": [],
+  "auto": true
+}

@@ -3,7 +3,8 @@
  * The page sends a request here; the relay keeps it in a queue (a Durable Object), and the hub's
  * inbox workflow on GitHub collects it every few seconds (GET /queue). No GitHub key anywhere.
  *
- *   POST /learn  {what, who, goal, name, sources, youtube, documents}  → {rid, key}
+ *   POST /learn  {hub, what, who, goal, name, sources, youtube, documents}  → {rid, key}
+ * One relay serves every hub in the repository (hubs/<hub>/); each request names its hub.
  *   POST /build  {rid, key, keep: ["n0", "y1", …]}                       → {ok}
  *   POST /daily  {rid, key, credential}  (a Google sign-in ID token)      → {ok}
  *
@@ -86,9 +87,11 @@ export default {
       const fields = {};
       for (const [k, max] of Object.entries(LIMITS)) fields[k] = String(body[k] ?? "").trim().slice(0, max);
       if (fields.what.length < 3) return reply(headers, 400, { error: "Say what you want to follow." });
+      const hub = String(body.hub || "");
+      if (!/^[a-z0-9][a-z0-9-]{0,59}$/.test(hub)) return reply(headers, 400, { error: "Which hub? (the page sends it)" });
       const rid = random(8), key = random(24), keyHash = await sha256(key);
-      await setReq(env, rid, { keyHash, at: Date.now() });
-      const res = await enqueue(env, "web-learn", { rid, keyHash, fields });
+      await setReq(env, rid, { keyHash, hub, at: Date.now() });
+      const res = await enqueue(env, "web-learn", { rid, hub, keyHash, fields });
       return reply(headers, 200, { rid, key });
     }
 
@@ -98,7 +101,7 @@ export default {
       if (status.built) return reply(headers, 200, { ok: true, already: true }); // a second click: already building
       await setReq(env, body.rid, { built: Date.now() });
       const keep = (Array.isArray(body.keep) ? body.keep : []).filter((k) => /^[a-z]\d{1,3}$/.test(k)).slice(0, 200);
-      const res = await enqueue(env, "web-build", { rid: body.rid, keep: keep.join(",") });
+      const res = await enqueue(env, "web-build", { rid: body.rid, hub: status.hub, keep: keep.join(",") });
       return res.ok ? reply(headers, 200, { ok: true }) : reply(headers, 502, { error: `GitHub refused the request (${res.status}).` });
     }
 
@@ -112,7 +115,7 @@ export default {
       if (!info || info.aud !== env.GOOGLE_CLIENT_ID || String(info.email_verified) !== "true") return reply(headers, 401, { error: "Google sign-in didn't go through. Try again." });
       // Only a hash of the email is stored (the repository is public).
       const owner = await sha256(String(info.email).toLowerCase());
-      const out = await enqueue(env, "web-daily", { rid: body.rid, subject: body.subject, owner });
+      const out = await enqueue(env, "web-daily", { rid: body.rid, hub: status.hub, subject: body.subject, owner });
       return out.ok ? reply(headers, 200, { ok: true }) : reply(headers, 502, { error: `GitHub refused the request (${out.status}).` });
     }
     return reply(headers, 404, { error: "Unknown path." });

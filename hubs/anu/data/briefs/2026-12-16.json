@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-16",
+  "title": "Full spectrum operations books $110M Air Force C2SET training contract",
+  "big": "53 new stories. The new stories are led by drones; the top five are about drones, capital markets, missile defense, budget and policy, space.",
+  "stories": [
+    {
+      "tag": "Drones & air autonomy",
+      "h": "Full Spectrum Operations Books $110M Air Force C2SET Training Contract",
+      "what": "FSO will upgrade an Air Force simulation training environment with Omni Federal, KBR and Radius Method as subcontractors.",
+      "you": "",
+      "ref": "u-20261215-full-spectrum-operations-books-110m-air-force-c2se"
+    },
+    {
+      "tag": "Missile defense & Golden Dome",
+      "h": "NATO places $2.7 billion order for Patriot interceptors from RTX, MBDA joint venture",
+      "what": "The NATO Support and Procurement Agency (NSPA) awarded the deal under a five-year framework agreement with COMLOG, in an attempt to fast-track orders for Germany, the Netherlands, Spain and Sweden.",
+      "you": "",
+      "ref": "u-20261215-nato-places-2-7-billion-order-for-patriot-intercep"
+    },
+    {
+      "tag": "Capital: VC, M&A & IPOs",
+      "h": "FCC approves Rocket Lab’s $8 billion acquisition of Iridium",
+      "what": "Rocket Lab said it has received all required regulatory approvals and expects the acquisition to close Dec. 17, subject to customary closing conditions.",
+      "you": "",
+      "ref": "u-20261215-fcc-approves-rocket-lab-s-8-billion-acquisition-of"
+    },
+    {
+      "tag": "Budget, policy & acquisition reform",
+      "h": "Report to Congress on U.S. Southern Command",
+      "what": "The following is the Dec. 4, 2026, Congressional Research Service report, U.S. Southern Command.",
+      "you": "",
+      "ref": "u-20261215-report-to-congress-on-u-s-southern-command"
+    },
+    {
+      "tag": "Space",
+      "h": "Terma acquires Space Inventor, eyes European defense market",
+      "what": "ATLANTA – Danish defense and technology company Terma has purchased small satellite builder Space Inventor in a deal exceeding 100 million euros ($107.6 million), aimed at bolstering the company's stake in the growing European defense market.",
+      "you": "",
+      "ref": "u-20261215-terma-acquires-space-inventor-eyes-european-defens"
+    }
+  ],
+  "watch": {
+    "h": "DoD ban on Chinese, Russian, Iranian and North Korean rare-earth magnets takes effect",
+    "why": "January 1. Suppliers without compliant magnets fall out of programs."
+  },
+  "idea": {
+    "h": "Synthetic data and test & evaluation for autonomy",
+    "why": "Simulation and synthetic sensor data to train and certify autonomy when GPS is denied and radios are jammed. New autonomy policy (the June 2026 memo, CSIS definitions) means systems need verification evidence, and the new command gets test powers."
+  },
+  "clips": [],
+  "auto": true
+}

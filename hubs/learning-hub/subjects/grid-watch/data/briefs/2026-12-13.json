@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-13",
+  "title": "Today's Grid Watch Briefing",
+  "big": "2 new stories since the last brief. The busiest areas: grid modernization.",
+  "stories": [
+    {
+      "tag": "Grid Modernization",
+      "h": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (NASDAQ:GRID) Stock Short Interest Rises 198.6%",
+      "what": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (NASDAQ:GRID) Stock Short Interest Rises 198.6%",
+      "you": "Modern grid tech improves reliability, a critical factor for continuous‑run semiconductor lines",
+      "ref": "u-20261212-first-trust-nasdaq-clean-edge-smart-grid-infrastru"
+    },
+    {
+      "tag": "Grid Modernization",
+      "h": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
+      "what": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
+      "you": "Modern grid tech improves reliability, a critical factor for continuous‑run semiconductor lines",
+      "ref": "u-20261211-xtrackers-electrification-technologies-smart-grid-"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "Align Fab Capacity with Grid‑Scale Storage Expansion",
+    "why": "Scale fab output to meet the growing demand for high‑power, low‑latency chips that manage grid‑forming batteries and renewable‑integration inverters. Targeting the 100 MW/400 MWh vanadium flow battery in China (2026‑12‑04 PV Magazine) and OX2’s 1.1 GWh Finnish wind‑plus‑storage project (2026‑12‑03 Renewables Now) ensures a pipeline of volume orders. These projects illustrate a wave of multi‑gigawatt storage deployments that require advanced SiC and GaN power devices, while Brazil’s BRL 84 M transmission upgrade (2026‑12‑08 ad‑hoc‑news) underscores global grid reinforcement spending. Early fab reservation positions us ahead of the capacity crunch as utilities scramble for reliable power‑electronics."
+  },
+  "auto": true
+}

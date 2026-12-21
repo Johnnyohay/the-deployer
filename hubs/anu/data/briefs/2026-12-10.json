@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-10",
+  "title": "Amid Iranian threat, underwater drones ‘only thing’ clearing mines",
+  "big": "72 new stories. The new stories are led by space; the top five are about drones, capital markets, counter-drone, allies, ships and submarines.",
+  "stories": [
+    {
+      "tag": "Drones & air autonomy",
+      "h": "Amid Iranian threat, underwater drones ‘only thing’ clearing mines: Navy secretary",
+      "what": "US and allied Mine Countermeasures ships aren't survivable in contested environments, the acting Navy Secretary said, and even helicopters towing acoustic sleds would get shot down.",
+      "you": "",
+      "ref": "u-20261209-amid-iranian-threat-underwater-drones-only-thing-c"
+    },
+    {
+      "tag": "Maritime & undersea autonomy",
+      "h": "Amentum to Boost Navy Readiness Under $700M Contract",
+      "what": "Amentum will support Navy live, virtual and constructive training under the potential five-year, $700M NITE II contract.",
+      "you": "",
+      "ref": "u-20261209-amentum-to-boost-navy-readiness-under-700m-contrac"
+    },
+    {
+      "tag": "Counter-drone & directed energy",
+      "h": "BAE Systems Lands 2nd Air Force Order to Develop Dual-Mode APKWS for Counter-UAS Missions",
+      "what": "The $145 million IDIQ contract supports BAE Systems' development of a higher-volume, lower-cost option for defeating drone threats.",
+      "you": "",
+      "ref": "u-20261209-bae-systems-lands-2nd-air-force-order-to-develop-d"
+    },
+    {
+      "tag": "Capital: VC, M&A & IPOs",
+      "h": "Atom Computing to Advance Fault-Tolerant Quantum Deployment With $355M Series D",
+      "what": "Atom Computing will use the new capital to expand manufacturing and field its quantum computers for government and enterprise users.",
+      "you": "",
+      "ref": "u-20261209-atom-computing-to-advance-fault-tolerant-quantum-d"
+    },
+    {
+      "tag": "Allies & theaters",
+      "h": "U.S. Navy and Japan order new towed sonar arrays from Lockheed Martin",
+      "what": "Lockheed Martin will build a new batch of TB-37A Multi-Function Towed Arrays, the long sonar receivers that U.S. Navy destroyers drag behind them to hunt submarines, under a $40.8 million contract that also covers sets for Japan.",
+      "you": "The Navy has $40.8 million on TB-37A. A rival has to unseat that incumbent to win the next lot.",
+      "ref": "u-20261209-u-s-navy-and-japan-order-new-towed-sonar-arrays-fr"
+    }
+  ],
+  "watch": {
+    "h": "Stopgap funding expires: FY27 appropriations or another CR",
+    "why": "December 11. Decides whether DAWG's $54.6B and Golden Dome's growth become real money."
+  },
+  "idea": {
+    "h": "Low-cost interceptor drone",
+    "why": "An autonomous interceptor under $5k for Shahed-class and FPV drones. Ukraine proved the concept, and Japan, the Gulf and US bases are buying. The cost-exchange crisis is acute."
+  },
+  "clips": [],
+  "auto": true
+}

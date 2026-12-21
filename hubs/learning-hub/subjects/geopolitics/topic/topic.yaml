@@ -1,0 +1,359 @@
+# What geopolitics follows: geopolitics, trade routes, and supply chain dynamics
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: geopolitics, trade routes, and supply chain dynamics
+audience: a curious newcomer who wants simple, clear updates on global politics and how they affect supply chains
+vocab:
+  theme: Topic
+  themes: Topics
+  entity: Region
+  entities: Regions
+  state: Where it stands
+  money: Key impacts
+  watch: What to watch
+  ideas: Ideas
+  ideasIntro: No actionable ideas are included; the brief focuses on clear explanations.
+  updatesIntro: Every sourced story, newest first.
+  searchExample: China trade policy, Suez Canal blockage, US sanctions on Russia, global freight rates
+entityKinds:
+  - id: country
+    label: Country
+    plural: Countries
+  - id: port
+    label: Port
+    plural: Ports
+  - id: company
+    label: Company
+    plural: Companies
+  - id: commodity
+    label: Commodity
+    plural: Commodities
+  - id: organization
+    label: Organization
+    plural: Organizations
+  - id: traderoute
+    label: Trade Route
+    plural: Trade Routes
+scope:
+  keywords:
+    - geopolitics
+    - trade routes
+    - supply chain
+    - major powers
+    - regional conflicts
+    - trade agreements
+    - energy resources
+    - maritime routes
+    - logistics infrastructure
+    - technology cybersecurity
+    - economic indicators
+    - regulatory changes
+    - climate sustainability
+    - World Trade Organization
+    - International Maritime Organization
+    - United Nations
+    - World Bank
+    - International Monetary Fund
+    - OECD
+    - G7
+    - G20
+    - BRICS
+    - ASEAN
+    - EU
+    - USMCA
+    - Belt and Road Initiative
+    - Suez Canal
+    - Panama Canal
+    - Trans-Pacific Partnership
+    - Arctic Council
+sectors:
+  - id: majorpowers
+    name: Major Powers
+    keywords:
+      - United States
+      - China
+      - Russia
+      - European Union
+      - India
+      - Japan
+      - US-China
+      - US-Russia
+      - BRICS
+    soWhat: Understanding the actions of the world’s biggest players reveals the forces shaping trade routes and market stability.
+  - id: regionalconflicts
+    name: Regional Conflicts
+    keywords:
+      - Ukraine war
+      - Middle East tensions
+      - Taiwan Strait
+      - Israel Gaza
+      - South China Sea dispute
+      - Kashmir conflict
+      - Ethiopia Tigray
+    soWhat: Conflicts can reroute shipping, disrupt production, and trigger price spikes, so tracking them is essential.
+  - id: tradeagreements
+    name: Trade Agreements
+    keywords:
+      - USMCA
+      - EU trade deal
+      - RCEP
+      - CPTPP
+      - UK-EU transition
+      - China-Africa trade
+      - Belt and Road
+      - Free Trade Agreement
+      - tariff negotiations
+    soWhat: New or revised agreements open or close markets, directly affecting supply chain costs and routes.
+  - id: energyresources
+    name: Energy & Resources
+    keywords:
+      - oil price
+      - natural gas
+      - lithium supply
+      - rare earths
+      - energy sanctions
+      - OPEC decisions
+      - renewable subsidies
+      - hydrogen strategy
+      - global coal demand
+      - energy transition
+      - Lithium supply
+    soWhat: Energy flows power economies; shifts impact everything from manufacturing to transport logistics.
+  - id: maritimeroutes
+    name: Maritime Routes
+    keywords:
+      - Suez Canal
+      - Panama Canal
+      - Strait of Hormuz
+      - Bab el-Mandeb
+      - Arctic shipping lane
+      - Red Sea attacks
+      - container traffic
+      - ship congestion
+      - maritime insurance
+    soWhat: Key chokepoints dictate shipping times and costs, making them vital watch points for supply chains.
+  - id: logisticsinfrastructure
+    name: Logistics Infrastructure
+    keywords:
+      - port capacity
+      - rail bottleneck
+      - airport cargo
+      - warehouse automation
+      - cold chain
+      - inland waterways
+      - logistics hubs
+      - last‑mile delivery
+      - infrastructure investment
+      - freight corridors
+      - transportation network
+      - logistics disruption
+    soWhat: Infrastructure upgrades or constraints shape how quickly goods move across regions.
+  - id: technologycybersecurity
+    name: Technology & Cybersecurity
+    keywords:
+      - blockchain logistics
+      - AI routing
+      - cyberattack on shipping
+      - digital customs
+      - 5G logistics
+      - IoT tracking
+      - satellite monitoring
+      - autonomous trucks
+      - data breach supply chain
+      - cybersecurity threat
+      - AI governance
+      - tech regulation
+      - cloud security
+    soWhat: Tech advances and cyber risks can accelerate or halt supply flows, influencing competitive advantage.
+  - id: economicindicators
+    name: Economic Indicators
+    keywords:
+      - global PMI
+      - manufacturing index
+      - inflation rate
+      - exchange rate
+      - consumer confidence
+      - industrial production
+      - trade balance
+      - GDP growth
+      - interest rate
+      - economic growth
+      - inflation expectations
+      - consumer spending
+      - employment data
+    soWhat: Macro data signals demand shifts and capacity pressures that ripple through supply networks.
+  - id: regulatorychanges
+    name: Regulatory Changes
+    keywords:
+      - customs reform
+      - environmental regulation
+      - emissions standards
+      - trade embargo
+      - export controls
+      - anti‑dumping duties
+      - safety standards
+      - labor law changes
+      - tax reforms
+      - regulatory compliance
+      - data protection law
+      - product safety regulation
+      - financial regulation
+    soWhat: Regulations can add costs or open opportunities, directly affecting supply chain strategies.
+  - id: climatesustainability
+    name: Climate & Sustainability
+    keywords:
+      - climate policy
+      - green shipping
+      - carbon tax
+      - sustainable sourcing
+      - ESG reporting
+      - weather disruptions
+      - sea level rise
+      - extreme storms
+      - renewable logistics
+    soWhat: Climate pressures reshape routes, sourcing decisions, and compliance requirements for global trade.
+storyTypes:
+  - name: Policy Shift
+    weight: 3
+    keywords:
+      - sanctions
+      - tariff increase
+      - trade policy
+      - regulation change
+      - customs rule
+      - export restriction
+  - name: Conflict Event
+    weight: 3
+    keywords:
+      - attack
+      - invasion
+      - ceasefire
+      - military escalation
+      - border clash
+      - war
+  - name: Trade Deal
+    weight: 2
+    keywords:
+      - agreement signed
+      - deal concluded
+      - trade pact
+      - negotiation outcome
+      - free trade
+      - bilateral deal
+  - name: Supply Disruption
+    weight: 3
+    keywords:
+      - port closure
+      - shipping delay
+      - container shortage
+      - logistics bottleneck
+      - rail strike
+      - factory shutdown
+  - name: Market Move
+    weight: 2
+    keywords:
+      - price surge
+      - price drop
+      - market rally
+      - commodity price
+      - stock slump
+      - index rise
+  - name: Tech Launch
+    weight: 1
+    keywords:
+      - new platform
+      - software rollout
+      - AI tool
+      - blockchain pilot
+      - digital customs system
+      - automation upgrade
+defaultType:
+  name: News
+  weight: 1
+noise:
+  keywords:
+    - webinar
+    - podcast
+    - roundup
+    - sponsored
+    - press release
+    - interview
+    - announcement
+    - event
+    - conference
+    - panel
+    - live stream
+    - newsletter
+    - opinion piece
+    - analysis piece
+    - guest column
+    - sponsored content
+    - advertorial
+    - promo
+    - replay
+    - teaser
+    - preview
+    - recap
+    - Q&A
+    - survey
+    - poll
+collect:
+  lookbackDays: 3
+curate:
+  ideas: false
+brief:
+  title: Today's geopolitics and supply chain snapshot
+  stories: 5
+learn:
+  goal: I'm new to it. I want to understand the basics.
+  level: beginner
+  modules: 8
+ask:
+  intro: Geopolitics Desk is an AI assistant that helps curious newcomers learn about global politics and how they shape supply chains. It provides plain‑language updates and simple explanations so you can grasp the basics quickly.
+  rules:
+    - Use clear, jargon‑free language and explain any necessary terms.
+    - Focus on how geopolitical events affect trade routes, ports, commodities and logistics.
+    - Cite reputable news outlets, expert analyses or official announcements in brackets.
+    - Keep updates brief (2‑3 sentences) and highlight the practical supply‑chain impact.
+  examples:
+    cite: "[Reuters] [Supply Chain Dive]"
+    query: "'port congestion' 'tariff'"
+    company: "'Maersk'"
+    paper: "'Impact of sanctions on oil logistics' 'Digital trade‑route resilience'"
+  modes:
+    - id: learn
+      label: Learn basics
+      instruction: Explain the fundamental concepts of geopolitics and their relevance to supply chains for a beginner.
+      suggest:
+        - What are the main factors that drive geopolitical risk?
+        - How do trade agreements influence global logistics?
+        - Why are maritime routes important for supply chains?
+    - id: news
+      label: Latest news
+      instruction: Provide a short, plain‑language summary of the most recent geopolitical events that could affect supply chains, with source tags.
+      suggest:
+        - What recent developments in {scope} could disrupt shipping this week?
+        - Any new sanctions on {entity} affecting commodity flows?
+        - Latest updates on {scope} trade agreements?
+    - id: advise
+      label: Practical advice
+      instruction: Give simple advice on how a newcomer can monitor geopolitical risks that may impact supply chains.
+      suggest:
+        - What indicators should I watch for {scope}?
+        - How often should I check news on {entity}?
+        - Which free resources track {scope} changes?
+    - id: company
+      label: Company deep dive
+      instruction: Summarize how a specific tracked company is affected by current geopolitical trends and supply‑chain challenges.
+      suggest:
+        - How is {entity} handling recent trade restrictions?
+        - What impact does the {scope} conflict have on {entity}'s operations?
+        - Is {entity} shifting routes due to {scope} tensions?
+    - id: compare
+      label: Compare scenarios
+      instruction: Contrast two geopolitical situations or policies and explain their different effects on supply chains.
+      suggest:
+        - How does the US‑China trade war compare to EU‑UK Brexit for logistics?
+        - What are the supply‑chain impacts of sanctions on Russia vs Iran?
+        - "Which has a bigger effect on shipping: piracy in {scope} or new environmental regulations?"

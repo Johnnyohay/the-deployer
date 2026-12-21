@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-12",
+  "title": "L3Harris books $500M Army IDIQ contract for WESCAM counter-drone sensors",
+  "big": "50 new stories. The new stories are led by space; the top five are about drones, capital markets, counter-drone, budget and policy, space.",
+  "stories": [
+    {
+      "tag": "Counter-drone & directed energy",
+      "h": "L3Harris Books $500M Army IDIQ Contract for WESCAM Counter-Drone Sensors",
+      "what": "The JIATF 401 will field the L3Harris AI-enabled targeting systems to protect U.S. defense sites under the Domestic Shield initiative.",
+      "you": "",
+      "ref": "u-20261211-l3harris-books-500m-army-idiq-contract-for-wescam-"
+    },
+    {
+      "tag": "Budget, policy & acquisition reform",
+      "h": "Carnegie Robotics wins $605.7M deal for U.S. Army autonomous convoy trucks",
+      "what": "The U.S. Army has awarded Pittsburgh-based Carnegie Robotics a contract worth up to $605.7 million to produce and support the Autonomous Transport Vehicle System, the kit the service is fielding to let heavy logistics trucks drive themselves in convoys.",
+      "you": "",
+      "ref": "u-20261211-carnegie-robotics-wins-605-7m-deal-for-u-s-army-au"
+    },
+    {
+      "tag": "Drones & air autonomy",
+      "h": "Canada’s MQ-9B drone program adds $54.4M in U.S.-supplied hardware",
+      "what": "The U.S. Air Force has added $54.4 million to a General Atomics Aeronautical Systems contract for Canada's MQ-9B program, bringing the deal's cumulative face value to $155.8 million.",
+      "you": "General Atomics has $54.4 million on MQ-9B. A rival has to unseat that incumbent to win the next lot.",
+      "ref": "u-20261211-canada-s-mq-9b-drone-program-adds-54-4m-in-u-s-sup"
+    },
+    {
+      "tag": "Capital: VC, M&A & IPOs",
+      "h": "DSA Acquires Systems Technologies to Expand Advanced Tech, Engineering Capabilities",
+      "what": "The deal pairs DSA's AI, analytics and cybersecurity work with Systek's systems engineering, defense acquisition and C5ISR expertise.",
+      "you": "",
+      "ref": "u-20261211-dsa-acquires-systems-technologies-to-expand-advanc"
+    },
+    {
+      "tag": "Space",
+      "h": "Rocket Lab urges FCC to approve Iridium deal, details satellite upgrade plans",
+      "what": "In a letter to the FCC, Rocket Lab cites national security benefits of the acquisition and details plans to operate the Iridium network through a business called RL Space.",
+      "you": "",
+      "ref": "u-20261211-rocket-lab-urges-fcc-to-approve-iridium-deal-detai"
+    }
+  ],
+  "watch": {
+    "h": "FY27 NDAA conference: robotics and autonomous systems combatant command",
+    "why": "Around December 15. Gives the Autonomous Warfare Command legal footing."
+  },
+  "idea": {
+    "h": "Ukraine-to-NATO technology licensing bridge",
+    "why": "Licenses combat-proven Ukrainian designs (ground robots, interceptors, software) and handles compliance and US or EU production. About 300 Ukrainian ground-drone firms and 500 FPV makers are looking for export routes; Brave1 is certifying exports."
+  },
+  "clips": [],
+  "auto": true
+}

@@ -1,0 +1,77 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: Fierce Pharma
+    url: https://www.fiercepharma.com/rss.xml
+    tier: news
+  - name: STAT News - Pharma
+    url: https://www.statnews.com/feed/
+    tier: news
+  - name: BioPharma Dive
+    url: https://www.biopharmadive.com/feeds/news/
+    tier: news
+  # Academic articles and publications (added Dec 9): preprints and journals, tier research
+  - name: medRxiv - Infectious Diseases (preprints)
+    url: https://connect.medrxiv.org/medrxiv_xml.php?subject=Infectious_Diseases
+    tier: research
+  - name: medRxiv - Pharmacology and Therapeutics (preprints)
+    url: https://connect.medrxiv.org/medrxiv_xml.php?subject=Pharmacology_and_Therapeutics
+    tier: research
+  - name: The Lancet Infectious Diseases
+    url: https://www.thelancet.com/rssfeed/laninf_current.xml
+    tier: research
+  - name: Nature Reviews Drug Discovery
+    url: https://www.nature.com/nrd.rss
+    tier: research
+  - name: Antibiotics (MDPI, open access)
+    url: https://www.mdpi.com/rss/journal/antibiotics
+    tier: research
+  - name: Pharmaceutics (MDPI, open access)
+    url: https://www.mdpi.com/rss/journal/pharmaceutics
+    tier: research
+  - name: FDA - Drugs@FDA
+    googleNews: site:fda.gov ("FDA approval" OR "drug shortage" OR recall OR "price hike" OR "clinical trial results" OR acquisition)
+    tier: primary
+    lang: en-US
+  - name: FDA - Drug Shortages
+    googleNews: site:fda.gov ("FDA approval" OR "drug shortage" OR recall OR "price hike" OR "clinical trial results" OR acquisition)
+    tier: primary
+    lang: en-US
+  - name: FDA - Drug Safety Communications
+    googleNews: site:fda.gov ("FDA approval" OR "drug shortage" OR recall OR "price hike" OR "clinical trial results" OR acquisition)
+    tier: primary
+    lang: en-US
+  - name: "Google News: Approvals"
+    googleNews: '"FDA approval" OR "new drug approval" OR "generic approval" OR "NDA approved" OR "ANDA approved"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Shortages"
+    googleNews: '"drug shortage" OR "shortage alert" OR "supply shortage" OR "manufacturing shortage" OR "NDC shortage"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Safety & Recalls"
+    googleNews: recall OR "safety communication" OR "FDA safety alert" OR "drug recall" OR "withdrawn from market"
+    tier: news
+    lang: en-US
+  - name: "Google News: Pricing & Policy"
+    googleNews: '"price hike" OR "price increase" OR "pricing policy" OR "reimbursement change" OR "CMS payment"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Clinical Evidence"
+    googleNews: '"clinical trial results" OR "study shows" OR "phase 3 trial" OR "real-world evidence" OR "efficacy data"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Company Activity"
+    googleNews: acquisition OR merger OR partnership OR deal OR "license agreement"
+    tier: news
+    lang: en-US
+  - name: "Google News: Antimicrobial Resistance"
+    googleNews: '"antibiotic resistance" OR "antimicrobial resistance" OR "antimicrobial stewardship" OR "resistance trend" OR superbug'
+    tier: news
+    lang: en-US
+  - name: "Google News: Market Trends"
+    googleNews: '"sales growth" OR "market share" OR forecast OR "demand outlook" OR "volume increase"'
+    tier: news
+    lang: en-US

@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-18",
+  "title": "Today in chip manufacturing, AI demand and supply chains",
+  "big": "19 new stories since the last brief. The busiest areas: ai demand drivers and chip design & npu.",
+  "stories": [
+    {
+      "tag": "Equipment & Materials",
+      "h": "Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears",
+      "what": "Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears",
+      "you": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+      "ref": "u-20261218-applied-materials-soars-6-lam-research-up-7-as-chi"
+    },
+    {
+      "tag": "AI Demand Drivers",
+      "h": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+      "what": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+      "you": "This sector connects the final user (AI models) back to the hardware they need.",
+      "ref": "u-20261217-stock-market-today-dec-17-nvidia-jumps-on-renewed-"
+    },
+    {
+      "tag": "Chip Design & NPU",
+      "h": "MARVELL TECHNOLOGY (MRVL): Custom Silicon And Data-Centre Connectivity Underpin Ai Growth Narrative — What Investors Are Watching Next",
+      "what": "MARVELL TECHNOLOGY (MRVL): Custom Silicon And Data-Centre Connectivity Underpin Ai Growth Narrative — What Investors Are Watching Next",
+      "you": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+      "ref": "u-20261218-marvell-technology-mrvl-custom-silicon-and-data-ce"
+    }
+  ],
+  "watch": {
+    "h": "Huawei Ascend 960DT & 980 Launch",
+    "why": "Around January 1. First commercial availability of high-bandwidth AI accelerators designed to outpace NVIDIA Rubin."
+  },
+  "idea": {
+    "h": "Foundry Economics",
+    "why": "Advocate for a 'Tool-Led' strategy where clients like Google and Amazon stop squeezing TSMC's margins by directly funding ASML and Lam Research to accelerate EUV and high-NAT tool delivery. TSMC CEO C.C. Wei explicitly identified equipment shortages as the root cause of wafer supply bottlenecks, noting that customers are inadvertently delaying their own AI infrastructure by prioritizing foundry capacity over tooling."
+  },
+  "auto": true
+}

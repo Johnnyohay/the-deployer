@@ -1,11 +1,11 @@
 /**
- * deployer relay --repo <owner>/<hub> [--google-client-id <id>] [--origin <url>]
+ * deployer relay [--repo <owner>/<repo>] [--google-client-id <id>] [--origin <url>]
  *
- * Deploys the hub's relay (relay/worker.js) to the free Cloudflare Workers plan, so people
- * without a GitHub account can add subjects from the hub's page. One worker per hub, named
- * after it. Needs a Cloudflare login once on this computer: npx wrangler login.
- * Run inside the hub's folder to also write `relay:` (and `googleClientId:`) into hub.yaml;
- * the hub's next publish turns the page's web flow on.
+ * Deploys the relay (relay/worker.js) to the free Cloudflare Workers plan, so people without a
+ * GitHub account can add subjects from a hub's page. One relay serves every hub in the
+ * repository (each request names its hub). Needs a Cloudflare login once: npx wrangler login.
+ * Run inside a hub's folder (hubs/<hub>) to also write `relay:` (and `googleClientId:`) into
+ * its hub.yaml; the next publish turns the page's web flow on.
  */
 import { spawnSync } from "node:child_process";
 import { existsSync } from "node:fs";
@@ -18,7 +18,7 @@ const opt = (name: string) => { const i = args.indexOf(`--${name}`); return i >=
 const fail = (msg: string): never => { console.error(msg); process.exit(1); };
 
 const RELAY_DIR = fileURLToPath(new URL("../relay", import.meta.url));
-const repo = opt("repo") ?? process.env.GITHUB_REPOSITORY ?? fail("Which hub? deployer relay --repo <owner>/<hub>");
+const repo = opt("repo") ?? process.env.GITHUB_REPOSITORY ?? (spawnSync("gh", ["repo", "view", "--json", "nameWithOwner", "-q", ".nameWithOwner"], { encoding: "utf8" }).stdout?.trim() || fail("Which repository? deployer relay --repo <owner>/<repo>"));
 if (!/^[\w.-]+\/[\w.-]+$/.test(repo)) fail(`Not a repository: ${repo}`);
 const [owner, name] = repo.split("/");
 const origin = opt("origin") ?? `https://${owner.toLowerCase()}.github.io`;

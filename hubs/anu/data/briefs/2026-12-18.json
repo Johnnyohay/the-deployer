@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-18",
+  "title": "Fincantieri marine group awarded 4 landing ship mediums in $1.2B deal",
+  "big": "33 new stories. The new stories are led by drones; the top five are about drones, capital markets, counter-drone, missile defense, ships.",
+  "stories": [
+    {
+      "tag": "Maritime & undersea autonomy",
+      "h": "Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal",
+      "what": "Fincantieri Marine Group will build four McClung-class Landing Ship Mediums as part of a $1.2 billion deal with vessel construction manager TOTE Services, both companies announced on Friday morning.",
+      "you": "",
+      "ref": "u-20261218-fincantieri-marine-group-awarded-4-landing-ship-me"
+    },
+    {
+      "tag": "Counter-drone & directed energy",
+      "h": "DZYNE to Supply Army Counter-UAS Capabilities Under $500M Contract",
+      "what": "DZYNE's first order under the potential $500 million Army IDIQ covers Dronebuster handheld systems for Western Hemisphere Command.",
+      "you": "",
+      "ref": "u-20261218-dzyne-to-supply-army-counter-uas-capabilities-unde"
+    },
+    {
+      "tag": "Missile defense & Golden Dome",
+      "h": "Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics",
+      "what": "Raytheon has received a contract worth nearly $2 billion to supply new upgraded truck-based Patriot surface-to-air missile systems to Germany. The company says the improvements leverage lessons learned from the ongoing conflict in Ukraine.",
+      "you": "",
+      "ref": "u-20261218-germany-orders-new-highly-mobile-patriot-launchers"
+    },
+    {
+      "tag": "Capital: VC, M&A & IPOs",
+      "h": "Godspeed Capital Raises $1.4B for Fund IV",
+      "what": "Godspeed Capital will use its fourth fund to back defense and government companies owned by their founders and management teams.",
+      "you": "",
+      "ref": "u-20261218-godspeed-capital-raises-1-4b-for-fund-iv"
+    },
+    {
+      "tag": "Drones & air autonomy",
+      "h": "U.S. Air Force to replace 1980s pilot helmet in $83.4M deal",
+      "what": "The U.S. Air Force's next helmet for fighter pilots and other fixed-wing aircrew, which is due to replace a design from the 1980s under a contract worth up to $83.4 million, started as a project a team of acquisition officials picked minutes before a meeting…",
+      "you": "",
+      "ref": "u-20261218-u-s-air-force-to-replace-1980s-pilot-helmet-in-83-"
+    }
+  ],
+  "watch": {
+    "h": "DoD ban on Chinese, Russian, Iranian and North Korean rare-earth magnets takes effect",
+    "why": "January 1. Suppliers without compliant magnets fall out of programs."
+  },
+  "idea": {
+    "h": "GPS-denied navigation module ('Intel Inside' for drones)",
+    "why": "A small vision, inertial and terminal-guidance board any airframe maker can integrate; later, quantum-ready. Jamming is everywhere; most vendors can't build autonomy in-house. As airframes become commodities, the margin sits in components like this."
+  },
+  "clips": [],
+  "auto": true
+}

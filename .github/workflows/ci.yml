@@ -4,6 +4,7 @@ name: CI
 on:
   push:
     branches: [main]
+    paths-ignore: ["hubs/**"]
   pull_request:
 
 jobs:
@@ -15,10 +16,10 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - name: Lint the workflows (the template's too, since users get them as-is)
+      - name: Lint the workflows
         run: |
           bash <(curl -s https://raw.githubusercontent.com/rhysd/actionlint/v1.7.7/scripts/download-actionlint.bash) 1.7.7
-          ./actionlint .github/workflows/*.yml && (cd template && git init -q && ../actionlint)
+          ./actionlint .github/workflows/*.yml
       - run: npm ci
       - run: npm run typecheck
       - run: npm test

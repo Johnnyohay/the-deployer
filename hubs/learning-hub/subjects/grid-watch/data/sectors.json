@@ -1,0 +1,58 @@
+[
+  {
+    "id": "generation",
+    "heat": 1,
+    "state": "Radiant has received DOE authorization to advance its Kaleidos microreactor, the only microreactor cleared for a historic full‑power test. The startup aims to replace diesel generators with portable, plug‑in nuclear reactors. OX2 plans to couple Finnish wind farms with 1.1 GWh of battery storage to improve grid reliability.",
+    "money": "DOE authorization opens potential funding pathways for Radiant, though specific amounts remain undisclosed. OX2’s battery integration likely involves capital investment, but the story does not disclose funding details.",
+    "watch": "Monitor Radiant’s full‑power test schedule and any subsequent regulatory approvals that will determine commercial viability. Also watch for OX2’s progress on deploying the 1.1 GWh battery system and any regulatory or market signals that could affect its deployment.",
+    "briefedAt": "2026-12-18T16:38:42.178Z"
+  },
+  {
+    "id": "transmission",
+    "heat": 5,
+    "state": "The North of Kincardine transmission upgrade is moving forward, as reported by the Alloa Advertiser. In Kumasi, the transmission upgrade has been completed and full power restoration is expected this week, according to Modern Ghana and Ghanaian Times. ISA Energia Brasil announced a BRL 84 million investment in a transmission upgrade, highlighted by ad‑hoc‑news.de. MidAmerican Energy plans a transmission upgrade in Buena Vista County, and National Grid’s Palmer‑to‑Ware upgrade is slated to start in 2027.",
+    "money": "ISA Energia Brasil’s transmission upgrade is budgeted at BRL 84 million. No other financial figures were disclosed in the recent reports.",
+    "watch": "Monitor the completion of power restoration in Kumasi and the progress of the Kincardine upgrade. Also track the start of the Palmer‑to‑Ware upgrade in 2027 and the timeline of MidAmerican Energy’s Buena Vista County upgrade.",
+    "briefedAt": "2026-12-19T15:43:43.854Z"
+  },
+  {
+    "id": "storage",
+    "heat": 1,
+    "state": "China has connected a 100 MW/400 MWh grid‑forming vanadium flow battery storage plant, the first of its kind in the country. France's battery storage market is advancing, driven by increased demand for ancillary services and grid flexibility, according to recent market data. In Germany, a firm is offering support for battery storage projects in the LESCO and MEPCO regions to address surplus solar power and grid constraints.",
+    "money": "The 100 MW/400 MWh vanadium flow battery plant represents a significant capital investment, though the article does not disclose exact costs. The rise in battery storage incidents reported by Fast Company could lead to higher insurance premiums and regulatory compliance expenses for operators, potentially raising the overall cost of deploying grid‑scale battery projects.",
+    "watch": "Monitor regulatory responses to battery storage safety incidents and any new safety standards or inspection regimes that may be introduced. Track how France's growing ancillary services demand and German support initiatives influence market dynamics and project feasibility.",
+    "briefedAt": "2026-12-18T16:38:29.300Z"
+  },
+  {
+    "id": "gridmodernization",
+    "heat": 4,
+    "state": "GRID trades at $160.62 and its short interest rose 198.6% as of Dec 12 2026. WIRE.ST holds about $800 million in assets with a 0.45% expense ratio. Hitachi Energy’s Saudi Arabia Smart Grid 2026 plan calls for a $10 billion investment to integrate roughly 30 GW of renewable capacity. Smart grid upgrades in Indiana have already spared 330,000 outage hours, and Flock Energy and Octopus are targeting India’s Smart Grid Now program. Tata Power‑DDL has signed a five‑year MoU with Bhutan Power Corporation for smart‑grid, metering and EV charging cooperation, while Canada has announced new smart‑grid technology investments. The global smart‑grid cybersecurity market is projected to reach US$41.18 billion, and the Japan smart‑grid market is expected to reach US$372.43 billion.",
+    "money": "GRID price $160.62; WIRE.ST assets $800 million; Saudi project budget $10 billion; cybersecurity market forecast $41.18 billion; Japan market forecast $372.43 billion.",
+    "watch": "Watch investor flow into GRID and WIRE.ST as short interest and trading volume fluctuate; monitor progress of the Saudi $10 billion grid upgrade, India’s Smart Grid Now rollout, Bhutan MoU implementation, Canada’s new smart‑grid investment, and Hanoi’s digitalization milestones.",
+    "briefedAt": "2026-12-19T15:42:44.650Z"
+  },
+  {
+    "id": "regulationpolicy",
+    "heat": 1
+  },
+  {
+    "id": "financingmarket",
+    "heat": 5,
+    "state": "Marwynn Holdings’ subsidiary NexaCore has signed a 25‑year power purchase agreement for a proposed solar and battery storage project in Grenada.",
+    "money": "Key Financials: The 25‑year PPA establishes a long‑term revenue stream for the project, but the specific financial terms and project cost are not disclosed in the reports.",
+    "watch": "What to Watch: Follow the project’s regulatory approvals and construction milestones, which will determine when the power purchase agreement begins to generate revenue.",
+    "briefedAt": "2026-12-17T17:04:09.723Z"
+  },
+  {
+    "id": "faboperations",
+    "heat": 1
+  },
+  {
+    "id": "chipsupplychain",
+    "heat": 1
+  },
+  {
+    "id": "energyitconvergence",
+    "heat": 1
+  }
+]

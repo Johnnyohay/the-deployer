@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-08",
+  "title": "X-BAT VTOL “fighter” drone nears first flight",
+  "big": "25 new stories. The new stories are led by space; the top five are about AI and software, drones, allies, ships, space.",
+  "stories": [
+    {
+      "tag": "Drones & air autonomy",
+      "h": "X-BAT VTOL “Fighter” Drone Nears First Flight",
+      "what": "Shield AI is preparing to begin flight testing of its X-BAT jet-powered stealth 'fighter' drone, with the company expecting to progress from initial tethered operations to untethered flight in February or March 2027.",
+      "you": "",
+      "ref": "u-20261207-x-bat-vtol-fighter-drone-nears-first-flight"
+    },
+    {
+      "tag": "AI, software & command and control",
+      "h": "China’s Surging AI-Fueled ‘Kill Web’ Battle Networks Risk Eroding Key U.S. Military Advantage",
+      "what": "A member of the Senate Armed Services and Intelligence Committees has issued a stark new warning about China's expanding 'kill web' networks and the increasing infusion of artificial intelligence into those systems.",
+      "you": "",
+      "ref": "u-20261207-china-s-surging-ai-fueled-kill-web-battle-networks"
+    },
+    {
+      "tag": "Space",
+      "h": "Analysts expect SpaceX and Tesla merger talks to resurface, eventually",
+      "what": "ATLANTA – SpaceX and Tesla have discontinued discussions and dissolved a board-level special committee that was evaluating a merger between the two Elon Musk-led corporate giants, SpaceX announced in a Dec. 7 press release .",
+      "you": "",
+      "ref": "u-20261207-analysts-expect-spacex-and-tesla-merger-talks-to-r"
+    },
+    {
+      "tag": "Maritime & undersea autonomy",
+      "h": "British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier",
+      "what": "ROME — The British Royal Navy is to fly a Northrop Grumman Collaborative Combat Aircraft (CCA) from the deck of an aircraft carrier next year as it seeks jet-powered drones to fly alongside its F-35B fleet.",
+      "you": "",
+      "ref": "u-20261207-british-navy-to-launch-northrop-s-talon-combat-dro"
+    },
+    {
+      "tag": "Allies & theaters",
+      "h": "Trump ties shutdown to troop moves from Europe and Asia",
+      "what": "President Donald Trump said Monday that a government shutdown would force the United States to move troops out of Asia, Europe including Ukraine and NATO, and Africa, and to stop foreign aid to Ukraine, in a post on Truth Social.",
+      "you": "",
+      "ref": "u-20261207-trump-ties-shutdown-to-troop-moves-from-europe-and"
+    }
+  ],
+  "watch": {
+    "h": "Stopgap funding expires: FY27 appropriations or another CR",
+    "why": "December 11. Decides whether DAWG's $54.6B and Golden Dome's growth become real money."
+  },
+  "idea": {
+    "h": "Contract intelligence and capture agent for small vendors",
+    "why": "An LLM agent that watches SAM.gov, DIU, OTA consortia, budget documents and portfolio acquisition executives, matches openings to a product, and drafts responses. Thousands of new vendors are navigating DAWG and the new acquisition rules; turning valuations into orders is the stated test."
+  },
+  "clips": [],
+  "auto": true
+}

@@ -1,0 +1,139 @@
+[
+  {
+    "term": "Investigational New Drug (IND)",
+    "aliases": [
+      "IND"
+    ],
+    "topic": "main",
+    "short": "An IND authorizes a sponsor to begin human trials of a new drug.",
+    "long": "An Investigational New Drug (IND) application is the first formal step a pharmaceutical sponsor takes to test a new compound in humans. Submitted to the FDA, the IND includes pre‑clinical data, manufacturing information, and a proposed clinical trial protocol. The agency reviews it to ensure that the study design protects participant safety and that the drug’s quality is adequate. Only after the IND is cleared can investigators enroll volunteers and begin Phase I trials. For a data analyst, tracking IND submissions signals emerging therapies and potential future market entrants, helping anticipate shifts in pipeline activity and investment trends.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-09"
+  },
+  {
+    "term": "New Drug Application (NDA)",
+    "aliases": [
+      "NDA"
+    ],
+    "topic": "main",
+    "short": "An NDA is the formal request to the FDA to approve a new drug for market.",
+    "long": "The New Drug Application (NDA) is the comprehensive dossier a sponsor files with the FDA to request marketing approval for a new drug. It compiles all data from pre‑clinical studies, clinical trials (Phases I‑III), manufacturing processes, labeling, and safety monitoring. The FDA’s review team evaluates efficacy, safety, and product quality, often consulting advisory committees. Approval grants the right to sell the drug in the United States, usually with a specific label and post‑marketing requirements. Monitoring NDA submissions lets analysts gauge which products are nearing market entry, assess competitive landscapes, and forecast revenue impacts for manufacturers and payers.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-09"
+  },
+  {
+    "term": "Abbreviated New Drug Application (ANDA)",
+    "aliases": [
+      "ANDA"
+    ],
+    "topic": "main",
+    "short": "An ANDA seeks FDA approval to market a generic version of an already approved drug.",
+    "long": "An Abbreviated New Drug Application (ANDA) is filed to obtain FDA approval for a generic version of a drug that has already received a full NDA. Because the safety and efficacy of the reference product are already established, the ANDA focuses on demonstrating bioequivalence—showing that the generic delivers the same amount of active ingredient into the bloodstream as the brand‑name drug. Successful ANDA approval allows the generic to be marketed, typically at a lower price, increasing competition and reducing costs for patients and insurers. For analysts, the volume and timing of ANDA approvals reveal upcoming price pressures and market share shifts in therapeutic classes.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-09"
+  },
+  {
+    "term": "Drug Shortage",
+    "aliases": [
+      "Shortage"
+    ],
+    "topic": "main",
+    "short": "A drug shortage occurs when supply cannot meet patient demand for a medication.",
+    "long": "A drug shortage is declared when the supply of a medication cannot meet the current or projected demand, often due to manufacturing problems, raw material scarcity, or regulatory actions. Shortages can disrupt patient care, force clinicians to use less optimal alternatives, and increase healthcare costs. The FDA’s Drug Shortages Database tracks these events, providing information on the cause, expected duration, and mitigation strategies. Understanding shortage patterns helps analysts anticipate supply chain vulnerabilities, evaluate the impact on hospital inventories, and identify opportunities for alternative therapies or new entrants that could fill the gap.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-09"
+  },
+  {
+    "term": "Risk Evaluation and Mitigation Strategy (REMS)",
+    "aliases": [
+      "REMS"
+    ],
+    "topic": "main",
+    "short": "A REMS is a FDA‑mandated plan to manage known or potential risks of a drug.",
+    "long": "The Risk Evaluation and Mitigation Strategy (REMS) is a program the FDA may require for certain drugs with serious safety concerns to ensure that the benefits outweigh the risks. A REMS can include medication guides, communication plans, elements to assure safe use (such as prescriber certification), and controlled distribution systems. Sponsors must develop, implement, and report on the REMS, and the FDA monitors compliance. For a data analyst, REMS status can affect a drug’s market accessibility, prescribing patterns, and potential liability, making it a key factor when assessing the commercial viability of high‑risk therapies.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-09"
+  },
+  {
+    "term": "Biosimilar",
+    "aliases": [
+      "Biosimilar"
+    ],
+    "topic": "main",
+    "short": "A biosimilar is a biologic product highly similar to an already approved reference biologic.",
+    "long": "Biosimilars are biologic products that are highly similar to an already approved reference biologic, with no clinically meaningful differences in safety, purity, and potency. Because biologics are complex molecules produced in living cells, biosimilars undergo a rigorous comparability exercise, including analytical, non‑clinical, and clinical studies, rather than full efficacy trials. Regulatory pathways, such as the FDA’s 351(k) pathway, streamline approval while maintaining safety standards. Biosimilars can lower treatment costs and expand patient access, especially in oncology and autoimmune diseases. Analysts monitor biosimilar approvals and market uptake to gauge competitive pressure on originator biologics and forecast shifts in pricing and reimbursement.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-09"
+  },
+  {
+    "term": "AMR",
+    "aliases": [],
+    "topic": "main",
+    "short": "The ability of microorganisms to survive drugs that normally kill them, making infections harder to treat.",
+    "long": "Antimicrobial resistance (AMR) occurs when bacteria, viruses, fungi, or parasites evolve mechanisms that diminish the effectiveness of medicines designed to eliminate them. For a data analyst tracking generic injectable drugs, AMR matters because it drives demand for new formulations, influences regulatory pathways, and can trigger shortages of older products that become less useful. Surveillance data on AMR guide pricing, reimbursement, and market entry strategies, while resistance trends may prompt manufacturers to develop combination injectables or novel delivery systems. Understanding AMR helps anticipate shifts in prescribing patterns and the need for robust clinical evidence to support generic approvals in a landscape where efficacy against resistant strains is increasingly scrutinized.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-16"
+  },
+  {
+    "term": "WHO",
+    "aliases": [],
+    "topic": "main",
+    "short": "A United Nations agency that coordinates international public health efforts and sets global health standards.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-16",
+    "long": "The World Health Organization (WHO) is a United Nations specialized agency that coordinates international public‑health efforts, develops evidence‑based guidelines, and sets global health standards. In the pharmaceutical arena, WHO runs a Prequalification Programme that evaluates the quality, safety and efficacy of generic injectable medicines such as ceftriaxone before they can be procured by UN agencies. This endorsement signals that a product meets internationally recognised criteria, facilitating cross‑border procurement and inclusion in national essential‑medicine lists. For a data analyst tracking generic injectables, WHO prequalification status is a key indicator of market eligibility, regulatory acceptance, and potential demand in low‑and middle‑income countries."
+  },
+  {
+    "term": "WOAH",
+    "aliases": [
+      "OIE"
+    ],
+    "topic": "main",
+    "short": "An intergovernmental organization that sets standards for animal health and zoonotic disease surveillance worldwide.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-16",
+    "long": "The World Organisation for Animal Health (WOAH), formerly the OIE, is an intergovernmental body that sets standards for animal health, disease surveillance and the safe use of veterinary products worldwide. Its Terrestrial Code includes detailed requirements for the manufacturing, labeling and sterility testing of injectable veterinary medicines such as foot‑and‑mouth disease vaccines. When a generic injectable for livestock meets WOAH standards, it can be traded internationally and accepted by national veterinary authorities, reducing trade barriers. For an analyst monitoring generic injectables, WOAH conformity signals market access in the animal‑health sector, informs pricing benchmarks, and highlights regulatory risk linked to zoonotic disease control."
+  },
+  {
+    "term": "CDC",
+    "aliases": [],
+    "topic": "main",
+    "short": "The U.S. federal agency that monitors and responds to public health threats, including antimicrobial resistance.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-16",
+    "long": "The Centers for Disease Control and Prevention (CDC) is the United States federal agency responsible for protecting public health by monitoring disease trends, issuing guidance, and responding to health emergencies. In the context of injectable drugs, the CDC publishes antimicrobial‑stewardship recommendations that influence hospital protocols for intravenous antibiotics such as vancomycin. These guidelines affect prescribing patterns, inventory turnover, and the clinical evidence required for formulary inclusion. For a data analyst, CDC guidance provides a benchmark for demand forecasting, helps assess the impact of policy changes on generic injectable utilization, and highlights areas where safety or resistance concerns may drive market shifts."
+  },
+  {
+    "term": "GSK",
+    "aliases": [],
+    "topic": "main",
+    "short": "A multinational pharmaceutical company that develops vaccines and medicines, including injectable biologics.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-16"
+  },
+  {
+    "term": "NCDC",
+    "aliases": [],
+    "topic": "main",
+    "short": "A national public health institute that conducts disease surveillance and laboratory testing, often focusing on antimicrobial resistance.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-16"
+  },
+  {
+    "term": "ESBL",
+    "aliases": [],
+    "topic": "main",
+    "short": "Enzymes produced by some bacteria that break down a wide range of beta‑lactam antibiotics, leading to resistance.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-16"
+  },
+  {
+    "term": "GLASS",
+    "aliases": [],
+    "topic": "main",
+    "short": "A WHO‑run platform that collects and shares data on antimicrobial resistance worldwide.",
+    "long": "The Global Antimicrobial Resistance Surveillance System (GLASS) aggregates standardized data on resistant infections from participating countries, enabling comparisons across regions and time. For analysts of generic injectables, GLASS provides insight into which pathogens and drug classes are losing efficacy, informing market forecasts and the prioritization of development pipelines. Data from GLASS can also support regulatory submissions by demonstrating unmet medical need or justifying the clinical relevance of a generic product. By tracking trends in GLASS, stakeholders can anticipate shifts in prescribing behavior, potential policy changes, and investment opportunities aimed at addressing the most pressing resistance challenges.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-16"
+  }
+]

@@ -1,0 +1,20 @@
+name: Ask
+description: Ask a question; the answer comes from everything one subject has collected, with sources and a fact-check.
+title: "Ask: "
+body:
+  - type: input
+    id: hub
+    attributes:
+      label: Which hub
+      description: Its folder in hubs/. Leave empty for the hub of subjects.
+  - type: input
+    id: subject
+    attributes:
+      label: Which subject
+      description: Its name or id. Leave empty if your hub has only one.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true

@@ -1,0 +1,22 @@
+# How the site looks: its name and tabs
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+site:
+  name: radar
+  owner: Johnnyohay
+  tagline: Daily briefing on pharma markets, approvals, shortages and clinical insights
+desks:
+  - id: news
+    label: Today
+    page: ./
+    enabled: true
+  - id: videos
+    label: Watch
+    page: videos.html
+    enabled: true
+  - id: docs
+    label: Docs
+    page: docs.html
+    enabled: true
+flags: {}

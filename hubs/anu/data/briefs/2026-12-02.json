@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-02",
+  "title": "At the pier, off the grid: carrier john f. kennedy’s nuclear reactors power naval…",
+  "big": "64 new stories. The new stories are led by space; the top five are about drones, ground robots, manufacturing, ships, missiles and munitions.",
+  "stories": [
+    {
+      "tag": "Maritime & undersea autonomy",
+      "h": "At the Pier, Off the Grid: Carrier John F. Kennedy’s Nuclear Reactors Power Naval Station Norfolk",
+      "what": "ABOARD AIRCRAFT CARRIER JOHN F. KENNEDY — Two months into living at Naval Station Norfolk, the Navy's newest carrier is already pitching in with the utilities.",
+      "you": "",
+      "ref": "u-20261201-at-the-pier-off-the-grid-carrier-john-f-kennedy-s-"
+    },
+    {
+      "tag": "Drones & air autonomy",
+      "h": "Leidos Books $395M OTA Award for Air Force Weapons Testing at Eglin",
+      "what": "Leidos has been tapped to provide environmental surveys, instrumented vessels and threat surrogates for the Air Force's 96th Test Wing.",
+      "you": "",
+      "ref": "u-20261202-leidos-books-395m-ota-award-for-air-force-weapons-"
+    },
+    {
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "Company behind NORAD’s attack warning computers gets $84.5 million",
+      "what": "Amentum has won an $84.5 million sole-source task order to keep running and maintaining the computer systems that NORAD uses at Cheyenne Mountain to warn of missile, air and space attacks, through Dec. 20, 2027.",
+      "you": "Sole-source work through 2027 keeps NORAD on this program.",
+      "ref": "u-20261202-company-behind-norad-s-attack-warning-computers-ge"
+    },
+    {
+      "tag": "Ground robotics",
+      "h": "Lithuania signs $42.7M deal for new tank range near Belarus",
+      "what": "Lithuania has signed a contract worth more than $42.7 million (€39.3 million) to build a tank firing range at the Rūdninkai training area, where Germany is basing its new armored brigade, the country's defense ministry said Wednesday.",
+      "you": "",
+      "ref": "u-20261202-lithuania-signs-42-7m-deal-for-new-tank-range-near"
+    },
+    {
+      "tag": "Manufacturing & industrial base",
+      "h": "Sikorsky nabs $1.8 billion contract for new Coast Guard MH-60R helicopters",
+      "what": "Sikorsky is expected to begin manufacturing the helicopters immediately at multiple facilities, and an initial test flight is scheduled for 2028.",
+      "you": "Coast Guard has $1.8B on MH-60R. A rival has to unseat that incumbent to win the next lot.",
+      "ref": "u-20261201-sikorsky-nabs-1-8-billion-contract-for-new-coast-g"
+    }
+  ],
+  "watch": {
+    "h": "Stopgap funding expires: FY27 appropriations or another CR",
+    "why": "December 11. Decides whether DAWG's $54.6B and Golden Dome's growth become real money."
+  },
+  "idea": {
+    "h": "Resilient mesh datalinks for swarms",
+    "why": "Low-probability-of-intercept mesh radios that keep swarms coordinated under jamming. Autonomy at scale needs links that survive. Fiber works for one drone, not a swarm."
+  },
+  "clips": [],
+  "auto": true
+}

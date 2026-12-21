@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-15",
+  "title": "Today's Grid Watch Briefing",
+  "big": "3 new stories since the last brief. The busiest areas: transmission.",
+  "stories": [
+    {
+      "tag": "Transmission",
+      "h": "Major transmission upgrade moves forward north of Kincardine",
+      "what": "Major transmission upgrade moves forward north of Kincardine",
+      "you": "Transmission limits dictate where new fabs can be sited cost‑effectively",
+      "ref": "u-20261214-major-transmission-upgrade-moves-forward-north-of-"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "Secure Chip IP for Smart‑Grid Cybersecurity",
+    "why": "Position our next‑generation ASICs as the de‑facto security layer for emerging smart‑grid control networks. By integrating hardware‑rooted encryption and intrusion‑detection directly into power‑electronics chips, we create a differentiated moat for utilities upgrading their cyber defenses. The Smart Grid Cybersecurity market is projected to hit US$41.18 B (2026‑12‑09 openPR story), signalling a rapid spend surge as utilities harden digital substations. Coupling this with the heightened investor focus on GRID ETFs (2026‑12‑09 Yahoo Finance) makes security‑first silicon a timely revenue driver."
+  },
+  "auto": true
+}

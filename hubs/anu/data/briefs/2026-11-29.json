@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-29",
+  "title": "Saab to supply Ukraine with Giraffe 1X radars in $493M deal",
+  "big": "4 new stories. Most came from allies and space; the top five are about allies and space.",
+  "stories": [
+    {
+      "tag": "Allies & theaters",
+      "h": "Saab to supply Ukraine with Giraffe 1X radars in $493M deal",
+      "what": "Ukraine has signed a €450 million ($493 million) contract with Sweden's Saab for Giraffe 1X radars, which can spot drones, cruise missiles and incoming artillery rounds and give air defense crews a few extra seconds of warning.",
+      "you": "",
+      "ref": "u-20261129-saab-to-supply-ukraine-with-giraffe-1x-radars-in-4"
+    },
+    {
+      "tag": "Space",
+      "h": "Falcon 9 launches Cygnus cargo spacecraft to space station",
+      "what": "A Falcon 9 launched a Northrop Grumman Cygnus cargo spacecraft to the International Space Station as Northrop's efforts to resume its own launches of Cygnus face more delays.",
+      "you": "",
+      "ref": "u-20261129-falcon-9-launches-cygnus-cargo-spacecraft-to-space"
+    },
+    {
+      "tag": "Allies & theaters",
+      "h": "Poland would send troops to Baltics before Article 5: report",
+      "what": "Poland would send troops to a Baltic ally under Russian attack right away, without waiting for NATO to formally invoke its collective defense clause, two ministers in Prime Minister Donald Tusk's government told the Polish news site Onet.",
+      "you": "",
+      "ref": "u-20261129-poland-would-send-troops-to-baltics-before-article"
+    },
+    {
+      "tag": "Space",
+      "h": "Isar Aerospace moves forward with Canadian launch site",
+      "what": "Isar Aerospace is moving ahead with development of a launch site in Canada as European officials push for additional launch sites within and outside Europe.",
+      "you": "",
+      "ref": "u-20261128-isar-aerospace-moves-forward-with-canadian-launch-"
+    }
+  ],
+  "watch": {
+    "h": "Stopgap funding expires: FY27 appropriations or another CR",
+    "why": "December 11. Decides whether DAWG's $54.6B and Golden Dome's growth become real money."
+  },
+  "idea": {
+    "h": "Low-cost interceptor drone",
+    "why": "An autonomous interceptor under $5k for Shahed-class and FPV drones. Ukraine proved the concept, and Japan, the Gulf and US bases are buying. The cost-exchange crisis is acute."
+  },
+  "clips": [],
+  "auto": true
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-17",
+  "title": "Today in chip manufacturing, AI demand and supply chains",
+  "big": "4 new stories since the last brief. The busiest areas: ai demand drivers and chip design & npu.",
+  "stories": [
+    {
+      "tag": "Chip Design & NPU",
+      "h": "Chinese Military Unit Sought Nvidia H100 Chips Despite U.S. Export Controls",
+      "what": "Chinese Military Unit Sought Nvidia H100 Chips Despite U.S. Export Controls",
+      "you": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+      "ref": "u-20261217-chinese-military-unit-sought-nvidia-h100-chips-des"
+    },
+    {
+      "tag": "AI Demand Drivers",
+      "h": "Ed Yardeni dismisses AI trade slowdown, highlights massive NVIDIA chip demand",
+      "what": "Ed Yardeni dismisses AI trade slowdown, highlights massive NVIDIA chip demand",
+      "you": "This sector connects the final user (AI models) back to the hardware they need.",
+      "ref": "u-20261216-ed-yardeni-dismisses-ai-trade-slowdown-highlights-"
+    }
+  ],
+  "watch": {
+    "h": "Huawei Ascend 960DT & 980 Launch",
+    "why": "Around January 1. First commercial availability of high-bandwidth AI accelerators designed to outpace NVIDIA Rubin."
+  },
+  "idea": {
+    "h": "Build regional fab alliances to hedge geopolitical and logistics risks",
+    "why": "Form joint‑venture fab sites in friendly jurisdictions (e.g., Southeast Asia, Europe) that share tooling and supply contracts, reducing exposure to export controls and transport bottlenecks. Align these sites with local government incentives for AI‑focused production. ICT export growth (Yonhap) and WTO’s note on resilient trade despite West Asia conflict (Industry Odisha) highlight the volatility of cross‑border supply chains, while recent export‑control debates (geopoliticsexportcontrol) pressure reliance on single‑source fabs."
+  },
+  "auto": true
+}

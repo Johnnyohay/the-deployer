@@ -1,0 +1,48 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: Energy Central
+    url: https://www.energycentral.com/rss/feed
+    tier: aggregator
+  - name: Bloomberg Energy
+    googleNews: site:bloomberg.com ("solar farms" OR "high‑voltage line" OR "grid‑scale battery" OR "smart grid" OR "FERC order" OR "capacity market auction")
+    tier: news
+    lang: en-US
+  - name: "Google News: Generation"
+    googleNews: '"solar farms" OR "wind farms" OR "nuclear reactors" OR "natural gas combined cycle" OR "coal plant retirements"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Transmission"
+    googleNews: '"high‑voltage line" OR "HVDC corridor" OR "interconnector project" OR "grid bottleneck" OR "transmission upgrade"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Storage"
+    googleNews: '"grid scale battery" OR "pump hydro storage" OR "liquid air energy storage" OR "flow battery" OR "compressed air energy storage"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Grid Modernization"
+    googleNews: '"smart grid" OR "advanced metering infrastructure" OR "grid digital twin" OR "synchrophasor deployment" OR "distribution automation"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Regulation & Policy"
+    googleNews: '"ferc order" OR "eu clean energy package" OR "capacity market rules" OR "renewable portfolio standard" OR "grid access tariff"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Financing & Market"
+    googleNews: '"capacity market auction" OR "power purchase agreement" OR "green bond issuance" OR "tariff design" OR "energy cost pass-through"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Fab Operations"
+    googleNews: '"fab construction cost" OR "cleanroom power demand" OR "equipment uptime" OR "process node power draw" OR "fab expansion permit"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Chip Supply Chain"
+    googleNews: '"silicon wafer shortage" OR "lithography equipment lead time" OR "substrate pricing" OR "material scarcity" OR "logistics bottleneck"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Energy‑IT Convergence"
+    googleNews: '"data center power demand" OR "edge compute load" OR "ai training energy use" OR "grid edge computing" OR "load forecasting ai"'
+    tier: news
+    lang: en-US

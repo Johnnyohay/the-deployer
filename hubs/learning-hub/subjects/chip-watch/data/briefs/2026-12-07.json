@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-07",
+  "title": "Today in chip manufacturing, AI demand and supply chains",
+  "big": "97 new stories since the last brief. The busiest areas: ai demand drivers and equipment & materials.",
+  "stories": [
+    {
+      "tag": "Equipment & Materials",
+      "h": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply",
+      "what": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply",
+      "you": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+      "ref": "u-20261207-remember-his-face-tsmc-leader-puts-ceos-of-asml-la"
+    },
+    {
+      "tag": "Foundry Economics",
+      "h": "TSMC to invest $100B more in US chip infrastructure",
+      "what": "Taiwan Semiconductor Manufacturing Co. today announced plans to invest an additional $100 billion in its U.S. operations. Chief Executive C.C. Wei detailed the initiative during a groundbreaking ceremony for the company’s fifth stateside fab.",
+      "you": "This sector reveals how fab owners monetize their assets and where the real profit lies.",
+      "ref": "u-20261205-tsmc-to-invest-100b-more-in-us-chip-infrastructure"
+    },
+    {
+      "tag": "AI Demand Drivers",
+      "h": "TSMC poised for growth as Apple and Nvidia drive chip demand",
+      "what": "TSMC poised for growth as Apple and Nvidia drive chip demand",
+      "you": "This sector connects the final user (AI models) back to the hardware they need.",
+      "ref": "u-20261204-tsmc-poised-for-growth-as-apple-and-nvidia-drive-c"
+    },
+    {
+      "tag": "Advanced Lithography",
+      "h": "Tesla (TSLA) Terafab Reportedly Orders 100 ASML EUV Machines Worth $40 Billion",
+      "what": "Tesla (TSLA) Terafab Reportedly Orders 100 ASML EUV Machines Worth $40 Billion",
+      "you": "This sector explains the physical bottleneck that caps global AI chip production capacity.",
+      "ref": "u-20261203-tesla-tsla-terafab-reportedly-orders-100-asml-euv-"
+    },
+    {
+      "tag": "Geopolitics & Export Controls",
+      "h": "Yle Finds 300-Plus Middlemen Shipped Nvidia Parts to Russia; Most Sit on No US or EU Sanctions List",
+      "what": "Yle Finds 300-Plus Middlemen Shipped Nvidia Parts to Russia; Most Sit on No US or EU Sanctions List",
+      "you": "This sector explains how political borders dictate who can access the world's best chips.",
+      "ref": "u-20261207-yle-finds-300-plus-middlemen-shipped-nvidia-parts-"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "",
+    "why": ""
+  },
+  "auto": true
+}

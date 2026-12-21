@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-11",
+  "title": "Today in chip manufacturing, AI demand and supply chains",
+  "big": "53 new stories since the last brief. The busiest areas: ai demand drivers and equipment & materials.",
+  "stories": [
+    {
+      "tag": "Chip Design & NPU",
+      "h": "Synopsys Q4 FY 2026: Custom Silicon IP Lifts Backlog to $14 Billion",
+      "what": "Synopsys Q4 FY 2026: Custom Silicon IP Lifts Backlog to $14 Billion",
+      "you": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+      "ref": "u-20261210-synopsys-q4-fy-2026-custom-silicon-ip-lifts-backlo"
+    },
+    {
+      "tag": "Equipment & Materials",
+      "h": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff",
+      "what": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff",
+      "you": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+      "ref": "u-20261210-applied-materials-sinks-7-lam-research-down-6-as-f"
+    },
+    {
+      "tag": "AI Demand Drivers",
+      "h": "Neighbors Sue to Stop Amazon’s $10B Ohio Data Center Build",
+      "what": "Neighbors Sue to Stop Amazon’s $10B Ohio Data Center Build",
+      "you": "This sector connects the final user (AI models) back to the hardware they need.",
+      "ref": "u-20261210-neighbors-sue-to-stop-amazon-s-10b-ohio-data-cente"
+    }
+  ],
+  "watch": {
+    "h": "Huawei Ascend 960DT & 980 Launch",
+    "why": "Around January 1. First commercial availability of high-bandwidth AI accelerators designed to outpace NVIDIA Rubin."
+  },
+  "idea": {
+    "h": "AI Demand Drivers",
+    "why": "Shift capital allocation from pure data center real estate to 'Terafab-style' vertical integration, targeting the $100B+ infrastructure needs of hyperscalers like Amazon and Meta. With AWS cutting build times from 30 months to roughly 12 months due to supply constraints, the industry is pivoting toward custom silicon (Trainium, TPU) and on-site manufacturing capabilities to match AI compute velocity."
+  },
+  "auto": true
+}

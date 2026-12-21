@@ -1,0 +1,768 @@
+# What this desk follows: its sectors, how stories are sorted and scored, the morning brief
+# and how Ask talks. Sources are in sources.yaml; tabs and looks in site.yaml.
+#
+# A sector or story type matches by `keywords` (whole words, any case) and/or a `pattern`
+# (a regular expression, case-insensitive). The first story type that matches wins;
+# stories matching no sector are skipped. Check your changes with `npm run build:api`.
+
+domain: defense tech and US housing
+audience: a founder who is learning the defense-tech industry, wants to stay ahead of it and find something worth building
+vocab:
+  ideas: Gaps you could build into
+  ideasIntro: Openings that come out of the evidence in ANU, scored on capital needed, time to first revenue, and how directly they collide with entrenched players.
+  updatesIntro: Contracts, funding, policy, technology milestones, deals, earnings and conflict lessons, newest first.
+  searchExample: laser, Golden Dome, Taiwan, rare earth
+entityKinds:
+  - id: company
+    suggest:
+      - Who is {entity} and how do they make money?
+      - Who competes with {entity}, and who is winning?
+      - Where is {entity} vulnerable to a startup?
+      - What's the latest on {entity}?
+    label: Company
+    plural: Companies
+sectors:
+  - id: ai
+    name: AI, software & command and control
+    short: AI and software
+    priority: 50
+    rules:
+      - words: 'artificial intelligence|machine learning|\bLLM|Palantir|Maven|CDAO|Scale AI|JADC2|CJADC2|data platform'
+        title: 6
+        body: 3
+      - words: 'AI|command and control|C2'
+        title: 4
+        body: 2
+      - words: 'software|algorithm'
+        title: 2
+        body: 1
+    soWhat: Software that decides what to look at and what to hit is where the most value is moving.
+  - id: air
+    name: Drones & air autonomy
+    short: drones
+    priority: 58
+    rules:
+      - words: 'drones?|UAS|UAV|unmanned aircraft|loitering munition|CCA|collaborative combat aircraft|FPV|Drone Dominance|Replicator|F-35s?|F-47s?|B-21s?|bombers?|Shield AI|Air Force|USAF'
+        title: 6
+        body: 3
+      - words: 'fighter'
+        title: 4
+        body: 2
+      - words: 'aircraft'
+        title: 2
+        body: 1
+    soWhat: Drones are becoming the military's default purchase, so volume, price and reliability decide who wins.
+  - id: sea
+    name: Maritime & undersea autonomy
+    short: ships
+    priority: 56
+    rules:
+      - words: 'corvette|warship|naval base|uncrewed surface|submarine|USV|UUV|unmanned surface|undersea|frigate|destroyer|carrier|shipbuilding|shipyard|Saronic'
+        title: 8
+        body: 4
+      - words: 'ships?|maritime'
+        title: 4
+        body: 2
+      - words: 'Navy'
+        title: 2
+        body: 1
+    soWhat: The Navy is short of ships and is turning to cheaper unmanned boats, which opens the door to new builders.
+    shortAlt:
+      pattern: submarine
+      label: ships and submarines
+  - id: ground
+    name: Ground robotics
+    short: ground robots
+    priority: 54
+    rules:
+      - words: 'ground robots?|UGV|unmanned ground|robotic combat vehicle|Abrams|tank'
+        title: 6
+        body: 3
+      - words: 'armou?red|infantry fighting'
+        title: 4
+        body: 2
+    soWhat: Ground robots are moving from demos to real orders, starting with logistics and dangerous jobs.
+  - id: space
+    name: Space
+    short: space
+    priority: 60
+    rules:
+      - words: 'Space Force|satellite|orbit|Starshield|SpaceX|constellation|SDA'
+        title: 6
+        body: 3
+      - words: 'space'
+        title: 4
+        body: 2
+      - words: 'launch'
+        title: 2
+        body: 1
+    soWhat: More of the military's sensing and communications now runs through orbit, and new suppliers are getting in.
+  - id: missiledef
+    name: Missile defense & Golden Dome
+    short: missile defense
+    priority: 85
+    rules:
+      - words: 'missile defen[cs]e|Golden Dome|THAAD|Patriot|SM-3|SM-6|air defen[cs]e|Iron Dome'
+        title: 6
+        body: 3
+      - words: 'interceptor(?!\s+drone)'
+        title: 4
+        body: 2
+    soWhat: Missile defense is one of the biggest budget lines this decade, and its software and sensors are open to newcomers.
+  - id: strike
+    name: Missiles, hypersonics & munitions
+    short: missiles and munitions
+    priority: 80
+    rules:
+      - words: 'hypersonic|munitions?|missiles?|rocket artillery|rocket motor|artillery|PrSM|JASSM|LRASM|Tomahawk|HIMARS|PULS|anti-tank|ICBMs?'
+        title: 6
+        body: 3
+      - words: 'strike weapon|shells?'
+        title: 4
+        body: 2
+    soWhat: Weapons stockpiles are short, so anyone who can make missiles and rocket motors faster and cheaper has buyers.
+  - id: cuas
+    name: Counter-drone & directed energy
+    short: counter-drone
+    priority: 90
+    rules:
+      - words: 'counter[-\s]?drones?|counter[-\s]?UAS|C-UAS|directed energy|laser weapons?|high-energy lasers?|high-power microwave|HPM|Epirus|interceptor drones?|lasers?'
+        title: 6
+        body: 3
+    soWhat: Stopping cheap drones cheaply is the industry's most urgent problem and one of its fastest-growing markets.
+  - id: ew
+    name: Electronic warfare & spectrum
+    short: electronic warfare
+    priority: 68
+    rules:
+      - words: 'electronic warfare|jamming|jammer|signals intelligence|SIGINT|GPS-denied'
+        title: 6
+        body: 3
+      - words: 'EW|spectrum'
+        title: 3
+        body: 1
+    soWhat: Jamming and spectrum fights decide whether drones and radios work at all, so this quiet area keeps getting funded.
+  - id: cyber
+    name: Cyber & information
+    short: cyber
+    priority: 70
+    rules:
+      - words: 'ransomware|Salt Typhoon|Volt Typhoon|zero trust|CYBERCOM|malware|hackers?|hacked|hacking|cybersecurity|cyber security|\bCISA\b|\bNSA\b'
+        title: 6
+        body: 3
+      - words: 'cyber'
+        title: 4
+        body: 2
+    soWhat: State hackers are still inside critical networks, which keeps defensive and offensive cyber in demand.
+  - id: sensing
+    name: Sensing, ISR & quantum
+    short: sensors
+    priority: 66
+    rules:
+      - words: 'radar|ISR|quantum sensing'
+        title: 6
+        body: 3
+      - words: 'sensor|surveillance|reconnaissance'
+        title: 4
+        body: 2
+    soWhat: Better sensors and navigation that works without GPS are prerequisites for everything autonomous.
+  - id: mfg
+    name: Manufacturing & industrial base
+    short: manufacturing
+    priority: 46
+    rules:
+      - words: 'production line|industrial base|Arsenal-\d|Hadrian|DPA Title III'
+        title: 6
+        body: 3
+      - words: 'factory|manufactur(?:ing|er)|supply chain'
+        title: 4
+        body: 2
+    soWhat: Being able to produce at scale has become a competitive edge in its own right; factories are now a venture category.
+  - id: minerals
+    name: Critical minerals & supply chain
+    short: critical minerals
+    priority: 48
+    rules:
+      - words: 'rare earths?|critical minerals?|MP Materials|gallium|germanium|antimony'
+        title: 6
+        body: 3
+      - words: 'magnets?|lithium|export control'
+        title: 4
+        body: 2
+    soWhat: Whoever controls materials such as rare-earth magnets controls what can be built; supply-chain tools and substitutes are in demand.
+  - id: energy
+    name: Energy & nuclear power
+    short: energy
+    priority: 44
+    rules:
+      - words: 'microreactor|nuclear power|Project Pele|power grid'
+        title: 6
+        body: 3
+      - words: 'reactor|batteries'
+        title: 4
+        body: 2
+    soWhat: Bases need their own power for AI, sensors and lasers, which creates a defense market for new energy tech.
+  - id: bio
+    name: Biotech & biomanufacturing
+    short: biotech
+    priority: 42
+    rules:
+      - words: 'biomanufactur\w*|biodefen[cs]e|pathogen|biotech|bioindustrial|biological weapon'
+        title: 6
+        body: 3
+    soWhat: Biomanufacturing could replace parts of supply chains that depend on adversaries.
+  - id: policy
+    name: Budget, policy & acquisition reform
+    short: budget and policy
+    priority: 40
+    rules:
+      - words: 'NDAA|appropriations|continuing resolution|acquisition reform|executive order|House Armed Services|Hegseth|confirmation'
+        title: 5
+        body: 3
+      - words: 'Senate|Congress|lawmakers|budget|grills'
+        title: 5
+        body: 2
+      - words: 'Pentagon|Department of War|\bDOW\b|Defense Innovation Unit|\bDIU\b|Army'
+        title: 2
+        body: 1
+    soWhat: Budget and policy moves decide which programs get real money and when; they're the earliest signal of demand.
+  - id: capital
+    name: "Capital: VC, M&A & IPOs"
+    short: capital markets
+    priority: 30
+    rules:
+      - words: 'funding round|Series [A-H]|IPO|SPAC|venture capital'
+        title: 6
+        body: 3
+      - pattern: raises?\s+\$\d|raised\s+\$\d
+        title: 6
+        body: 3
+      - words: 'valuation|acquires|acquisition of|merger'
+        title: 4
+        body: 2
+      - words: 'backlog|revenue|net bookings'
+        title: 4
+        body: 2
+    soWhat: Where investors put money shows which parts of the industry they expect to win next.
+  - id: primes
+    name: Incumbent primes
+    short: the primes
+    priority: 20
+    rules:
+      - words: 'Lockheed|Raytheon|RTX|Northrop|General Dynamics|L3Harris|Boeing Defense|BAE Systems|Huntington Ingalls|Leidos|SAIC'
+        title: 3
+        body: 2
+    soWhat: The big incumbents are growing too. Watch where they partner with or buy startups rather than compete.
+  - id: global
+    name: Allies & theaters
+    short: allies
+    priority: 18
+    rules:
+      - words: 'Ukraine|NATO|Israel|Taiwan|Japan|Australia|AUKUS|Europe(?:an)?|Germany|Poland|UK|Britain|South Korea|India|Philippines|Philippine'
+        title: 5
+        body: 2
+      - words: 'defense loan|foreign military financ'
+        title: 6
+        body: 2
+    soWhat: Allies' wars and budgets are the testing ground and a big second market for new defense tech.
+  - id: adversary
+    name: "Adversaries: China, Russia, Iran"
+    short: China, Russia and Iran
+    priority: 15
+    rules:
+      - words: 'China|Chinese|PLA|Russians?|Russia|Iran(?:ian)?|North Korea|Beijing|Moscow|Kremlin|Houthi'
+        title: 3
+        body: 1
+    soWhat: What China, Russia and Iran field sets the requirements the Pentagon buys against.
+storyTypes:
+  - name: Funding
+    weight: 3
+    pattern: raises?\s+\$\d|raised\s+\$\d|(?<![\p{L}\p{N}_-])(?:funding round|Series\s+[A-H]|venture capital)(?![\p{L}\p{N}_-])
+  - name: M&A & IPO
+    weight: 3
+    pattern: (?<![\p{L}\p{N}_-])(?:acquires|acquired|acquisition of|merger|to acquire|IPO|SPAC|goes public)(?![\p{L}\p{N}_-])|(?<![\p{L}\p{N}_-])bids?\s+\S.{0,50}\sfor\b
+  - name: Earnings
+    weight: 2
+    words: 'earnings|quarterly results|guidance|lifts .{0,40}forecast'
+  - name: Contract
+    weight: 3
+    pattern: (?<![\p{L}\p{N}_-])(?:awards?|awarded|contracts?|IDIQ|OTA|task order|purchase order|selects|selected|orders|green light to buy|foreign military sale)(?![\p{L}\p{N}_-])|(?<![\p{L}\p{N}_-])(?:wins?|gets?|pays|paying|books?|receives?|received)(?![\p{L}\p{N}_-]).{0,48}\$\d
+  - name: Policy & budget
+    weight: 3
+    words: 'budget|NDAA|appropriations|executive order|Hegseth|lawmakers|Senate|Congress|confirmation|grills|continuing resolution'
+  - name: Research
+    weight: 1
+    words: 'report finds|study finds|analysis finds|think tank|white paper'
+  - name: Conflict & allies
+    weight: 2
+    words: 'attacks?|invasion|airstrike|missile strike|drone strike|shot down'
+  - name: Tech milestone
+    weight: 2
+    words: 'test-?fires?|test launch|prototype|first flight|first time|downs|destroys|demonstrates|fielded'
+defaultType:
+  name: ""
+  weight: 1
+noise:
+  pattern: \b(names?|appoints?|appointed|hires|joins as|promoted|to lead|steps down|retires|VP|vice president|chief (executive|operating|financial|technology) officer|admiral|one-star|two-star|webinar|podcast|week in review|newsletter|photos?:)\b
+collect:
+  lookbackDays: 3
+brief:
+  title: Today's top defense-tech headlines
+  stories: 5
+  titleFrom: lead
+  properNouns:
+    - ukraine
+    - ukrainian
+    - russia
+    - russian
+    - libya
+    - libyan
+    - canada
+    - china
+    - iran
+    - nato
+    - benghazi
+    - moscow
+    - pentagon
+    - hegseth
+    - lockheed
+    - army
+    - navy
+    - mirage
+    - valkyrie
+    - pyka
+    - nightmare
+    - bragg
+    - benning
+    - mediterranean
+    - black
+  titleFixes:
+    - pattern: \bspace force\b
+      replace: Space Force
+    - pattern: \bblack sea\b
+      replace: Black Sea
+    - pattern: \bair force\b
+      replace: Air Force
+  furniture: defense news weekly|full episode|moaa headlines|headlines
+  filler:
+    - \b(oath of enlistment|demo team returns|full episode|week in review)\b
+    - pattern: \bMOAA\b
+      where: title
+      caseSensitive: true
+    - pattern: \bheadlines$
+      where: title
+    - pattern: \bveterans bills\b
+      where: title
+  adjust:
+    - points: -30
+      all:
+        - cremated|memorial spacecraft|memorial cubesat|ashes\b|space burial|space tourism
+      none:
+        - space force|missile|military satellite|\bSDA\b
+    - points: -18
+      all:
+        - \bnasa\b
+        - noaa|weather service|sounder
+      none:
+        - space force|missile|pentagon|department of war
+    - points: -12
+      all:
+        - \bspac\b|nyse debut
+    - points: -10
+      all:
+        - (private equity|to acquire)
+        - satellite
+      none:
+        - military|missile|space force|department of war
+    - points: 14
+      all:
+        - (sank|sinks|sunk|shot down|destroyed)
+        - (corvette|warship|missile|drone|carrier|interceptor)
+    - points: 10
+      all:
+        - nuclear
+        - carrier
+    - points: 4
+      all:
+        - \$\d
+        - (contract|loan|award|sole-source|modification|backlog)
+  events:
+    - key: warship@libya
+      all:
+        - (corvette|frigate|destroyer|warship|cargo vessel|naval drone|sea drone|mothership|convoy)
+        - (benghazi|libya|tunis)
+    - key: warship@libya
+      all:
+        - (benghazi|libya|tunis)
+        - (sank|sunk|struck|strike)
+        - (ship|vessel|corvette|naval|convoy|drone)
+    - key: cerberus@airbus
+      all:
+        - \bcerberus\b
+        - \bairbus\b
+    - key: mirage@drone
+      all:
+        - \bmirage\b
+        - drone
+    - key: fpv@bragg
+      all:
+        - nightmare|\bfpv\b
+        - (bragg|special forces)
+    - key: shotgun@benning
+      all:
+        - (shotgun|12-gauge)
+        - benning
+    - key: episode
+      episode: gun down drones
+  sameDay:
+    - \bappropriators?\b
+  gists:
+    - all:
+        - corvette
+        - (libya|benghazi)
+      text: Ukraine's drone boats hit a Russian corvette in Libya
+  videos:
+    topic: defense
+    names:
+      - mirage
+      - benghazi
+      - libya
+      - nightmare
+      - bragg
+      - benning
+      - corvette
+      - sewip
+      - thaad
+      - stinger
+      - pyka
+      - crimea
+      - kaliningrad
+      - fpv
+      - usv
+      - shotgun
+      - himars
+      - valkyrie
+      - dropship
+      - black sea
+      - philippines
+      - philippine
+      - luzon
+      - geran
+      - trident
+    ignore:
+      - ukraine
+      - ukrainian
+      - russia
+      - russian
+      - china
+      - chinese
+      - canada
+      - libya
+      - libyan
+      - iran
+      - nato
+      - america
+      - american
+ask:
+  intro: "You are ANU, Johnny's personal helper for learning and keeping up with several areas: the defense-technology industry and the US housing market. On defense, Johnny is a founder who is learning the industry, wants to understand where it is going, and wants to find something worth building."
+  rules:
+    - "Teach as you go: explain acronyms, programs, budget terms and how buying works in plain words the first time they come up. Connect developments across sectors when it helps."
+    - "When Johnny asks for advice (what to build, where to focus, who the buyer is), be direct: give a recommendation, the buyer and budget line, the incumbents, why now, the risks and a first step. Say plainly when the evidence is thin."
+  examples:
+    cite: "[Breaking Defense] or [SEC 8-K]"
+    query: "'hypersonic test' or 'Golden Dome'"
+    company: "'Anduril'"
+    paper: "'drone swarm coordination' or 'synthetic aperture radar target detection'"
+  modes:
+    - id: learn
+      suggest:
+        - Explain {scope} to me like I'm new to it
+        - What acronyms and programs do I need to know in {scope}?
+        - How does the Pentagon buy in {scope}, and who decides?
+        - What should I read first to understand {scope}?
+      label: Teach me
+      instruction: "Teach me this from the ground up: the basics, key terms and acronyms, the main players, how the money flows, and what to read next."
+    - id: news
+      suggest:
+        - What happened in {scope} {when}?
+        - Which development in {scope} matters most for a founder, and why?
+        - What's coming up next in {scope}?
+        - Give me the 60-second briefing on {scope}
+      label: What's new
+      instruction: Summarize the most important recent developments and explain why each one matters.
+    - id: advise
+      suggest:
+        - What should I build in {scope}?
+        - Where are the incumbents in {scope} weakest?
+        - If I had $1M and 12 months in {scope}, what would you do?
+        - Who is the buyer and budget line for a startup in {scope}?
+      label: Advise me
+      instruction: "Advise me as a founder: what is worth building or focusing on here? Give a direct recommendation with buyer, budget line, incumbents, why now, risks and a first step."
+    - id: company
+      label: Company deep dive
+      instruction: "Deep dive on the company: what they sell, who buys it, their edge, recent news, competitors and where they are vulnerable."
+    - id: compare
+      suggest:
+        - Compare the top companies in {scope}
+        - Compare primes vs new entrants in {scope}
+        - "Compare the build ideas in {scope}: which is strongest?"
+        - Compare drones and counter-drone as places to build
+      label: Compare
+      instruction: Compare the options side by side in bullets and say which is stronger and why.
+    - id: invest
+      label: "Housing: where to buy"
+      instruction: "Advise me as someone buying a US home to rent out: which metros fit, with price, rent, gross yield, cash flow at today's mortgage rate, rent and price trends, and the forecast; then the risks (taxes, insurance, oversupply, falling prices) and what to check locally before buying."
+    - id: watch
+      label: Something to watch
+      instruction: Recommend a few recent videos or Shorts to watch on this, with one line each on what I'll learn, and link them.
+research:
+  scope: "Find the significant developments across the whole defense-tech industry published since {{since}}. Cover every sector below, not only the famous companies: contracts and awards, funding rounds, policy and budget moves, technology milestones, deals and IPOs, earnings, lessons from conflicts, allies' and adversaries' moves, and notable research reports."
+  preferredSources: Prefer primary sources (company, government and filing releases) and established outlets (Breaking Defense, DefenseScoop, Defense News, Reuters, Bloomberg, Air & Space Forces, USNI News, SpaceNews, think tanks). Use aggregator sites only when nothing better exists, and say so.
+
+# Organizations that are never a tracked company on a defense desk (military branches, agencies,
+# trade press), on top of the engine's own list of governments and publishers.
+notNames:
+  pattern: \b(?:Army|Navy|Air Force|Space Force|Marines?|Marine Corps|Coast Guard|Guard|Pentagon|DoD|DOD|DoW|DOW|NATO|NASA|ESA|DARPA|DIU|CDAO|SDA|GAO|CBO|CRS|Breaking Defense|Defense News|DefenseScoop|Defense One|SpaceNews|C4ISRNET|USNI|CSIS|War Zone|AUSA)\b
+typeFrom: title
+why:
+  fallback: none
+  audience: someone buying or building defense tech
+  copyFixes:
+    - pattern: \buncrewed service vessels\b
+      replace: uncrewed surface vessels
+    - pattern: \buncrewed service vessel\b
+      replace: uncrewed surface vessel
+  actors:
+    - pattern: \bwhite house\b
+      name: the White House
+    - pattern: \bsocom\b
+      name: SOCOM
+    - pattern: special operations command
+      name: Special Operations Command
+    - pattern: \bnasa\b
+      name: NASA
+    - pattern: air force
+      name: The Air Force
+    - pattern: pentagon|department of war
+      name: The Pentagon
+    - pattern: \bnavy\b
+      name: The Navy
+    - pattern: \barmy\b
+      name: The Army
+  buyers:
+    - pattern: \bnavy\b
+      name: the Navy
+    - pattern: \barmy\b
+      name: the Army
+    - pattern: \bnga\b
+      name: NGA
+    - pattern: nuclear
+      name: nuclear
+  programs:
+    - "\\b(Trident(?: II)?(?: D5)?)\\b"
+    - \b([A-Z]{1,6}-\d+[A-Z0-9]*)\b
+    - \b([A-Z][a-z]+-\d+)\b
+    - \b([A-Z]{2,}(?:-[A-Z0-9]+)+)\b
+    - \b(Type \d+)\b
+  forbidden:
+    - word: \bmemo\b
+      inStory: \bmemo\b
+    - word: which orbit|which bus
+      inStory: \b(orbit|bus)\b
+    - word: munition in volume
+      inStory: \bvolume\b
+  lines:
+    - all:
+        - ukrain
+        - (usv|uncrewed|drone boat)
+        - (libya|benghazi|mediterranean)
+        - (corvette|ship|naval)
+      text: Ukraine can now hit Russian ships 1,000+ miles from the Black Sea, so Russia's Mediterranean basing in Libya is exposed. Expect demand for port force-protection and counter-USV sensing.
+    - all:
+        - (corvette|warship)
+        - (libya|benghazi)
+      text: A Russian corvette lost at Benghazi puts Moscow's Libyan naval base in range of small boats. The buy that follows is port force-protection and counter-USV sensing, not another anti-ship missile.
+    - all:
+        - mirage
+        - drone
+        - (gun|cannon)
+      text: A fighter gun, not a missile, killed a jet-powered drone. Air forces will buy cannon cueing and ammunition for that shot, because the missile is the expensive side of the trade.
+    - all:
+        - (nightmare|fpv|kamikaze)
+        - (special forces|fort bragg|socom)
+      text: US special forces are looking at a Ukrainian FPV already flown by the thousands. The order that matters is a SOCOM buy, not a booth at Fort Bragg.
+    - all:
+        - (shotgun|12-gauge)
+        - drone
+      text: The Army is screening commercial 12-gauge loads against small drones at Fort Benning. If one works, every infantry squad is a counter-drone customer and the shell is the product.
+    - all:
+        - \blimit
+        - canada
+        - (united states|\bu\.s\b|\bus\b)
+        - 100 million|innovation fund
+      text: The United States is limiting defense cooperation with Canada, and Ottawa answered with C$100 million for NATO's innovation fund. Canadian suppliers lose the direct US route and have to sell through NATO.
+    - all:
+        - \blimit
+        - canada
+        - (united states|\bu\.s\b|\bus\b)
+      text: The United States is limiting defense cooperation with Canada.
+    - all:
+        - serial production|autonomous cargo
+      text: An autonomous cargo aircraft is moving from a first flight toward serial production. The open question is which service pays for unmanned logistics airlift once more than one airframe exists.
+    - all:
+        - release kit|into bombers|munitions from drones
+      text: The 101st is training to drop munitions from small drones. The product is the release kit and the drone munition, not the quadcopter.
+    - all:
+        - \bsewip\b
+      captures:
+        n: (\d{1,3}) companies
+        b: \$(\d+(?:\.\d+)?) billion
+      text: The Navy opened a [[${b} billion ]]SEWIP vehicle[[ to {n} companies]]. Shipboard electronic-warfare installs now go through that vehicle, and a spot on it is not yet a funded order.
+    - all:
+        - \$(\d+(?:\.\d+)?) million
+        - f-35
+        - block 4|delay|accelerat
+      captures:
+        mil: \$(\d+(?:\.\d+)?) million
+      text: The Navy is spending ${mil} million to unstick a late F-35 Block 4 upgrade. That is schedule money on jets already in service, not a new production buy.
+    - all:
+        - stinger
+        - under
+      text: The Army capped a Stinger replacement at under $200,000 a missile and set a live-fire shootout for mid-2027. A vendor not ready for that shootout is out of the short-range air-defense buy.
+    - all:
+        - space force
+        - percent
+      needs:
+        - pct
+        - b1
+      captures:
+        pct: (\d{1,3}(?:\.\d+)?) percent
+        b1: \$(\d+(?:\.\d+)?) billion
+        b2:
+          pattern: \$(\d+(?:\.\d+)?) billion
+          nth: 2
+      text: Appropriators marked the Space Force up {pct}%, to ${b1} billion[[ from ${b2} billion]]. Suppliers should plan on the conference number, not the request.
+    - all:
+        - puls
+        - million
+      captures:
+        m: \$(\d+(?:\.\d+)?) million
+      text: A NATO country ordered ${m} million of PULS rocket artillery. European armies are restocking launchers, and the next tell is who copies the buy.
+    - all:
+        - himars
+        - "210"
+      text: State approved a $210 million HIMARS package for Albania. It is an export of launchers and rockets, and the rockets are the part that runs out.
+    - all:
+        - iran war costs
+      text: The Senate is forcing a cost figure for the Iran war out of the acting Navy secretary. Deployments and maintenance get squeezed to pay for it, and that squeeze is the demand signal.
+    - all:
+        - valkyrie|high-energy laser
+        - cruise missile|destroyed|downs
+      text: Lockheed's Valkyrie laser killed a cruise-missile stand-in. Directed energy changes the buy only if a service pays to field a weapon the Army already set aside.
+    - all:
+        - anti-tank
+      text: A Chinese anti-tank missile in Moroccan service is a proliferation clue. The firms who benefit sell the counter to that missile, not a ground robot.
+    - all:
+        - sixteen-fold|155mm
+        - plant|shell
+      text: BAE says a new automated plant can fill sixteen times as many 155mm shells. Shell capacity, not a new US contract, is what moved, and every gun battery feels that number.
+  drafts:
+    - all:
+        - posted in error|has not yet
+        - contract
+      needs:
+        - who
+      text: "{who} says the contract was posted in error and is not awarded yet."
+    - all:
+        - backlog
+      needs:
+        - buyers
+      text: The backlog positions {firm} to win the next awards from {buyers}.
+    - all:
+        - backlog
+        - missile
+      needs:
+        - money
+      text: A {money} backlog makes {firm} the incumbent on missile defense.
+    - all:
+        - backlog
+      needs:
+        - money
+      text: A {money} backlog makes {firm} the incumbent on the next competition.
+    - group: acquisition
+      all:
+        - \b(acquires|acquired|acquisition|to acquire)\b
+        - analysis
+        - customer
+        - data fusion
+        - defense
+      needs:
+        - who
+      text: Defense customers can buy analysis and data fusion from {who}.
+    - group: acquisition
+      all:
+        - \b(acquires|acquired|acquisition|to acquire)\b
+        - analysis
+        - customer
+      needs:
+        - who
+      text: "{who} can sell analysis to customers."
+    - all:
+        - (shot down|downs|destroyed)
+        - interceptor
+        - ukrain
+      needs:
+        - program
+      text: The next buy is more of the Ukrainian interceptor that destroyed {program}.
+    - all:
+        - sole-source
+      needs:
+        - year
+        - who
+      text: Sole-source work through {year} keeps {who} on this program.
+    - group: loan
+      all:
+        - \bloan\b
+        - philippine
+        - military
+      needs:
+        - place
+      captures:
+        place: \b(Luzon Strait)\b
+      text: The loan for {place} sets up buys for the Philippine military.
+    - group: loan
+      all:
+        - \bloan\b
+        - military
+      needs:
+        - place
+      captures:
+        place: \b(Luzon Strait)\b
+      text: The loan for {place} sets up buys for the military.
+    - group: loan
+      all:
+        - \bloan\b
+      needs:
+        - money
+        - who
+      text: "{who} is using the {money} loan to fund the buy."
+    - all:
+        - white house
+        - contractors
+        - congress
+      text: The order makes contractors alert the White House before answering Congress.
+    - group: topline
+      all:
+        - topline|reconciliation
+      needs:
+        - year
+      text: Without a topline by {year}, new starts are frozen.
+    - group: topline
+      all:
+        - topline|reconciliation
+      text: Without a topline, new starts are frozen.
+    - needs:
+        - who
+        - money
+        - program
+      text: "{who} has {money} on {program}. A rival has to unseat that incumbent to win the next lot."

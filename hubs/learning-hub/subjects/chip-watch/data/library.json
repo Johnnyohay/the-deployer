@@ -1,0 +1,59 @@
+[
+ {
+  "id": "doc-semiconductor-fabrication-plant-wikipedi-34ca13",
+  "title": "Semiconductor fabrication plant - Wikipedia",
+  "kind": "link",
+  "source": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant",
+  "hash": "1c9cdc37568c9316",
+  "addedAt": "2026-12-07T16:19:30.369Z",
+  "words": 1454,
+  "themes": [],
+  "passages": [
+   {
+    "id": "doc-semiconductor-fabrication-plant-wikipedi-34ca13#1",
+    "text": "From Wikipedia, the free encyclopedia\n\nFactory where integrated circuits are manufactured\n\nParts of this article (those related to the current state of the art) need to be updated . Please help update this article to reflect recent events or newly available information. ( September 2020 )\n\nGlobalFoundries Fab 1 in Dresden , Germany. The large rectangles house large cleanrooms. External image Photo of the interior of a clean room of a 300mm fab run by TSMC\n\nIn the microelectronics industry, a semiconductor fabrication plant , also called a fab or a foundry , is a factory where integrated circuits (ICs) and other semiconductor devices are manufactured. [ 1 ] Modern fabs are among the most expensive things built, with costs in the tens of billions of dollars, due to exceedingly high technical and redundancy requirements.\n\nDesign [ edit ]\n\nA fab contains one or more cleanroom spaces. The cleanroom is where all fabrication takes place and contains machinery for integrated circuit production such as steppers and/or scanners for photolithography , etching , cleaning, and doping . [ 2 ]"
+   },
+   {
+    "id": "doc-semiconductor-fabrication-plant-wikipedi-34ca13#2",
+    "text": "In the cleanroom, the environment is controlled to eliminate all dust, since even a single speck can ruin a microcircuit, which has nanoscale features much smaller than dust particles. The clean room must also be damped against vibration to enable nanometer-scale alignment of photolithography machines and must be kept within narrow bands of temperature and humidity. Vibration control may be achieved by using deep piles in the cleanroom's foundation that anchor the cleanroom to the bedrock, careful selection of the construction site, and/or using vibration dampers. Controlling temperature and humidity is critical for minimizing static electricity . Corona discharge sources can also be used to reduce static electricity."
+   },
+   {
+    "id": "doc-semiconductor-fabrication-plant-wikipedi-34ca13#3",
+    "text": "Often, a fab will be constructed in the following manner (from top to bottom): the roof, which may contain air handling equipment that draws, purifies and cools outside air, an air plenum for distributing the air to several floor-mounted fan filter units , which are also part of the cleanroom's ceiling, the cleanroom itself, which may or may not have more than one story, a return air plenum, the clean subfab that may contain support equipment for the machines in the cleanroom such as chemical delivery, purification, recycling and destruction systems, and the ground floor, that may contain electrical equipment. Fabs also often have some office space. [ 2 ]\n\nThe wafer track portion of an aligner that uses 365 nm ultraviolet light\n\nHistory [ edit ]\n\nThis section needs more citations . Please help improve this section by adding citations to reliable sources . Unsourced material may be challenged and removed . ( January 2026 ) ( Learn how and when to remove this message )"
+   },
+   {
+    "id": "doc-semiconductor-fabrication-plant-wikipedi-34ca13#4",
+    "text": "Typically, an advance in chip-making technology requires a completely new fab to be built. In the past, the equipment to outfit a fab was not very expensive and there were a huge number of smaller fabs producing chips in small quantities. However, the cost of the most up-to-date equipment has since grown to the point where a new fab can cost several billion dollars. [ citation needed ]\n\nAnother side effect of the cost has been the challenge to make use of older fabs. For many companies these older fabs are useful for producing designs for unique markets, such as embedded processors , flash memory , and microcontrollers . However, for companies with more limited product lines, it is often best to either rent out the fab, or close it entirely. This is due to the tendency of the cost of upgrading an existing fab to produce devices requiring newer technology to exceed the cost of a completely new fab. [ citation needed ]"
+   },
+   {
+    "id": "doc-semiconductor-fabrication-plant-wikipedi-34ca13#5",
+    "text": "There has been a trend to produce ever larger wafers ; each process step is being performed on more and more chips at once. The goal is to spread production costs (chemicals, fab time) over a larger number of sale-able chips. It is impossible (or at least impracticable) to retrofit machinery to handle larger wafers. This is not to say that foundries using smaller wafers are necessarily obsolete; older foundries can be cheaper to operate, have higher yields for simple chips and still be productive. [ citation needed ]\n\nA foundry model emerged in the 1990s: Companies owning fabs that produced their own designs were known as integrated device manufacturers (IDMs). Companies that outsourced manufacturing of their designs were termed fabless semiconductor companies . Those foundries which did not create their own designs were called pure-play semiconductor foundries . [ 3 ]\n\nThe industry was aiming to move from the state-of-the-art wafer size 300 mm (12 in) to 450 mm by 2018. [ 4 ] In March 2014, Intel expected 450 mm deployment by 2020. [ 5 ] But in 2016, corresponding joint research efforts were stopped. [ 6 ]"
+   },
+   {
+    "id": "doc-semiconductor-fabrication-plant-wikipedi-34ca13#6",
+    "text": "Additionally, there is a large push to completely automate the production of semiconductor chips from beginning to end. This is often referred to as the \" lights-out fab \" concept.\n\nCost [ edit ]\n\nFab prices rise with each generation of chip technology, from costs of around €1.5 billion per fab in the 1990s to between €5 and €20 billion as of 2023. [ 7 ] In 2025, TSMC invested over $45 billion into a new fab for their 2 nm process . [ 8 ]\n\nFactors that contribute to rising fab costs include: [ 7 ]\n\nThe extensive infrastructure required, often in a \"subfab\" beneath the cleanroom, such as piping, filters and tanks for process gases and ultrapure water, control electronics, power and refrigeration systems.\n\nMaking the cleanroom entirely vibration-free by decoupling it from the building with strong springs, and constructing it without support columns to maximise production space.\n\nVery expensive production equipment. Prices for individual pieces of equipment for the processing of 300mm wafers range to upwards of $4 million each with a few pieces of equipment reaching as high as $340 million (e.g. EUV scanners). A typical fab will have several hundred equipment items."
+   },
+   {
+    "id": "doc-semiconductor-fabrication-plant-wikipedi-34ca13#7",
+    "text": "Increasing automation, which becomes increasingly more expensive the more the degree of automation approaches 100%.\n\nHigh-purity materials, such as noble gases, hydrogen, oxygen, aqua regia , ultrapure water , and wafers of ultrapure silicon.\n\nVery high consumption of electricity, heat, water, and cooling, with power needs in the terawatt-hour range per year.\n\nMultiple redundancy of most systems, to prevent shutdowns which may require weeks or months for the fab to be restarted.\n\nSee also [ edit ]\n\nFoundry model for the business aspects of foundries and fabless companies\n\nList of semiconductor fabrication plants\n\nRock's law\n\nSemiconductor consolidation\n\nSemiconductor device fabrication for the process of manufacturing devices\n\nNotes [ edit ]\n\n↑ Brown, Clair; Linden, Greg (2011). Chips and change : how crisis reshapes the semiconductor industry (1st ed.). Cambridge, Mass.: MIT Press. ISBN 9780262516822 .\n\n1 2 \"How a semiconductor factory works\" (PDF) . Retrieved April 26, 2026 .\n\n↑ Mutschler, Ann Steffora (2008). \"Pure-play foundries comprise 84% of market, IC Insights says\". Electronics News . Australia: Reed Business Information Pty Ltd, a division of Reed Elsevier Inc."
+   },
+   {
+    "id": "doc-semiconductor-fabrication-plant-wikipedi-34ca13#8",
+    "text": "↑ 2011 Report Archived 2012-07-10 at the Wayback Machine - International Technology Roadmap for Semiconductors\n\n↑ \"Intel says 450 mm will deploy later in decade\" . 2014-03-18. Archived from the original on 2014-05-13 . Retrieved 2014-05-31 .\n\n↑ McGrath, Dylan (17 October 2017). \"With 450mm on Ice, 300mm Shoulders Heavier Load\" . EE Times . Retrieved 3 January 2021 .\n\n1 2 \"Warum sind Halbleiterfabriken so teuer?\" . Silicon Saxony (in German). 2023-07-28 . Retrieved 2026-10-20 .\n\n↑ Gulick, Josh (2025-04-01). \"TSMC Holds Expansion Ceremony, Marking Its 2nm Era\" . ExtremeTech . Retrieved 2026-04-26 .\n\nReferences [ edit ]\n\nHandbook of Semiconductor Manufacturing Technology, Second Edition by Robert Doering and Yoshio Nishi (Hardcover – Jul 9, 2007)\n\nSemiconductor Manufacturing Technology by Michael Quirk and Julian Serda (paperback – Nov 19, 2000)\n\nFundamentals of Semiconductor Manufacturing and Process Control by Gary S. May and Costas J. Spanos (hardcover – May 22, 2006)\n\nThe Essential Guide to Semiconductors (Essential Guide Series) by Jim Turley (paperback – Dec 29, 2002)\n\nSemiconductor Manufacturing Handbook (McGraw–Hill Handbooks) by Hwaiyu Geng (hardcover – April 27, 2005)"
+   },
+   {
+    "id": "doc-semiconductor-fabrication-plant-wikipedi-34ca13#9",
+    "text": "Further reading [ edit ]\n\n\"Chip Makers Watch Their Waste\", The Wall Street Journal , July 19, 2007, p.B3\n\nRetrieved from \" https://en.wikipedia.org/w/index.php?title=Semiconductor_fabrication_plant&oldid=1388692447 \"\n\nCategories : Semiconductor device fabrication Manufacturing plants\n\nHidden categories: Articles with short description Short description is different from Wikidata Wikipedia articles in need of updating from September 2020 All Wikipedia articles in need of updating Articles needing additional references from January 2026 All articles needing additional references All articles with unsourced statements Articles with unsourced statements from January 2026 Webarchive template wayback links CS1 German-language sources (de)"
+   }
+  ],
+  "summary": "This document explains that semiconductor fabrication plants (fabs) are massive, highly regulated factories where integrated circuits are made, with costs rising exponentially as technology advances. It details the strict environmental controls required to prevent dust and vibration from ruining nanoscale features, the shift toward larger wafer sizes to spread costs, and the extreme capital intensity of modern equipment.",
+  "points": [
+   "Modern fabs cost tens of billions because upgrading existing lines is often cheaper than building a new one for the latest technology nodes.",
+   "Cleanrooms require extreme isolation from dust, vibration, and static electricity, often using deep foundations and specialized air handling systems.",
+   "Equipment prices have skyrocketed, with individual scanners costing hundreds of millions, making total fab investments reach over $45 billion for top-tier processes.",
+   "Foundries now face a choice between maintaining older fabs for simple chips or closing them entirely to avoid the massive cost of retrofitting for new nodes.",
+   "The industry moved away from 300mm wafers toward larger sizes to maximize yield and spread fixed costs, though 450mm deployment has been delayed indefinitely.",
+   "Power consumption is terawatt-hour per year, requiring massive redundancy in cooling and utilities to prevent shutdowns that could last weeks."
+  ]
+ }
+]

@@ -1,0 +1,323 @@
+# What Coffee Watch follows: coffee production, pricing, climate impact and roasters
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: coffee production, pricing, climate impact and roasters
+audience: a coffee aficionado who wants to understand market shifts, climate risks and roaster strategies
+vocab:
+  theme: Theme
+  themes: Themes
+  entity: Company
+  entities: Companies
+  state: Current state
+  money: Key numbers
+  watch: What to watch
+  ideas: Opportunities
+  ideasIntro: Quick actions you could consider based on today's trends
+  updatesIntro: Every sourced story, newest first.
+  searchExample: Brazil coffee harvest, coffee futures price, Starbucks sustainability report, climate impact on coffee yields
+entityKinds:
+  - id: farm
+    label: Farm
+    plural: Farms
+  - id: cooperative
+    label: Cooperative
+    plural: Cooperatives
+  - id: trader
+    label: Trader
+    plural: Traders
+  - id: roaster
+    label: Roaster
+    plural: Roasters
+  - id: brand
+    label: Brand
+    plural: Brands
+  - id: region
+    label: Region
+    plural: Regions
+scope:
+  keywords:
+    - coffee
+    - arabica
+    - robusta
+    - bean
+    - roaster
+    - roasting
+    - specialty coffee
+    - shade-grown
+    - International Coffee Organization
+    - World Coffee Research
+sectors:
+  - id: coffeeproduction
+    name: Coffee Production
+    keywords:
+      - Arabica harvest
+      - Robusta yield
+      - coffee farm
+      - plantation
+      - bean picking
+      - crop report
+      - harvest forecast
+      - farmgate price
+      - coffee acreage
+      - pest outbreak
+      - coffee disease
+      - leaf rust
+      - coffee rust
+      - shade-grown
+      - organic coffee farms
+    soWhat: Production levels drive global supply and influence prices for everyone downstream.
+  - id: beanprices
+    name: Bean Prices
+    keywords:
+      - coffee futures
+      - ICE coffee contract
+      - C price
+      - commodity price
+      - bean price
+      - coffee price index
+      - spot coffee price
+      - price rally
+      - price slump
+      - price volatility
+      - price forecast
+      - price surge
+      - price dip
+    soWhat: Price movements affect roasters' margins and retail prices.
+  - id: climateweather
+    name: Climate & Weather
+    keywords:
+      - coffee drought
+      - coffee rainfall
+      - coffee El Niño
+      - coffee climate risk
+      - coffee temperature rise
+      - coffee weather anomaly
+      - coffee climate impact
+      - coffee heat stress
+      - coffee forecast
+      - coffee climate change
+      - coffee CO2 emissions
+      - coffee sustainability climate
+      - drought in Brazil
+      - rainfall Brazil coffee
+      - El Niño coffee
+      - climate risk
+      - temperature rise coffee
+      - weather anomaly
+      - climate impact coffee
+      - heat stress coffee
+      - weather forecast coffee
+      - climate change coffee
+      - CO2 emissions coffee
+      - sustainability climate
+    soWhat: Weather extremes reshape yields and long‑term supply security.
+  - id: bigroasters
+    name: Big Roasters
+    keywords:
+      - Starbucks expansion
+      - Nestlé coffee
+      - JDE Peet's
+      - Lavazza acquisition
+      - Keurig merger
+      - roaster earnings
+      - roaster investment
+      - roaster partnership
+      - roaster sustainability
+      - roaster supply deal
+      - roaster market share
+      - roaster brand launch
+    soWhat: Decisions by the largest roasters set industry trends and dictate demand.
+  - id: specialtycoffeetrends
+    name: Specialty Coffee Trends
+    keywords:
+      - third wave coffee
+      - single origin
+      - micro-lot
+      - cold brew launch
+      - nitro coffee
+      - specialty coffee price
+      - cup score
+      - SCA certification
+      - brew method trend
+      - specialty coffee shop
+      - direct trade
+      - bean origin story
+    soWhat: Specialty segment drives premium pricing and influences farmer incomes.
+  - id: supplychainlogistics
+    name: Supply Chain Logistics
+    keywords:
+      - coffee shipping
+      - coffee container shortage
+      - coffee port congestion
+      - coffee logistics bottleneck
+      - coffee freight rates
+      - coffee supply chain disruption
+      - coffee customs delay
+      - coffee rail transport
+      - coffee supply chain traceability
+      - coffee digital supply chain
+      - container shortage
+      - port congestion
+      - logistics bottleneck
+      - freight rates coffee
+      - supply chain disruption
+      - customs delay coffee
+      - rail transport coffee
+      - supply chain traceability
+      - digital supply chain coffee
+    soWhat: Logistics hiccups can cause price spikes and delivery delays.
+  - id: sustainabilitycertificat
+    name: Sustainability & Certifications
+    keywords:
+      - Fairtrade coffee
+      - Rainforest Alliance coffee
+      - UTZ certified coffee
+      - carbon neutral coffee
+      - regenerative agriculture coffee
+      - sustainability report coffee
+      - green coffee
+      - ethical sourcing coffee
+      - certified organic coffee
+      - traceability blockchain coffee
+      - Rainforest Alliance
+      - UTZ certified
+      - ethical sourcing
+    soWhat: Certification status influences consumer choice and can command price premiums.
+  - id: consumerdemandconsumptio
+    name: Consumer Demand & Consumption
+    keywords:
+      - coffee consumption
+      - per capita coffee
+      - home brewing trends
+      - coffee shop traffic
+      - instant coffee sales
+      - ready-to-drink coffee
+      - coffee market growth
+      - consumer preference coffee
+      - café reopening
+      - coffee price elasticity
+    soWhat: Demand shifts signal future supply needs and affect roaster strategies.
+storyTypes:
+  - name: Price Movement
+    weight: 3
+    keywords:
+      - price surge
+      - price slump
+      - price rally
+      - price dip
+      - price spike
+      - price drop
+      - price forecast
+  - name: Climate Event
+    weight: 3
+    keywords:
+      - drought
+      - flood
+      - heatwave
+      - El Niño
+      - climate risk
+      - weather anomaly
+  - name: Corporate Deal
+    weight: 2
+    keywords:
+      - acquisition
+      - merger
+      - investment
+      - partnership
+      - joint venture
+      - buyout
+  - name: Production Report
+    weight: 2
+    keywords:
+      - harvest
+      - yield
+      - crop report
+      - production forecast
+      - farmgate
+  - name: Sustainability Initiative
+    weight: 2
+    keywords:
+      - sustainability
+      - certification
+      - carbon neutral
+      - regenerative
+      - ethical sourcing
+defaultType:
+  name: News
+  weight: 1
+noise:
+  keywords:
+    - webinar
+    - podcast
+    - roundup
+    - interview
+    - press release
+    - sponsored
+    - event recap
+    - conference
+    - panel discussion
+    - career move
+    - staff appointment
+    - new hire
+    - CEO resignation
+    - board appointment
+collect:
+  lookbackDays: 3
+curate:
+  ideas: true
+brief:
+  title: Coffee Watch daily briefing
+  stories: 5
+learn:
+  goal: ""
+  level: beginner
+  modules: 8
+ask:
+  intro: Coffee Watch is an AI assistant that helps coffee enthusiasts, market analysts, and roasters stay informed about coffee production, pricing, climate impacts, and big roaster strategies. It delivers concise, data‑driven insights so you can track the journey from farm to cup.
+  rules:
+    - Provide data with clear source citations and dates
+    - Focus on trends from the past 12 months unless otherwise requested
+    - Use jargon‑free language suitable for coffee aficionados
+    - Highlight climate risk metrics and sustainability certifications
+  examples:
+    cite: "[Reuters][Specialty Coffee Association]"
+    query: '"coffee price index" "climate impact"'
+    company: '"Starbucks"'
+    paper: '"effects of El Niño on coffee yields" "sustainability certifications impact on market prices"'
+  modes:
+    - id: learn
+      label: Learn
+      instruction: Explain the fundamentals of coffee production, pricing mechanisms, climate influences, and major roaster strategies.
+      suggest:
+        - What factors drive coffee bean prices globally?
+        - How does climate change affect coffee yields in {scope}?
+        - What are the key steps from farm to cup for {entity}?
+    - id: news
+      label: Latest News
+      instruction: Provide the most recent news articles and reports about coffee market shifts, climate events, and roaster activities.
+      suggest:
+        - What are the latest price movements for Arabica in {when}?
+        - Any recent climate events impacting coffee farms in {scope}?
+        - Updates on sustainability initiatives by major roasters.
+    - id: advise
+      label: Advice
+      instruction: Give actionable recommendations for investors, roasters, or consumers based on current market and climate data.
+      suggest:
+        - How should a specialty roaster adjust sourcing in {when}?
+        - What risk mitigation steps are advised for coffee farms facing {scope} climate risks?
+        - Which certifications are gaining market premium currently?
+    - id: company
+      label: Company Deep Dive
+      instruction: Provide an in‑depth analysis of a specific tracked entity, covering its production, pricing, climate exposure, and strategic moves.
+      suggest:
+        - Analyze {entity}'s sourcing strategy.
+        - What climate risks does {entity} face in its key regions?
+        - How has {entity}'s pricing changed over the past year?
+    - id: compare
+      label: Compare
+      instruction: Contrast two or more entities, regions, or time periods on coffee production, price trends, climate impact, or roaster strategies.
+      suggest:
+        - Compare Arabica prices between {when} and {when}.
+        - Contrast sustainability practices of {entity} vs {entity}.
+        - How do climate risks differ across {scope} and {scope}?

@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-12",
+  "title": "Today's pharma and drug briefing",
+  "big": "6 new stories since the last brief. The busiest areas: antimicrobial resistance.",
+  "stories": [
+    {
+      "tag": "Antimicrobial Resistance",
+      "h": "AIIMS doctor flags rising antimicrobial resistance in newborns | Latest News Delhi",
+      "what": "AIIMS doctor flags rising antimicrobial resistance in newborns | Latest News Delhi",
+      "you": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+      "ref": "u-20261212-aiims-doctor-flags-rising-antimicrobial-resistance"
+    }
+  ],
+  "watch": {
+    "h": "2027 DTP Marketing Trends webinar",
+    "why": "January 20. Provides insights into DTP marketing strategies for upcoming product launches."
+  },
+  "idea": {
+    "h": "Pricing Deal Impact Tracker",
+    "why": "Build a weekly pricing index that compares UK generic injectable price changes against US reference pricing after the UK‑US drug pricing deal announced on 2026‑12‑08. Overlay the index with volume data to spot price‑sensitive therapeutic classes and forecast margin shifts. The STAT story on 2026‑12‑08 reports the UK struck a controversial pricing deal with the US, prompting concerns about back‑fire effects; analysts need real‑time data to gauge how the agreement reshapes generic injectable pricing in Europe and North America."
+  },
+  "auto": true
+}

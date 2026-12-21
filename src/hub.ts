@@ -39,12 +39,23 @@ const opt = (name: string) => {
   return i >= 0 ? args[i + 1] : undefined;
 };
 
-export interface HubInfo { name: string; owner: string; tagline: string; repo: string; relay: string; googleClientId: string }
+export interface HubInfo { id: string; dir: string; name: string; owner: string; tagline: string; repo: string; relay: string; googleClientId: string }
+
+/** This hub's folder inside its repository (e.g. hubs/learning-hub), "" when it is the whole repo. */
+function hubDir(): string {
+  if (process.env.HUB_DIR !== undefined) return process.env.HUB_DIR;
+  let d = process.cwd();
+  while (!existsSync(path.join(d, ".git")) && path.dirname(d) !== d) d = path.dirname(d);
+  return existsSync(path.join(d, ".git")) ? path.relative(d, process.cwd()).split(path.sep).join("/") : "";
+}
 
 export async function loadHub(): Promise<HubInfo> {
   const file = existsSync(HUB_FILE) ? (parse(await readFile(HUB_FILE, "utf8")) ?? {}) : {};
   const repo = process.env.GITHUB_REPOSITORY ?? String(file.repo ?? "");
+  const dir = hubDir();
   return {
+    id: path.basename(dir || process.cwd()),
+    dir,
     name: String(file.name ?? "My learning hub"),
     owner: String(file.owner ?? repo.split("/")[0] ?? ""),
     tagline: String(file.tagline ?? "Everything I'm learning, refreshed every morning"),
@@ -171,7 +182,7 @@ async function site() {
   const failed: string[] = [];
   for (const id of ids) {
     const dir = path.join(SUBJECTS, id);
-    const ok = deployer("build-api", dir, [], { DEPLOYER_HUB: JSON.stringify({ name: hub.name, repo: hub.repo, subject: id }) });
+    const ok = deployer("build-api", dir, [], { DEPLOYER_HUB: JSON.stringify({ name: hub.name, repo: hub.repo, id: hub.id, subject: id }) });
     if (!ok) { failed.push(id); continue; }
     await cp(path.join(dir, "public"), path.join("public", id), { recursive: true });
     if (built) await cp(app, path.join("public", id, "app"), { recursive: true });

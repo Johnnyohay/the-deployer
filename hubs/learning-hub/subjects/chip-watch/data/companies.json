@@ -1,0 +1,586 @@
+[
+  {
+    "id": "tsmc",
+    "name": "TSMC",
+    "kind": "fab",
+    "type": "Fabrication Plant",
+    "sectors": [
+      "foundryeconomics",
+      "advancedlithography",
+      "aidemanddrivers"
+    ],
+    "about": "The world's largest foundry dominating high-volume advanced node production for top-tier chipmakers.",
+    "aliases": [
+      "Taiwan Semiconductor Manufacturing Company"
+    ],
+    "latest": "2026-12-16: Google TPU v10 Could Be MediaTek’s First Test Case For Mixing Intel EMIB With TSMC CoWoS, Giving Google A Second Packaging Source"
+  },
+  {
+    "id": "asml",
+    "name": "ASML",
+    "kind": "equipment",
+    "type": "Equipment Vendor",
+    "sectors": [
+      "advancedlithography",
+      "equipmentmaterials"
+    ],
+    "about": "Netherlands-based lithography equipment leader holding a near-monopoly on extreme ultraviolet systems essential for sub-7nm chips.",
+    "aliases": [
+      "ASML Holding NV"
+    ],
+    "latest": "2026-12-15: Without TRUMPF’s lasers, there would be no ASML EUV machines"
+  },
+  {
+    "id": "intel",
+    "name": "Intel",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "competitivelandscape",
+      "foundryeconomics"
+    ],
+    "about": "US semiconductor giant transitioning from its own fabrication to becoming a major customer of external foundries like TSMC.",
+    "aliases": [
+      "Intel Corporation"
+    ],
+    "latest": "2026-12-18: What Intel (INTC) Told UBS About Server Chip Demand"
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "aidemanddrivers",
+      "chipdesignnpu"
+    ],
+    "about": "Global leader in AI accelerators driving unprecedented demand for high-performance computing chips and data center infrastructure.",
+    "aliases": [
+      "NVIDIA Corporation"
+    ],
+    "latest": "2026-12-19: AI Chip Demand Expands Beyond Nvidia as CPUs Gain Ground"
+  },
+  {
+    "id": "samsung-electronics",
+    "name": "Samsung Electronics",
+    "kind": "fab",
+    "type": "Fabrication Plant",
+    "sectors": [
+      "competitivelandscape",
+      "advancedlithography"
+    ],
+    "about": "South Korean foundry challenging TSMC's dominance with aggressive capacity expansion at 3nm and beyond.",
+    "aliases": [
+      "Samsung Foundry"
+    ],
+    "latest": "2026-12-19: Samsung Seen at 530,000 Won as Hacking Fuels Chip Demand"
+  },
+  {
+    "id": "sk-hynix",
+    "name": "SK Hynix",
+    "kind": "fab",
+    "type": "Fabrication Plant",
+    "sectors": [
+      "competitivelandscape",
+      "supplychainlogistics"
+    ],
+    "about": "Korean memory and logic chipmaker expanding its foundry capabilities to compete in advanced process nodes.",
+    "aliases": [
+      "SK Hynix Inc."
+    ],
+    "latest": "2026-12-14: SK Hynix Stock Gains in Seoul as Micron Earnings Set to Test AI Chip Demand"
+  },
+  {
+    "id": "globalfoundries",
+    "name": "GlobalFoundries",
+    "kind": "fab",
+    "type": "Fabrication Plant",
+    "sectors": [
+      "foundryeconomics",
+      "supplychainlogistics"
+    ],
+    "about": "US-based foundry focusing on mature nodes but increasingly involved in mid-range advanced manufacturing for AI and automotive sectors.",
+    "aliases": [
+      "GlobalFoundries Inc."
+    ],
+    "latest": ""
+  },
+  {
+    "id": "micron-technology",
+    "name": "Micron Technology",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "supplychainlogistics",
+      "geopoliticsexportcontrol"
+    ],
+    "about": "Memory leader diversifying into logic chip design and manufacturing to capture the exploding AI memory market.",
+    "aliases": [
+      "Micron Technology Inc."
+    ],
+    "latest": "2026-12-19: Micron shares drop 7.5% as it warns of softer chip demand"
+  },
+  {
+    "id": "smic",
+    "name": "SMIC",
+    "kind": "fab",
+    "type": "Fabrication Plant",
+    "sectors": [
+      "geopoliticsexportcontrol",
+      "supplychainlogistics"
+    ],
+    "about": "China's leading semiconductor foundry facing strict export restrictions on advanced lithography equipment from ASML.",
+    "aliases": [
+      "Semiconductor Manufacturing International Corporation"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "applied-materials",
+    "name": "Applied Materials",
+    "kind": "equipment",
+    "type": "Equipment Vendor",
+    "sectors": [
+      "equipmentmaterials",
+      "advancedlithography"
+    ],
+    "about": "US technology leader providing a broad range of semiconductor manufacturing tools and materials globally.",
+    "aliases": [
+      "Applied Materials Inc."
+    ],
+    "latest": "2026-12-18: Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears"
+  },
+  {
+    "id": "kla",
+    "name": "KLA",
+    "kind": "equipment",
+    "type": "Equipment Vendor",
+    "sectors": [
+      "equipmentmaterials",
+      "competitivelandscape"
+    ],
+    "about": "Precision measurement and inspection equipment provider critical for yield management in advanced chip fabrication.",
+    "aliases": [
+      "KLA Corporation"
+    ],
+    "latest": "2026-12-09: Here is How KLA Corp. (KLAC) is Adding Value Within the Semiconductor Space"
+  },
+  {
+    "id": "nxp-semiconductors",
+    "name": "NXP Semiconductors",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "competitivelandscape",
+      "supplychainlogistics"
+    ],
+    "about": "Dutch multinational semiconductor company focusing on automotive, industrial, and consumer electronics chips.",
+    "aliases": [
+      "NXP Semiconductors N.V."
+    ],
+    "latest": "2026-12-10: NXP taps in-house capacity as AI, auto, industry drive chip demand"
+  },
+  {
+    "id": "qualcomm",
+    "name": "Qualcomm",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "competitivelandscape",
+      "aidemanddrivers"
+    ],
+    "about": "US firm leading in mobile processing units and expanding into AI-driven edge computing solutions for smartphones.",
+    "aliases": [
+      "Qualcomm Incorporated"
+    ],
+    "latest": "2026-12-18: Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued"
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "aidemanddrivers",
+      "chipdesignnpu"
+    ],
+    "about": "AI startup specializing in large language model inference chips designed for data center efficiency.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "merck-kgaa",
+    "name": "Merck KGaA",
+    "kind": "rawmaterial",
+    "type": "Silicon Source",
+    "sectors": [
+      "equipmentmaterials",
+      "supplychainlogistics"
+    ],
+    "about": "German chemical company providing critical photoresist and specialty chemicals essential for semiconductor lithography processes.",
+    "aliases": [
+      "Merck KGaA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "tokyo-ohka-kogyo",
+    "name": "Tokyo Ohka Kogyo",
+    "kind": "rawmaterial",
+    "type": "Silicon Source",
+    "sectors": [
+      "equipmentmaterials",
+      "supplychainlogistics"
+    ],
+    "about": "Japan-based firm supplying high-purity silicon wafers and other raw materials vital for chip manufacturing.",
+    "aliases": [
+      "Tokyo Ohka Kogyo Co., Ltd."
+    ],
+    "latest": ""
+  },
+  {
+    "id": "bloomberg",
+    "name": "Bloomberg",
+    "kind": "regulator",
+    "type": "Export Control",
+    "sectors": [
+      "geopoliticsexportcontrol"
+    ],
+    "about": "Financial news organization providing real-time data on global market movements and regulatory impacts on tech sectors.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "us-department-of-commerce",
+    "name": "US Department of Commerce",
+    "kind": "regulator",
+    "type": "Export Control",
+    "sectors": [
+      "geopoliticsexportcontrol"
+    ],
+    "about": "Government agency enforcing export control regulations that restrict advanced chip technology transfers to specific countries.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "eu-commission",
+    "name": "EU Commission",
+    "kind": "regulator",
+    "type": "Export Control",
+    "sectors": [
+      "geopoliticsexportcontrol"
+    ],
+    "about": "European Union body implementing its own strategic autonomy measures regarding semiconductor supply chains and competition.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "china-semiconductor-association",
+    "name": "China Semiconductor Association",
+    "kind": "regulator",
+    "type": "Export Control",
+    "sectors": [
+      "geopoliticsexportcontrol",
+      "supplychainlogistics"
+    ],
+    "about": "Industry group coordinating domestic chip production efforts in response to international sanctions and export bans.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "gartner",
+    "name": "Gartner",
+    "kind": "regulator",
+    "type": "Export Control",
+    "sectors": [
+      "competitivelandscape",
+      "aidemanddrivers"
+    ],
+    "about": "Market research firm providing industry analysis on semiconductor trends, forecasting, and competitive landscape dynamics.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "yole-group",
+    "name": "Yole Group",
+    "kind": "regulator",
+    "type": "Export Control",
+    "sectors": [
+      "competitivelandscape",
+      "aidemanddrivers"
+    ],
+    "about": "Independent market research company specializing in technology sectors including semiconductors and AI infrastructure.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "semianalysis",
+    "name": "SemiAnalysis",
+    "kind": "regulator",
+    "type": "Export Control",
+    "sectors": [
+      "foundryeconomics",
+      "supplychainlogistics"
+    ],
+    "about": "Technology news outlet providing deep dives into semiconductor manufacturing economics, fab utilization rates, and supply chain bottlenecks.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "techcrunch",
+    "name": "TechCrunch",
+    "kind": "regulator",
+    "type": "Export Control",
+    "sectors": [
+      "aidemanddrivers",
+      "competitivelandscape"
+    ],
+    "about": "Technology news platform covering startup innovation and major corporate shifts in the AI hardware sector.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "reuters",
+    "name": "Reuters",
+    "kind": "regulator",
+    "type": "Export Control",
+    "sectors": [
+      "geopoliticsexportcontrol",
+      "supplychainlogistics"
+    ],
+    "about": "International news agency delivering breaking news on global geopolitical tensions affecting semiconductor trade.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "bloomberg-technology",
+    "name": "Bloomberg Technology",
+    "kind": "regulator",
+    "type": "Export Control",
+    "sectors": [
+      "aidemanddrivers",
+      "competitivelandscape"
+    ],
+    "about": "Technology section of Bloomberg providing specialized coverage on hardware economics and market trends.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "wolfspeed",
+    "name": "Wolfspeed",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "competitivelandscape",
+      "supplychainlogistics"
+    ],
+    "about": "US semiconductor company focusing on wide-bandgap power semiconductors for electric vehicle and renewable energy applications.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "amd",
+    "name": "AMD",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "competitivelandscape",
+      "foundryeconomics"
+    ],
+    "about": "Advanced Micro Devices competing directly with Intel in CPU markets while expanding into GPU and AI accelerator segments.",
+    "aliases": [
+      "Advantage Advanced Micro Devices Inc."
+    ],
+    "latest": "2026-12-11: AMD Stocks Fall 6.94% as a Paused $45 Billion AI Campus Hits Chip Demand"
+  },
+  {
+    "id": "cadence-design-systems",
+    "name": "Cadence Design Systems",
+    "kind": "equipment",
+    "type": "Equipment Vendor",
+    "sectors": [
+      "chipdesignnpu",
+      "equipmentmaterials"
+    ],
+    "about": "Software leader providing essential electronic design automation tools for chip architects and engineers worldwide.",
+    "aliases": [
+      "Cadence Design Systems Inc."
+    ],
+    "latest": ""
+  },
+  {
+    "id": "synopsys",
+    "name": "Synopsys",
+    "kind": "equipment",
+    "type": "Equipment Vendor",
+    "sectors": [
+      "chipdesignnpu",
+      "equipmentmaterials"
+    ],
+    "about": "Global provider of semiconductor IP, EDA software, and simulation tools critical for chip design efficiency.",
+    "aliases": [
+      "Synopsys Inc."
+    ],
+    "latest": "2026-12-11: Can Rising Multi-Die Chip Demand Boost Synopsys' EDA Business?"
+  },
+  {
+    "id": "terafab",
+    "name": "Terafab",
+    "kind": "foundry",
+    "type": "Foundry",
+    "sectors": [
+      "advancedlithography",
+      "supplychainlogistics",
+      "equipmentmaterials"
+    ],
+    "about": "A major semiconductor foundry reportedly planning a massive $40 billion expansion involving the purchase of 100 ASML EUV lithography machines.",
+    "aliases": [],
+    "latest": "2026-12-03: Tesla (TSLA) Terafab Reportedly Orders 100 ASML EUV Machines Worth $40 Billion",
+    "addedAt": "2026-12-07T16:38:00.175Z"
+  },
+  {
+    "id": "marvell",
+    "name": "Marvell",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "chipdesignnpu",
+      "aidemanddrivers",
+      "competitivelandscape"
+    ],
+    "about": "A leading chip designer and manufacturer focusing on AI connectivity and custom silicon solutions, with significant revenue growth driven by data center demand.",
+    "aliases": [],
+    "latest": "2026-12-18: MARVELL TECHNOLOGY (MRVL): Custom Silicon And Data-Centre Connectivity Underpin Ai Growth Narrative — What Investors Are Watching Next",
+    "addedAt": "2026-12-07T16:38:00.175Z"
+  },
+  {
+    "id": "lam-research",
+    "name": "Lam Research",
+    "kind": "equipment",
+    "type": "Equipment Vendor",
+    "sectors": [
+      "advancedlithography",
+      "supplychainlogistics",
+      "competitivelandscape"
+    ],
+    "about": "A top-tier semiconductor equipment manufacturer specializing in lithography tools, facing pressure from TSMC regarding global compute shortages.",
+    "aliases": [],
+    "latest": "2026-12-18: Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears",
+    "addedAt": "2026-12-07T16:38:00.175Z"
+  },
+  {
+    "id": "broadcom",
+    "name": "Broadcom",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "chipdesignnpu",
+      "aidemanddrivers",
+      "competitivelandscape"
+    ],
+    "about": "A prominent semiconductor company seeing AI chip demand drive its Q4 earnings expectations and sector upgrade status.",
+    "aliases": [],
+    "latest": "2026-12-18: BROADCOM (AVGO): Ai Networking And Custom Silicon Remain Key Semiconductor Growth Themes — What Investors Are Watching Next",
+    "addedAt": "2026-12-07T16:38:00.175Z"
+  },
+  {
+    "id": "tokyo-electron",
+    "name": "Tokyo Electron",
+    "kind": "equipment",
+    "type": "Equipment Vendor",
+    "sectors": [
+      "advancedlithography",
+      "equipmentmaterials"
+    ],
+    "about": "Japanese semiconductor equipment manufacturer specializing in lithography, deposition, and etching tools used in advanced chip fabrication.",
+    "aliases": [],
+    "latest": "2026-12-09: Why Did Tokyo Electron Fall About 8% While Asian Chip Shares Took Their Cue From Weakness in US Chipmakers?",
+    "addedAt": "2026-12-10T01:19:13.404Z"
+  },
+  {
+    "id": "google",
+    "name": "Google",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "chipdesignnpu",
+      "aidemanddrivers"
+    ],
+    "about": "Technology conglomerate that designs and licenses custom silicon for AI and cloud infrastructure, including TPU and other accelerators.",
+    "aliases": [],
+    "latest": "2026-12-16: Samsung Google TPU Chip Partnership Talks Explained",
+    "addedAt": "2026-12-10T01:19:13.404Z"
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "chipdesignnpu",
+      "aidemanddrivers"
+    ],
+    "about": "Amazon Web Services develops custom silicon such as Trainium and Graviton for cloud and AI workloads, expanding its custom silicon portfolio.",
+    "aliases": [],
+    "latest": "2026-12-19: Amazon Custom Silicon Update: Trainium3SR Targets Faster AI Inference",
+    "addedAt": "2026-12-10T01:19:13.404Z"
+  },
+  {
+    "id": "kla-corp",
+    "name": "KLA Corp.",
+    "kind": "equipment",
+    "type": "Equipment Vendor",
+    "sectors": [],
+    "about": "KLA Corp. designs and manufactures semiconductor lithography and inspection equipment used in chip fabrication.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-11T04:08:37.867Z"
+  },
+  {
+    "id": "sk-group",
+    "name": "SK Group",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [],
+    "about": "SK Group, through its subsidiary SK Hynix, is a leading memory chip manufacturer driving demand for AI and robotics.",
+    "aliases": [],
+    "latest": "2026-12-12: SK Group sees strong memory chip demand",
+    "addedAt": "2026-12-12T03:57:48.257Z"
+  },
+  {
+    "id": "kla-corp",
+    "name": "KLA Corp",
+    "kind": "equipment",
+    "type": "Equipment Vendor",
+    "sectors": [],
+    "about": "Semiconductor equipment and services provider for lithography and inspection",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-13T02:34:27.665Z"
+  },
+  {
+    "id": "micron",
+    "name": "Micron",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "chipdesignnpu",
+      "foundryeconomics"
+    ],
+    "about": "Memory and storage solutions provider, manufacturing DRAM, NAND flash, and emerging memory technologies for AI and data center applications.",
+    "aliases": [],
+    "latest": "2026-12-19: Micron shares drop 7.5% as it warns of softer chip demand",
+    "addedAt": "2026-12-15T08:17:35.825Z"
+  },
+  {
+    "id": "samsung",
+    "name": "Samsung",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [],
+    "about": "South Korean conglomerate Samsung Electronics is a leading global semiconductor manufacturer, producing memory chips, processors, and advanced logic devices, and operating foundry services.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-20T15:58:01.537Z"
+  }
+]

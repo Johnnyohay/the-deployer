@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-12",
+  "title": "Today in chip manufacturing, AI demand and supply chains",
+  "big": "22 new stories since the last brief. The busiest areas: ai demand drivers and equipment & materials.",
+  "stories": [
+    {
+      "tag": "Equipment & Materials",
+      "h": "Applied Materials and Intel: Accelerating Chipmaking Innovations for AI-Driven Computing",
+      "what": "Applied Materials and Intel: Accelerating Chipmaking Innovations for AI-Driven Computing",
+      "you": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+      "ref": "u-20261211-applied-materials-and-intel-accelerating-chipmakin"
+    },
+    {
+      "tag": "AI Demand Drivers",
+      "h": "AMD Stocks Fall 6.94% as a Paused $45 Billion AI Campus Hits Chip Demand",
+      "what": "AMD Stocks Fall 6.94% as a Paused $45 Billion AI Campus Hits Chip Demand",
+      "you": "This sector connects the final user (AI models) back to the hardware they need.",
+      "ref": "u-20261211-amd-stocks-fall-6-94-as-a-paused-45-billion-ai-cam"
+    },
+    {
+      "tag": "Chip Design & NPU",
+      "h": "Amazon says its custom silicon portfolio has su...",
+      "what": "Amazon says its custom silicon portfolio has su...",
+      "you": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+      "ref": "u-20261211-amazon-says-its-custom-silicon-portfolio-has-su"
+    }
+  ],
+  "watch": {
+    "h": "Huawei Ascend 960DT & 980 Launch",
+    "why": "Around January 1. First commercial availability of high-bandwidth AI accelerators designed to outpace NVIDIA Rubin."
+  },
+  "idea": {
+    "h": "Foundry Economics",
+    "why": "Advocate for a 'Tool-Led' strategy where clients like Google and Amazon stop squeezing TSMC's margins by directly funding ASML and Lam Research to accelerate EUV and high-NAT tool delivery. TSMC CEO C.C. Wei explicitly identified equipment shortages as the root cause of wafer supply bottlenecks, noting that customers are inadvertently delaying their own AI infrastructure by prioritizing foundry capacity over tooling."
+  },
+  "auto": true
+}

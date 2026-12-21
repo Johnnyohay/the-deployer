@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-21",
+  "title": "Red hat, braingu nutanix secure spots on $820M Army virtualization IDIQ",
+  "big": "13 new stories. The new stories are led by drones; the top five are about AI and software, drones, budget and policy, space, missiles and munitions.",
+  "stories": [
+    {
+      "tag": "Budget, policy & acquisition reform",
+      "h": "Red Hat, BrainGu Nutanix Secure Spots on $820M Army Virtualization IDIQ",
+      "what": "The U.S. Army received seven bids for the virtualization contract, which will support enterprise hosting environments through 2031.",
+      "you": "",
+      "ref": "u-20261221-red-hat-braingu-nutanix-secure-spots-on-820m-army-"
+    },
+    {
+      "tag": "Drones & air autonomy",
+      "h": "F-35 JPO Floats 10-Year MAC IDIQ for Future Capabilities",
+      "what": "The contemplated vehicle would run a five-year base and one five-year option, with task orders competed among holders.",
+      "you": "",
+      "ref": "u-20261221-f-35-jpo-floats-10-year-mac-idiq-for-future-capabi"
+    },
+    {
+      "tag": "AI, software & command and control",
+      "h": "Pentagon embraces generative AI but results remain unclear, review says",
+      "what": "The Defense Department shared a year-in-review for GenAI.mil, reporting widespread use of secure commercial AI tools across its workforce but offering little evidence that it improved government services.",
+      "you": "",
+      "ref": "u-20261221-pentagon-embraces-generative-ai-but-results-remain"
+    },
+    {
+      "tag": "Space",
+      "h": "The $1 billion cost of satellites that can’t talk to each other",
+      "what": "The United States Space Force could spend up to $1 billion to establish communications between several of its satellite constellations, according to a recent report.",
+      "you": "",
+      "ref": "u-20261221-the-1-billion-cost-of-satellites-that-can-t-talk-t"
+    },
+    {
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "Türkiye tests F1 ballistic missile with a hybrid rocket motor",
+      "what": "Türkiye has unveiled the F1, a new tactical ballistic missile that its defense procurement chief calls the world's first missile system powered by a hybrid rocket motor, a type of engine until now used mostly on research and space rockets, and says the weapon…",
+      "you": "",
+      "ref": "u-20261221-t-rkiye-tests-f1-ballistic-missile-with-a-hybrid-r"
+    }
+  ],
+  "watch": {
+    "h": "DoD ban on Chinese, Russian, Iranian and North Korean rare-earth magnets takes effect",
+    "why": "January 1. Suppliers without compliant magnets fall out of programs."
+  },
+  "idea": {
+    "h": "Low-cost interceptor drone",
+    "why": "An autonomous interceptor under $5k for Shahed-class and FPV drones. Ukraine proved the concept, and Japan, the Gulf and US bases are buying. The cost-exchange crisis is acute."
+  },
+  "clips": [],
+  "auto": true
+}

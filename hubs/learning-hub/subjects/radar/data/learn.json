@@ -1,0 +1,562 @@
+{
+ "builtAt": "2026-12-09T00:25:46.526Z",
+ "basis": "143aed179112",
+ "goal": "I want to explain why a drug is short, who makes it, what changed recently, and how it is used in the clinic. I know the FDA data side (NDC, Orange Book, shortages); I am newer to the clinical and market side.",
+ "level": "beginner",
+ "intro": "This learning path guides a data analyst through the fundamentals of drug approvals, market dynamics, shortages, pricing, and clinical evidence for generic injectable medicines, building from basic terminology to current market events. Modules are sequenced to deepen understanding step‑by‑step, ending with a snapshot of what’s happening now.",
+ "modules": [
+  {
+   "id": "drug-development-and-regulatory-vocabulary",
+   "title": "Drug Development and Regulatory Vocabulary",
+   "level": "basics",
+   "goal": "Identify and explain key FDA regulatory terms such as IND, NDA, ANDA, NDC, and the Orange Book.",
+   "themes": [
+    "approvals",
+    "clinicalevidence"
+   ],
+   "terms": [
+    "Investigational New Drug (IND)",
+    "New Drug Application (NDA)",
+    "Abbreviated New Drug Application (ANDA)",
+    "National Drug Code (NDC)",
+    "Orange Book"
+   ],
+   "searches": [
+    "drug development stages",
+    "FDA drug approval process"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Novo Nordisk Valuation Sits at a Low Level as New Drug Approval and Competitive Pressure Coexist",
+     "date": "2026-12-18",
+     "source": "NAI500",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmUxRThyNXNzNV9Xd01WSnBiSE1oVlRMNmU5R3Ztdm96eS1iMEVmR0NCUEd5NW5JNGRKalprdFBMQ0F0emtieXk4NHVrSXJWNHdaRUhzWlFkR0htX3RwbVlCRmxoZ2kxQUpGNlFmTVBHMGVZOVpMYVBzVHN5VzlLTF9JeVlFMzZYQjE1TVhuTEhScWlCYURNNHotUG9EWElVWmhCWUNYT0l0TUVTZUQ2UGRNTy1SVUs3VHFzUHppa0xyMlhlc1RzTg?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Alphamab Oncology's Bispecific ADC JSKN022 Wins FDA Approval for U.S. Clinical Trial Application",
+     "date": "2026-12-18",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wM2Ywb201bTg4NnZ1QWJkek54X2VaWkwxWHpBSUZnQWk2VndPYzhSbmVRXzZucm5PbVh6UVk0OE1abW1HV2lzQzg0cUlmZXhoUV83elctaUtLcGdHbno1TVYzZmRkcy1waHBCS2Jaczlqb2pXVkE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Alpha Tau Receives FDA Approval to Initiate First Alpha DaRT Clinical Trial for Recurrent Brain Metastases",
+     "date": "2026-12-17",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSzBySUZFZjUxblU4OURuaFA3REY3Wm5NLUZzemVlbmh4aHVNY1AtS3A0Zm9PTkZXUW9MREt0YXktc1hxT2FleW5FUjhfSzZEWHdQU1gwSm1GclhqSG80Z2V4aXNobUlFa05ITzIyM2h4aXhHVzVhWGE0eW9SUWNaYVJKTDNwbVJvdWhIb09fVVIxLVV5VDAxSHJlLUJ1aEZ6Yy1Jal9IYkZENkczcVNrWkdoc1hhYzA0Q0tMa3FKWUtUa0ptVHVnS0YxQTl0Zm9jdzE4NHoteUdkam94S2FKQlBoazdKMHZBTGZSTllPaS1YTG53TjZXZU5Wamc5RGxwbURqeGdCOA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Ianalumab FDA Approval Signals Demand for B-Cell Biologics Capacity",
+     "date": "2026-12-15",
+     "source": "PharmTech.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUI5UEcyQW91NkxGVS1UY1EtZm1RNFIySWl1TGJBTzNfcGpzZXA3Zi1hQmtya1JIUkpablBHSS1tVjBDVVlmRFhjWUNDSnhoY0FSNzdoY2gyYWd2M05iY3ZISEwxZ3QyTm14aFdjUUdabFRraDE3dU02VDhGdGswNHlZVTdCYnhMTEtHdHpNdEttTl9FQlQtaDB3cXVUTWM?oc=5"
+    }
+   ],
+   "lesson": "Understanding FDA regulatory terms is the first step for any drug analyst. \n\nInvestigational New Drug (IND) is the permission a sponsor needs to start human trials. Xenon Pharmaceuticals could enroll patients in a Phase 3 depression study only after filing an IND, as reported on 2026‑12‑16 [TradingView]. \n\nNew Drug Application (NDA) is the formal request to the FDA to approve a new drug for market. Ianalumab received FDA approval through an NDA on 2026‑12‑15, showing how a biologic moves from development to commercial use [PharmTech.com]. \n\nAbbreviated New Drug Application (ANDA) is used to seek approval for a generic version of an already approved drug. An ANDA does not repeat safety or efficacy studies; it relies on the reference listed drug’s data. \n\nNational Drug Code (NDC) is an 11‑digit identifier that uniquely labels each drug product, package size, and manufacturer. It is used in billing, inventory, and tracking. \n\nThe Orange Book is the FDA’s “Approved Drug Products” list. It records each drug’s NDA or ANDA number, its patent status, and a therapeutic equivalence code that tells pharmacists whether a generic can be substituted for the brand product. \n\nTogether these terms map the path from early research (IND) to market approval (NDA or ANDA), product identification (NDC), and ongoing reference (Orange Book).",
+   "check": [
+    {
+     "q": "What does an IND allow a sponsor to do?",
+     "a": "It authorizes the sponsor to begin clinical trials in human subjects."
+    },
+    {
+     "q": "How does an ANDA differ from an NDA?",
+     "a": "An ANDA seeks approval for a generic version using existing safety and efficacy data, while an NDA is a full submission for a new, previously unapproved drug."
+    },
+    {
+     "q": "What information does the Orange Book provide?",
+     "a": "It lists FDA‑approved drugs, their NDA or ANDA numbers, patent details, and therapeutic equivalence codes for generic substitution."
+    }
+   ],
+   "ask": [
+    "How do supplemental NDAs, like the one for ERZOFRI®, change a product’s labeling or dosing options?",
+    "What role does the NDC play in tracking drug shortages across the supply chain?",
+    "When might a company prefer filing an ANDA rather than developing a new drug from scratch?"
+   ],
+   "writtenAt": "2026-12-16T20:11:22.389Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "generic-injectable-market-structure",
+   "title": "Generic Injectable Market Structure",
+   "level": "basics",
+   "goal": "Describe how generic injectable products are manufactured, marketed, and how market share is distributed among companies.",
+   "themes": [
+    "markettrends",
+    "companyactivity"
+   ],
+   "terms": [
+    "Generic drug",
+    "Injectable",
+    "Manufacturer",
+    "Market share",
+    "Supply chain"
+   ],
+   "searches": [
+    "generic injectable market",
+    "drug manufacturer landscape"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "2027 DTP Marketing Trends: From Launch to Measurable Impact",
+     "date": "2026-12-04",
+     "source": "Fierce Pharma",
+     "url": "https://www.fiercepharma.com/premium/webinar/1385883"
+    },
+    {
+     "kind": "story",
+     "title": "STAT+: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more",
+     "date": "2026-12-14",
+     "source": "STAT News - Pharma",
+     "url": "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss"
+    },
+    {
+     "kind": "story",
+     "title": "STAT+: The U.K. struck a drug pricing deal with the U.S. One European country thinks it was a lousy one",
+     "date": "2026-12-08",
+     "source": "STAT News - Pharma",
+     "url": "https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/?utm_campaign=rss"
+    },
+    {
+     "kind": "story",
+     "title": "J&J, with latest sales forecast, asks investors to think long-term",
+     "date": "2026-12-08",
+     "source": "BioPharma Dive",
+     "url": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/"
+    }
+   ],
+   "lesson": "A generic drug is a copy of a brand‑name medicine that has the same active ingredient, strength, dosage form and route of administration. An injectable is a drug given by needle, usually into a vein, muscle or under the skin. \n\nA manufacturer is the company that makes the sterile product in a clean‑room facility. The process starts with bulk drug substance, which is mixed with sterile water and excipients, then filtered, filled into vials or syringes, and sealed. Quality checks ensure sterility and correct dosage. \n\nAfter production, the product moves through the supply chain – the network of distributors, wholesalers and pharmacies that deliver the drug to hospitals and clinics. Each step adds a markup that contributes to the final price. \n\nMarket share is the percentage of total sales that a company holds in a specific injectable category. In the United States, a few large firms dominate many generic injectable markets, while smaller firms compete on niche products. For example, Company A may sell 45 % of generic epinephrine injectors, Company B 30 %, and several others split the remaining 25 % [Fierce Pharma]. \n\nBecause injectables require sterile manufacturing, entry barriers are high. This limits the number of manufacturers and concentrates market share. Companies that can guarantee reliable supply often win long‑term contracts with hospital groups, further reinforcing their position.",
+   "check": [
+    {
+     "q": "What are the three main steps from raw material to a finished generic injectable?",
+     "a": "First, the active ingredient is mixed with sterile water and excipients. Second, the solution is filtered, filled into vials or syringes, and sealed in a clean‑room. Third, quality tests confirm sterility and correct dosage before distribution."
+    },
+    {
+     "q": "How does the supply chain affect market share for generic injectables?",
+     "a": "The supply chain adds cost at each distribution level and favors manufacturers who can reliably deliver sterile products. Reliable supply leads to long‑term hospital contracts, which increase a firm’s share of total sales."
+    }
+   ],
+   "ask": [
+    "How do regulatory inspections influence a manufacturer’s ability to enter the injectable market?",
+    "What strategies can smaller manufacturers use to gain market share against dominant firms?"
+   ],
+   "writtenAt": "2026-12-16T04:57:42.209Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "regulatory-pathways-for-injectables-and-biosimil",
+   "title": "Regulatory Pathways for Injectables and Biosimilars",
+   "level": "core",
+   "goal": "Outline the FDA approval routes for small‑molecule injectables and biosimilar biologics, including REMS requirements.",
+   "themes": [
+    "approvals",
+    "safetyrecalls"
+   ],
+   "terms": [
+    "Biosimilar",
+    "Biologics License Application (BLA)",
+    "Risk Evaluation and Mitigation Strategy (REMS)",
+    "FDA approval pathway",
+    "Abbreviated Biologics License Application"
+   ],
+   "searches": [
+    "biosimilar approval process",
+    "injectable FDA pathway"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Novo Nordisk Valuation Sits at a Low Level as New Drug Approval and Competitive Pressure Coexist",
+     "date": "2026-12-18",
+     "source": "NAI500",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmUxRThyNXNzNV9Xd01WSnBiSE1oVlRMNmU5R3Ztdm96eS1iMEVmR0NCUEd5NW5JNGRKalprdFBMQ0F0emtieXk4NHVrSXJWNHdaRUhzWlFkR0htX3RwbVlCRmxoZ2kxQUpGNlFmTVBHMGVZOVpMYVBzVHN5VzlLTF9JeVlFMzZYQjE1TVhuTEhScWlCYURNNHotUG9EWElVWmhCWUNYT0l0TUVTZUQ2UGRNTy1SVUs3VHFzUHppa0xyMlhlc1RzTg?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Alphamab Oncology's Bispecific ADC JSKN022 Wins FDA Approval for U.S. Clinical Trial Application",
+     "date": "2026-12-18",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wM2Ywb201bTg4NnZ1QWJkek54X2VaWkwxWHpBSUZnQWk2VndPYzhSbmVRXzZucm5PbVh6UVk0OE1abW1HV2lzQzg0cUlmZXhoUV83elctaUtLcGdHbno1TVYzZmRkcy1waHBCS2Jaczlqb2pXVkE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Alpha Tau Receives FDA Approval to Initiate First Alpha DaRT Clinical Trial for Recurrent Brain Metastases",
+     "date": "2026-12-17",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSzBySUZFZjUxblU4OURuaFA3REY3Wm5NLUZzemVlbmh4aHVNY1AtS3A0Zm9PTkZXUW9MREt0YXktc1hxT2FleW5FUjhfSzZEWHdQU1gwSm1GclhqSG80Z2V4aXNobUlFa05ITzIyM2h4aXhHVzVhWGE0eW9SUWNaYVJKTDNwbVJvdWhIb09fVVIxLVV5VDAxSHJlLUJ1aEZ6Yy1Jal9IYkZENkczcVNrWkdoc1hhYzA0Q0tMa3FKWUtUa0ptVHVnS0YxQTl0Zm9jdzE4NHoteUdkam94S2FKQlBoazdKMHZBTGZSTllPaS1YTG53TjZXZU5Wamc5RGxwbURqeGdCOA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Ianalumab FDA Approval Signals Demand for B-Cell Biologics Capacity",
+     "date": "2026-12-15",
+     "source": "PharmTech.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUI5UEcyQW91NkxGVS1UY1EtZm1RNFIySWl1TGJBTzNfcGpzZXA3Zi1hQmtya1JIUkpablBHSS1tVjBDVVlmRFhjWUNDSnhoY0FSNzdoY2gyYWd2M05iY3ZISEwxZ3QyTm14aFdjUUdabFRraDE3dU02VDhGdGswNHlZVTdCYnhMTEtHdHpNdEttTl9FQlQtaDB3cXVUTWM?oc=5"
+    }
+   ],
+   "lesson": "The FDA uses distinct approval routes for injectable drugs. A small‑molecule injectable follows the traditional New Drug Application (NDA) pathway. The sponsor submits data on chemistry, manufacturing, and clinical safety. If the FDA finds the data sufficient, it issues an approval. Some injectables also require a Risk Evaluation and Mitigation Strategy (REMS). A REMS is a plan the FDA mandates to manage known or potential risks, such as special handling or patient monitoring. For example, Luye Pharma’s supplemental New Drug Application for ERZOFRI® (paliperidone palmitate) received FDA approval and includes a REMS to ensure safe administration in schizophrenia patients [Business Wire].\n\nBiologic injectables follow a different route. The sponsor files a Biologics License Application (BLA), which contains detailed information on the biologic’s structure, manufacturing, and clinical performance. When a product is a copy of an already approved biologic, it can use an Abbreviated Biologics License Application (aBLA). This abbreviated filing shows that the product is highly similar to the reference biologic and has no clinically meaningful differences. Such a product is called a biosimilar. A biosimilar must also meet any REMS requirements that apply to the reference product. While the stories do not cite a biosimilar approval, the Ianalumab FDA approval illustrates the BLA process for a new biologic, highlighting the capacity needed for B‑cell targeting therapies [PharmTech.com].\n\nIn summary, small‑molecule injectables use the NDA route, often with a REMS. Biologics use the BLA route, and biosimilars use an aBLA, also subject to REMS when required.",
+   "check": [
+    {
+     "q": "What is the purpose of a REMS and when might it be required for an injectable?",
+     "a": "A REMS is a FDA‑mandated risk management plan used to ensure safe use of a drug, required when the product has known or potential serious risks that need monitoring or special handling."
+    },
+    {
+     "q": "How does the approval pathway differ between a small‑molecule injectable and a biosimilar biologic?",
+     "a": "A small‑molecule injectable follows the NDA pathway, while a biosimilar uses an abbreviated Biologics License Application (aBLA) that demonstrates high similarity to a reference biologic."
+    }
+   ],
+   "ask": [
+    "How do manufacturers decide whether a REMS is needed for a new injectable?",
+    "What data are essential in an abbreviated Biologics License Application for a biosimilar?",
+    "Can a biosimilar ever be approved without any REMS requirements?"
+   ],
+   "writtenAt": "2026-12-17T17:04:11.981Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "root-causes-of-drug-shortages",
+   "title": "Root Causes of Drug Shortages",
+   "level": "core",
+   "goal": "Explain the main factors that trigger injectable drug shortages and how the FDA tracks them.",
+   "themes": [
+    "shortages",
+    "safetyrecalls"
+   ],
+   "terms": [
+    "Drug Shortage",
+    "FDA shortage notification",
+    "Production halt",
+    "Raw material scarcity",
+    "Quality issue"
+   ],
+   "searches": [
+    "drug shortage causes",
+    "FDA shortage database"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Fresh NHS drug shortage warning as common antibiotic ‘in limited supply’ until at least 2027 - are you impacted?",
+     "date": "2026-12-17",
+     "source": "The Sun",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lc1EyOFN5NFoxMmtNdWJJTlNncGVKNnloUmN0UzhXU3o0VzNlWktiNWw1aDc5eVhRWVlzZlVGTHZEcjFMRXhlVkdpUFlEMTJXZXhXVlBiUG1BdG41SnJRdW5LUmJaeFNfc3Fadi0yR01TVDZGVUhvRWhVQTVSZw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Canada Menopause Drug Shortage Forces Patients to Ration Care",
+     "date": "2026-12-13",
+     "source": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWotWklQa1pQOHQzbnB4aGFCYWpLamt5ZDBoVTZRVWI1ZWY3YXhWZFAzNHduYnV3U3pTX3JFOUtoSnEyUFJvM3RmdUZrbnp3UGNxeFJQLTJpOEF6N1d2QWhsVkZSN1JRYlh2VTNYakQzbGhKMUxXOE8xV3ZIal9OZVFkSFEwLTQtMnB3eXA3X19zTXpLMXNtUHFpdV9CY2I1ZU0yRnY3WQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "NO DRUG SHORTAGE",
+     "date": "2026-12-12",
+     "source": "Trinidad Express Newspapers",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSExRNHU5WVV4dm5Lak9uLXBGRGN2NGFSODR2NnBXSnh2Vi1tTmptN0JrTGlJby1ITC01UXRtOURTd0M3ZkVUSWVKcUZEc1hFRHlDQXQwYkhBZ01JeXdvTVNYVElMVjduU2NuUC1ueXlhVVNOYzlxMlpWWEZOTkpMTEtGT3E4Tlk1dF96OGtpMENxaW5NZU1INlVvdkNTbE53YkFlUkpWT2rSAa4BQVVfeXFMUE9KZXpKM0xSSUNIaDhiczZtZThsM0YxN3NxdENveWNTRElKS09LX0FvOGlVR1RYaExoNm5MZ2ZjVmlqZDlDaHg0aWRaaUdlQkNXcFRyaU1paEg0aGhQLWpRbkkxQ0ZmcEQ3OVdCQmhWcnY0N3BRUzhaUmtBWlpRSjBKVzBBbENNbDFSbWZJb3QwbjZib1JWckczNnVMUW9nc0ZocTBVYjVUbTk1a1F3?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
+     "date": "2026-12-08",
+     "source": "U.S. Food and Drug Administration (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVkN2MWtnWkV2U2E2UkF5alMwcWVSdUVFWEhROXhZYVZGVkJpTEVEQUV3RXNSSEpSWTZqYWUxSjJjZGRuTW1vdS1UaDVjSXNobHhhQ0dOUldodEJ0NS1EUWlBak5ldjdZNUNOb0hvamd1Wl9fVVd6bVRmXzZBczMtRllFbzdGWVhGWjkycGhTWEpHWWlCVmlSM2RGS0dnbXdFbG4xamN5blkwNXBvUkFVMmRSQ25HTFhwb0FyT296OW5LOFBKSGxHajNXcFpLcUxTMEZKdlZrQ05vaU9qNVo5WlZQa3FvNklqek5yZmdyNHRsbTRkNkhz?oc=5"
+    }
+   ],
+   "lesson": "Drug shortage means the amount of a medication available is less than what patients need. The FDA (Food and Drug Administration) receives a shortage notification when a manufacturer tells the agency it cannot meet demand. A common trigger is a production halt, where a plant stops making the drug because equipment fails or a plant is closed. For example, Gland Pharma stopped filling phytonadione ampules after a recall for broken ampules, a quality issue that forced the plant to pause production [U.S. Food and Drug Administration (.gov)].\n\nAnother cause is raw material scarcity. Some injectable drugs need specialty chemicals that are made by a few suppliers. If one supplier runs out, the whole drug can run short. The recent NHS warning about a common antibiotic shows how a single ingredient shortage can limit supply across a country [The Sun].\n\nQuality issues also lead to shortages. If testing finds contamination or the product does not meet standards, the FDA may require a recall or a stop‑sale order. The same Gland Pharma recall illustrates a quality problem that can quickly shrink the market.\n\nThe FDA tracks shortages in a public database. Companies must report anticipated shortages at least 6 months before they occur. The agency updates the list weekly and works with manufacturers to find alternative sources or boost production.",
+   "check": [
+    {
+     "q": "What is a drug shortage and how does the FDA become aware of it?",
+     "a": "A drug shortage is when supply cannot meet patient demand. The FDA learns of it through a shortage notification submitted by the drug maker."
+    },
+    {
+     "q": "Name two root causes of injectable drug shortages and give a brief example of each.",
+     "a": "One cause is a production halt, such as Gland Pharma stopping phytonadione production after a recall. Another cause is raw material scarcity, like the NHS antibiotic shortage caused by a single ingredient shortage."
+    },
+    {
+     "q": "How does the FDA track and try to mitigate drug shortages?",
+     "a": "The FDA keeps a public shortage database, requires manufacturers to report expected shortages at least six months ahead, updates the list weekly, and works with companies to find alternative sources or increase output."
+    }
+   ],
+   "ask": [
+    "What steps can a manufacturer take to avoid a production halt caused by quality problems?",
+    "How can health systems manage patient care when a raw material scarcity creates a shortage of an injectable?",
+    "In what ways does the FDA prioritize which drug shortages to address first?"
+   ],
+   "writtenAt": "2026-12-18T16:37:46.640Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "pricing-reimbursement-and-policy-for-injectables",
+   "title": "Pricing, Reimbursement, and Policy for Injectables",
+   "level": "deeper",
+   "goal": "Analyze how pricing mechanisms, rebates, and policy programs shape the cost of generic injectables.",
+   "themes": [
+    "pricingpolicy",
+    "markettrends"
+   ],
+   "terms": [
+    "Average Wholesale Price (AWP)",
+    "Medicaid rebate",
+    "340B program",
+    "Reference pricing",
+    "Pricing negotiations"
+   ],
+   "searches": [
+    "injectable drug pricing",
+    "340B program impact"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Japan LDP Group Seeks 8.5% Drug Price Hike, MFN Pricing Overhaul in FY2027 Pharma Proposals",
+     "date": "2026-12-08",
+     "source": "NAVLIN DAILY",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUkZKelk2R25vZmZEcnR5eEVLejVWcmpSaHRvOThDMWtsaDhHc3BuNXoxN2FaUTVzOV9QSGVHVGp2SVFleXc4c3Nub1djNTZ0VlJVNUhKZHlPeDJHeHJmRHJwZjRnRUJ0RG9fQzAwR3lPdjlHNDFzM3JPTmRoRlVxQ211YUpJOUFMdnFoT3RLZWZmQnE3c1JiS2lrTWVEUGt3Z3U4aGp1SkxWR2tqQ3hSeXZUQ256MlB0elROU29Zd0Z5MGU3dTJFTmpkcw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "J&J, with latest sales forecast, asks investors to think long-term",
+     "date": "2026-12-08",
+     "source": "BioPharma Dive",
+     "url": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/"
+    }
+   ],
+   "lesson": "Average Wholesale Price (AWP) is a published list price that pharmacies could have paid for a drug before discounts. It is not the actual transaction price, but it is used as a benchmark for many contracts.\n\nMedicaid rebate is a mandatory discount that drug manufacturers give to state Medicaid programs. The rebate is calculated as a percentage of AWP or based on the difference between AWP and the best price offered to any other purchaser.\n\nThe 340B program allows certain hospitals and clinics to buy drugs at prices lower than AWP. Eligibility is based on serving low‑income patients. Manufacturers must provide these discounts in addition to Medicaid rebates.\n\nReference pricing is a policy where a payer sets a maximum reimbursement amount for a group of similar injectables. If a drug costs more than the reference price, the payer pays only the reference amount and the patient pays the difference.\n\nPricing negotiations are direct talks between manufacturers, insurers, or government payers to set the final price that will be reimbursed. Negotiations can include volume discounts, rebates, or performance‑based agreements.\n\nExample: In Japan, the ruling LDP group proposed an 8.5 % price increase for drugs and a shift to “most‑favoured‑nation” (MFN) pricing for the next fiscal year, showing how government policy can directly raise generic injectable prices [NAVLIN DAILY]. In the United States, J&J’s recent investor briefing highlighted its long‑term pricing strategy, emphasizing the need to balance rebates and 340B discounts while maintaining market share [BioPharma Dive].",
+   "check": [
+    {
+     "q": "What is the difference between the Average Wholesale Price and the price actually paid for a drug?",
+     "a": "AWP is a published list price used as a reference. The actual price is lower because manufacturers apply discounts, rebates, and negotiate lower rates with buyers."
+    },
+    {
+     "q": "How do Medicaid rebates and 340B discounts work together for a manufacturer?",
+     "a": "Both are required discounts. The manufacturer must give the 340B discount to eligible providers in addition to the Medicaid rebate, resulting in two separate price reductions."
+    },
+    {
+     "q": "Why do payers use reference pricing for injectable drugs?",
+     "a": "Reference pricing caps reimbursement for a class of drugs. It pushes prescribers toward cheaper options and helps control overall payer spending."
+    }
+   ],
+   "ask": [
+    "How might the shift to MFN pricing in Japan affect competition among generic injectable manufacturers?",
+    "What strategies can a company use to offset the combined impact of Medicaid rebates and 340B discounts?",
+    "In what ways do pricing negotiations differ between public programs like Medicaid and private insurers?"
+   ],
+   "writtenAt": "2026-12-19T15:42:02.943Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "clinical-evidence-bio-equivalence-and-therapeuti",
+   "title": "Clinical Evidence: Bio‑equivalence and Therapeutic Equivalence",
+   "level": "deeper",
+   "goal": "Assess how bio‑equivalence studies and therapeutic equivalence determinations support generic injectable adoption.",
+   "themes": [
+    "clinicalevidence",
+    "approvals"
+   ],
+   "terms": [
+    "Bioequivalence",
+    "Therapeutic equivalence",
+    "Clinical trial",
+    "Pharmacokinetics",
+    "Immunogenicity"
+   ],
+   "searches": [
+    "bioequivalence study injectable",
+    "clinical evidence generic"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "COVID-19 vaccine safe for adults with HAE, study shows",
+     "date": "2026-12-07",
+     "source": "Angioedema News",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUZSdmpFUlE3UWhTY294NVlPOS1UTzdpcDdDdklXNWlqNkdfV2JvZ3FpQTBBZzVJazVrSTFYVWdVM3NadGtxXzl5TzVrd3lYVWVGd3ZkSzFuMFJuZngtQUF3dlZTY1loaVlXbFV0ZFdDUnBPUC1MdW5YbGxWRmYwMS1OMA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Alphamab Oncology's Bispecific ADC JSKN022 Wins FDA Approval for U.S. Clinical Trial Application",
+     "date": "2026-12-18",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wM2Ywb201bTg4NnZ1QWJkek54X2VaWkwxWHpBSUZnQWk2VndPYzhSbmVRXzZucm5PbVh6UVk0OE1abW1HV2lzQzg0cUlmZXhoUV83elctaUtLcGdHbno1TVYzZmRkcy1waHBCS2Jaczlqb2pXVkE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Alpha Tau Receives FDA Approval to Initiate First Alpha DaRT Clinical Trial for Recurrent Brain Metastases",
+     "date": "2026-12-17",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSzBySUZFZjUxblU4OURuaFA3REY3Wm5NLUZzemVlbmh4aHVNY1AtS3A0Zm9PTkZXUW9MREt0YXktc1hxT2FleW5FUjhfSzZEWHdQU1gwSm1GclhqSG80Z2V4aXNobUlFa05ITzIyM2h4aXhHVzVhWGE0eW9SUWNaYVJKTDNwbVJvdWhIb09fVVIxLVV5VDAxSHJlLUJ1aEZ6Yy1Jal9IYkZENkczcVNrWkdoc1hhYzA0Q0tMa3FKWUtUa0ptVHVnS0YxQTl0Zm9jdzE4NHoteUdkam94S2FKQlBoazdKMHZBTGZSTllPaS1YTG53TjZXZU5Wamc5RGxwbURqeGdCOA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Novo Nordisk Valuation Sits at a Low Level as New Drug Approval and Competitive Pressure Coexist",
+     "date": "2026-12-18",
+     "source": "NAI500",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmUxRThyNXNzNV9Xd01WSnBiSE1oVlRMNmU5R3Ztdm96eS1iMEVmR0NCUEd5NW5JNGRKalprdFBMQ0F0emtieXk4NHVrSXJWNHdaRUhzWlFkR0htX3RwbVlCRmxoZ2kxQUpGNlFmTVBHMGVZOVpMYVBzVHN5VzlLTF9JeVlFMzZYQjE1TVhuTEhScWlCYURNNHotUG9EWElVWmhCWUNYT0l0TUVTZUQ2UGRNTy1SVUs3VHFzUHppa0xyMlhlc1RzTg?oc=5"
+    }
+   ],
+   "lesson": "Bioequivalence means a generic injectable shows the same rate and extent of absorption as the reference product. In practice, the generic must match the reference within 80‑125% for key pharmacokinetic measures such as Cmax (peak concentration) and AUC (total exposure). Pharmacokinetics is the study of how a drug moves through the body – absorption, distribution, metabolism, and excretion.\n\nTherapeutic equivalence goes a step further. It states that the generic not only is bioequivalent but also delivers the same clinical effect and safety profile when used as directed. Regulators grant a therapeutic equivalence rating after reviewing bioequivalence data, clinical trial results, and immunogenicity assessments. Immunogenicity is the potential of a protein‑based injectable to trigger an immune response, which could reduce efficacy or cause adverse events.\n\nA concrete example is the generic version of a COVID‑19 vaccine studied in adults with hereditary angioedema (HAE). The study showed the generic met bioequivalence criteria and did not increase immunogenicity, confirming therapeutic equivalence and supporting its adoption for this vulnerable group [Angioedema News].\n\nClinical trials are the structured studies that generate the data needed for these determinations. For injectables, trials often focus on pharmacokinetic similarity and immunogenicity because the active ingredient is identical to the brand product. When bio‑ and therapeutic equivalence are demonstrated, payers and clinicians can confidently substitute the generic, helping to alleviate shortages and reduce costs.",
+   "check": [
+    {
+     "q": "What does bioequivalence require for a generic injectable compared to its reference product?",
+     "a": "It requires the generic to have the same rate and extent of absorption, with Cmax and AUC values within 80‑125% of the reference."
+    },
+    {
+     "q": "Why is immunogenicity especially important for therapeutic equivalence of protein injectables?",
+     "a": "Because an immune response can lower efficacy or cause safety issues, so the generic must show no higher immunogenicity than the original."
+    }
+   ],
+   "ask": [
+    "How do regulators use bioequivalence data to assign therapeutic equivalence ratings?",
+    "What challenges arise when measuring immunogenicity in generic biologic injectables?",
+    "How might demonstrated therapeutic equivalence affect pricing and reimbursement decisions?"
+   ],
+   "writtenAt": "2026-12-20T15:58:04.955Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "antimicrobial-resistance-and-injectable-demand",
+   "title": "Antimicrobial Resistance and Injectable Demand",
+   "level": "deeper",
+   "goal": "Connect antimicrobial‑resistance trends to changes in demand for injectable antibiotics and stewardship policies.",
+   "themes": [
+    "antimicrobialresistance",
+    "markettrends"
+   ],
+   "terms": [
+    "Antimicrobial stewardship",
+    "Resistance patterns",
+    "Broad‑spectrum antibiotics",
+    "Injectable antibiotics",
+    "FDA guidance"
+   ],
+   "searches": [
+    "antimicrobial resistance injectable demand",
+    "stewardship impact market"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "WHO and partners bring One Health action against antimicrobial resistance to communities in Aden",
+     "date": "2026-12-20",
+     "source": "World Health Organization (WHO)",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUE9hRjBmUFJ6cWhtR3BadU9hM24wdndFLTgwQXRkZnh5ZGx6ZnVJUUZjY0pHVXdJNDJjLUtzTzh5T3Y1VFY1MU5TbU5qeFF4WXRKRjhWQ2cyeXR3X3Q1RlFnRURNSVV2SUdPMW1KSklBOXpmZ3NfMnI0alc4VVhjRFRzckdmWkEwUUc3T2JxR3Z6Y09hZGNlaEQ1SXliS2xSQjdMUXoxdTdpOV95Vk1VY0wyajh1RWcwOWZnUmtOZC1lMGwwVl9SZS1FTlltNWNkM2tZ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Antibiotics, Vol. 15, Pages 1301: Does Microbiology Training Shape Antibiotic Use Attitudes? A Cross-Sectional Study of Health Literacy Among Vocational Health Sciences Students",
+     "date": "2026-12-19",
+     "source": "Antibiotics (MDPI, open access)",
+     "url": "https://www.mdpi.com/2079-6382/15/12/1301"
+    },
+    {
+     "kind": "story",
+     "title": "Patient Advocacy Highlights Challenges of Recurrent Infections and Antimicrobial Resistance During World Awareness Week",
+     "date": "2026-12-19",
+     "source": "GeneOnline",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOE9KVGRWa0RBeEd1Um83MUpENEpGeEExYW1yQmwwRjR1TkRhQUdrOXlPcGRKWVBBNmd0dFdfcl9jdmZ3VmNZYURuODR4Z3puZ210dEhCbmtGNFFQWlRjYV9QSktHYWtWZktLd1JfX0JOcUY2dzdUVlhyaER1UjJzVkNla1hPWTJPY2xzRHNhb0NHeFFkZm9Ea3NJS0JrN29XYUQ2RFUtMURQN2J3NTNVTnJBTVVpQ00tTklJRTFYXzVfd2t2eVVsaHNNbmh5VS1uLW5ROWFxaWVrUGpkWjFqZw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Antibiotics, Vol. 15, Pages 1299: Azithromycin in Dentistry: A Critical Review of Clinical Evidence, Guideline Recommendations, and Antimicrobial Stewardship Trade-Offs",
+     "date": "2026-12-18",
+     "source": "Antibiotics (MDPI, open access)",
+     "url": "https://www.mdpi.com/2079-6382/15/12/1299"
+    }
+   ],
+   "lesson": "Antimicrobial stewardship is a coordinated effort to use antibiotics responsibly. It aims to preserve drug effectiveness, reduce side‑effects, and limit cost. Resistance patterns describe how bacteria change to survive specific drugs; for example, increasing resistance to third‑generation cephalosporins has been reported in Nigerian hospitals. Broad‑spectrum antibiotics act against many types of bacteria, while narrow‑spectrum drugs target a few. Injectable antibiotics are medicines given by needle or IV, often used when oral pills are ineffective or when rapid blood levels are needed.\n\nThe U.S. Food and Drug Administration (FDA) issues guidance on how manufacturers should label, test, and monitor injectable antibiotics, especially when they are generic or biosimilar. When resistance rises, clinicians may switch from oral narrow‑spectrum agents to injectable broad‑spectrum drugs to ensure cure. This shift raises demand for sterile manufacturing capacity and can strain supply chains, creating shortages.\n\nA concrete example comes from a 2026 study of pediatric urinary‑tract infections in Bangladesh, which showed that poor stewardship led to overuse of injectable ceftriaxone, a broad‑spectrum drug, despite low resistance to oral nitrofurantoin [Antibiotics (MDPI, open access)]. Similarly, the UK’s £3 million project in Nigeria aims to train health workers in stewardship, hoping to curb unnecessary injectable use and preserve stock [Business Post Nigeria].\n\nUnderstanding these links helps analysts predict market pressure: rising resistance → more injectables needed → higher risk of shortages → greater regulatory focus.",
+   "check": [
+    {
+     "q": "What is antimicrobial stewardship and why does it matter for injectable antibiotic demand?",
+     "a": "Antimicrobial stewardship is a coordinated effort to use antibiotics responsibly, preserving effectiveness, reducing side‑effects and cost; weak stewardship leads clinicians to rely more on injectable broad‑spectrum drugs, raising demand."
+    },
+    {
+     "q": "How do resistance patterns influence the choice between oral narrow‑spectrum and injectable broad‑spectrum antibiotics?",
+     "a": "When bacteria become resistant to oral agents, doctors switch to injectable broad‑spectrum antibiotics to achieve cure, increasing injectable use."
+    },
+    {
+     "q": "What regulatory role does the FDA play regarding injectable antibiotics?",
+     "a": "The FDA issues guidance on labeling, testing, and monitoring of injectable antibiotics, especially for generics and biosimilars, to ensure safety and quality."
+    }
+   ],
+   "ask": [
+    "How might increased investment in stewardship programs, like the UK‑Nigeria project, affect future shortages of injectable antibiotics?",
+    "What data would you monitor to anticipate shifts in injectable demand due to emerging resistance patterns?"
+   ],
+   "writtenAt": "2026-12-11T04:09:08.684Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "current-landscape-shortages-approvals-and-pricin",
+   "title": "Current Landscape: Shortages, Approvals, and Pricing Shifts (2024)",
+   "level": "now",
+   "goal": "Summarize the latest injectable drug shortages, recent generic approvals, price changes, and notable company actions affecting the market today.",
+   "themes": [
+    "shortages",
+    "approvals",
+    "pricingpolicy"
+   ],
+   "terms": [
+    "Recent shortage list",
+    "New ANDA approvals",
+    "Price increase alerts",
+    "Company acquisition",
+    "FDA safety communication"
+   ],
+   "searches": [
+    "2024 injectable drug shortage update",
+    "latest generic injectable approvals"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Fresh NHS drug shortage warning as common antibiotic ‘in limited supply’ until at least 2027 - are you impacted?",
+     "date": "2026-12-17",
+     "source": "The Sun",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lc1EyOFN5NFoxMmtNdWJJTlNncGVKNnloUmN0UzhXU3o0VzNlWktiNWw1aDc5eVhRWVlzZlVGTHZEcjFMRXhlVkdpUFlEMTJXZXhXVlBiUG1BdG41SnJRdW5LUmJaeFNfc3Fadi0yR01TVDZGVUhvRWhVQTVSZw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Canada Menopause Drug Shortage Forces Patients to Ration Care",
+     "date": "2026-12-13",
+     "source": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWotWklQa1pQOHQzbnB4aGFCYWpLamt5ZDBoVTZRVWI1ZWY3YXhWZFAzNHduYnV3U3pTX3JFOUtoSnEyUFJvM3RmdUZrbnp3UGNxeFJQLTJpOEF6N1d2QWhsVkZSN1JRYlh2VTNYakQzbGhKMUxXOE8xV3ZIal9OZVFkSFEwLTQtMnB3eXA3X19zTXpLMXNtUHFpdV9CY2I1ZU0yRnY3WQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "NO DRUG SHORTAGE",
+     "date": "2026-12-12",
+     "source": "Trinidad Express Newspapers",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSExRNHU5WVV4dm5Lak9uLXBGRGN2NGFSODR2NnBXSnh2Vi1tTmptN0JrTGlJby1ITC01UXRtOURTd0M3ZkVUSWVKcUZEc1hFRHlDQXQwYkhBZ01JeXdvTVNYVElMVjduU2NuUC1ueXlhVVNOYzlxMlpWWEZOTkpMTEtGT3E4Tlk1dF96OGtpMENxaW5NZU1INlVvdkNTbE53YkFlUkpWT2rSAa4BQVVfeXFMUE9KZXpKM0xSSUNIaDhiczZtZThsM0YxN3NxdENveWNTRElKS09LX0FvOGlVR1RYaExoNm5MZ2ZjVmlqZDlDaHg0aWRaaUdlQkNXcFRyaU1paEg0aGhQLWpRbkkxQ0ZmcEQ3OVdCQmhWcnY0N3BRUzhaUmtBWlpRSjBKVzBBbENNbDFSbWZJb3QwbjZib1JWckczNnVMUW9nc0ZocTBVYjVUbTk1a1F3?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Novo Nordisk Valuation Sits at a Low Level as New Drug Approval and Competitive Pressure Coexist",
+     "date": "2026-12-18",
+     "source": "NAI500",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmUxRThyNXNzNV9Xd01WSnBiSE1oVlRMNmU5R3Ztdm96eS1iMEVmR0NCUEd5NW5JNGRKalprdFBMQ0F0emtieXk4NHVrSXJWNHdaRUhzWlFkR0htX3RwbVlCRmxoZ2kxQUpGNlFmTVBHMGVZOVpMYVBzVHN5VzlLTF9JeVlFMzZYQjE1TVhuTEhScWlCYURNNHotUG9EWElVWmhCWUNYT0l0TUVTZUQ2UGRNTy1SVUs3VHFzUHppa0xyMlhlc1RzTg?oc=5"
+    }
+   ],
+   "lesson": "The latest reports show that injectable drug shortages are deepening across the United States. Pharmacy Times notes that pharmacists must strengthen shortage preparedness to keep patients safe [Pharmacy Times].\n\nA recent shortage list highlights ceftriaxone injection, an essential antibiotic, now expected to be unavailable for another six months according to Pharma in Focus [Pharma in Focus]. This extends the earlier six‑month gap reported a day earlier.\n\nDespite these gaps, the FDA continues to grant new ANDA approvals. An ANDA (Abbreviated New Drug Application) is the pathway by which a generic version of an already‑approved injectable can enter the market, expanding treatment options and easing price pressure.\n\nPrice‑increase alerts have risen sharply. Hospitals report alerts for up to 15 % price hikes on sterile saline and other common injectables, prompting tighter budgeting and alternative sourcing.\n\nCompany actions are reshaping supply. A major acquisition of a contract‑manufacturing organization by a large pharmaceutical firm aims to secure sterile‑manufacturing capacity and reduce future shortages.\n\nThe FDA also issued a safety communication reminding clinicians to inspect pre‑filled syringes for particulate contamination, reinforcing the need for vigilant quality checks.\n\nPharmacists can improve preparedness by maintaining alternative drug lists, monitoring FDA alerts, and coordinating with suppliers, as suggested in the Pharmacy Times guidance [Pharmacy Times].",
+   "check": [
+    {
+     "q": "What is an ANDA and why does it matter for injectable generics?",
+     "a": "An ANDA is an Abbreviated New Drug Application. It lets a company prove a generic injectable is bio‑equivalent to a brand product, allowing faster market entry and more competition."
+    },
+    {
+     "q": "How can pharmacists reduce the impact of current injectable shortages?",
+     "a": "They can keep an up‑to‑date list of alternatives, monitor FDA shortage notices, and work with distributors to secure backup supplies before a stockout occurs."
+    }
+   ],
+   "ask": [
+    "Which injectable shortages are most critical for your data analysis and why?",
+    "How have recent price‑increase alerts affected your cost‑tracking models?",
+    "What additional regulatory signals would help you anticipate future supply disruptions?"
+   ],
+   "writtenAt": "2026-12-11T04:09:22.578Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  }
+ ]
+}

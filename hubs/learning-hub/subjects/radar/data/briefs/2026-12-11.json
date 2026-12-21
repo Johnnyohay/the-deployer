@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-11",
+  "title": "Today's pharma and drug briefing",
+  "big": "4 new stories since the last brief. The busiest areas: antimicrobial resistance and shortages.",
+  "stories": [
+    {
+      "tag": "Shortages",
+      "h": "How Pharmacists Can Strengthen Drug Shortage Preparedness",
+      "what": "How Pharmacists Can Strengthen Drug Shortage Preparedness",
+      "you": "Impacts hospital inventory and patient care, indicating risk of treatment delays.",
+      "ref": "u-20261210-how-pharmacists-can-strengthen-drug-shortage-prepa"
+    },
+    {
+      "tag": "Pricing & Policy",
+      "h": "Japan LDP Group Seeks 8.5% Drug Price Hike, MFN Pricing Overhaul in FY2027 Pharma Proposals",
+      "what": "Japan LDP Group Seeks 8.5% Drug Price Hike, MFN Pricing Overhaul in FY2027 Pharma Proposals",
+      "you": "Affects cost of therapy and payer strategies, influencing market dynamics.",
+      "ref": "u-20261208-japan-ldp-group-seeks-8-5-drug-price-hike-mfn-pric"
+    },
+    {
+      "tag": "Antimicrobial Resistance",
+      "h": "UK Launches £3m Project to Tackle Antimicrobial Resistance in Nigeria",
+      "what": "UK Launches £3m Project to Tackle Antimicrobial Resistance in Nigeria",
+      "you": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+      "ref": "u-20261210-uk-launches-3m-project-to-tackle-antimicrobial-res"
+    },
+    {
+      "tag": "Antimicrobial Resistance",
+      "h": "Antibiotics, Vol. 15, Pages 1259: Differences in Antibiotic Use Practices Among Children with Diarrhea in Urban and Rural Bangladesh",
+      "what": "Background: Misuse and overuse of antibiotics in childhood diarrhea pose a high risk of antimicrobial resistance (AMR), which is a public health threat globally, and Bangladesh is no exception.",
+      "you": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+      "ref": "u-20261210-antibiotics-vol-15-pages-1259-differences-in-antib"
+    }
+  ],
+  "watch": {
+    "h": "2027 DTP Marketing Trends webinar",
+    "why": "January 20. Provides insights into DTP marketing strategies for upcoming product launches."
+  },
+  "idea": {
+    "h": "Competitive Landscape Modeling for High‑Value Biologics",
+    "why": "Develop a predictive model that maps J&J’s projected $5 billion‑plus medicines (reported 2026‑12‑08) against upcoming generic injectable launches and biosimilar pipelines. The model will estimate market share erosion and identify opportunities for niche injectables not directly targeted by big‑pharma pipelines. J&J’s 2026‑12‑08 sales forecast signals aggressive growth in high‑value therapeutics, suggesting upcoming competitive pressure on generic injectables; modeling this now helps prioritize investment in underserved injectable segments."
+  },
+  "auto": true
+}

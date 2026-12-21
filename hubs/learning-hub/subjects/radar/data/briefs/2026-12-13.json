@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-13",
+  "title": "Today's pharma and drug briefing",
+  "big": "8 new stories since the last brief. The busiest areas: antimicrobial resistance and approvals.",
+  "stories": [
+    {
+      "tag": "Shortages",
+      "h": "NO DRUG SHORTAGE",
+      "what": "NO DRUG SHORTAGE",
+      "you": "Impacts hospital inventory and patient care, indicating risk of treatment delays.",
+      "ref": "u-20261212-no-drug-shortage"
+    },
+    {
+      "tag": "Antimicrobial Resistance",
+      "h": "Antibiotics, Vol. 15, Pages 1270: Antimicrobial Resistance: Genetic Mechanisms, Evolutionary Convergence, and Emerging Strategies for Control",
+      "what": "Antimicrobial resistance (AMR) has emerged as a critical threat to global public health. Genetic mutations and horizontal gene transfer (HGT) represent distinct mechanisms contributing to the emergence and dissemination of resistance in bacterial populations.",
+      "you": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+      "ref": "u-20261212-antibiotics-vol-15-pages-1270-antimicrobial-resist"
+    },
+    {
+      "tag": "Approvals",
+      "h": "Lo: HK’s new drug approval system to ensure faster, cheaper care",
+      "what": "Lo: HK’s new drug approval system to ensure faster, cheaper care",
+      "you": "Shows which new therapies become available and which generics enter the market, affecting prescribing and pricing.",
+      "ref": "u-20261212-lo-hk-s-new-drug-approval-system-to-ensure-faster-"
+    }
+  ],
+  "watch": {
+    "h": "2027 DTP Marketing Trends webinar",
+    "why": "January 20. Provides insights into DTP marketing strategies for upcoming product launches."
+  },
+  "idea": {
+    "h": "Recall & Shortage Early‑Warning Dashboard",
+    "why": "Create a real‑time alert system that ingests FDA recall notices (e.g., Gland Pharma’s Phytonadione injectable recall on 2026‑12‑08) and ASHP shortage reports (diazepam injection, aspirin suppositories on 2026‑12‑04). The dashboard should flag at‑risk SKUs, suggest therapeutic alternatives, and quantify potential demand spikes. The FDA recall of Phytonadione injectable and ASHP shortage listings for diazepam and aspirin on 2026‑12‑04‑08 highlight acute supply disruptions that can affect inventory planning and patient safety, making early detection critical."
+  },
+  "auto": true
+}

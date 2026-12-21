@@ -26,14 +26,14 @@ const NO_MODEL =
 
 // The site's settings (api/v1/config.json, next to the data): in a hub they name the GitHub repo
 // and this subject, so a question can go to the repo's Ask, answered there for free.
-let configPromise: Promise<{ hub?: { repo?: string; subject?: string } | null } | null> | null = null;
+let configPromise: Promise<{ hub?: { repo?: string; subject?: string; id?: string } | null } | null> | null = null;
 const siteConfig = () =>
   (configPromise ??= fetch(new URL("../api/v1/config.json", location.href).href, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null));
 
 /** In a hub there is no model in the page: the question goes to GitHub, where the hub's Ask answers it. */
-async function* githubAsk(body: AskRequest, hub: { repo?: string; subject?: string }): AsyncGenerator<AskEvent> {
+async function* githubAsk(body: AskRequest, hub: { repo?: string; subject?: string; id?: string }): AsyncGenerator<AskEvent> {
   const q = body.question.trim();
-  const url = `https://github.com/${hub.repo}/issues/new?template=3-ask.yml&title=${encodeURIComponent(`Ask: ${q.slice(0, 200)}`)}&subject=${encodeURIComponent(hub.subject ?? "")}&question=${encodeURIComponent(q)}`;
+  const url = `https://github.com/${hub.repo}/issues/new?template=3-ask.yml&title=${encodeURIComponent(`Ask: ${q.slice(0, 200)}`)}&hub=${encodeURIComponent(hub.id ?? "")}&subject=${encodeURIComponent(hub.subject ?? "")}&question=${encodeURIComponent(q)}`;
   yield { event: "start", data: { conversationId: "" } };
   yield {
     event: "text",

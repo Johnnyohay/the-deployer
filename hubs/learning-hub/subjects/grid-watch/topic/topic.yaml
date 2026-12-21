@@ -1,0 +1,348 @@
+# What Grid Watch follows: energy infrastructure, storage, transmission and semiconductor fab economics
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: energy infrastructure, storage, transmission and semiconductor fab economics
+audience: a strategy candidate at a chip maker who needs insider‑level understanding of grid dynamics and fab supply limits
+vocab:
+  theme: Domain
+  themes: Domains
+  entity: Asset
+  entities: Assets
+  state: Current Landscape
+  money: Key Financials
+  watch: What to Watch
+  ideas: Talking Points
+  ideasIntro: Key angles you can bring into strategy conversations
+  updatesIntro: Every sourced story, newest first.
+  searchExample: grid storage capacity, transmission bottlenecks, fab construction cost, semiconductor supply chain, capacity market pricing
+entityKinds:
+  - id: gridoperator
+    label: Grid Operator
+    plural: Grid Operators
+  - id: utility
+    label: Utility
+    plural: Utilities
+  - id: fab
+    label: Fabrication Plant
+    plural: Fabrication Plants
+  - id: chipmaker
+    label: Chipmaker
+    plural: Chipmakers
+  - id: regulator
+    label: Regulator
+    plural: Regulators
+scope:
+  keywords:
+    - energy infrastructure
+    - transmission
+    - battery storage
+    - grid modernization
+    - smart grid
+    - fab
+    - semiconductor fabrication
+    - chip fab
+    - fab operations
+    - fab economics
+    - chip supply chain
+    - energy‑IT convergence
+    - energy IT
+    - grid IT
+    - digital grid
+    - DOE
+    - EPRI
+    - NERC
+    - FERC
+    - IEA
+    - SIA
+    - TSMC
+    - GlobalFoundries
+    - ASML
+    - Applied Materials
+    - Lam Research
+    - Tokyo Electron
+    - KLA
+    - Energy Storage Association
+    - Grid Modernization Institute
+sectors:
+  - id: generation
+    name: Generation
+    keywords:
+      - solar farms
+      - wind farms
+      - nuclear reactors
+      - natural gas combined cycle
+      - coal plant retirements
+      - distributed generation
+      - hydroelectric plants
+      - geothermal plants
+      - biomass plants
+      - offshore wind farms
+      - onshore wind farms
+      - solar PV plants
+    soWhat: Shows how new generation mix reshapes load profiles that affect chip fab power costs
+  - id: transmission
+    name: Transmission
+    keywords:
+      - high‑voltage line
+      - HVDC corridor
+      - interconnector project
+      - grid bottleneck
+      - transmission upgrade
+      - capacity constraint
+    soWhat: Transmission limits dictate where new fabs can be sited cost‑effectively
+  - id: storage
+    name: Storage
+    keywords:
+      - grid scale battery
+      - pump hydro storage
+      - liquid air energy storage
+      - flow battery
+      - compressed air energy storage
+      - flywheel storage
+      - thermal storage
+      - battery storage system
+      - battery storage projects
+      - battery storage procurement
+      - battery storage market
+      - battery storage incentives
+      - grid‑scale battery
+      - pump‑hydro storage
+      - liquid‑air energy storage
+      - storage procurement
+      - duration‑based market
+      - behind‑the‑meter battery
+    soWhat: Storage smooths intermittency and can lower electricity tariffs for energy‑intensive fabs
+  - id: gridmodernization
+    name: Grid Modernization
+    keywords:
+      - smart grid
+      - advanced metering infrastructure
+      - grid digital twin
+      - synchrophasor deployment
+      - distribution automation
+      - IoT grid
+    soWhat: Modern grid tech improves reliability, a critical factor for continuous‑run semiconductor lines
+  - id: regulationpolicy
+    name: Regulation & Policy
+    keywords:
+      - ferc order
+      - eu clean energy package
+      - capacity market rules
+      - renewable portfolio standard
+      - grid access tariff
+      - emissions regulation
+      - net metering
+      - renewable energy standard
+      - energy efficiency standards
+      - carbon pricing
+      - energy market reform
+      - energy policy directive
+      - FERC order
+      - EU Clean Energy Package
+    soWhat: Policy shapes cost signals and compliance obligations for fab operators
+  - id: financingmarket
+    name: Financing & Market
+    keywords:
+      - capacity market auction
+      - power purchase agreement
+      - green bond issuance
+      - tariff design
+      - energy cost pass-through
+      - market price forecast
+      - renewable energy financing
+      - green financing
+      - clean energy bonds
+      - energy market forecast
+      - energy market trends
+      - energy market investment
+      - energy cost pass‑through
+    soWhat: Financial mechanisms determine the economics of power for fab budgeting
+  - id: faboperations
+    name: Fab Operations
+    keywords:
+      - fab construction cost
+      - cleanroom power demand
+      - equipment uptime
+      - process node power draw
+      - fab expansion permit
+      - energy efficiency program
+      - semiconductor fabrication
+      - wafer fab
+      - fab power consumption
+      - fab energy use
+      - fab construction budget
+      - fab construction timeline
+    soWhat: Understanding fab power needs lets you evaluate profitability and supply constraints
+  - id: chipsupplychain
+    name: Chip Supply Chain
+    keywords:
+      - silicon wafer shortage
+      - lithography equipment lead time
+      - substrate pricing
+      - material scarcity
+      - logistics bottleneck
+      - foundry capacity utilization
+      - semiconductor supply chain
+      - chip supply chain
+      - wafer supply shortage
+      - lithography tool
+      - foundry capacity
+      - supply chain disruption
+    soWhat: Supply‑chain pressures interact with energy availability to limit overall chip output
+  - id: energyitconvergence
+    name: Energy‑IT Convergence
+    keywords:
+      - data center power demand
+      - edge compute load
+      - ai training energy use
+      - grid edge computing
+      - load forecasting ai
+      - renewable backed cloud
+      - data center energy consumption
+      - edge computing power
+      - ai training power
+      - cloud computing power
+      - green data center
+      - data center cooling
+      - data‑center power demand
+      - AI training energy use
+      - grid‑edge computing
+      - load forecasting AI
+      - renewable‑backed cloud
+    soWhat: Rising IT load competes with fab power, influencing grid planning and pricing
+storyTypes:
+  - name: Deal
+    weight: 3
+    keywords:
+      - acquisition
+      - joint venture
+      - strategic partnership
+      - merger
+      - investment round
+      - asset purchase
+  - name: Policy
+    weight: 3
+    keywords:
+      - regulation
+      - legislation
+      - order
+      - directive
+      - policy shift
+      - tariff change
+  - name: Earnings
+    weight: 2
+    keywords:
+      - quarterly results
+      - earnings beat
+      - revenue outlook
+      - profit margin
+      - guidance
+      - financial report
+  - name: Launch
+    weight: 2
+    keywords:
+      - pilot project
+      - commissioning
+      - breakthrough
+      - first‑of‑its‑kind
+      - rollout
+      - deployment
+  - name: Incident
+    weight: 1
+    keywords:
+      - outage
+      - blackout
+      - fire
+      - equipment failure
+      - safety incident
+      - environmental breach
+defaultType:
+  name: News
+  weight: 1
+noise:
+  keywords:
+    - webinar
+    - podcast
+    - roundup
+    - sponsored
+    - career move
+    - hiring
+    - conference
+    - anniversary
+    - award
+    - grant
+    - job opening
+    - staffing
+    - recruiting
+    - interview
+    - panel
+    - summit
+    - forum
+    - talk
+    - session
+    - lecture
+    - training
+    - workshop
+    - event
+    - meeting
+    - briefing
+collect:
+  lookbackDays: 3
+curate:
+  ideas: true
+brief:
+  title: Today's Grid Watch Briefing
+  stories: 5
+learn:
+  goal: I'm new to hardware; I want to explain how a fab makes money and what limits supply
+  level: beginner
+  modules: 8
+ask:
+  intro: Grid Watch is an AI assistant that helps strategy candidates at chip manufacturers understand power‑grid evolution—storage, transmission, financing—and semiconductor fab economics. It delivers insider‑level insights so you can discuss grid dynamics and supply‑limit factors with confidence.
+  rules:
+    - Provide data‑driven analysis with citations from reputable industry sources such as IEA, Reuters, or industry‑specific reports.
+    - Focus on the intersection of grid infrastructure and semiconductor manufacturing supply chains, highlighting financial and operational impacts.
+    - Explain concepts concisely and in language suitable for strategy interviews, avoiding speculative hype.
+    - Prioritize verified trends, regulatory frameworks, and real‑world case studies over conjecture.
+  examples:
+    cite: "[Reuters] [IEA]"
+    query: "'grid storage investment' or 'semiconductor fab capacity constraints'"
+    company: '"TSMC"'
+    paper: '"Impact of power transmission bottlenecks on chip fab yields"'
+  modes:
+    - id: learn
+      label: Teach me
+      instruction: Explain the fundamentals of how power‑grid changes—storage, transmission, and financing—affect semiconductor fab operations and supply limits.
+      suggest:
+        - What are the key drivers of grid storage adoption in {when}?
+        - How does transmission congestion impact {entity} fab locations?
+        - What financing models are used for grid modernization projects affecting chip manufacturing?
+    - id: news
+      label: Latest news
+      instruction: Provide the most recent news articles and reports on grid modernization, storage technologies, and their implications for semiconductor supply chains.
+      suggest:
+        - Recent developments in grid storage capacity in {when}?
+        - Latest regulatory changes affecting {entity} utilities?
+        - New transmission projects announced for {scope} region?
+    - id: advise
+      label: Strategic advice
+      instruction: Offer strategic recommendations for a chip company to mitigate grid‑related risks and leverage energy‑infrastructure trends.
+      suggest:
+        - How can {entity} reduce power‑cost volatility?
+        - What partnerships should a fab consider for renewable‑energy sourcing?
+        - Which grid‑modernization trends present competitive advantages for chipmakers?
+    - id: company
+      label: Deep dive on
+      instruction: Provide a detailed analysis of a specific tracked entity (e.g., a major utility or fab) regarding its role in grid dynamics and semiconductor supply.
+      suggest:
+        - What is {entity}'s strategy for integrating storage into its grid?
+        - How does {entity}'s transmission network affect regional fab locations?
+        - Financial health of {entity} in relation to energy‑infrastructure investments?
+    - id: compare
+      label: Compare
+      instruction: Contrast two or more entities or scenarios—such as different grid operators or financing models—and their impact on fab supply.
+      suggest:
+        - Compare grid storage policies in {scope} vs {scope} and implications for chip manufacturing.
+        - Contrast transmission bottleneck impacts on fabs in {when} vs {when}.
+        - Compare financing approaches for grid upgrades for {entity} and {entity}.

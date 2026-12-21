@@ -1,0 +1,106 @@
+{
+  "updatedAt": "2026-12-19T22:48:26.028Z",
+  "feeds": {
+    "Google News: Sustainability & Certifications": {
+      "url": "https://news.google.com/rss/search?q=%22Fairtrade%20coffee%22%20OR%20%22Rainforest%20Alliance%20coffee%22%20OR%20%22UTZ%20certified%20coffee%22%20OR%20%22carbon%20neutral%20coffee%22%20OR%20%22regenerative%20agriculture%20coffee%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-19",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
+        }
+      ]
+    },
+    "Google News: Big Roasters": {
+      "url": "https://news.google.com/rss/search?q=%22Starbucks%20expansion%22%20OR%20%22Nestl%C3%A9%20coffee%22%20OR%20%22JDE%20Peet's%22%20OR%20%22Lavazza%20acquisition%22%20OR%20%22Keurig%20merger%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-19",
+          "fetched": 4,
+          "inWindow": 4,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-18"
+        }
+      ]
+    },
+    "Google News: Climate & Weather": {
+      "url": "https://news.google.com/rss/search?q=%22coffee%20drought%22%20OR%20%22coffee%20rainfall%22%20OR%20%22coffee%20El%20Ni%C3%B1o%22%20OR%20%22coffee%20climate%20risk%22%20OR%20%22coffee%20temperature%20rise%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-19",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
+        }
+      ]
+    },
+    "Google News: Supply Chain Logistics": {
+      "url": "https://news.google.com/rss/search?q=%22coffee%20shipping%22%20OR%20%22coffee%20container%20shortage%22%20OR%20%22coffee%20port%20congestion%22%20OR%20%22coffee%20logistics%20bottleneck%22%20OR%20%22coffee%20freight%20rates%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-19",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
+        }
+      ]
+    },
+    "Google News: Consumer Demand & Consumption": {
+      "url": "https://news.google.com/rss/search?q=%22coffee%20consumption%22%20OR%20%22per%20capita%20coffee%22%20OR%20%22home%20brewing%20trends%22%20OR%20%22coffee%20shop%20traffic%22%20OR%20%22instant%20coffee%20sales%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-19",
+          "fetched": 9,
+          "inWindow": 9,
+          "added": 3,
+          "duplicates": 0,
+          "newest": "2026-12-18"
+        }
+      ]
+    },
+    "Google News: Specialty Coffee Trends": {
+      "url": "https://news.google.com/rss/search?q=%22third%20wave%20coffee%22%20OR%20%22single%20origin%22%20OR%20micro-lot%20OR%20%22cold%20brew%20launch%22%20OR%20%22nitro%20coffee%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-19",
+          "fetched": 9,
+          "inWindow": 9,
+          "added": 3,
+          "duplicates": 0,
+          "newest": "2026-12-17"
+        }
+      ]
+    },
+    "Google News: Bean Prices": {
+      "url": "https://news.google.com/rss/search?q=%22coffee%20futures%22%20OR%20%22ICE%20coffee%20contract%22%20OR%20%22C%20price%22%20OR%20%22commodity%20price%22%20OR%20%22bean%20price%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-19",
+          "fetched": 34,
+          "inWindow": 34,
+          "added": 24,
+          "duplicates": 0,
+          "newest": "2026-12-17"
+        }
+      ]
+    },
+    "Google News: Coffee Production": {
+      "url": "https://news.google.com/rss/search?q=%22Arabica%20harvest%22%20OR%20%22Robusta%20yield%22%20OR%20%22coffee%20farm%22%20OR%20plantation%20OR%20%22bean%20picking%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-19",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 4,
+          "duplicates": 0,
+          "newest": "2026-12-19"
+        }
+      ]
+    }
+  }
+}

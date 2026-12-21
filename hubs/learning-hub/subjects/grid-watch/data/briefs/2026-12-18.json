@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-18",
+  "title": "Today's Grid Watch Briefing",
+  "big": "1 new stories since the last brief. The busiest areas: grid modernization.",
+  "stories": [
+    {
+      "tag": "Grid Modernization",
+      "h": "Tata Power-DDL signs five-year MoU with Bhutan Power Corporation for smart grid, metering and EV charging cooperation",
+      "what": "Tata Power-DDL signs five-year MoU with Bhutan Power Corporation for smart grid, metering and EV charging cooperation",
+      "you": "Modern grid tech improves reliability, a critical factor for continuous‑run semiconductor lines",
+      "ref": "u-20261217-tata-power-ddl-signs-five-year-mou-with-bhutan-pow"
+    }
+  ],
+  "watch": {
+    "h": "National Grid Palmer-to-Ware transmission upgrade set for 2027 start",
+    "why": "Around January 15. Marks the beginning of a major transmission upgrade that will improve grid reliability and capacity."
+  },
+  "idea": {
+    "h": "Secure Chip IP for Smart‑Grid Cybersecurity",
+    "why": "Position our next‑generation ASICs as the de‑facto security layer for emerging smart‑grid control networks. By integrating hardware‑rooted encryption and intrusion‑detection directly into power‑electronics chips, we create a differentiated moat for utilities upgrading their cyber defenses. The Smart Grid Cybersecurity market is projected to hit US$41.18 B (2026‑12‑09 openPR story), signalling a rapid spend surge as utilities harden digital substations. Coupling this with the heightened investor focus on GRID ETFs (2026‑12‑09 Yahoo Finance) makes security‑first silicon a timely revenue driver."
+  },
+  "auto": true
+}

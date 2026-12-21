@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-14",
+  "title": "Today's pharma and drug briefing",
+  "big": "1 new stories since the last brief. The busiest areas: antimicrobial resistance.",
+  "stories": [
+    {
+      "tag": "Antimicrobial Resistance",
+      "h": "Beyond Abuja Compact, the unfinished fight against antimicrobial resistance",
+      "what": "Beyond Abuja Compact, the unfinished fight against antimicrobial resistance",
+      "you": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+      "ref": "u-20261213-beyond-abuja-compact-the-unfinished-fight-against-"
+    }
+  ],
+  "watch": {
+    "h": "2027 DTP Marketing Trends webinar",
+    "why": "January 20. Provides insights into DTP marketing strategies for upcoming product launches."
+  },
+  "idea": {
+    "h": "Competitive Landscape Modeling for High‑Value Biologics",
+    "why": "Develop a predictive model that maps J&J’s projected $5 billion‑plus medicines (reported 2026‑12‑08) against upcoming generic injectable launches and biosimilar pipelines. The model will estimate market share erosion and identify opportunities for niche injectables not directly targeted by big‑pharma pipelines. J&J’s 2026‑12‑08 sales forecast signals aggressive growth in high‑value therapeutics, suggesting upcoming competitive pressure on generic injectables; modeling this now helps prioritize investment in underserved injectable segments."
+  },
+  "auto": true
+}

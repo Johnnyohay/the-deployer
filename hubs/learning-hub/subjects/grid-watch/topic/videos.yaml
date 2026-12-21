@@ -1,0 +1,20 @@
+# YouTube channels for the Watch tab (topic = a theme id)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+keepDays: 60
+maxVideos: 400
+channels:
+  - name: Asianometry
+    id: UCbGy2YOZaQ2ZqCkixSokTKQ
+    topic: generation
+  - name: U.S. Department of Energy
+    id: UC0JSwuJowYKwTeisyHEDaPQ
+    topic: generation
+  - name: Fully Charged Show
+    id: UCzz4CoEgSgWNs9ZAvRMhW2A
+    topic: generation
+  - name: Intel
+    id: UC9G8DcGtPfHsVEfUTM_TjEw
+    topic: generation
+match: {}

@@ -1,0 +1,174 @@
+{
+  "updatedAt": "2026-12-20T18:10:14.412Z",
+  "feeds": {
+    "Supply Chain Dive": {
+      "url": "https://www.supplychaindive.com/feeds/news/",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-18"
+        }
+      ]
+    },
+    "Google News: Technology & Cybersecurity": {
+      "url": "https://news.google.com/rss/search?q=%22blockchain%20logistics%22%20OR%20%22AI%20routing%22%20OR%20%22cyberattack%20on%20shipping%22%20OR%20%22digital%20customs%22%20OR%20%225G%20logistics%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 19,
+          "inWindow": 19,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "World Trade Organization": {
+      "url": "https://news.google.com/rss/search?q=site%3Awto.org%20(%22United%20States%22%20OR%20%22Ukraine%20war%22%20OR%20USMCA%20OR%20%22oil%20price%22%20OR%20%22Suez%20Canal%22%20OR%20%22port%20capacity%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 19,
+          "inWindow": 18,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-19"
+        }
+      ]
+    },
+    "Google News: Climate & Sustainability": {
+      "url": "https://news.google.com/rss/search?q=%22climate%20policy%22%20OR%20%22green%20shipping%22%20OR%20%22carbon%20tax%22%20OR%20%22sustainable%20sourcing%22%20OR%20%22ESG%20reporting%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 57,
+          "inWindow": 57,
+          "added": 6,
+          "duplicates": 0,
+          "newest": "2026-12-19"
+        }
+      ]
+    },
+    "Council on Foreign Relations": {
+      "url": "https://www.cfr.org/feed/",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 24,
+          "inWindow": 24,
+          "added": 3,
+          "duplicates": 0,
+          "newest": "2026-12-19"
+        }
+      ]
+    },
+    "Google News: Logistics Infrastructure": {
+      "url": "https://news.google.com/rss/search?q=%22port%20capacity%22%20OR%20%22rail%20bottleneck%22%20OR%20%22airport%20cargo%22%20OR%20%22warehouse%20automation%22%20OR%20%22cold%20chain%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 71,
+          "inWindow": 71,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Google News: Trade Agreements": {
+      "url": "https://news.google.com/rss/search?q=USMCA%20OR%20%22EU%20trade%20deal%22%20OR%20RCEP%20OR%20CPTPP%20OR%20%22UK-EU%20transition%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 87,
+          "duplicates": 3,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Google News: Economic Indicators": {
+      "url": "https://news.google.com/rss/search?q=%22global%20PMI%22%20OR%20%22manufacturing%20index%22%20OR%20%22inflation%20rate%22%20OR%20%22exchange%20rate%22%20OR%20%22consumer%20confidence%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Google News: Regulatory Changes": {
+      "url": "https://news.google.com/rss/search?q=%22customs%20reform%22%20OR%20%22environmental%20regulation%22%20OR%20%22emissions%20standards%22%20OR%20%22trade%20embargo%22%20OR%20%22export%20controls%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 2,
+          "duplicates": 0,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Google News: Maritime Routes": {
+      "url": "https://news.google.com/rss/search?q=%22Suez%20Canal%22%20OR%20%22Panama%20Canal%22%20OR%20%22Strait%20of%20Hormuz%22%20OR%20%22Bab%20el-Mandeb%22%20OR%20%22Arctic%20shipping%20lane%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 10,
+          "duplicates": 0,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Google News: Energy & Resources": {
+      "url": "https://news.google.com/rss/search?q=%22oil%20price%22%20OR%20%22natural%20gas%22%20OR%20%22lithium%20supply%22%20OR%20%22rare%20earths%22%20OR%20%22energy%20sanctions%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Google News: Regional Conflicts": {
+      "url": "https://news.google.com/rss/search?q=%22Ukraine%20war%22%20OR%20%22Middle%20East%20tensions%22%20OR%20%22Taiwan%20Strait%22%20OR%20%22Israel%20Gaza%22%20OR%20%22South%20China%20Sea%20dispute%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 27,
+          "duplicates": 0,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Google News: Major Powers": {
+      "url": "https://news.google.com/rss/search?q=%22United%20States%22%20OR%20China%20OR%20Russia%20OR%20%22European%20Union%22%20OR%20India%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 23,
+          "duplicates": 0,
+          "newest": "2026-12-20"
+        }
+      ]
+    }
+  }
+}

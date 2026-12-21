@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-08",
+  "title": "Today's Grid Watch Briefing",
+  "big": "16 new stories since the last brief. The busiest areas: grid modernization and generation.",
+  "stories": [
+    {
+      "tag": "Grid Modernization",
+      "h": "First Trust NASDAQ Smart Grid ETF (GRID) Stock Price Today: $160.62",
+      "what": "First Trust NASDAQ Smart Grid ETF (GRID) Stock Price Today: $160.62",
+      "you": "Modern grid tech improves reliability, a critical factor for continuous‑run semiconductor lines",
+      "ref": "u-20261206-first-trust-nasdaq-smart-grid-etf-grid-stock-price"
+    },
+    {
+      "tag": "Transmission",
+      "h": "ISA Energia Brasil stock: BRL 84 million transmission upgrade",
+      "what": "ISA Energia Brasil stock: BRL 84 million transmission upgrade",
+      "you": "Transmission limits dictate where new fabs can be sited cost‑effectively",
+      "ref": "u-20261208-isa-energia-brasil-stock-brl-84-million-transmissi"
+    },
+    {
+      "tag": "Storage",
+      "h": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant",
+      "what": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant",
+      "you": "Storage smooths intermittency and can lower electricity tariffs for energy‑intensive fabs",
+      "ref": "u-20261204-china-connects-100-mw-400-mwh-grid-forming-vanadiu"
+    },
+    {
+      "tag": "Generation",
+      "h": "OX2 to couple Finnish wind farms with 1.1 GWh of battery storage",
+      "what": "OX2 to couple Finnish wind farms with 1.1 GWh of battery storage",
+      "you": "Shows how new generation mix reshapes load profiles that affect chip fab power costs",
+      "ref": "u-20261203-ox2-to-couple-finnish-wind-farms-with-1-1-gwh-of-b"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "",
+    "why": ""
+  },
+  "auto": true
+}

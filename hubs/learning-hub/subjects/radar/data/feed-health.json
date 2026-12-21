@@ -1,0 +1,273 @@
+{
+  "updatedAt": "2026-12-20T15:56:57.752Z",
+  "feeds": {
+    "Fierce Pharma": {
+      "url": "https://www.fiercepharma.com/rss.xml",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 10,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-15"
+        }
+      ],
+      "stale": true,
+      "flag": "stale: newest item 2026-12-15 is more than 2 days old"
+    },
+    "STAT News - Pharma": {
+      "url": "https://www.statnews.com/feed/",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 20,
+          "inWindow": 20,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-19"
+        }
+      ]
+    },
+    "BioPharma Dive": {
+      "url": "https://www.biopharmadive.com/feeds/news/",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 10,
+          "inWindow": 6,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-18"
+        }
+      ]
+    },
+    "Nature Reviews Drug Discovery": {
+      "url": "https://www.nature.com/nrd.rss",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 8,
+          "inWindow": 8,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-16"
+        }
+      ],
+      "stale": true,
+      "flag": "stale: newest item 2026-12-16 is more than 2 days old"
+    },
+    "The Lancet Infectious Diseases": {
+      "url": "https://www.thelancet.com/rssfeed/laninf_current.xml",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 38,
+          "inWindow": 9,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-01"
+        }
+      ],
+      "stale": true,
+      "flag": "stale: newest item 2026-12-01 is more than 2 days old"
+    },
+    "Google News: Shortages": {
+      "url": "https://news.google.com/rss/search?q=%22drug%20shortage%22%20OR%20%22shortage%20alert%22%20OR%20%22supply%20shortage%22%20OR%20%22manufacturing%20shortage%22%20OR%20%22NDC%20shortage%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 34,
+          "inWindow": 22,
+          "added": 0,
+          "duplicates": 1,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Google News: Antimicrobial Resistance": {
+      "url": "https://news.google.com/rss/search?q=%22antibiotic%20resistance%22%20OR%20%22antimicrobial%20resistance%22%20OR%20%22antimicrobial%20stewardship%22%20OR%20%22resistance%20trend%22%20OR%20superbug%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 53,
+          "inWindow": 19,
+          "added": 3,
+          "duplicates": 5,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "medRxiv - Infectious Diseases (preprints)": {
+      "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=Infectious_Diseases",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 30,
+          "inWindow": 30,
+          "added": 0,
+          "duplicates": 2,
+          "newest": "2026-12-18"
+        }
+      ]
+    },
+    "Google News: Safety & Recalls": {
+      "url": "https://news.google.com/rss/search?q=recall%20OR%20%22safety%20communication%22%20OR%20%22FDA%20safety%20alert%22%20OR%20%22drug%20recall%22%20OR%20%22withdrawn%20from%20market%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 61,
+          "added": 0,
+          "duplicates": 1,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Google News: Pricing & Policy": {
+      "url": "https://news.google.com/rss/search?q=%22price%20hike%22%20OR%20%22price%20increase%22%20OR%20%22pricing%20policy%22%20OR%20%22reimbursement%20change%22%20OR%20%22CMS%20payment%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 47,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Google News: Clinical Evidence": {
+      "url": "https://news.google.com/rss/search?q=%22clinical%20trial%20results%22%20OR%20%22study%20shows%22%20OR%20%22phase%203%20trial%22%20OR%20%22real-world%20evidence%22%20OR%20%22efficacy%20data%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 50,
+          "added": 0,
+          "duplicates": 3,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Google News: Market Trends": {
+      "url": "https://news.google.com/rss/search?q=%22sales%20growth%22%20OR%20%22market%20share%22%20OR%20forecast%20OR%20%22demand%20outlook%22%20OR%20%22volume%20increase%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 97,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Google News: Approvals": {
+      "url": "https://news.google.com/rss/search?q=%22FDA%20approval%22%20OR%20%22new%20drug%20approval%22%20OR%20%22generic%20approval%22%20OR%20%22NDA%20approved%22%20OR%20%22ANDA%20approved%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 43,
+          "added": 0,
+          "duplicates": 2,
+          "newest": "2026-12-19"
+        }
+      ]
+    },
+    "Google News: Company Activity": {
+      "url": "https://news.google.com/rss/search?q=acquisition%20OR%20merger%20OR%20partnership%20OR%20deal%20OR%20%22license%20agreement%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 21,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "FDA - Drugs@FDA": {
+      "url": "https://news.google.com/rss/search?q=site%3Afda.gov%20(%22FDA%20approval%22%20OR%20%22drug%20shortage%22%20OR%20recall%20OR%20%22price%20hike%22%20OR%20%22clinical%20trial%20results%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 22,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-19"
+        }
+      ]
+    },
+    "FDA - Drug Safety Communications": {
+      "url": "https://news.google.com/rss/search?q=site%3Afda.gov%20(%22FDA%20approval%22%20OR%20%22drug%20shortage%22%20OR%20recall%20OR%20%22price%20hike%22%20OR%20%22clinical%20trial%20results%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 22,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-19"
+        }
+      ]
+    },
+    "FDA - Drug Shortages": {
+      "url": "https://news.google.com/rss/search?q=site%3Afda.gov%20(%22FDA%20approval%22%20OR%20%22drug%20shortage%22%20OR%20recall%20OR%20%22price%20hike%22%20OR%20%22clinical%20trial%20results%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 22,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-19"
+        }
+      ]
+    },
+    "medRxiv - Pharmacology and Therapeutics (preprints)": {
+      "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=Pharmacology_and_Therapeutics",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 30,
+          "inWindow": 13,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-16"
+        }
+      ],
+      "stale": true,
+      "flag": "stale: newest item 2026-12-16 is more than 2 days old"
+    },
+    "Pharmaceutics (MDPI, open access)": {
+      "url": "https://www.mdpi.com/rss/journal/pharmaceutics",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Antibiotics (MDPI, open access)": {
+      "url": "https://www.mdpi.com/rss/journal/antibiotics",
+      "runs": [
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 0,
+          "duplicates": 12,
+          "newest": "2026-12-20"
+        }
+      ]
+    }
+  }
+}

@@ -1,5 +1,5 @@
 name: Set up The Deployer
-description: Installs the Deployer engine (the same version as this action) and an AI for the wizard, curator and Ask.
+description: Readies the engine (this repository) and an AI for the wizard, curator and Ask.
 inputs:
   groq-key:
     description: A free Groq API key (console.groq.com). Without one, a small open model runs inside the job (slower).
@@ -20,30 +20,26 @@ runs:
       with:
         node-version: 22
 
-    # The engine is installed once per engine version and then restored from the cache
-    # (about 25 seconds saved on every job).
-    - name: Which engine version
-      id: engine
-      shell: bash
-      run: |
-        ref="${{ github.action_ref }}"
-        sha=$(git ls-remote https://github.com/Johnnyohay/the-deployer.git "${ref:-main}" "refs/tags/${ref:-main}^{}" | tail -1 | cut -f1)
-        echo "sha=${sha:-${ref:-main}}" >> "$GITHUB_OUTPUT"
-    - name: Restore the engine
+    # The engine is this repository: install its packages (cached by package-lock.json) and put
+    # `deployer` on the PATH. Every hub in hubs/ runs on this exact checkout.
+    - name: Restore the engine's packages
       id: cache
       uses: actions/cache@v4
       with:
-        path: ~/.deployer
-        key: deployer-${{ runner.os }}-node22-${{ steps.engine.outputs.sha }}
-    - name: Install the Deployer engine
+        path: ${{ github.workspace }}/node_modules
+        key: engine-${{ runner.os }}-node22-${{ hashFiles('package-lock.json') }}
+    - name: Install the engine's packages
       if: steps.cache.outputs.cache-hit != 'true'
       shell: bash
-      run: npm install --prefix ~/.deployer --no-fund --no-audit --no-save "github:Johnnyohay/the-deployer#${{ steps.engine.outputs.sha }}"
-    - name: Put it on the PATH
+      working-directory: ${{ github.workspace }}
+      run: npm ci --no-fund --no-audit
+    - name: Put deployer on the PATH
       shell: bash
       run: |
-        echo "$HOME/.deployer/node_modules/.bin" >> "$GITHUB_PATH"
-        "$HOME/.deployer/node_modules/.bin/deployer" >/dev/null
+        mkdir -p "$HOME/.local/bin"
+        printf '#!/bin/sh\nexec node "%s/bin/deployer.mjs" "$@"\n' "$GITHUB_WORKSPACE" > "$HOME/.local/bin/deployer"
+        chmod +x "$HOME/.local/bin/deployer"
+        echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
     - name: Use Groq
       if: inputs.groq-key != ''

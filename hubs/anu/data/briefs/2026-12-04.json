@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-04",
+  "title": "The threats to space and the space industry in 2027",
+  "big": "45 new stories. The new stories are led by drones; the top five are about drones, allies, budget and policy, space, missiles and munitions.",
+  "stories": [
+    {
+      "tag": "Space",
+      "h": "The threats to space and the space industry in 2027",
+      "what": "In this episode, SpaceNews' Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews' annual Icon awards. The two [ ].",
+      "you": "",
+      "ref": "u-20261203-the-threats-to-space-and-the-space-industry-in-202"
+    },
+    {
+      "tag": "Allies & theaters",
+      "h": "Exoskeleton maker Edgerun close to sales to Ukraine and US, CEO says",
+      "what": "PARIS — Edgerun Industries, a startup working on a hip-mounted exoskeleton for military use, expects to sell its first units to Ukrainian forces in a matter of weeks and is in talks with the United States military that may lead to a sales contract within…",
+      "you": "",
+      "ref": "u-20261204-exoskeleton-maker-edgerun-close-to-sales-to-ukrain"
+    },
+    {
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "Half-Price JASSM Cruise Missile That Can Be Ground-Launched Unveiled",
+      "what": "Lockheed Martin has announced a version of its Joint Air-to-Surface Standoff Missile (JASSM) cruise missile that could cost up to 50 percent less than existing variants.",
+      "you": "",
+      "ref": "u-20261204-half-price-jassm-cruise-missile-that-can-be-ground"
+    },
+    {
+      "tag": "Budget, policy & acquisition reform",
+      "h": "Could Congress derail Trump’s plans for steam-powered catapults?",
+      "what": "Two key senators are pushing back on plans to abandon electromagnetic aircraft launch systems.",
+      "you": "",
+      "ref": "u-20261203-could-congress-derail-trump-s-plans-for-steam-powe"
+    },
+    {
+      "tag": "Drones & air autonomy",
+      "h": "China’s New Lightweight Stealth Fighter Aimed At The Export Market",
+      "what": "In a somewhat surprising development, China's state-owned Aviation Industry Corporation of China (AVIC) is exploring a new lightweight fifth-generation-like fighter concept.",
+      "you": "",
+      "ref": "u-20261203-china-s-new-lightweight-stealth-fighter-aimed-at-t"
+    }
+  ],
+  "watch": {
+    "h": "Stopgap funding expires: FY27 appropriations or another CR",
+    "why": "December 11. Decides whether DAWG's $54.6B and Golden Dome's growth become real money."
+  },
+  "idea": {
+    "h": "Counter-drone detection for critical infrastructure",
+    "why": "Sensor fusion and attribution software (RF, radar, acoustic, camera) for bases, data centers, stadiums, prisons and utilities. $14.4B FY27 counter-UAS line plus the base-defense pilot. Commercial sites legally can only detect and report drones, so software is what they buy."
+  },
+  "clips": [],
+  "auto": true
+}

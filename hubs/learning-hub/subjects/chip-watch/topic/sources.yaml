@@ -1,0 +1,40 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: Silicon Angle
+    url: https://siliconangle.com/feed/
+    tier: news
+  - name: "Google News: Advanced Lithography"
+    googleNews: '"EUV machines" OR "ASML orders" OR "DUV replacement" OR multi-patterning OR "node transition"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Chip Design & NPU"
+    googleNews: '"NVIDIA H100" OR "AMD MI300" OR "Google TPU" OR "custom silicon" OR "AI accelerator"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Foundry Economics"
+    googleNews: '"TSMC margins" OR "Samsung yield" OR "Umc capacity" OR "fab utilization" OR "wafer price"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Supply Chain Logistics"
+    googleNews: '"wafer transport" OR "cleanroom logistics" OR "silicon purity" OR "gas delivery" OR "equipment lead time"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Geopolitics & Export Controls"
+    googleNews: '"US export ban" OR "China restrictions" OR "Taiwan supply risk" OR "sanctions list" OR "tech transfer"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Equipment & Materials"
+    googleNews: '"Applied Materials" OR "Tokyo Electron" OR "KLA Corp" OR "pure silicon" OR "high purity gas"'
+    tier: news
+    lang: en-US
+  - name: "Google News: AI Demand Drivers"
+    googleNews: '"LLM training" OR "inference cost" OR "data center build" OR "GPU shortage" OR "chip demand"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Competitive Landscape"
+    googleNews: '"market share" OR "wintel monopoly" OR "chip wars" OR "domestic content" OR competition'
+    tier: news
+    lang: en-US

@@ -2,7 +2,7 @@
 
 One hub, many subjects. You say what you want to follow and learn ("how the semiconductor supply chain works", "retail, supply chain and geopolitics", anything); the Deployer adds it to your hub as its own desk, an ANU for that subject: a brief every morning from the sources you chose, themes with summaries rewritten from the news, the names that matter, the numbers, a learning path built from your own documents, videos, and answers to your questions. It refreshes itself every day and changes when you ask in plain words. No code, and no new repo per subject.
 
-**For users:** start from the template, **[the-deployer-template](https://github.com/Johnnyohay/the-deployer-template)**: one repo is your whole hub.
+**One repo runs everything:** the engine, and every hub as a folder in `hubs/`, each with its own site at `https://<owner>.github.io/the-deployer/<hub>/`. A new hub is a new folder, not a new repo.
 
 ## How it works
 
@@ -53,22 +53,24 @@ Anyone with the hub's link can add a subject from its page; nothing needs a GitH
 
 - **Your subjects** are the ones added from that browser (kept in it); the rest show under *Explore this hub*. The hub's owner opens the hub once with `#owner` to mark their browser.
 - A subject added from the web is refreshed every morning only after its owner signs in with Google (`googleClientId` in hub.yaml); until then it keeps the week it was built with.
-- **Set it up** (once per hub): `npx wrangler login`, then in the hub's folder `deployer relay --repo <owner>/<hub> [--google-client-id <id>]`, commit hub.yaml and push. Cloudflare's free plan is enough (no card).
+- **Set it up** (once): `npx wrangler login`, then in a hub's folder `deployer relay [--google-client-id <id>]`, commit its hub.yaml and push. One relay serves every hub. Cloudflare's free plan is enough (no card).
 - Times: about 70 s until the sources are ready, about 75 s from Build to the subject's page with this week's news.
 
 ## Grok
 
 Every subject page has a Grok menu (ask with context, what's new since the brief, who to follow, conversation prep, debate a theme, a daily Grok task), stories have *What's X saying?* and lessons *Quiz me* / *Explain it simply*. Each one opens Grok with a short prompt (about 100-320 tokens) built from the subject's data (`site/grok.js`), on the visitor's own Grok account: the hub never calls Grok's paid API.
 
-## Releasing a change
+## Hubs
 
-```bash
-npm run release                                            # tests, push, move v0 + next, publish the template
-npm run release -- --hub Johnnyohay/learning-hub --ref next   # also update that hub's workflows and republish
-npm run release -- --hub Johnnyohay/learning-hub --ref next --relay   # and redeploy its relay
-```
+| Folder | What it is | Site |
+|---|---|---|
+| `hubs/learning-hub/` | A hub of subjects: `hub.yaml`, `subjects/<id>/` (one pack each), `requests/` (web requests) | [/learning-hub/](https://johnnyohay.github.io/the-deployer/learning-hub/) |
+| `hubs/anu/` | A single-desk hub: ANU (defense tech and US housing) as one pack with its own pages | [/anu/](https://johnnyohay.github.io/the-deployer/anu/) |
 
-Hubs install the engine from a tag (`v0` for most, `next` for the hub that tries changes first); the setup step caches it per engine commit.
+- **A new hub of subjects:** `mkdir hubs/<name> && cd hubs/<name> && deployer hub init`, commit, push. The next publish puts it at `/<name>/`.
+- **The workflows** (`.github/workflows/`) serve every hub: `daily` (11:00 UTC hubs of subjects, 14:00 UTC single-desk hubs), `subjects` (Learn/Change/Remove issues and web requests), `inbox` (collects web requests from the relay), `ask`, `publish` (builds every hub into one site), `ci`. Each job runs inside `hubs/<hub>/` with the engine from the same commit (`.github/actions/setup`).
+- **Changing the engine** is a push: CI tests it, and the next publish or refresh uses it. Nothing to tag or copy.
+- **Secret:** `GROQ_API_KEY` (free, console.groq.com) for drafting, the curator, lessons and Ask; without it a small model runs inside each job (slower).
 
 ## In this repo
 
@@ -76,9 +78,9 @@ Hubs install the engine from a tag (`v0` for most, `next` for the hub that tries
 |---|---|
 | `src/` | The engine: wizard, change, collector, curator, AI layer, source discovery, JSON API, Ask agent |
 | `site/`, `app/` | The hub's home page (`hub.html`), each subject's pages and the Ask app, all drawn from the packs |
-| `template/` | The hub repo a user gets: request forms (Learn, Change, Ask, Remove) and workflows (subjects, daily, ask, inbox, publish); published as the-deployer-template by `npm run release` |
-| `relay/` | The relay for visitors without GitHub (Cloudflare Worker); deployed per hub by `deployer relay` |
-| `scripts/release.sh` | Releases the engine: tests, tags, template, a hub's workflows, its relay |
-| `.github/actions/setup` | Shared setup step every user workflow calls: installs this engine at the same version and an AI |
-| `packs/anu-defense-housing` | ANU as a pack, with its own hand-made pages in `site/` |
+| `hubs/` | Every hub this repo runs, with its subjects, settings and data |
+| `.github/` | The workflows and request forms for every hub, and the shared setup step |
+| `relay/` | The relay for visitors without GitHub (Cloudflare Worker), deployed by `deployer relay` |
+| `.github/actions/setup` | Shared setup step: readies this engine (same commit) and an AI |
+| `packs/anu-defense-housing` | A frozen copy of ANU's pack for the golden test (the live one is `hubs/anu/`) |
 | `test/golden` | Recorded feeds and ANU's own output: `npm test` checks the engine still does exactly what ANU does |

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "i-20261214-lock-in-euv-tool-allocation-with-asml-for-next-gen",
+    "t": "Lock in EUV tool allocation with ASML for next‑gen AI nodes",
+    "what": "Negotiate multi‑year capacity reservations with ASML to guarantee EUV lithography slots for 3nm and 2nm fabs. Pair the deal with joint R&D on high‑NA EUV to stay ahead of the AI compute curve.",
+    "why": "AI chip demand is driving record price spikes (Traders Union) and TSMC’s revenue surge (Tekedia) while equipment makers like Applied Materials report strong demand (24/7 Wall St.). The sell‑off in TSMC shares despite demand highlights capacity constraints, making early tool commitment critical.",
+    "sectors": [
+      "advancedlithography",
+      "equipmentmaterials",
+      "foundryeconomics",
+      "aidemanddrivers"
+    ],
+    "at": "2026-12-14"
+  },
+  {
+    "id": "i-20261214-launch-a-custom-silicon-ip-licensing-platform-for-",
+    "t": "Launch a custom silicon IP licensing platform for AI chiplets",
+    "what": "Create a modular IP portfolio covering NPUs, high‑bandwidth memory interfaces, and chiplet interconnects, offered on a royalty‑free pilot to key fabless partners. Monetize through tiered licensing and design‑win incentives.",
+    "why": "AMD’s chiplet flexibility bet (digitimes) and Synopsys’s $14B custom silicon backlog (The Futurum Group) show market appetite for modular AI silicon, while SK Group’s memory surge (Communications Today) underscores the need for integrated solutions.",
+    "sectors": [
+      "chipdesignnpu",
+      "aidemanddrivers",
+      "competitivelandscape",
+      "supplychainlogistics"
+    ],
+    "at": "2026-12-14"
+  },
+  {
+    "id": "i-20261214-build-regional-fab-alliances-to-hedge-geopolitical",
+    "t": "Build regional fab alliances to hedge geopolitical and logistics risks",
+    "what": "Form joint‑venture fab sites in friendly jurisdictions (e.g., Southeast Asia, Europe) that share tooling and supply contracts, reducing exposure to export controls and transport bottlenecks. Align these sites with local government incentives for AI‑focused production.",
+    "why": "ICT export growth (Yonhap) and WTO’s note on resilient trade despite West Asia conflict (Industry Odisha) highlight the volatility of cross‑border supply chains, while recent export‑control debates (geopoliticsexportcontrol) pressure reliance on single‑source fabs.",
+    "sectors": [
+      "geopoliticsexportcontrol",
+      "supplychainlogistics",
+      "equipmentmaterials",
+      "foundryeconomics"
+    ],
+    "at": "2026-12-14"
+  },
+  {
+    "id": "i-20261207-foundry-economics",
+    "t": "Foundry Economics",
+    "what": "Advocate for a 'Tool-Led' strategy where clients like Google and Amazon stop squeezing TSMC's margins by directly funding ASML and Lam Research to accelerate EUV and high-NAT tool delivery.",
+    "why": "TSMC CEO C.C. Wei explicitly identified equipment shortages as the root cause of wafer supply bottlenecks, noting that customers are inadvertently delaying their own AI infrastructure by prioritizing foundry capacity over tooling.",
+    "sectors": [
+      "foundryeconomics",
+      "equipmentmaterials"
+    ],
+    "at": "2026-12-07"
+  },
+  {
+    "id": "i-20261207-supply-chain-logistics",
+    "t": "Supply Chain Logistics",
+    "what": "Propose a 'Sanctions-Proof' logistics framework that leverages the 300+ middlemen currently shipping Nvidia parts to Russia to secure non-sanctioned supply lines for critical silicon.",
+    "why": "Recent intelligence reveals a complex web of intermediaries bypassing US/EU controls, suggesting that traditional export restrictions are already being circumvented and that supply chains must be diversified beyond the US-Taiwan axis.",
+    "sectors": [
+      "supplychainlogistics",
+      "geopoliticsexportcontrol"
+    ],
+    "at": "2026-12-07"
+  },
+  {
+    "id": "i-20261207-ai-demand-drivers",
+    "t": "AI Demand Drivers",
+    "what": "Shift capital allocation from pure data center real estate to 'Terafab-style' vertical integration, targeting the $100B+ infrastructure needs of hyperscalers like Amazon and Meta.",
+    "why": "With AWS cutting build times from 30 months to roughly 12 months due to supply constraints, the industry is pivoting toward custom silicon (Trainium, TPU) and on-site manufacturing capabilities to match AI compute velocity.",
+    "sectors": [
+      "aidemanddrivers",
+      "chipdesignnpu"
+    ],
+    "at": "2026-12-07"
+  }
+]

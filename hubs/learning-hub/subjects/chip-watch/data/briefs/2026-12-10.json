@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-10",
+  "title": "Today in chip manufacturing, AI demand and supply chains",
+  "big": "12 new stories since the last brief. The busiest areas: equipment & materials and chip design & npu.",
+  "stories": [
+    {
+      "tag": "Chip Design & NPU",
+      "h": "Amazon’s $1 billion-plus chip deal anchors Synopsys’ push into custom silicon IP licensing",
+      "what": "Amazon’s $1 billion-plus chip deal anchors Synopsys’ push into custom silicon IP licensing",
+      "you": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+      "ref": "u-20261209-amazon-s-1-billion-plus-chip-deal-anchors-synopsys"
+    },
+    {
+      "tag": "Equipment & Materials",
+      "h": "Top 4 Chip Stocks Reviewed: Broadcom (NASDAQ:AVGO), NVIDIA, Micron or Tokyo Electron, and Which Story Resets Quickest After a Stall?",
+      "what": "Top 4 Chip Stocks Reviewed: Broadcom (NASDAQ:AVGO), NVIDIA, Micron or Tokyo Electron, and Which Story Resets Quickest After a Stall?",
+      "you": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+      "ref": "u-20261209-top-4-chip-stocks-reviewed-broadcom-nasdaq-avgo-nv"
+    },
+    {
+      "tag": "Geopolitics & Export Controls",
+      "h": "ASML and NDAA China Restrictions: What's Proposed",
+      "what": "ASML and NDAA China Restrictions: What's Proposed",
+      "you": "This sector explains how political borders dictate who can access the world's best chips.",
+      "ref": "u-20261209-asml-and-ndaa-china-restrictions-what-s-proposed"
+    }
+  ],
+  "watch": {
+    "h": "Huawei Ascend 960DT & 980 Launch",
+    "why": "Around January 1. First commercial availability of high-bandwidth AI accelerators designed to outpace NVIDIA Rubin."
+  },
+  "idea": {
+    "h": "Supply Chain Logistics",
+    "why": "Propose a 'Sanctions-Proof' logistics framework that leverages the 300+ middlemen currently shipping Nvidia parts to Russia to secure non-sanctioned supply lines for critical silicon. Recent intelligence reveals a complex web of intermediaries bypassing US/EU controls, suggesting that traditional export restrictions are already being circumvented and that supply chains must be diversified beyond the US-Taiwan axis."
+  },
+  "auto": true
+}

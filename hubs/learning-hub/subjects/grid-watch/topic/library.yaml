@@ -1,0 +1,5 @@
+# Public pages and PDFs to learn from. Each is read like a file in library/.
+# Add one with a "Change my setup" issue (paste the link) or `deployer library --add <url>`.
+
+links:
+  - url: https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant

@@ -1,0 +1,299 @@
+# What radar follows: pharmaceuticals, drug approvals, shortages, pricing and clinical evidence
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: pharmaceuticals, drug approvals, shortages, pricing and clinical evidence
+audience: a data analyst tracking generic injectable drugs who wants market, clinical and regulatory context
+vocab:
+  theme: Theme
+  themes: Themes
+  entity: Drug
+  entities: Drugs
+  state: Current status
+  money: Key numbers
+  watch: What to watch
+  ideas: Opportunities
+  ideasIntro: Practical actions or considerations drawn from the day's news.
+  updatesIntro: Every sourced story, newest first.
+  searchExample: generic injectable shortage, FDA drug approval, antimicrobial resistance trends, drug pricing policy
+entityKinds:
+  - id: drug
+    label: Drug
+    plural: Drugs
+  - id: company
+    label: Company
+    plural: Companies
+  - id: regulator
+    label: Regulator
+    plural: Regulators
+scope:
+  keywords:
+    - Drug Approval
+    - Drug Shortage
+    - Drug Recall
+    - Drug Pricing
+    - Drug Policy
+    - Clinical Trial
+    - Clinical Evidence
+    - Antimicrobial Resistance
+    - Orphan Drug
+    - Biologics
+    - Vaccines
+    - Generic Drug
+    - Brand-name Drug
+    - Pharmaceutical
+    - Pharma
+    - Clinical Research
+    - Drug Safety
+    - Drug Regulation
+    - Drug Manufacturing
+    - Drug Distribution
+    - Drug Supply Chain
+    - Drug Access
+    - Drug Reimbursement
+    - Drug Rebate
+    - Drug Pricing Reform
+    - Drug Price Transparency
+    - Drug Pricing Negotiation
+    - Drug Pricing Policy
+sectors:
+  - id: approvals
+    name: Approvals
+    keywords:
+      - FDA approval
+      - new drug approval
+      - generic approval
+      - NDA approved
+      - ANDA approved
+      - drug approved by FDA
+      - FDA clears
+      - FDA greenlights
+    soWhat: Shows which new therapies become available and which generics enter the market, affecting prescribing and pricing.
+  - id: shortages
+    name: Shortages
+    keywords:
+      - drug shortage
+      - shortage alert
+      - supply shortage
+      - manufacturing shortage
+      - NDC shortage
+      - FDA shortage
+      - ASHP shortage
+      - injectable shortage
+    soWhat: Impacts hospital inventory and patient care, indicating risk of treatment delays.
+  - id: safetyrecalls
+    name: Safety & Recalls
+    keywords:
+      - recall
+      - safety communication
+      - FDA safety alert
+      - drug recall
+      - withdrawn from market
+      - adverse event
+      - labeling change
+      - risk communication
+    soWhat: Highlights risks to patients and potential market impact for the product.
+  - id: pricingpolicy
+    name: Pricing & Policy
+    keywords:
+      - price hike
+      - price increase
+      - pricing policy
+      - reimbursement change
+      - CMS payment
+      - Medicare pricing
+      - drug price negotiation
+      - inflation reduction act
+      - price cap
+      - price transparency
+      - price regulation
+      - price strategy
+      - price adjustment
+    soWhat: Affects cost of therapy and payer strategies, influencing market dynamics.
+  - id: clinicalevidence
+    name: Clinical Evidence
+    keywords:
+      - clinical trial results
+      - study shows
+      - phase 3 trial
+      - real-world evidence
+      - efficacy data
+      - outcome study
+      - comparative effectiveness
+      - meta-analysis
+    soWhat: Provides insight into therapeutic value and potential shifts in prescribing.
+  - id: companyactivity
+    name: Company Activity
+    keywords:
+      - acquisition
+      - merger
+      - partnership
+      - deal
+      - license agreement
+      - divestiture
+      - launch
+      - exit market
+      - company announces
+      - strategic alliance
+    soWhat: Signals strategic moves that reshape the competitive landscape.
+  - id: antimicrobialresistance
+    name: Antimicrobial Resistance
+    keywords:
+      - antibiotic resistance
+      - antimicrobial resistance
+      - antimicrobial stewardship
+      - resistance trend
+      - superbug
+      - C. difficile
+      - MRSA
+      - antifungal resistance
+      - viral resistance
+      - drug resistance
+      - antibiotic stewardship
+      - C. difficile surge
+      - MRSA rates
+    soWhat: Impacts demand for anti-infectives and informs hospital formulary decisions.
+  - id: markettrends
+    name: Market Trends
+    keywords:
+      - sales growth
+      - market share
+      - forecast
+      - demand outlook
+      - volume increase
+      - generic competition
+      - price erosion
+      - market dynamics
+      - industry outlook
+      - market trends
+      - market analysis
+      - market forecast
+    soWhat: Provides macro view of drug performance and competitive pressures.
+storyTypes:
+  - name: Approval
+    weight: 3
+    keywords:
+      - approved
+      - clearance
+      - greenlight
+      - authorized
+      - FDA approval
+      - NDA
+      - ANDA
+  - name: Shortage
+    weight: 3
+    keywords:
+      - shortage
+      - supply shortage
+      - manufacturing issue
+      - shortage alert
+  - name: Recall
+    weight: 3
+    keywords:
+      - recall
+      - withdrawal
+      - safety communication
+      - risk alert
+  - name: Pricing
+    weight: 2
+    keywords:
+      - price increase
+      - price hike
+      - pricing
+      - reimbursement
+      - cost
+  - name: Clinical
+    weight: 2
+    keywords:
+      - clinical trial
+      - study results
+      - efficacy
+      - outcome
+      - real-world
+  - name: Deal
+    weight: 2
+    keywords:
+      - acquisition
+      - merger
+      - partnership
+      - license
+      - deal
+      - agreement
+defaultType:
+  name: News
+  weight: 1
+noise:
+  keywords:
+    - webinar
+    - podcast
+    - roundup
+    - sponsored
+    - press release
+    - conference
+    - event
+    - panel
+    - interview
+    - newsletter
+    - announcement
+    - update
+    - summary
+    - expert opinion
+collect:
+  lookbackDays: 3
+curate:
+  ideas: true
+brief:
+  title: Today's pharma and drug briefing
+  stories: 5
+learn:
+  goal: I want to explain why a drug is short, who makes it, what changed recently, and how it is used in the clinic. I know the FDA data side (NDC, Orange Book, shortages); I am newer to the clinical and market side.
+  level: beginner
+  modules: 8
+ask:
+  intro: Radar is an AI assistant on the Pharma Insights desk that helps data analysts tracking generic injectable drugs. It delivers market, regulatory, clinical, and pricing context so you can explain shortages, approvals, and company actions.
+  rules:
+    - Only cite reputable sources from the trusted list and include source tags in brackets after each statement.
+    - Focus answers on hospital injectables and anti‑infectives, keeping explanations concise and data‑driven.
+    - When discussing pricing, always add relevant policy or reimbursement context.
+    - Provide clear clinical usage notes and link to the latest evidence where available.
+  examples:
+    cite: "[FDA] [Reuters]"
+    query: "'generic injectable shortage' or 'FDA approval 2024'"
+    company: '"Pfizer"'
+    paper: '"clinical efficacy of cefepime" or "pharmacoeconomics of biosimilar infliximab"'
+  modes:
+    - id: learn
+      label: Learn
+      instruction: Explain the background and key concepts about a specific drug, shortage, or regulatory process.
+      suggest:
+        - What causes {scope} shortages?
+        - How does the FDA approve {scope} generics?
+        - What clinical evidence supports {scope} use?
+    - id: news
+      label: Latest News
+      instruction: Provide the most recent news items related to {scope} within the last {when}.
+      suggest:
+        - Recent FDA approvals for {scope}?
+        - Latest recalls affecting {scope}?
+        - New pricing policies for {scope} in {when}?
+    - id: advise
+      label: Advice
+      instruction: Give actionable insights on how to interpret {scope} trends for dashboard reporting.
+      suggest:
+        - How to flag a potential shortage of {entity}?
+        - What signals indicate a price surge for {entity}?
+        - Which upcoming regulatory changes could impact {entity}?
+    - id: company
+      label: Company Deep Dive
+      instruction: Summarize the recent activities, pipeline, and market position of {entity}.
+      suggest:
+        - What launches has {entity} announced this year?
+        - How is {entity} handling current injectable shortages?
+        - What mergers or deals involve {entity}?
+    - id: compare
+      label: Compare
+      instruction: Contrast two drugs or companies on {scope} metrics such as price, shortage frequency, or clinical outcomes.
+      suggest:
+        - Compare shortage rates of {entity} vs. {entity}?
+        - Price differences between brand and generic {scope}?
+        - Clinical efficacy of {entity} versus {entity}?

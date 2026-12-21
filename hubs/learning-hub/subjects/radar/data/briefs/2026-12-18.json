@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-18",
+  "title": "Today's pharma and drug briefing",
+  "big": "9 new stories since the last brief. The busiest areas: antimicrobial resistance and approvals.",
+  "stories": [
+    {
+      "tag": "Approvals",
+      "h": "Alphamab Oncology's Bispecific ADC JSKN022 Wins FDA Approval for U.S. Clinical Trial Application",
+      "what": "Alphamab Oncology's Bispecific ADC JSKN022 Wins FDA Approval for U.S. Clinical Trial Application",
+      "you": "Shows which new therapies become available and which generics enter the market, affecting prescribing and pricing.",
+      "ref": "u-20261218-alphamab-oncology-s-bispecific-adc-jskn022-wins-fd"
+    },
+    {
+      "tag": "Clinical Evidence",
+      "h": "FibroBiologics Raises $1.9 Million Ahead of Interim Diabetic Foot Ulcer Clinical Trial Results",
+      "what": "FibroBiologics Raises $1.9 Million Ahead of Interim Diabetic Foot Ulcer Clinical Trial Results",
+      "you": "Provides insight into therapeutic value and potential shifts in prescribing.",
+      "ref": "u-20261218-fibrobiologics-raises-1-9-million-ahead-of-interim"
+    },
+    {
+      "tag": "Safety & Recalls",
+      "h": "UK regulators escalate lung drug recall as safety reports flag 2 'fatalities'",
+      "what": "UK regulators escalate lung drug recall as safety reports flag 2 'fatalities'",
+      "you": "Highlights risks to patients and potential market impact for the product.",
+      "ref": "u-20261218-uk-regulators-escalate-lung-drug-recall-as-safety-"
+    },
+    {
+      "tag": "Antimicrobial Resistance",
+      "h": "Antibiotics, Vol. 15, Pages 1299: Azithromycin in Dentistry: A Critical Review of Clinical Evidence, Guideline Recommendations, and Antimicrobial Stewardship Trade-Offs",
+      "what": "Background/Objectives: Azithromycin is used in several areas of dental practice because of its convenient dosing, prolonged tissue persistence, accumulation in periodontal tissues and activity against selected oral microorganisms.",
+      "you": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+      "ref": "u-20261218-antibiotics-vol-15-pages-1299-azithromycin-in-dent"
+    }
+  ],
+  "watch": {
+    "h": "2027 DTP Marketing Trends webinar",
+    "why": "January 20. Provides insights into DTP marketing strategies for upcoming product launches."
+  },
+  "idea": {
+    "h": "Pricing Deal Impact Tracker",
+    "why": "Build a weekly pricing index that compares UK generic injectable price changes against US reference pricing after the UK‑US drug pricing deal announced on 2026‑12‑08. Overlay the index with volume data to spot price‑sensitive therapeutic classes and forecast margin shifts. The STAT story on 2026‑12‑08 reports the UK struck a controversial pricing deal with the US, prompting concerns about back‑fire effects; analysts need real‑time data to gauge how the agreement reshapes generic injectable pricing in Europe and North America."
+  },
+  "auto": true
+}

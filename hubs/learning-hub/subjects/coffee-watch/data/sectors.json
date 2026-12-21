@@ -1,0 +1,50 @@
+[
+  {
+    "id": "coffeeproduction",
+    "heat": 5,
+    "state": "In Kodagu, Karnataka, a wild elephant killed a coffee plantation worker, and the incident was reported by Nature World News and The Hindu. The worker's death followed an ignored alert, renewing calls for better protection of workers and wildlife. In Brazil, the coffee market remains quiet, with the Arabica harvest slowly advancing, according to CEPEA.",
+    "money": "The reports did not disclose specific price or volume figures for the Brazilian coffee market. CEPEA noted that the Arabica harvest is progressing slowly, but no quantitative data were provided.",
+    "watch": "Monitor the response to the elephant attack in Kodagu and any policy changes for wildlife protection. Keep an eye on the pace of the Arabica harvest in Brazil as it may influence market liquidity.",
+    "briefedAt": "2026-12-19T22:49:01.565Z"
+  },
+  {
+    "id": "beanprices",
+    "heat": 5,
+    "state": "Coffee futures have slipped to a three‑year low in London and New York, with the September contract trading around $274.23, just below the resistance level. Open interest fell 1,984 contracts, and the first‑notice day has triggered profit‑taking. The weaker U.S. dollar has spurred short‑covering activity, pushing prices back up slightly.",
+    "money": "Key numbers: September Arabica futures at $274.23, open interest down 1,984 contracts, and dollar weakness has lifted short positions.",
+    "watch": "Watch for further dollar movements and the next first‑notice day, which could trigger additional profit‑taking or support.",
+    "briefedAt": "2026-12-19T22:49:00.570Z"
+  },
+  {
+    "id": "climateweather",
+    "heat": 1
+  },
+  {
+    "id": "bigroasters",
+    "heat": 1
+  },
+  {
+    "id": "specialtycoffeetrends",
+    "heat": 5,
+    "state": "Third Wave Coffee has expanded its dessert brand, Third Rush, into five new locations in Mumbai. The company is scaling the brand and targeting profitability by FY28.",
+    "money": "Key numbers: Five new locations in Mumbai; profitability target set for FY28. No specific revenue figures disclosed.",
+    "watch": "Watch how the new locations perform and whether the dessert brand drives profitability by FY28.",
+    "briefedAt": "2026-12-19T22:49:00.489Z"
+  },
+  {
+    "id": "supplychainlogistics",
+    "heat": 1
+  },
+  {
+    "id": "sustainabilitycertificat",
+    "heat": 1
+  },
+  {
+    "id": "consumerdemandconsumptio",
+    "heat": 5,
+    "state": "Regular coffee consumption has been shown to affect gut function, according to a recent study. The International Coffee Organization warns that the coronavirus pandemic poses a risk to global coffee consumption. In the United States, coffee consumption rose 5% over the past five years.",
+    "money": "US coffee consumption increased by 5% over the last five years. The International Coffee Organization indicates that global consumption could decline due to coronavirus-related disruptions.",
+    "watch": "Monitor the impact of ongoing pandemic restrictions on global supply chains and consumer behavior, as well as emerging research on coffee’s health effects on gut function.",
+    "briefedAt": "2026-12-19T22:49:00.722Z"
+  }
+]

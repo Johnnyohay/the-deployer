@@ -7,3 +7,7 @@ public/app/
 packs/*/public/
 packs/*/.hf-cache/
 .wrangler/
+hubs/*/public/
+hubs/*/subjects/*/public/
+hubs/*/subjects/.new-*
+hubs/*/.hf-cache/

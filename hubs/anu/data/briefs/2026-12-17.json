@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-17",
+  "title": "5 companies win spots on $2.1B Army D3I II domain 2 vehicle",
+  "big": "32 new stories. The new stories are led by budget and policy; the top five are about drones, budget and policy, the primes, space, missiles and munitions.",
+  "stories": [
+    {
+      "tag": "Budget, policy & acquisition reform",
+      "h": "5 Companies Win Spots on $2.1B Army D3I II Domain 2 Vehicle",
+      "what": "Photon Aflux, Intrepid, Signature Data Solutions, Koda Technologies and PeopleTec won spots. The Army received 18 bids.",
+      "you": "",
+      "ref": "u-20261217-5-companies-win-spots-on-2-1b-army-d3i-ii-domain-2"
+    },
+    {
+      "tag": "Drones & air autonomy",
+      "h": "Gentex wins $146 million U.S. military helmet deal",
+      "what": "Gentex Corporation has won a U.S. military contract worth an estimated $145.8 million to supply helmet systems and components to the U.S. Army, U.S. Air Force and U.S. Navy over the next five years, the U.S. Department of War announced on December 16.",
+      "you": "",
+      "ref": "u-20261217-gentex-wins-146-million-u-s-military-helmet-deal"
+    },
+    {
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "Germany signs $4.9 billion deal for Israeli EXTRA missiles",
+      "what": "Germany has signed contracts worth about $4.9 billion for Israeli-designed missiles that can hit targets up to 150 km (93 miles) away, along with a production line to build them on German soil.",
+      "you": "",
+      "ref": "u-20261217-germany-signs-4-9-billion-deal-for-israeli-extra-m"
+    },
+    {
+      "tag": "Space",
+      "h": "MDA Space revises Canadarm3 contract to focus on lunar surface applications",
+      "what": "MDA Space has revised its contract with the Canadian Space Agency to develop the Canadarm3 system, adapting technology intended for the Gateway for use on the lunar surface.",
+      "you": "",
+      "ref": "u-20261217-mda-space-revises-canadarm3-contract-to-focus-on-l"
+    },
+    {
+      "tag": "Incumbent primes",
+      "h": "BAE Systems Named Prime on $156M NAWCAD WOLF IC2 IS Kitting Program",
+      "what": "The work covers engineering, fabrication, installation and fielding of C5ISR communications and intelligence kits.",
+      "you": "",
+      "ref": "u-20261217-bae-systems-named-prime-on-156m-nawcad-wolf-ic2-is"
+    }
+  ],
+  "watch": {
+    "h": "DoD ban on Chinese, Russian, Iranian and North Korean rare-earth magnets takes effect",
+    "why": "January 1. Suppliers without compliant magnets fall out of programs."
+  },
+  "idea": {
+    "h": "Bill-of-materials compliance and magnet sourcing",
+    "why": "Maps every part to its country of origin, flags NDAA, Blue UAS and the 2027 magnet ban, and finds compliant suppliers. The 1 Jan 2027 magnet ban and China's 10 Nov deadline hit hundreds of hardware vendors at once."
+  },
+  "clips": [],
+  "auto": true
+}

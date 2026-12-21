@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-13",
+  "title": "Today in chip manufacturing, AI demand and supply chains",
+  "big": "9 new stories since the last brief. The busiest areas: ai demand drivers and equipment & materials.",
+  "stories": [
+    {
+      "tag": "Equipment & Materials",
+      "h": "Applied Materials Stocks Fall 4.35% as Nvidia Filing Revives Export Control Fears",
+      "what": "Applied Materials Stocks Fall 4.35% as Nvidia Filing Revives Export Control Fears",
+      "you": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+      "ref": "u-20261210-applied-materials-stocks-fall-4-35-as-nvidia-filin"
+    },
+    {
+      "tag": "AI Demand Drivers",
+      "h": "SK Group sees strong memory chip demand",
+      "what": "SK Group sees strong memory chip demand",
+      "you": "This sector connects the final user (AI models) back to the hardware they need.",
+      "ref": "u-20261212-sk-group-sees-strong-memory-chip-demand"
+    }
+  ],
+  "watch": {
+    "h": "Huawei Ascend 960DT & 980 Launch",
+    "why": "Around January 1. First commercial availability of high-bandwidth AI accelerators designed to outpace NVIDIA Rubin."
+  },
+  "idea": {
+    "h": "Supply Chain Logistics",
+    "why": "Propose a 'Sanctions-Proof' logistics framework that leverages the 300+ middlemen currently shipping Nvidia parts to Russia to secure non-sanctioned supply lines for critical silicon. Recent intelligence reveals a complex web of intermediaries bypassing US/EU controls, suggesting that traditional export restrictions are already being circumvented and that supply chains must be diversified beyond the US-Taiwan axis."
+  },
+  "auto": true
+}

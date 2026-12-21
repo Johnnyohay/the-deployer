@@ -1,0 +1,68 @@
+name: Ask
+
+# Open an issue titled "Ask: <your question>" (a subject's Ask page does this for you), or comment
+# on one to follow up. It names its hub ("Which hub") and subject; "Ask ANU: …" asks the ANU hub.
+# The answer comes from everything that hub or subject has collected, with its sources and a
+# second-opinion fact check, as a comment.
+on:
+  issues:
+    types: [opened]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: ask-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  answer:
+    if: >-
+      startsWith(github.event.issue.title, 'Ask') && contains(github.event.issue.title, ':') &&
+      github.actor == github.repository_owner &&
+      (github.event_name == 'issues' || (!contains(github.event.comment.body, '<!-- ask-answer -->') && !contains(github.event.comment.body, '<!-- anu-answer -->')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with:
+          groq-key: ${{ secrets.GROQ_API_KEY }}
+      - name: Collect the conversation so far
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${{ github.repository }}/issues/${{ github.event.issue.number }}/comments" --paginate --jq '[.[] | {author: .user.login, body: .body}]' > "$RUNNER_TEMP/thread.json"
+      - name: Which hub and subject
+        id: which
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          printf '%s\n' "$ISSUE_BODY" > "$RUNNER_TEMP/request.md"
+          h=$(awk '/^### Which hub/{f=1;next} /^### /{f=0} f&&NF{print;exit}' "$RUNNER_TEMP/request.md" | tr -d '[:space:]' | tr '[:upper:]' '[:lower:]')
+          if [ -z "$h" ] || [ "$h" = "_noresponse_" ]; then
+            if [[ "$ISSUE_TITLE" == "Ask ANU:"* ]]; then h=anu; else h=$(for f in hubs/*/hub.yaml; do basename "$(dirname "$f")"; done | head -1); fi
+          fi
+          [[ "$h" =~ ^[a-z0-9-]+$ ]] && [ -d "hubs/$h" ] || { echo "::error::No hub named '$h'"; exit 1; }
+          echo "hub=$h" >> "$GITHUB_OUTPUT"
+          if [ -f "hubs/$h/topic/topic.yaml" ]; then echo "pack=hubs/$h" >> "$GITHUB_OUTPUT"; exit 0; fi
+          cd "hubs/$h"
+          if id=$(deployer hub resolve --from-file "$RUNNER_TEMP/request.md" 2> "$RUNNER_TEMP/why.txt"); then echo "pack=hubs/$h/subjects/$id" >> "$GITHUB_OUTPUT"
+          else { echo '<!-- ask-answer -->'; cat "$RUNNER_TEMP/why.txt"; echo; echo 'Edit the issue to name one, or open a new **Ask** with it.'; } > "$GITHUB_WORKSPACE/answer.md"; fi
+      - name: Answer
+        if: steps.which.outputs.pack != ''
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          P: ${{ steps.which.outputs.pack }}
+        run: |
+          THREAD="$(cat "$RUNNER_TEMP/thread.json")" deployer answer-issue --pack "$P"
+          mv "$P/answer.md" answer.md
+      - name: Post the answer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue comment ${{ github.event.issue.number }} --repo "${{ github.repository }}" --body-file answer.md

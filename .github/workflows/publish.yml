@@ -1,0 +1,78 @@
+name: Publish
+
+# Builds every hub in hubs/ into one site on GitHub Pages: <pages>/<hub>/.
+#   A hub of subjects (hubs/<hub>/hub.yaml): its home page and every subject (deployer hub site).
+#   A single-desk hub (hubs/<hub>/topic/topic.yaml, like ANU): its pages, API and Ask app.
+# Runs after each refresh, after a subject is built, and when the engine or a hub's settings change.
+on:
+  workflow_call:
+    inputs:
+      artifact:
+        type: string
+        default: github-pages
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["src/**", "site/**", "app/**", "hubs/*/hub.yaml", "hubs/*/topic/**", "hubs/*/site/**", "hubs/*/subjects/*/topic/**", "hubs/*/subjects/*/site/**", "hubs/*/subjects/*/library/**"]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment-retry.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: ./.github/actions/setup
+        with:
+          ai: "false"
+      - uses: actions/cache@v4
+        with:
+          path: hubs/*/.hf-cache
+          key: hf-models-bert-base-NER-v1
+      - name: Build every hub
+        run: |
+          mkdir -p _site
+          list=""
+          for d in hubs/*/; do
+            h=$(basename "$d")
+            if [ -f "$d/hub.yaml" ]; then
+              (cd "$d" && deployer hub site) || { echo "::error::Couldn't build $h"; continue; }
+            elif [ -f "$d/topic/topic.yaml" ]; then
+              (cd "$d" && deployer build-api && deployer build-app) || { echo "::error::Couldn't build $h"; continue; }
+            else continue; fi
+            cp -R "$d/public" "_site/$h"
+            name=$( (sed -n 's/^name:[[:space:]]*//p' "$d/hub.yaml" 2>/dev/null; sed -n 's/^  name:[[:space:]]*//p' "$d/topic/site.yaml" 2>/dev/null) | head -1 | tr -d '"')
+            list="$list<li><a href=\"$h/\">${name:-$h}</a></li>"
+          done
+          printf '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Deployer</title><style>body{font:16px/1.6 system-ui,sans-serif;max-width:640px;margin:60px auto;padding:0 20px;color:#111}a{color:#4f46e5;font-weight:600;font-size:18px}li{margin:8px 0}</style></head><body><h1>The Deployer</h1><p>Hubs running here:</p><ul>%s</ul></body></html>\n' "$list" > _site/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+          name: ${{ inputs.artifact || 'github-pages' }}
+      - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+        with:
+          artifact_name: ${{ inputs.artifact || 'github-pages' }}
+      # GitHub's artifact list can lag behind the upload: wait, then deploy the same upload again.
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 120
+      - id: deployment-retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ inputs.artifact || 'github-pages' }}

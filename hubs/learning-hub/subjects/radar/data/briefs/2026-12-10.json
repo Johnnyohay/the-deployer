@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-10",
+  "title": "Today's pharma and drug briefing",
+  "big": "9 new stories since the last brief. The busiest areas: antimicrobial resistance.",
+  "stories": [
+    {
+      "tag": "Antimicrobial Resistance",
+      "h": "How WHO Plans To Strengthen the Global Fight Against Antimicrobial Resistance",
+      "what": "How WHO Plans To Strengthen the Global Fight Against Antimicrobial Resistance",
+      "you": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+      "ref": "u-20261209-how-who-plans-to-strengthen-the-global-fight-again"
+    }
+  ],
+  "watch": {
+    "h": "2027 DTP Marketing Trends webinar",
+    "why": "January 20. Provides insights into DTP marketing strategies for upcoming product launches."
+  },
+  "idea": {
+    "h": "Recall & Shortage Early‑Warning Dashboard",
+    "why": "Create a real‑time alert system that ingests FDA recall notices (e.g., Gland Pharma’s Phytonadione injectable recall on 2026‑12‑08) and ASHP shortage reports (diazepam injection, aspirin suppositories on 2026‑12‑04). The dashboard should flag at‑risk SKUs, suggest therapeutic alternatives, and quantify potential demand spikes. The FDA recall of Phytonadione injectable and ASHP shortage listings for diazepam and aspirin on 2026‑12‑04‑08 highlight acute supply disruptions that can affect inventory planning and patient safety, making early detection critical."
+  },
+  "auto": true
+}

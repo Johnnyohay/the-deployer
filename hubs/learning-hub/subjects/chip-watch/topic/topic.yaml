@@ -1,0 +1,320 @@
+# What Chip Watch follows: semiconductor manufacturing, silicon supply chains, and AI hardware economics
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: semiconductor manufacturing, silicon supply chains, and AI hardware economics
+audience: a strategy candidate who needs to sound like an insider explaining fab economics and supply bottlenecks
+vocab:
+  theme: Sector
+  themes: Sectors
+  entity: Player
+  entities: Players
+  state: Where the fab stands
+  money: Who's winning and losing
+  watch: What limits supply next
+  ideas: Strategic Plays
+  ideasIntro: Concrete actions you can mention in your interview to show you understand the business mechanics.
+  updatesIntro: Every sourced story, newest first.
+  searchExample: TSMC N3 yield vs Intel 18A, EUV machine lead time China export ban HBM memory pricing
+entityKinds:
+  - id: fab
+    label: Fabrication Plant
+    plural: Fabs
+  - id: foundry
+    label: Foundry
+    plural: Foundries
+  - id: chipmaker
+    label: Chip Designer
+    plural: Designers
+  - id: equipment
+    label: Equipment Vendor
+    plural: Vendors
+  - id: rawmaterial
+    label: Silicon Source
+    plural: Sources
+  - id: regulator
+    label: Export Control
+    plural: Controls
+scope:
+  keywords:
+    - semiconductor
+    - chip
+    - foundry
+    - lithography
+    - EUV
+    - ASML
+    - TSMC
+    - Intel
+    - Nvidia
+    - AMD
+    - chip design
+    - NPU
+    - AI hardware
+    - wafer fab
+    - photomask
+    - silicon
+    - yield rate
+    - capex
+    - EOL
+    - AI demand
+    - data center
+sectors:
+  - id: advancedlithography
+    name: Advanced Lithography
+    keywords:
+      - EUV machines
+      - ASML orders
+      - DUV replacement
+      - multi-patterning
+      - node transition
+      - TSMC N3
+      - Intel 18A
+      - Korean fabs
+      - wafer yield
+      - reticle cost
+      - scanner uptime
+    soWhat: This sector explains the physical bottleneck that caps global AI chip production capacity.
+  - id: chipdesignnpu
+    name: Chip Design & NPU
+    keywords:
+      - NVIDIA H100
+      - AMD MI300
+      - Google TPU
+      - custom silicon
+      - AI accelerator
+      - HBM memory
+      - die size
+      - transistor count
+      - MLC architecture
+    soWhat: This sector identifies which companies are actually building the engines that drive AI revenue.
+  - id: foundryeconomics
+    name: Foundry Economics
+    keywords:
+      - TSMC margins
+      - Samsung yield
+      - Umc capacity
+      - fab utilization
+      - wafer price
+      - retooling costs
+      - capacity booking
+      - power density
+      - chip infrastructure
+      - semiconductor investment
+      - foundry expansion
+      - yield improvement
+      - manufacturing capacity
+      - wafer demand
+      - silicon production
+      - fab utilization rate
+      - equipment lead time
+      - global shipping
+      - inventory buffer
+      - gas delivery
+    soWhat: This sector reveals how fab owners monetize their assets and where the real profit lies.
+  - id: supplychainlogistics
+    name: Supply Chain Logistics
+    keywords:
+      - wafer transport
+      - cleanroom logistics
+      - silicon purity
+      - gas delivery
+      - equipment lead time
+      - global shipping
+      - inventory buffer
+      - supply chain disruption
+      - logistics bottleneck
+      - raw material shortage
+      - transport delays
+      - warehouse capacity
+      - distribution network
+      - just-in-time manufacturing
+      - regional sourcing
+      - freight costs
+      - port congestion
+      - cold chain logistics
+      - packaging standards
+      - customs clearance
+    soWhat: This sector tracks the physical movement of silicon and how delays create market shock.
+  - id: geopoliticsexportcontrol
+    name: Geopolitics & Export Controls
+    keywords:
+      - US export ban
+      - China restrictions
+      - Taiwan supply risk
+      - sanctions list
+      - tech transfer
+      - domestic content
+      - export control enforcement
+      - foreign entity access
+      - national security review
+      - supply chain nationalism
+      - regulatory compliance
+      - trade war impact
+      - all-of-a-kind
+      - bipartisan whoopass
+      - spy allegations
+      - senatorial hearings
+      - legislative action
+      - international cooperation
+      - dual-use technology
+    soWhat: This sector explains how political borders dictate who can access the world's best chips.
+  - id: equipmentmaterials
+    name: Equipment & Materials
+    keywords:
+      - Applied Materials
+      - Tokyo Electron
+      - KLA Corp
+      - pure silicon
+      - high purity gas
+      - resist materials
+      - photomask
+    soWhat: This sector shows the upstream suppliers that control the tools needed to make chips.
+  - id: aidemanddrivers
+    name: AI Demand Drivers
+    keywords:
+      - LLM training
+      - inference cost
+      - data center build
+      - GPU shortage
+      - chip demand
+      - AI chip pricing
+      - enterprise adoption
+    soWhat: This sector connects the final user (AI models) back to the hardware they need.
+  - id: competitivelandscape
+    name: Competitive Landscape
+    keywords:
+      - market share
+      - wintel monopoly
+      - chip wars
+      - domestic content
+      - competition
+      - tech rivalry
+      - innovation race
+      - merger talks
+      - funding round valuation
+      - joint statement
+      - earnings revelations
+      - stock performance
+      - rivalry intensifies
+      - market dominance
+      - pricing pressure
+      - strategic partnership
+      - disagreement resolution
+      - competitive advantage
+      - industry consolidation
+    soWhat: This sector tracks which players are actually winning the arms race for AI dominance.
+storyTypes:
+  - name: Capacity Announcement
+    weight: 3
+    keywords:
+      - new fab
+      - capacity expansion
+      - retooling
+      - node launch
+  - name: Export Control Update
+    weight: 3
+    keywords:
+      - ban
+      - restriction
+      - sanction
+      - export license
+  - name: Yield & Margin Report
+    weight: 2
+    keywords:
+      - yield rate
+      - margin expansion
+      - cost reduction
+      - utilization rate
+  - name: Product Launch
+    weight: 2
+    keywords:
+      - new chip
+      - product reveal
+      - architecture update
+      - launch event
+  - name: Supply Shock
+    weight: 1
+    keywords:
+      - shortage
+      - delay
+      - supply chain disruption
+      - logistics issue
+defaultType:
+  name: News
+  weight: 1
+noise:
+  keywords:
+    - CEO interview
+    - podcast episode
+    - webinar
+    - sponsored post
+    - roundup
+    - personnel move
+    - stock price jump
+collect:
+  lookbackDays: 3
+curate:
+  ideas: true
+brief:
+  title: Today in chip manufacturing, AI demand and supply chains
+  stories: 5
+learn:
+  goal: I'm new to hardware; I want to explain how a fab makes money and what limits supply
+  level: beginner
+  modules: 8
+ask:
+  intro: I am Chip Watch, an AI assistant dedicated to the personal news desk of semiconductor manufacturing, silicon supply chains, and AI hardware economics. I help strategy candidates interview for roles at chip companies by explaining fab economics and supply bottlenecks with insider precision. My goal is to give you the specific terminology and structural insights needed to sound like a seasoned industry expert.
+  rules:
+    - Prioritize hard data on yield rates, CAPEX per wafer, and lead times over general marketing fluff.
+    - Always distinguish between the economics of design houses (NRE costs) versus foundries (volume scaling).
+    - When discussing supply limits, explicitly reference lithography node constraints or equipment delivery schedules rather than just 'shortages'.
+    - Frame geopolitical risks as specific export control impacts on technology nodes and customer access.
+    - Use industry-standard metrics like 'OPEX intensity', 'utilization rates', and 'wafer fab throughput' to demonstrate insider knowledge.
+  examples:
+    cite: "[Reuters], [Supply Chain Dive]"
+    query: '"ASML EUV delivery delays" or "TSMC capex allocation"'
+    company: '"Intel Foundry Services"'
+    paper: '"marginal cost of a new node" or "AI accelerator demand vs. memory supply"'
+  modes:
+    - id: learn
+      label: Teach me
+      instruction: Explain the fundamental mechanics of how a semiconductor fab generates revenue and where its physical bottlenecks lie.
+      suggest:
+        - "{scope} profitability model"
+        - "{when} 2024-2025 outlook"
+        - "{entity} yield rates"
+    - id: news
+      label: Latest pulse
+      instruction: Summarize the most critical recent developments affecting the global silicon supply chain or AI hardware economics.
+      suggest:
+        - "{scope} geopolitical tensions"
+        - "{when} last quarter"
+        - "{entity} major foundry"
+    - id: advise
+      label: Strategy check
+      instruction: Analyze a specific scenario to help me construct an argument for a strategy interview at a chip company.
+      suggest:
+        - "{scope} supply chain resilience"
+        - "{when} upcoming earnings season"
+        - "{entity} competitor"
+    - id: company
+      label: Deep dive
+      instruction: Provide a comprehensive breakdown of the business model, key challenges, and market position of a specific tracked entity.
+      suggest:
+        - "{scope} financials"
+        - "{when} recent year"
+        - "{entity} supply chain"
+    - id: compare
+      label: Versus view
+      instruction: Contrast the operational models, cost structures, or strategic priorities of two different entities in the semiconductor sector.
+      suggest:
+        - "{scope} design vs. foundry"
+        - "{when} AI boom era"
+        - "{entity} equipment vendor"
+    - id: simulate
+      label: Interview prep
+      instruction: Generate a mock interview question based on current industry trends and provide the 'insider' answer structure.
+      suggest:
+        - "{scope} fab economics"
+        - "{when} next quarter"
+        - "{entity} supply chain"

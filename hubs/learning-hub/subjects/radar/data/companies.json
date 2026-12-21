@@ -1,0 +1,241 @@
+[
+  {
+    "id": "vancomycin",
+    "name": "Vancomycin",
+    "kind": "drug",
+    "type": "Drug",
+    "sectors": [
+      "shortages",
+      "antimicrobialresistance",
+      "markettrends",
+      "clinicalevidence"
+    ],
+    "about": "Vancomycin is a glycopeptide antibiotic administered intravenously for serious Gram‑positive infections, and its generic forms have faced periodic shortages.",
+    "aliases": [
+      "Vancomycin hydrochloride"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "ceftriaxone",
+    "name": "Ceftriaxone",
+    "kind": "drug",
+    "type": "Drug",
+    "sectors": [
+      "shortages",
+      "clinicalevidence",
+      "markettrends"
+    ],
+    "about": "Ceftriaxone is a third‑generation cephalosporin given IV/IM for bacterial infections, with generic production concentrated among a few manufacturers.",
+    "aliases": [
+      "Rocephin"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "meropenem",
+    "name": "Meropenem",
+    "kind": "drug",
+    "type": "Drug",
+    "sectors": [
+      "shortages",
+      "antimicrobialresistance",
+      "clinicalevidence"
+    ],
+    "about": "Meropenem is a broad‑spectrum carbapenem used intravenously for severe infections, and its generic supply is vital for treating resistant pathogens.",
+    "aliases": [
+      "Merrem"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "pfizer-inc",
+    "name": "Pfizer Inc.",
+    "kind": "drug",
+    "type": "Drug",
+    "sectors": [
+      "companyactivity",
+      "pricingpolicy",
+      "approvals"
+    ],
+    "about": "Pfizer is a global pharmaceutical company that manufactures generic injectable antibiotics and influences pricing and regulatory submissions.",
+    "aliases": [
+      "PFE",
+      "Pfizer"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "teva-pharmaceutical-industries-ltd",
+    "name": "Teva Pharmaceutical Industries Ltd.",
+    "kind": "drug",
+    "type": "Drug",
+    "sectors": [
+      "companyactivity",
+      "pricingpolicy",
+      "markettrends"
+    ],
+    "about": "Teva is the world’s largest generic drug maker, producing many injectable generics including vancomycin and ceftriaxone.",
+    "aliases": [
+      "TEVA",
+      "TEVA.PRC"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "viatris-inc",
+    "name": "Viatris Inc.",
+    "kind": "drug",
+    "type": "Drug",
+    "sectors": [
+      "companyactivity",
+      "shortages",
+      "pricingpolicy"
+    ],
+    "about": "Viatris, formed from the merger of Mylan and Upjohn, supplies generic injectables and is frequently cited in U.S. drug shortage reports.",
+    "aliases": [
+      "Viatris",
+      "Mylan"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "u-s-food-and-drug-administration",
+    "name": "U.S. Food and Drug Administration",
+    "kind": "drug",
+    "type": "Drug",
+    "sectors": [
+      "approvals",
+      "safetyrecalls",
+      "pricingpolicy"
+    ],
+    "about": "The FDA regulates drug approvals, monitors shortages, and issues safety communications for injectable medicines in the United States.",
+    "aliases": [
+      "FDA"
+    ],
+    "latest": "2026-12-18: Alphamab Oncology's Bispecific ADC JSKN022 Wins FDA Approval for U.S. Clinical Trial Application"
+  },
+  {
+    "id": "european-medicines-agency",
+    "name": "European Medicines Agency",
+    "kind": "drug",
+    "type": "Drug",
+    "sectors": [
+      "approvals",
+      "safetyrecalls",
+      "pricingpolicy"
+    ],
+    "about": "EMA oversees the authorization and pharmacovigilance of injectable drugs across EU member states.",
+    "aliases": [
+      "EMA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "health-canada",
+    "name": "Health Canada",
+    "kind": "drug",
+    "type": "Drug",
+    "sectors": [
+      "approvals",
+      "shortages",
+      "safetyrecalls"
+    ],
+    "about": "Health Canada is the federal agency responsible for drug approvals and shortage notifications for injectable products in Canada.",
+    "aliases": [
+      "HC"
+    ],
+    "latest": "2026-12-08: A One Health approach to managing antimicrobial resistance in aquaculture."
+  },
+  {
+    "id": "world-health-organization",
+    "name": "World Health Organization",
+    "kind": "drug",
+    "type": "Drug",
+    "sectors": [
+      "antimicrobialresistance",
+      "clinicalevidence",
+      "markettrends"
+    ],
+    "about": "WHO issues global guidelines on antimicrobial use and tracks shortages of essential injectable antibiotics.",
+    "aliases": [
+      "WHO"
+    ],
+    "latest": "2026-12-20: WHO and partners bring One Health action against antimicrobial resistance to communities in Aden"
+  },
+  {
+    "id": "sandoz",
+    "name": "Sandoz",
+    "kind": "drug",
+    "type": "Drug",
+    "sectors": [
+      "companyactivity",
+      "pricingpolicy",
+      "markettrends"
+    ],
+    "about": "Sandoz, Novartis’s generic subsidiary, produces injectable generics such as ceftriaxone and meropenem worldwide.",
+    "aliases": [
+      "Sandoz"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "baxter-international-inc",
+    "name": "Baxter International Inc.",
+    "kind": "drug",
+    "type": "Drug",
+    "sectors": [
+      "companyactivity",
+      "clinicalevidence",
+      "markettrends"
+    ],
+    "about": "Baxter manufactures sterile injectable solutions and biosimilars, influencing supply of generic IV drugs.",
+    "aliases": [
+      "BAX"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "hospira",
+    "name": "Hospira",
+    "kind": "drug",
+    "type": "Drug",
+    "sectors": [
+      "companyactivity",
+      "shortages",
+      "pricingpolicy"
+    ],
+    "about": "Hospira, now part of Pfizer, specializes in injectable sterile products and is central to U.S. shortage reporting.",
+    "aliases": [
+      "Hospira"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "johnson-johnson",
+    "name": "Johnson & Johnson",
+    "kind": "drug",
+    "type": "Drug",
+    "sectors": [
+      "companyactivity",
+      "clinicalevidence",
+      "pricingpolicy"
+    ],
+    "about": "Johnson & Johnson’s Janssen division produces generic injectable antibiotics and biosimilars, affecting market dynamics.",
+    "aliases": [
+      "JNJ"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "tinubu",
+    "name": "Tinubu",
+    "kind": "regulator",
+    "type": "Regulator",
+    "sectors": [],
+    "about": "Tinubu orders annual report on antimicrobial resistance, seeks stronger global action.",
+    "aliases": [],
+    "latest": "2026-12-15: Tinubu Orders Annual Reports On Antimicrobial Resistance, Backs Tougher Measures To Curb Drug Misuse",
+    "addedAt": "2026-12-15T08:16:49.919Z"
+  }
+]

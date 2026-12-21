@@ -1,0 +1,251 @@
+name: Daily refresh
+
+# Every hub in hubs/, every morning:
+#   hubs of subjects (hub.yaml), 11:00 UTC: each subject in its own job
+#     1. gather  news, videos and numbers (no AI), then the site is published
+#     2. write   documents, theme briefs, events, names, glossary and lessons (AI), then published again
+#   single-desk hubs (topic/topic.yaml, like ANU), 14:00 UTC: news, housing and videos, then published
+# A subject or hub that fails never stops the others. Run it by hand for one hub, one subject or
+# one phase: Actions → Daily refresh → Run workflow.
+on:
+  schedule:
+    - cron: "0 11 * * *" # hubs of subjects (6 or 7 in the morning, New York time)
+    - cron: "0 14 * * *" # single-desk hubs (9 or 10 in the morning, New York time)
+  workflow_dispatch:
+    inputs:
+      hub:
+        description: "Which hub (its folder in hubs/), or all"
+        default: all
+      subject:
+        description: "Which subject (its id), or all"
+        default: all
+      phase:
+        description: Which phase to run
+        type: choice
+        default: all
+        options: [all, collect, videos, data, documents, curate, write, publish]
+      lookback:
+        description: Days of news to read (more on a subject's first run)
+        default: "3"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+  actions: read
+
+concurrency:
+  group: daily-${{ inputs.hub || 'all' }}-${{ inputs.subject || 'all' }}
+  cancel-in-progress: false
+
+env:
+  PHASE: ${{ inputs.phase || 'all' }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      items: ${{ steps.plan.outputs.items }}
+      desks: ${{ steps.plan.outputs.desks }}
+      gather: ${{ steps.plan.outputs.gather }}
+      write: ${{ steps.plan.outputs.write }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        env:
+          HUB: ${{ inputs.hub || 'all' }}
+          WANT: ${{ inputs.subject || 'all' }}
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+        run: |
+          items="[]"; desks="[]"
+          for d in hubs/*/; do
+            h=$(basename "$d")
+            [ "$HUB" = all ] || [ "$HUB" = "$h" ] || continue
+            if [ -f "$d/hub.yaml" ]; then
+              [ "$EVENT" != schedule ] || [ "$CRON" = "0 11 * * *" ] || continue
+              for f in "$d"subjects/*/topic/topic.yaml; do
+                [ -f "$f" ] || continue
+                s=$(basename "$(dirname "$(dirname "$f")")")
+                [ "$WANT" = all ] || [ "$WANT" = "$s" ] || continue
+                # Added from the web: refreshed every morning only once its owner has signed in.
+                if [ "$EVENT" = schedule ] && [ "$(jq -r '.daily' "$d/subjects/$s/topic/owner.json" 2>/dev/null)" = false ]; then continue; fi
+                items=$(jq -c --arg h "$h" --arg s "$s" '. + [{hub: $h, subject: $s}]' <<< "$items")
+              done
+            elif [ -f "$d/topic/topic.yaml" ]; then
+              [ "$EVENT" != schedule ] || [ "$CRON" = "0 14 * * *" ] || continue
+              desks=$(jq -c --arg h "$h" '. + [$h]' <<< "$desks")
+            fi
+          done
+          gather=false; write=false
+          case "$PHASE" in all) gather=true; write=true ;; collect|videos|data) gather=true ;; documents|curate|write) write=true ;; esac
+          { echo "items=$items"; echo "desks=$desks"; echo "gather=$gather"; echo "write=$write"; } >> "$GITHUB_OUTPUT"
+          echo "Subjects: $items; desks: $desks (gather $gather, write $write)"
+
+  gather:
+    needs: plan
+    if: needs.plan.outputs.gather == 'true' && needs.plan.outputs.items != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        item: ${{ fromJSON(needs.plan.outputs.items) }}
+    defaults:
+      run:
+        working-directory: hubs/${{ matrix.item.hub }}
+    env:
+      P: subjects/${{ matrix.item.subject }}
+      LOOKBACK_DAYS: ${{ inputs.lookback || '3' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with:
+          ai: "false"
+      - name: News (collect and sort today's stories)
+        if: env.PHASE == 'all' || env.PHASE == 'collect'
+        run: deployer collect --pack "$P"
+      - name: Videos
+        if: (env.PHASE == 'all' || env.PHASE == 'videos') && hashFiles(format('hubs/{0}/subjects/{1}/topic/videos.yaml', matrix.item.hub, matrix.item.subject)) != ''
+        continue-on-error: true
+        run: deployer videos --pack "$P"
+      - name: Data (numbers)
+        if: (env.PHASE == 'all' || env.PHASE == 'data') && hashFiles(format('hubs/{0}/subjects/{1}/topic/series.yaml', matrix.item.hub, matrix.item.subject)) != ''
+        continue-on-error: true
+        run: deployer series --pack "$P"
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A "$P/data"
+          git diff --cached --quiet && exit 0
+          git commit -q -m "News for ${{ matrix.item.hub }}/${{ matrix.item.subject }} $(date -u +%F)"
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && exit 0; sleep $((i * 7)); done
+          exit 1
+
+  # Single-desk hubs (ANU): news, housing and videos; yesterday's data stays if a source is down.
+  desk:
+    needs: plan
+    if: needs.plan.outputs.gather == 'true' && needs.plan.outputs.desks != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        hub: ${{ fromJSON(needs.plan.outputs.desks) }}
+    defaults:
+      run:
+        working-directory: hubs/${{ matrix.hub }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with:
+          groq-key: ${{ secrets.GROQ_API_KEY }}
+          ai: "false"
+      # Hugging Face model weights (company tagging) download once, then come from this cache.
+      - uses: actions/cache@v4
+        with:
+          path: hubs/${{ matrix.hub }}/.hf-cache
+          key: hf-models-bert-base-NER-v1
+      - name: News and today's brief
+        if: env.PHASE == 'all' || env.PHASE == 'collect'
+        run: deployer collect
+      - name: Housing
+        if: (env.PHASE == 'all' || env.PHASE == 'data') && hashFiles(format('hubs/{0}/data/housing/*', matrix.hub)) != ''
+        continue-on-error: true
+        run: deployer housing
+      - name: Videos
+        if: (env.PHASE == 'all' || env.PHASE == 'videos') && hashFiles(format('hubs/{0}/topic/videos.yaml', matrix.hub)) != ''
+        continue-on-error: true
+        run: deployer videos
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A data
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Daily brief for ${{ matrix.hub }} $(date -u +%F)"
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && exit 0; sleep $((i * 7)); done
+          exit 1
+
+  # The news is on the site within minutes; the AI's writing follows in the second publish.
+  publish-news:
+    needs: [plan, gather, desk]
+    if: always() && needs.plan.outputs.gather == 'true' && (needs.gather.result == 'success' || needs.desk.result == 'success')
+    uses: ./.github/workflows/publish.yml
+    with:
+      artifact: github-pages-news   # one run publishes twice: each upload needs its own name
+
+  write:
+    needs: [plan, gather]
+    if: always() && needs.plan.outputs.write == 'true' && needs.plan.outputs.items != '[]' && needs.gather.result != 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        item: ${{ fromJSON(needs.plan.outputs.items) }}
+    defaults:
+      run:
+        working-directory: hubs/${{ matrix.item.hub }}
+    env:
+      P: subjects/${{ matrix.item.subject }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: ./.github/actions/setup
+        with:
+          groq-key: ${{ secrets.GROQ_API_KEY }}
+      - name: Documents (your library)
+        if: env.PHASE == 'all' || env.PHASE == 'documents' || env.PHASE == 'write'
+        continue-on-error: true
+        run: deployer library --pack "$P"
+      - name: Curator and lessons (theme briefs, events, names, glossary, learning path)
+        if: env.PHASE == 'all' || env.PHASE == 'curate' || env.PHASE == 'write'
+        continue-on-error: true
+        run: deployer curate --pack "$P"
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A "$P/data"
+          if [ -d "$P/library" ]; then git add -A "$P/library"; fi   # a subject may have no documents
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Briefs and lessons for ${{ matrix.item.hub }}/${{ matrix.item.subject }} $(date -u +%F)"
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && exit 0; sleep $((i * 7)); done
+          exit 1
+
+  publish:
+    needs: [plan, gather, desk, write]
+    if: always() && needs.plan.result == 'success' && ((needs.plan.outputs.write == 'true' && needs.plan.outputs.items != '[]') || needs.plan.outputs.gather != 'true')
+    uses: ./.github/workflows/publish.yml
+
+  # Three failed scheduled refreshes in a row open an issue (once); the next good run closes it.
+  health:
+    needs: [plan, gather, desk, write, publish]
+    if: always() && github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RESULT: ${{ (needs.gather.result == 'failure' || needs.desk.result == 'failure' || needs.write.result == 'failure' || needs.publish.result == 'failure') && 'failure' || 'success' }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          open=$(gh issue list --label site-health --state open --json number --jq '.[0].number // empty')
+          if [ "$RESULT" = "success" ]; then
+            if [ -n "$open" ]; then gh issue close "$open" --comment "Fixed: today's refresh worked ($RUN_URL)."; fi
+            exit 0
+          fi
+          before=$(gh run list --workflow daily.yml --event schedule -L 10 --json databaseId,conclusion \
+            --jq "[.[] | select(.databaseId != ${{ github.run_id }} and .conclusion != \"\" and .conclusion != \"skipped\" and .conclusion != \"cancelled\")][:2] | map(.conclusion == \"failure\") | all")
+          if [ "$before" = "true" ] && [ -z "$open" ]; then
+            gh label create site-health --color B91C1C --description "The daily refresh keeps failing" --force >/dev/null
+            gh issue create --label site-health --title "The daily refresh failed 3 times in a row" \
+              --body "The hubs still show the last good refresh. Latest failed run: $RUN_URL. This often clears up by itself (GitHub or a source being down); this issue closes on the next good run."
+          elif [ -n "$open" ]; then
+            gh issue comment "$open" --body "Still failing: $RUN_URL"
+          fi

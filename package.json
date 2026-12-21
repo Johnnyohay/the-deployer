@@ -20,7 +20,6 @@
     "build:pages": "tsx src/build-pages.ts",
     "typecheck": "tsc --noEmit && tsc --noEmit -p app",
     "test": "tsx --test test/*.test.ts",
-    "release": "scripts/release.sh",
     "relay": "tsx src/cli.ts relay"
   },
   "engines": {

@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-20",
+  "title": "U.S. Army grows Google cloud order from $47M to $443M",
+  "big": "7 new stories. The new stories are led by budget and policy; the top five are about drones, budget and policy, sensors, space, missiles and munitions.",
+  "stories": [
+    {
+      "tag": "Budget, policy & acquisition reform",
+      "h": "U.S. Army grows Google cloud order from $47M to $443M",
+      "what": "The U.S. Army has added $395.9 million to a cloud computing order with Google Public Sector, raising the deal's total value almost tenfold to $442.7 million and making Google a much larger part of the service's commercial cloud spending, according to a U.S.",
+      "you": "",
+      "ref": "u-20261220-u-s-army-grows-google-cloud-order-from-47m-to-443m"
+    },
+    {
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "Russia confirms Ukrainian ballistic missile attack on Moscow",
+      "what": "Russia has acknowledged that Ukraine attacked Moscow with ballistic missiles, after a Russian Aerospace Forces officer said on state television that the capital was targeted by Soviet-era S-200 air defense missiles converted into ballistic weapons and that…",
+      "you": "",
+      "ref": "u-20261220-russia-confirms-ukrainian-ballistic-missile-attack"
+    },
+    {
+      "tag": "Space",
+      "h": "How the Space Force at 7 Stacks Up to USAF at the Same Age",
+      "what": "The Space Force turns seven years old on Dec. 20 and is on plan for rapid growth in people and equipment in the coming years—much as the Air Force did at this stage following its establishment as an independent service in 1947.",
+      "you": "",
+      "ref": "u-20261220-how-the-space-force-at-7-stacks-up-to-usaf-at-the-"
+    },
+    {
+      "tag": "Drones & air autonomy",
+      "h": "Mystery single-engine fighter jet spotted in southwestern China",
+      "what": "A short video that appeared on Chinese social media this weekend appears to show a fighter jet that has never been seen before, and analysts who follow Chinese military aviation are already asking whether it could be the first look at a Chinese jet designed…",
+      "you": "",
+      "ref": "u-20261220-mystery-single-engine-fighter-jet-spotted-in-south"
+    },
+    {
+      "tag": "Sensing, ISR & quantum",
+      "h": "Russian TV shows new Kholm radar tower built to spot drones",
+      "what": "Russian television has shown for the first time a fixed radar system called Kholm, a metal tower about as tall as an 11-story building that, according to the report, is meant to spot small, low-flying targets such as attack drones and cruise missiles.",
+      "you": "",
+      "ref": "u-20261220-russian-tv-shows-new-kholm-radar-tower-built-to-sp"
+    }
+  ],
+  "watch": {
+    "h": "DoD ban on Chinese, Russian, Iranian and North Korean rare-earth magnets takes effect",
+    "why": "January 1. Suppliers without compliant magnets fall out of programs."
+  },
+  "idea": {
+    "h": "Rare-earth-free drone motors",
+    "why": "Motors using ferrite or reluctance designs, or recycled magnets, for small drones and actuators. China controls heavy rare earths. A compliant motor is a chokepoint product every drone maker needs."
+  },
+  "clips": [],
+  "auto": true
+}

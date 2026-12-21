@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-16",
+  "title": "Today in chip manufacturing, AI demand and supply chains",
+  "big": "9 new stories since the last brief. The busiest areas: ai demand drivers and chip design & npu.",
+  "stories": [
+    {
+      "tag": "AI Demand Drivers",
+      "h": "Rebellions CEO Says Japan, Europe Seek Korean AI Chips Amid Nvidia GPU Shortage",
+      "what": "Rebellions CEO Says Japan, Europe Seek Korean AI Chips Amid Nvidia GPU Shortage",
+      "you": "This sector connects the final user (AI models) back to the hardware they need.",
+      "ref": "u-20261216-rebellions-ceo-says-japan-europe-seek-korean-ai-ch"
+    },
+    {
+      "tag": "Chip Design & NPU",
+      "h": "Hygon Unveils AI Accelerator to Rival Nvidia's Product",
+      "what": "Hygon Unveils AI Accelerator to Rival Nvidia's Product",
+      "you": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+      "ref": "u-20261215-hygon-unveils-ai-accelerator-to-rival-nvidia-s-pro"
+    },
+    {
+      "tag": "Equipment & Materials",
+      "h": "Applied Materials Chip Products President Raja Gets Awards",
+      "what": "Applied Materials Chip Products President Raja Gets Awards",
+      "you": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+      "ref": "u-20261215-applied-materials-chip-products-president-raja-get"
+    },
+    {
+      "tag": "Geopolitics & Export Controls",
+      "h": "ASML Supplier Sindhauser Materials Removed From China Sanctions List",
+      "what": "ASML Supplier Sindhauser Materials Removed From China Sanctions List",
+      "you": "This sector explains how political borders dictate who can access the world's best chips.",
+      "ref": "u-20261214-asml-supplier-sindhauser-materials-removed-from-ch"
+    },
+    {
+      "tag": "Competitive Landscape",
+      "h": "TSMC market share rises to 74%",
+      "what": "TSMC market share rises to 74%",
+      "you": "This sector tracks which players are actually winning the arms race for AI dominance.",
+      "ref": "u-20261213-tsmc-market-share-rises-to-74"
+    }
+  ],
+  "watch": {
+    "h": "Huawei Ascend 960DT & 980 Launch",
+    "why": "Around January 1. First commercial availability of high-bandwidth AI accelerators designed to outpace NVIDIA Rubin."
+  },
+  "idea": {
+    "h": "Launch a custom silicon IP licensing platform for AI chiplets",
+    "why": "Create a modular IP portfolio covering NPUs, high‑bandwidth memory interfaces, and chiplet interconnects, offered on a royalty‑free pilot to key fabless partners. Monetize through tiered licensing and design‑win incentives. AMD’s chiplet flexibility bet (digitimes) and Synopsys’s $14B custom silicon backlog (The Futurum Group) show market appetite for modular AI silicon, while SK Group’s memory surge (Communications Today) underscores the need for integrated solutions."
+  },
+  "auto": true
+}

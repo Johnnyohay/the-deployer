@@ -273,7 +273,7 @@ const ago=d=>{if(!d)return"";const m=(Date.now()-Date.parse(d))/6e4;return m<1?"
 const COLORS=["#5b5bd6","#0f9d8a","#d9822b","#d6457a","#2b8fd9","#3f9d4b","#8e5bd6","#b45309"];
 const colorOf=i=>COLORS[i%COLORS.length];
 let HUB={},SUBJECTS=[];
-const issueUrl=(template,title,fields)=>`https://github.com/${HUB.repo}/issues/new?template=${template}&title=${encodeURIComponent(title)}`+Object.entries(fields).map(([k,v])=>`&${k}=${encodeURIComponent(v)}`).join("");
+const issueUrl=(template,title,fields)=>`https://github.com/${HUB.repo}/issues/new?template=${template}&title=${encodeURIComponent(title)}`+Object.entries({hub:HUB.id||"",...fields}).map(([k,v])=>`&${k}=${encodeURIComponent(v)}`).join("");
 
 /* ---------- This browser's own requests and subjects ---------- */
 // No accounts: what you add is remembered by this browser. The hub's owner opens the hub once with
@@ -357,7 +357,7 @@ async function pollWeb(){
   web=await Promise.all(m.requests.filter(r=>!r.done||Date.now()-r.done<15*6e4).map(async r=>{
     // The API is current (raw files are cached for minutes); unchanged answers (304) don't count
     // toward its 60 an hour, and a request changes only 4 times.
-    const st=await gh(`${HUB.repo}/contents/requests/${r.rid}.json?ref=main`,"application/vnd.github.raw+json").catch(e=>{if(e.message==="limit")limited=true;return undefined;});
+    const st=await gh(`${HUB.repo}/contents/${HUB.dir?HUB.dir+"/":""}requests/${r.rid}.json?ref=main`,"application/vnd.github.raw+json").catch(e=>{if(e.message==="limit")limited=true;return undefined;});
     // Built is not yet published: wait until the subject's page answers before calling it live.
     if(st&&st.stage==="live"&&st.subject&&!r.published){
       const up=await fetch(`${st.subject}/api/v1/all.json?t=${Date.now()}`,{method:"HEAD",cache:"no-store"}).then(x=>x.ok).catch(()=>false);
@@ -511,7 +511,7 @@ $("#next").onclick=async()=>{
     window.open(issueUrl("1-learn.yml",`Learn: ${what.slice(0,90)}`,fields),"_blank","noopener");
   }else{
     const btn=$("#next"); btn.disabled=true; btn.textContent="Sending…";
-    try{ const {rid,key}=await relay("/learn",fields); const m=me(); m.requests.unshift({rid,key,title:(v("#sname")||what).slice(0,90),at:Date.now()}); saveMe(m); }
+    try{ const {rid,key}=await relay("/learn",{...fields,hub:HUB.id}); const m=me(); m.requests.unshift({rid,key,title:(v("#sname")||what).slice(0,90),at:Date.now()}); saveMe(m); }
     catch(err){ btn.disabled=false; show(2); alertNote(err.message); return; }
     btn.disabled=false;
   }
