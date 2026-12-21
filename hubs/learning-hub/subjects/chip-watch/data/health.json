@@ -1,59 +1,59 @@
 {
- "checkedAt": "2026-12-20T15:56:57.781Z",
+ "checkedAt": "2026-12-21T17:42:08.156Z",
  "feeds": [
   {
    "name": "Silicon Angle",
    "url": "https://siliconangle.com/feed/",
    "items": 30,
-   "recent": 30
+   "recent": 20
   },
   {
    "name": "Google News: Advanced Lithography",
    "url": "https://news.google.com/rss/search?q=%22EUV%20machines%22%20OR%20%22ASML%20orders%22%20OR%20%22DUV%20replacement%22%20OR%20multi-patterning%20OR%20%22node%20transition%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "items": 8,
-   "recent": 1
+   "items": 6,
+   "recent": 0
   },
   {
    "name": "Google News: Chip Design & NPU",
    "url": "https://news.google.com/rss/search?q=%22NVIDIA%20H100%22%20OR%20%22AMD%20MI300%22%20OR%20%22Google%20TPU%22%20OR%20%22custom%20silicon%22%20OR%20%22AI%20accelerator%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "items": 48,
-   "recent": 22
+   "items": 49,
+   "recent": 23
   },
   {
    "name": "Google News: Foundry Economics",
    "url": "https://news.google.com/rss/search?q=%22TSMC%20margins%22%20OR%20%22Samsung%20yield%22%20OR%20%22Umc%20capacity%22%20OR%20%22fab%20utilization%22%20OR%20%22wafer%20price%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "items": 4,
+   "items": 3,
    "recent": 2
   },
   {
    "name": "Google News: Supply Chain Logistics",
    "url": "https://news.google.com/rss/search?q=%22wafer%20transport%22%20OR%20%22cleanroom%20logistics%22%20OR%20%22silicon%20purity%22%20OR%20%22gas%20delivery%22%20OR%20%22equipment%20lead%20time%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "items": 59,
-   "recent": 25
+   "items": 50,
+   "recent": 17
   },
   {
    "name": "Google News: Geopolitics & Export Controls",
    "url": "https://news.google.com/rss/search?q=%22US%20export%20ban%22%20OR%20%22China%20restrictions%22%20OR%20%22Taiwan%20supply%20risk%22%20OR%20%22sanctions%20list%22%20OR%20%22tech%20transfer%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "items": 58,
-   "recent": 40
+   "items": 59,
+   "recent": 28
   },
   {
    "name": "Google News: Equipment & Materials",
    "url": "https://news.google.com/rss/search?q=%22Applied%20Materials%22%20OR%20%22Tokyo%20Electron%22%20OR%20%22KLA%20Corp%22%20OR%20%22pure%20silicon%22%20OR%20%22high%20purity%20gas%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 99,
-   "recent": 47
+   "recent": 34
   },
   {
    "name": "Google News: AI Demand Drivers",
    "url": "https://news.google.com/rss/search?q=%22LLM%20training%22%20OR%20%22inference%20cost%22%20OR%20%22data%20center%20build%22%20OR%20%22GPU%20shortage%22%20OR%20%22chip%20demand%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 59,
-   "recent": 30
+   "recent": 28
   },
   {
    "name": "Google News: Competitive Landscape",
    "url": "https://news.google.com/rss/search?q=%22market%20share%22%20OR%20%22wintel%20monopoly%22%20OR%20%22chip%20wars%22%20OR%20%22domestic%20content%22%20OR%20competition%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 72
+   "recent": 66
   }
  ]
 }

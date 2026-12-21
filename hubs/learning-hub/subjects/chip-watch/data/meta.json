@@ -1,7 +1,7 @@
 {
   "createdAt": "2026-12-07T16:19:29.631Z",
   "request": "### What do you want to follow and learn about?\n\nHow the semiconductor supply chain works, and who is winning in AI chips\n\n### Who is it for, and what do you want from it?\n\nI'm interviewing for strategy roles at chip companies and need to talk about it like an insider\n\n### What do you want to be able to do, and where are you starting from?\n\nI'm new to hardware; I want to explain how a fab makes money and what limits supply\n\n### A name for this subject\n\nChip Watch\n\n### Sources you already read or trust\n\n_No response_\n\n### YouTube channels you like\n\nAsianometry",
-  "collectedAt": "2026-12-20T15:56:57.781Z",
+  "collectedAt": "2026-12-21T17:42:08.156Z",
   "headline": "AI chip demand outpaces supply, sending prices soaring and straining fab capacity worldwide",
   "forces": [
     {
@@ -45,10 +45,10 @@
   "ideasAt": "2026-12-14T02:20:46.984Z",
   "glossaryAt": "2026-12-14T02:21:04.580Z",
   "curatedAt": "2026-12-20T15:58:05.100Z",
-  "week": "218 stories since 2026-12-06, led by ai demand drivers (143), equipment & materials (35), chip design & npu (32).",
-  "weekAsOf": "2026-12-20",
+  "week": "223 stories since 2026-12-07, led by ai demand drivers (142), equipment & materials (38), chip design & npu (35).",
+  "weekAsOf": "2026-12-21",
   "feedHealth": {
-    "checkedAt": "2026-12-20T15:56:57.781Z",
+    "checkedAt": "2026-12-21T17:42:08.156Z",
     "flags": [
       {
         "name": "Google News: Advanced Lithography",

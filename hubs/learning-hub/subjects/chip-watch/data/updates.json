@@ -1,5 +1,185 @@
 [
   {
+    "id": "u-20261221-nexus-pushes-forward-on-400m-texas-data-center-bui",
+    "d": "2026-12-21",
+    "title": "Nexus Pushes Forward on $400M Texas Data Center Build Ahead of Critical January Air Permit Decision",
+    "body": "Nexus Pushes Forward on $400M Texas Data Center Build Ahead of Critical January Air Permit Decision.",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Texas Data Center"
+    ],
+    "src": {
+      "t": "Construction Review",
+      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOS03TndETklMOXZKdnlxaTNKSXIwZGlYX1kwRXpCbm1JcW1fNU96ai0xV0JyOXZ0SnZtOXcyeF9nSkF4enc5RFhEdEtTQUN2U1hOZ0l2TTZ0UmtGTExwS1d4SGRQSEUtRUZCM0RobE8yQzhOX1lHLWVybExtOG1kS0R2b2RqVlM3N2NsOERpWmdueHNwQUtwVlhvVnVUaUF5WXJsdXZaNmxhX2NMZ3Focld5dkVDMS0tNjd6MGNXdFJTZmVPX2VRTEc0ZTU2MEF1cHc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": [
+      "Texas Data Center"
+    ]
+  },
+  {
+    "id": "u-20261221-lg-electronics-reportedly-designing-instagram-vide",
+    "d": "2026-12-21",
+    "title": "LG Electronics reportedly designing Instagram video chip for Meta in custom silicon push",
+    "body": "LG Electronics reportedly designing Instagram video chip for Meta in custom silicon push.",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "LG Electronics"
+    ],
+    "src": {
+      "t": "digitimes",
+      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQmtBdHZOajc5aFlTOUJvVzVjSEwwdmtWVHZnem5ydjVhSm93SFNSYWJfUXV5cVVDUHdqcXZIaERyTEtxWERvT2p4UDhHRjdtR1ozR1Fhb05TbVdOQzBvOHRKRW5LejhiN1ZrNjhZUUdHR2piTUV0eTJ4ak0yemNTdkU1WXNEOEhLYVE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": [
+      "LG Electronics"
+    ]
+  },
+  {
+    "id": "u-20261221-broadcom-s-ai-semiconductor-outlook-draws-attentio",
+    "d": "2026-12-21",
+    "title": "Broadcom's AI semiconductor outlook draws attention to custom silicon and networking demand",
+    "body": "Broadcom's AI semiconductor outlook draws attention to custom silicon and networking demand.",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "Broadcom"
+    ],
+    "src": {
+      "t": "kalkine.co.uk",
+      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcjZuXzgyMjRNcU9ka0psdEduek5aQThIVF8zTzlpVExzaHVaclFNODA2R0JJa1BNTzdSRUhxVFBHS0FMbHlMN2FDbEU5N0RLVko1MEJxQnlxMVVrS3VrdHNuOUJKQ0RNaWl3aUtXT3F0REw5Uk1IdEhIUUZ0TXRsZTdQTDREbmNxZlNMMzNYWnQwQk4xdXBBbUpNaXhNZzY0NEpaZmczZlZTM3p4N19Manl6Tnp4eldOMXpxTVlfa1h5V3RXTWNfQ2ln?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": [
+      "Broadcom"
+    ]
+  },
+  {
+    "id": "u-20261221-applied-materials-drops-over-4-as-chip-capex-conce",
+    "d": "2026-12-21",
+    "title": "Applied Materials Drops Over 4% as Chip Capex Concerns Weigh",
+    "body": "Applied Materials Drops Over 4% as Chip Capex Concerns Weigh.",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "재경일보",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56UG5FX0ZRb0Zmd2F2d0JxRVk0VHB0MjRPN3owZGtSZUdHbjR6SENkRk92TDdfc1M0dFhaRXNYdjlMZEx3ekEyTlBhdHZSQUIya3E3WV9BZC1HZzJ0ejJXUTRR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261221-south-korea-s-early-exports-stay-resilient-on-ai-l",
+    "d": "2026-12-21",
+    "title": "South Korea’s Early Exports Stay Resilient on AI-led Chip Demand",
+    "body": "South Korea's Early Exports Stay Resilient on AI-led Chip Demand.",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Bloomberg.com",
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnhnbEp5TVAtWnRmMWlTQndpZW1zcW1RbEQxR0ZuNzhsWlUtZkhaMnktTWR5UnF4NVVuMTZjVUVUVTRaTzhvZ2ZoTWt6XzhadlhhY2VuNDVRcmI4WHJTSWNFdFlSanE3d3lid1RYWDNTNFpQeFZEWlRoNldzb3pjRHY3TlZrX0gtSGNtQjJBR210U2lmZFVPQ0l4aVY3SEE0TTl2TUtJQU9OVGpKdWtVV1hteFVuZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-lead-exports-up-83-5-pct-in-first-20-days-of-dec-o",
+    "d": "2026-12-21",
+    "title": "(LEAD) Exports up 83.5 pct in first 20 days of Dec. on strong chip demand",
+    "body": "(LEAD) Exports up 83.5 pct in first 20 days of Dec. on strong chip demand.",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Yonhap News Agency",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03MVF0RVA5NF9uV3VfX0dVTEpSLTRBWGZ0elU1NFd6SHFWQzFSSjkxWmtOSEhKXzV5NGtBS28zeHRKMHB0OGJyb1haa2M0VzJYUTN0QVo3RnlMZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-kospi-hits-highest-intraday-level-since-dec-10-on-",
+    "d": "2026-12-21",
+    "title": "KOSPI hits highest intraday level since Dec 10 on AI chip demand | Tap to know more | Inshorts",
+    "body": "KOSPI hits highest intraday level since Dec 10 on AI chip demand | Tap to know more | Inshorts.",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Inshorts",
+      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMnZaNFpVRTZfVnBWQUp2Q29TeFZjd2xvS3R2eFdCVXNVcFdxUC1FU0ZoVUtzcUdma3VVaW5HdDZTdVpTaDNGVTBTbWlRdHBWY0ZRYWJkU0p2SndoSHlfSFA3bmlUMzFydVRRZXdFMk1MazBfYnhfc2FfVWkxeE9aZGFxeXRWWFhlOHBhQjVmeXl6azlJU1dkckJoUzdLZU1rR0M3RDR5eThINlnSAbABQVVfeXFMTlJDTUlzVFlsTUI1WlpjTEhtSVVrU3I3WGR2M0xxQzZMamRTRmdXOE5lcFpBS1VIZklwdkdzZVhEYXdoT1V4S2FQWGRWZnN3Z0dNSHVRTlhBSHVjbFpyTWxmN3R0SWg3NlFSUV9mT2tTS2RtRlRLWE83Sjh4dnRHWlBSVm1DdW1sV0NFa0p5b0tsSWFsQlZ1SE1HTHpsVGh4aWctbjJpaTVqV0dVTEJXWjA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": [
+      "KOSPI"
+    ]
+  },
+  {
+    "id": "u-20261221-south-korea-s-kospi-hits-intraday-high-on-ai-chip-",
+    "d": "2026-12-21",
+    "title": "South Korea's KOSPI hits intraday high on AI chip demand",
+    "body": "South Korea's KOSPI hits intraday high on AI chip demand.",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "NewsBytes",
+      "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNanAxcGUzSEV0aUVSNnQ5eGhZM2Z1UmltYlFEVzhaV3BrNlVRTjhjd3ZScngtUjhMR2tpbTJTRk15ckpUbzUtSmFFczVfOXQxUGpSREFKX3NYUFhZZnFtR2pGZzZsekd6a1pxVWs1TWR2cFNGd2U0Y1NWUGtoRXV5RU5maXlKcnh3LXpURVp1SjlFVjZTd1pMYmRPTmJOb1ZDWFNfQkVn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": [
+      "KOSPI"
+    ]
+  },
+  {
     "id": "u-20261220-3-semiconductor-stocks-riding-ai-chip-demand-throu",
     "d": "2026-12-20",
     "title": "3 Semiconductor Stocks Riding AI Chip Demand Through Global Trade Growth",
@@ -21,6 +201,120 @@
     "auto": true,
     "orgs": [
       "Semiconductor Stocks"
+    ]
+  },
+  {
+    "id": "u-20261220-kokusai-electric-tokyo-electron-fall-after-us-chip",
+    "d": "2026-12-20",
+    "title": "Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote",
+    "body": "Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote.",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Tokyo Electron",
+      "Kokusai Electric"
+    ],
+    "src": {
+      "t": "The Defiant",
+      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVml0MG1HVjhUcTFkbHVBM3QtZ2JLNEZOdzNpaEN2RWEtODJvUlI5WTYzVi1pd3VwdkhGNW91cWFSV0tBQlJ3SUNUYU9nQTZuZjZSekhiVEtWRHBCeUtKTmxPUDVyY1ZUOWhmVjRReS0ybEcybnlwMGM4cVh6NjdNVFVjTngtRjdET3htLXd6d2xLZUZodGpKV09iSmhZNWZ5ekFtbA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": [
+      "Kokusai Electric",
+      "Tokyo Electron"
+    ]
+  },
+  {
+    "id": "u-20261220-korean-retail-investors-rotate-back-to-semiconduct",
+    "d": "2026-12-20",
+    "title": "Korean Retail Investors Rotate Back to Semiconductors from Financials, Concentrating on Murata and Tokyo Electron",
+    "body": "Korean Retail Investors Rotate Back to Semiconductors from Financials, Concentrating on Murata and Tokyo Electron.",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Tokyo Electron"
+    ],
+    "src": {
+      "t": "BigGo Finance",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNaGJIbjBmQmNqSzZhQmRJRUdhd3RxWmhHbWprbXdHOU9Fa0JTZmJNZEQ1dEJTbGZFX0htV1hmTW83dVlsbUJWbklrRmlDR3Y5V2psV1RmUWxJOXVKa2VWSzFVUjBKT2R2V3NPbkpla0VOcHByWXc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": [
+      "Financials",
+      "Murata",
+      "Tokyo Electron"
+    ]
+  },
+  {
+    "id": "u-20261220-what-is-an-ai-accelerator-how-gpus-tpus-npus-and-a",
+    "d": "2026-12-20",
+    "title": "What Is an AI Accelerator? How GPUs, TPUs, NPUs and ASICs Speed Up AI",
+    "body": "What Is an AI Accelerator? How GPUs, TPUs, NPUs and ASICs Speed Up AI.",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Memeburn",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOQ1d5NGtRTDd5R01IUlBIMTB5eWFycm1LT3VQeERRTU9KaE1aUndtbUphb2pwU0Nra3pPQjR0MXItckFWaExpQUVxdE04X1lKbWxrenhZYWFTUnc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261220-stellantis-reportedly-flags-2-price-increase-in-us",
+    "d": "2026-12-20",
+    "title": "Stellantis Reportedly Flags 2% Price Increase in US Amid AI Memory Chip Demand",
+    "body": "Stellantis Reportedly Flags 2% Price Increase in US Amid AI Memory Chip Demand.",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "marketscreener.com",
+      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMlM0YVJTX0ZlOU5NUVBMSWl0S2h3ckpnWGdSNmJTOWltVDR5YmtFYmFSSFNoSmVST2VZalBQU09KZHJ2S2RyVE4yMjRaU3d0TmFsbDZNMXdBV2o0b2kySlZpZU1YOU9yZ2g2QmIwTXB1ZkNBRnBTeE5yMDlMRmVOVld3OFRBRmtTMWgwUk1GajF3NTNxU3JXaXNLRjE1OW1aTGxWeXFzVWZyaEFvdmZrNFNvNG5SdEN1OXNzYVk3YU5iWmtEbm54UFFR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261220-gpu-shortage-persists-as-ai-demand-grows-opening-a",
+    "d": "2026-12-20",
+    "title": "GPU shortage persists as AI demand grows, opening a role for smaller data centers",
+    "body": "GPU shortage persists as AI demand grows, opening a role for smaller data centers.",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "Supply Shock",
+    "companies": [],
+    "src": {
+      "t": "www.tokenpost.com",
+      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jT05EYTJyQXVqenVoZGMwdDNKUGJrQllRbGxITDNXM2dSRXM3MXRmTEo0V1ZQdGN5ODYyd0hLM2NtZDhwclF2SGkwcnpBakQ2?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": [
+      "GPU"
     ]
   },
   {
@@ -179,6 +473,76 @@
       "q": "news"
     },
     "addedAt": "2026-12-20T15:56:57.781Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261219-meta-s-hologram-calls-are-out-on-ray-ban-display-a",
+    "d": "2026-12-19",
+    "title": "Meta's Hologram Calls Are Out on Ray-Ban Display, and an NVIDIA H100 Draws Every Face",
+    "body": "Meta's Hologram Calls Are Out on Ray-Ban Display, and an NVIDIA H100 Draws Every Face.",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "Export Control Update",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "https://vr.org/",
+      "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwaFJfT3drRU1vby13dDRiLWNpdmZPXzB6MjNVMG0zdWJyMHJyUzc3ZVI5NnQ5SlV2TjdRMDUyOVJhVmI4cjFqb3FPdVVGQl8xaF8zOTVKN0FQcThxdExwN3Y5X0FlQkUzTlExSkhLcldEb3ZZNFFpZkJkd1ZKanc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": [
+      "Ban"
+    ]
+  },
+  {
+    "id": "u-20261219-cme-to-launch-world-s-first-gpu-futures-on-oct-5-t",
+    "d": "2026-12-19",
+    "title": "CME to Launch World's First GPU Futures on Oct. 5, Tracking Nvidia H100 and B200 Rental Costs",
+    "body": "CME to Launch World's First GPU Futures on Oct. 5, Tracking Nvidia H100 and B200 Rental Costs.",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "BigGo Finance",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lM1dTLWdTNDI1ZnR2X0dTemYzWDhkamJfTzcyamJKTjNOR3BiRW5CdWIyWmZOQXZ5N1Z6b1d1ZjE3RG56SFF5cGNtVElXbkFEWW14Y2tHa0RfaW5VSVhiN0IxekVobzJzWVJuTC1STDBJMjZXRWc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": [
+      "CME"
+    ]
+  },
+  {
+    "id": "u-20261219-nvidia-tightens-control-over-ai-accelerator-rental",
+    "d": "2026-12-19",
+    "title": "NVIDIA Tightens Control Over AI Accelerator Rentals Over Risk of Remote Access by Chinese Companies",
+    "body": "NVIDIA Tightens Control Over AI Accelerator Rentals Over Risk of Remote Access by Chinese Companies.",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "Mezha",
+      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWnQ0ak0xZlZndzl1WkNSVGQta1Zmb2psaW1tb2o0Wk5WZktyaW1yZjFpVF9mbFdyeElpdnNaNmktbFJ3WW4taDlqLXBvVi1xOVFKazAtcVcyQWhXeEJnUnFITTltRExJSG1QQmZqLU9tLVJTclU5QWxEQVMwY05xenExblRXNGpHTTB0d0hfdzJnd3BxLThFNlg5VDZmZ0E0T0HSAacBQVVfeXFMT3N5Q1dnUmtqS1VTREhSYm9OWGZ1eGlNbXktb0Y0bnBBX2VneW44VGtmTFkzcEI5ODJELXpXWUZJeUNrR0hwWDBnLW5JOVhQcWlNdHJ2Qkk3VDd5NWgzdFFPcmNyZDNkNUdFTVlua3pjNGZCUjZEQmZSY3lXZG1fMXJEWlNZU1gyY1hNRGRHYURJdEhDclF0VFBKeEhTVW5SUUNDeHNNeE0?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
     "auto": true,
     "orgs": []
   },
@@ -613,6 +977,30 @@
     "auto": true,
     "orgs": [
       "Micron Flags"
+    ]
+  },
+  {
+    "id": "u-20261218-dutch-central-bank-lifts-2026-growth-forecast-on-a",
+    "d": "2026-12-18",
+    "title": "Dutch Central Bank Lifts 2026 Growth Forecast on AI Chip Demand",
+    "body": "Dutch Central Bank Lifts 2026 Growth Forecast on AI Chip Demand.",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Dutch Central Bank"
+    ],
+    "src": {
+      "t": "Emergent",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JaldJbHhrRVB2NmlGUVVOSXI0eG5QWGwyaG1tamR1MXpqU1d5SkU4SFNkWTc1dXRMcGkwMnlDeE1GbXVUcFhUMFhBelg3bUdqOWd6bzBMN1FnNWFEdHlrSnFSM3Jrc2xjejhKMndTR2w0Q3V0Q2c?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T17:42:08.156Z",
+    "auto": true,
+    "orgs": [
+      "Dutch Central Bank"
     ]
   },
   {
