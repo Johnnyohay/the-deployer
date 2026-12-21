@@ -18,7 +18,6 @@ on:
     types: [web-learn, web-build, web-daily]
 
 permissions:
-  models: read
   contents: write
   issues: write
   actions: write

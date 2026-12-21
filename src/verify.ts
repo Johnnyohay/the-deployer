@@ -22,7 +22,6 @@ const EVIDENCE_CHARS = 14000;
 export function checkerProvider(): Provider | null {
   if (env("XAI_API_KEY")) return PROVIDERS.xai();
   if (env("GROQ_API_KEY")) return PROVIDERS.groq(env("VERIFY_MODEL") ?? "qwen/qwen3.8-27b");
-  if (env("GITHUB_ACTIONS") && env("GITHUB_TOKEN")) return PROVIDERS.github("openai/gpt-4o-mini");
   if (env("ANU_ENGINE") !== "claude") return PROVIDERS.ollama(env("VERIFY_MODEL"));
   return null;
 }

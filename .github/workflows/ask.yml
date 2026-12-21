@@ -11,7 +11,6 @@ on:
     types: [created]
 
 permissions:
-  models: read
   contents: read
   issues: write
 
