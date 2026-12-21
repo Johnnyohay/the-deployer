@@ -1,12 +1,10 @@
-# The hub's relay (worker.js). Deploy: npx wrangler deploy (from this folder).
+# The hub's relay (worker.js). Don't deploy this file by hand: `deployer relay --repo <owner>/<hub>`
+# names the worker after the hub and fills in the settings below for it.
 name = "deployer-relay"
 main = "worker.js"
 compatibility_date = "2026-12-01"
 
-[vars]
-REPO = "Johnnyohay/learning-hub"
-ALLOWED_ORIGIN = "https://johnnyohay.github.io"
-GOOGLE_CLIENT_ID = ""
+# Set per hub by `deployer relay` (wrangler --var): REPO, ALLOWED_ORIGIN, GOOGLE_CLIENT_ID.
 
 # 6 requests a minute per visitor.
 [[ratelimits]]

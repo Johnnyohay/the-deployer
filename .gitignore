@@ -6,3 +6,4 @@ app-dist/
 public/app/
 packs/*/public/
 packs/*/.hf-cache/
+.wrangler/
