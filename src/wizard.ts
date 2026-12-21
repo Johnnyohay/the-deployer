@@ -180,18 +180,22 @@ function coverage(sectors: { id: string; name: string; keywords: string[] }[], l
   const rules = sectors.map((s) => ({ id: s.id, re: compileRule({ keywords: s.keywords }, s.name) }));
   const counts = Object.fromEntries(sectors.map((s) => [s.id, 0]));
   const unmatched: string[] = [];
+  // Likewise a scope rule that rejects nearly everything, even the subject's own searches, is too narrow.
+  const flat = perSource.flat();
+  const inScope = flat.filter((it) => scope.test(`${it.title} ${it.summary}`)).length;
+  const useScope = inScope * 5 >= flat.length;
   const perFeed = perSource.map((items) => {
     let caught = 0;
     for (const it of items) {
       const text = `${it.title} ${it.summary}`;
-      const hits = scope.test(text) ? rules.filter((r) => r.re.test(text)) : [];
+      const hits = !useScope || scope.test(text) ? rules.filter((r) => r.re.test(text)) : [];
       hits.forEach((r) => counts[r.id]++);
       if (hits.length) caught++;
       else unmatched.push(it.title);
     }
     return caught;
   });
-  return { total: perSource.flat().length, counts, perFeed, unmatched: [...new Set(unmatched)] };
+  return { total: perSource.flat().length, inScope, useScope, counts, perFeed, unmatched: [...new Set(unmatched)] };
 }
 
 function run(command: string, env: Record<string, string> = {}) {
@@ -367,7 +371,7 @@ if (phase === "sources" || phase === "all") {
     }
     if (fix) cov = coverage(sectors, news.lists, noiseRe, scopeRe);
   }
-  console.log(`    ${cov.total} stories this week; per ${o.vocab.theme.toLowerCase()}: ${sectors.map((x) => `${x.name} ${cov.counts[x.id]}`).join(", ")}`);
+  console.log(`    ${cov.total} stories this week (${cov.inScope} on the subject${cov.useScope ? "" : "; that rule was too narrow, so it's ignored"}); per ${o.vocab.theme.toLowerCase()}: ${sectors.map((x) => `${x.name} ${cov.counts[x.id]}`).join(", ")}`);
 
   console.log("4/5 Putting the checklist together…");
   const e = await entitiesP;
