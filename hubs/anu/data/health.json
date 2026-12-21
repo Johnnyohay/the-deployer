@@ -1,17 +1,17 @@
 {
- "checkedAt": "2026-12-21T14:11:31.583Z",
+ "checkedAt": "2026-12-21T17:42:18.145Z",
  "feeds": [
   {
    "name": "Breaking Defense",
    "url": "https://breakingdefense.com/feed/",
    "items": 15,
-   "recent": 11
+   "recent": 14
   },
   {
    "name": "DefenseScoop",
    "url": "https://defensescoop.com/feed/",
    "items": 10,
-   "recent": 2
+   "recent": 3
   },
   {
    "name": "Defense News",
@@ -22,7 +22,7 @@
   {
    "name": "The War Zone",
    "url": "https://www.twz.com/feed",
-   "items": 29,
+   "items": 28,
    "recent": 8
   },
   {
@@ -41,7 +41,7 @@
    "name": "SpaceNews",
    "url": "https://spacenews.com/wp-json/wp/v2/posts?per_page=15&_fields=date,link,title,excerpt",
    "items": 15,
-   "recent": 14
+   "recent": 15
   },
   {
    "name": "GovConWire",

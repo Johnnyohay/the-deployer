@@ -69,21 +69,17 @@
       ]
     }
   ],
-  "collectedAt": "2026-12-21T14:11:31.583Z",
+  "collectedAt": "2026-12-21T17:42:18.145Z",
   "feedHealth": {
-    "checkedAt": "2026-12-21T14:11:31.583Z",
+    "checkedAt": "2026-12-21T17:42:18.145Z",
     "flags": [
       {
-        "name": "DefenseScoop",
-        "flag": "stale: newest item 2026-12-18 is more than 2 days old"
+        "name": "Air & Space Forces",
+        "flag": "every in-window item duplicated another feed for 5 straight runs"
       },
       {
         "name": "USNI News",
         "flag": "stale: newest item 2026-12-18 is more than 2 days old"
-      },
-      {
-        "name": "Air & Space Forces",
-        "flag": "every in-window item duplicated another feed for 5 straight runs"
       },
       {
         "name": "ExecutiveGov",
@@ -99,6 +95,6 @@
       }
     ]
   },
-  "week": "591 stories since 2026-12-07, led by drones (131), space (112), budget and policy (67).",
+  "week": "599 stories since 2026-12-07, led by drones (132), space (112), budget and policy (71).",
   "weekAsOf": "2026-12-21"
 }

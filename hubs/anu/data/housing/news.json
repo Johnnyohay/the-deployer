@@ -77,6 +77,37 @@
   }
  },
  {
+  "id": "h-20261221-making-adus-legal-won-a-battle-not-the-war-for-a-m",
+  "d": "2026-12-21",
+  "title": "Making ADUs legal won a battle, not the war, for a Midwest city",
+  "body": "Milwaukee cut utility costs and offered free plans after legalization alone yielded no detached backyard homes",
+  "topics": [],
+  "states": [
+   "WI"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/milwaukee-legalizing-adus/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261221-new-home-purchase-applications-dropped-11-in-novem",
+  "d": "2026-12-21",
+  "title": "New-home purchase applications dropped 11% in November",
+  "body": "MBA data also showed an 11% monthly drop, while the seasonally adjusted sales estimate rose to 606,000 units",
+  "topics": [
+   "rates",
+   "construction"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/mba-new-home-applications-drop/",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261219-the-housing-market-in-2026-a-tale-of-two-halves",
   "d": "2026-12-19",
   "title": "The housing market in 2026: A tale of two halves",
@@ -7500,34 +7531,6 @@
   "src": {
    "t": "HousingWire",
    "u": "https://www.housingwire.com/articles/ai-voice-real-estate-leads/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261016-housing-m-a-shifts-as-global-capital-retargets-res",
-  "d": "2026-10-16",
-  "title": "Housing M A shifts as global capital retargets residential futures",
-  "body": "Zelman data shows housing M&A deal value up 56% through Aug. 2026 while investment grade issuance fell 71%",
-  "topics": [],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/housing-ma-global-capital/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261016-could-your-lead-gen-and-referral-practices-face-ft",
-  "d": "2026-10-16",
-  "title": "Could your lead-gen and referral practices face FTC scrutiny? Senators want a closer look",
-  "body": "Letter cites lead gen referrals, mortgage steering, and office exclusive listings as affordability pressures",
-  "topics": [
-   "inventory"
-  ],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/ftc-online-real-estate-practices/",
    "q": "news"
   }
  }
