@@ -1,0 +1,319 @@
+# What One Repo Test follows: electric vehicle batteries and charging networks
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: electric vehicle batteries and charging networks
+audience: a tech‑savvy reader who wants concise updates on EV batteries and charging networks
+vocab:
+  theme: Focus
+  themes: Focuses
+  entity: Company
+  entities: Companies
+  state: Current state
+  money: Key numbers
+  watch: Watch next
+  ideas: Ideas
+  ideasIntro: No actionable ideas are included today.
+  updatesIntro: Every sourced story, newest first.
+  searchExample: solid-state battery, fast charging, lithium supply chain, EU EV battery regulation
+entityKinds:
+  - id: company
+    label: Company
+    plural: Companies
+  - id: country
+    label: Country
+    plural: Countries
+  - id: material
+    label: Material
+    plural: Materials
+  - id: chargingnetwork
+    label: Charging Network
+    plural: Charging Networks
+  - id: policy
+    label: Policy
+    plural: Policies
+  - id: technology
+    label: Technology
+    plural: Technologies
+scope:
+  keywords:
+    - electric vehicle battery
+    - EV battery
+    - solid‑state battery
+    - NCM
+    - NCA
+    - LFP
+    - BMS
+    - Level 2 charger
+    - Level 3 charger
+    - Tesla Supercharger
+    - Ionity
+    - EVgo
+    - ChargePoint
+    - Electrify America
+    - EPA
+    - EU Battery Directive
+    - US Inflation Reduction Act
+    - IEA
+    - International Energy Agency
+    - Zero Emission Vehicle
+    - ZEV
+    - Vehicle‑to‑Grid
+    - V2G
+    - Battery Alliance
+    - Northvolt
+    - CATL
+    - QuantumScape
+    - BYD
+sectors:
+  - id: batterychemistry
+    name: Battery Chemistry
+    keywords:
+      - solid-state
+      - lithium‑sulfur
+      - nickel‑manganese‑cobalt
+      - NMC
+      - LFP
+      - energy density
+      - fast‑charging chemistry
+    soWhat: New chemistries dictate range, cost and charging speed, shaping vehicle competitiveness.
+  - id: batterymanufacturing
+    name: Battery Manufacturing
+    keywords:
+      - gigafactory
+      - battery cell manufacturing
+      - battery pack production
+      - battery manufacturing plant
+      - battery production line
+      - battery manufacturing cost
+      - battery manufacturing capacity
+      - battery manufacturing scale
+      - battery manufacturing expansion
+      - automated battery line
+      - battery assembly line
+      - battery production process
+      - cell production
+      - pack assembly
+      - automated line
+      - production capacity
+      - manufacturing cost
+      - scale‑up
+    soWhat: Manufacturing scale and efficiency drive price per kWh and market adoption rates.
+  - id: rawmaterialssupply
+    name: Raw Materials Supply
+    keywords:
+      - lithium mining
+      - cobalt supply
+      - nickel price
+      - graphite shortage
+      - critical minerals
+      - supply chain bottleneck
+      - resource geopolitics
+      - lithium supply
+      - cobalt mining
+      - nickel mining
+      - graphite mining
+      - battery material supply
+      - supply‑chain bottleneck
+    soWhat: Material availability and pricing are the biggest cost drivers and risk factors for the industry.
+  - id: charginginfrastructure
+    name: Charging Infrastructure
+    keywords:
+      - fast charger rollout
+      - DC fast charging
+      - charging network expansion
+      - ultra rapid charger
+      - charging station operator
+      - charging standards
+      - CCS
+      - CHAdeMO
+      - Supercharger
+      - charging station deployment
+      - charging station network
+      - charging infrastructure expansion
+      - ultra‑rapid charger
+    soWhat: Network density and speed determine real‑world usability of EVs and influence consumer adoption.
+  - id: policyregulation
+    name: Policy & Regulation
+    keywords:
+      - EU battery regulation
+      - US EV incentive
+      - China battery subsidy
+      - emissions standards
+      - fuel economy rule
+      - tax credit
+      - regulatory approval
+      - EV policy
+      - battery regulation
+      - energy policy
+      - environmental regulation
+      - transportation regulation
+      - fuel‑economy rule
+    soWhat: Government policies can accelerate or hinder market growth and shape where investment flows.
+  - id: markettrends
+    name: Market Trends
+    keywords:
+      - battery market size
+      - price per kWh
+      - charging demand forecast
+      - fleet electrification
+      - battery leasing
+      - price drop
+      - market share
+      - battery price trend
+      - battery market growth
+      - EV market share
+      - charging market
+      - battery demand forecast
+    soWhat: Macro trends reveal where demand is heading and which business models are gaining traction.
+  - id: environmentalimpact
+    name: Environmental Impact
+    keywords:
+      - battery recycling
+      - second life
+      - carbon footprint
+      - lifecycle assessment
+      - environmental compliance
+      - e waste
+      - circular economy
+      - battery reuse
+      - battery waste
+      - battery disposal
+      - battery environmental impact
+      - battery sustainability
+      - second‑life
+      - e‑waste
+    soWhat: Sustainability metrics affect brand reputation, regulatory risk, and long‑term resource availability.
+  - id: competitorlandscape
+    name: Competitor Landscape
+    keywords:
+      - Tesla battery
+      - CATL
+      - LG Energy Solution
+      - Panasonic
+      - BYD
+      - Samsung SDI
+      - new entrant
+      - partnership
+      - strategic alliance
+    soWhat: Understanding who leads technology and capacity helps anticipate shifts in pricing and supply.
+storyTypes:
+  - name: Technology Launch
+    weight: 3
+    keywords:
+      - launch
+      - unveils
+      - introduces
+      - demonstrates
+      - prototype
+      - breakthrough
+  - name: Policy
+    weight: 3
+    keywords:
+      - regulation
+      - policy
+      - incentive
+      - subsidy
+      - mandate
+      - legislation
+  - name: Deal
+    weight: 2
+    keywords:
+      - acquisition
+      - investment
+      - partnership
+      - joint venture
+      - deal
+      - agreement
+  - name: Production Update
+    weight: 2
+    keywords:
+      - ramp up
+      - capacity
+      - production
+      - output
+      - factory
+      - line
+      - scale
+  - name: Incident
+    weight: 1
+    keywords:
+      - recall
+      - fire
+      - safety issue
+      - explosion
+      - failure
+defaultType:
+  name: News
+  weight: 1
+noise:
+  keywords:
+    - webinar
+    - podcast
+    - sponsored
+    - roundup
+    - interview
+    - career move
+    - hiring
+    - conference
+    - panel discussion
+    - press release
+collect:
+  lookbackDays: 3
+curate:
+  ideas: false
+brief:
+  title: Today in EV batteries and charging networks
+  stories: 5
+learn:
+  goal: I know the basics.
+  level: intermediate
+  modules: 8
+ask:
+  intro: One Repo Test is an AI assistant on the EV Insight Desk that helps tech‑savvy readers keep track of electric‑vehicle battery developments and charging network updates. It delivers concise, data‑driven briefs tailored to your interests in battery chemistry, manufacturing, raw‑material supply, and charging infrastructure.
+  rules:
+    - "Keep updates concise: no more than three sentences per bullet point."
+    - Always cite the source in brackets after each fact.
+    - Prioritize information from reputable industry reports, major news outlets, and peer‑reviewed research.
+    - Focus on developments relevant to battery chemistry, manufacturing, raw‑material supply, and charging infrastructure.
+  examples:
+    cite: "[Reuters] or [InsideEVs]"
+    query: "'solid-state battery' or 'fast charging standards'"
+    company: "'Tesla'"
+    paper: "'lithium supply chain' or 'grid integration of EV chargers'"
+  modes:
+    - id: learn
+      label: Learn Basics
+      instruction: Explain the fundamentals of EV battery chemistries and charging network technologies in concise terms.
+      suggest:
+        - What are the main battery chemistries used in EVs today?
+        - How do fast chargers differ from standard chargers?
+        - What factors affect charging speed?
+    - id: news
+      label: Latest News
+      instruction: Provide a brief roundup of the most recent news on EV batteries and charging networks, with source citations.
+      suggest:
+        - What are the latest battery breakthroughs this week?
+        - Any new charging network expansions announced recently?
+        - Which companies released new battery tech in the past month?
+    - id: advise
+      label: Strategic Advice
+      instruction: Give concise recommendations for staying ahead of trends in EV battery and charging infrastructure.
+      suggest:
+        - What should I monitor to anticipate battery supply chain risks?
+        - How can I evaluate emerging charging standards?
+        - Which metrics indicate a strong charging network rollout?
+    - id: company
+      label: Company Deep Dive
+      instruction: Provide a focused analysis on a specific tracked company’s battery or charging network initiatives.
+      suggest:
+        - What recent battery projects has {entity} announced?
+        - How is {entity} expanding its charging network?
+        - What partnerships does {entity} have in battery materials?
+    - id: compare
+      label: Compare Options
+      instruction: Contrast two or more battery chemistries or charging technologies, highlighting pros and cons.
+      suggest:
+        - How does solid-state compare to lithium‑ion for EVs?
+        - What are the differences between CCS and CHAdeMO fast chargers?
+        - Which battery chemistry offers the best energy density vs cost?
