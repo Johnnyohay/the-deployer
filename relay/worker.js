@@ -1,6 +1,6 @@
 /**
  * The hub's relay: lets anyone with the hub's link add a subject without a GitHub account.
- * The page sends a request here; the relay keeps it in a queue (Cloudflare KV), and the hub's
+ * The page sends a request here; the relay keeps it in a queue (a Durable Object), and the hub's
  * inbox workflow on GitHub collects it every few seconds (GET /queue). No GitHub key anywhere.
  *
  *   POST /learn  {what, who, goal, name, sources, youtube, documents}  → {rid, key}
@@ -11,7 +11,7 @@
  *
  * Each request gets a random key that only the requester's browser keeps; the repository stores
  * only its hash (requests/<rid>.json), and /build and /daily check it here.
- * Settings (wrangler.toml): REPO, ALLOWED_ORIGIN, GOOGLE_CLIENT_ID, and the QUEUE KV namespace.
+ * Settings (wrangler.toml): REPO, ALLOWED_ORIGIN, GOOGLE_CLIENT_ID, and the INBOX Durable Object.
  */
 const LIMITS = { what: 600, who: 1500, goal: 1500, name: 60, sources: 1500, youtube: 600, documents: 3000 };
 
@@ -26,22 +26,41 @@ function cors(env, origin) {
 }
 const reply = (headers, status, body) => new Response(JSON.stringify(body), { status, headers: { ...headers, "content-type": "application/json" } });
 
-// One KV value holds the whole queue (cheap to read every few seconds); items expire after an hour.
+// The queue lives in one Durable Object: every read sees every write at once (KV took
+// minutes to show a new request to GitHub's servers). Items expire after an hour.
+export class Inbox {
+  constructor(state) { this.state = state; }
+  async fetch(request) {
+    const now = Date.now(), url = new URL(request.url), store = this.state.storage;
+    if (url.pathname === "/request") {
+      // Each request's key hash and state, so Build is checked here at once (GitHub's raw
+      // files are cached for minutes).
+      const rid = url.searchParams.get("rid");
+      if (request.method === "POST") await store.put(`r:${rid}`, { ...((await store.get(`r:${rid}`)) || {}), ...(await request.json()) });
+      return new Response(JSON.stringify((await store.get(`r:${rid}`)) || null));
+    }
+    let q = ((await store.get("queue")) || []).filter((x) => now - x.at < 36e5);
+    if (request.method === "POST") {
+      q.push({ id: crypto.randomUUID(), at: now, ...(await request.json()) });
+      q = q.slice(-200);
+      await store.put("queue", q);
+    }
+    return new Response(JSON.stringify(q), { headers: { "content-type": "application/json" } });
+  }
+}
+const inbox = (env) => env.INBOX.get(env.INBOX.idFromName("queue"));
+const getReq = async (env, rid) => (await inbox(env).fetch(`https://inbox/request?rid=${rid}`)).json();
+const setReq = (env, rid, data) => inbox(env).fetch(`https://inbox/request?rid=${rid}`, { method: "POST", body: JSON.stringify(data) });
 async function enqueue(env, event_type, client_payload) {
-  const now = Date.now();
-  const q = ((await env.QUEUE.get("queue", "json")) || []).filter((x) => now - x.at < 36e5);
-  q.push({ id: crypto.randomUUID(), at: now, event_type, client_payload });
-  await env.QUEUE.put("queue", JSON.stringify(q.slice(-200)));
+  await inbox(env).fetch("https://inbox/", { method: "POST", body: JSON.stringify({ event_type, client_payload }) });
   return { ok: true };
 }
 
-/** The request's status file, if the key matches the hash stored with it. */
+/** The request, if the key matches the hash kept when it was sent. */
 async function ownRequest(env, rid, key) {
   if (!/^[a-f0-9]{16}$/.test(rid || "") || !/^[a-f0-9]{48}$/.test(key || "")) return null;
-  const res = await fetch(`https://raw.githubusercontent.com/${env.REPO}/main/requests/${rid}.json?t=${Date.now()}`, { headers: { "user-agent": "deployer-relay" } });
-  if (!res.ok) return null;
-  const status = await res.json();
-  return status.keyHash === (await sha256(key)) ? status : null;
+  const r = await getReq(env, rid);
+  return r && r.keyHash === (await sha256(key)) ? r : null;
 }
 
 export default {
@@ -51,8 +70,7 @@ export default {
     const { pathname } = new URL(request.url);
     if (request.method === "GET" && pathname === "/") return reply(headers, 200, { ok: true, repo: env.REPO });
     if (request.method === "GET" && pathname === "/queue") {
-      const now = Date.now();
-      return reply(headers, 200, ((await env.QUEUE.get("queue", "json")) || []).filter((x) => now - x.at < 36e5));
+      return reply(headers, 200, await (await inbox(env).fetch("https://inbox/")).json());
     }
     if (request.method !== "POST") return reply(headers, 405, { error: "POST only" });
 
@@ -68,15 +86,17 @@ export default {
       const fields = {};
       for (const [k, max] of Object.entries(LIMITS)) fields[k] = String(body[k] ?? "").trim().slice(0, max);
       if (fields.what.length < 3) return reply(headers, 400, { error: "Say what you want to follow." });
-      const rid = random(8), key = random(24);
-      const res = await enqueue(env, "web-learn", { rid, keyHash: await sha256(key), fields });
+      const rid = random(8), key = random(24), keyHash = await sha256(key);
+      await setReq(env, rid, { keyHash, at: Date.now() });
+      const res = await enqueue(env, "web-learn", { rid, keyHash, fields });
       return reply(headers, 200, { rid, key });
     }
 
     if (pathname === "/build") {
       const status = await ownRequest(env, body.rid, body.key);
       if (!status) return reply(headers, 403, { error: "This request isn't yours, or it doesn't exist." });
-      if (status.stage !== "choose") return reply(headers, 409, { error: "This request isn't waiting for sources." });
+      if (status.built) return reply(headers, 200, { ok: true, already: true }); // a second click: already building
+      await setReq(env, body.rid, { built: Date.now() });
       const keep = (Array.isArray(body.keep) ? body.keep : []).filter((k) => /^[a-z]\d{1,3}$/.test(k)).slice(0, 200);
       const res = await enqueue(env, "web-build", { rid: body.rid, keep: keep.join(",") });
       return res.ok ? reply(headers, 200, { ok: true }) : reply(headers, 502, { error: `GitHub refused the request (${res.status}).` });
@@ -85,14 +105,14 @@ export default {
     if (pathname === "/daily") {
       if (!env.GOOGLE_CLIENT_ID) return reply(headers, 503, { error: "Google sign-in isn't set up on this hub yet." });
       const status = await ownRequest(env, body.rid, body.key);
-      if (!status || !status.subject) return reply(headers, 403, { error: "This subject isn't yours, or it isn't built yet." });
+      if (!status || !status.built || !/^[a-z0-9-]{1,60}$/.test(body.subject || "")) return reply(headers, 403, { error: "This subject isn't yours, or it isn't built yet." });
       // Google checks the sign-in token; we only accept tokens issued for this hub.
       const res = await fetch(`https://oauth2.googleapis.com/tokeninfo?id_token=${encodeURIComponent(body.credential || "")}`);
       const info = res.ok ? await res.json() : null;
       if (!info || info.aud !== env.GOOGLE_CLIENT_ID || String(info.email_verified) !== "true") return reply(headers, 401, { error: "Google sign-in didn't go through. Try again." });
       // Only a hash of the email is stored (the repository is public).
       const owner = await sha256(String(info.email).toLowerCase());
-      const out = await enqueue(env, "web-daily", { rid: body.rid, subject: status.subject, owner });
+      const out = await enqueue(env, "web-daily", { rid: body.rid, subject: body.subject, owner });
       return out.ok ? reply(headers, 200, { ok: true }) : reply(headers, 502, { error: `GitHub refused the request (${out.status}).` });
     }
     return reply(headers, 404, { error: "Unknown path." });

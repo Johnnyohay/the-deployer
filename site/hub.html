@@ -355,13 +355,15 @@ let web=[],issues=[],timer=null,limited=false,lastIssues=0;
 async function pollWeb(){
   const m=me(); let changed=false;
   web=await Promise.all(m.requests.filter(r=>!r.done||Date.now()-r.done<15*6e4).map(async r=>{
-    // Raw files have no hourly limit (the API's 60 an hour ran out while waiting); ?t= skips their cache.
-    const st=await fetch(`https://raw.githubusercontent.com/${HUB.repo}/main/requests/${r.rid}.json?t=${Date.now()}`,{cache:"no-store"}).then(x=>x.ok?x.json():null).catch(()=>undefined);
+    // The API is current (raw files are cached for minutes); unchanged answers (304) don't count
+    // toward its 60 an hour, and a request changes only 4 times.
+    const st=await gh(`${HUB.repo}/contents/requests/${r.rid}.json?ref=main`,"application/vnd.github.raw+json").catch(e=>{if(e.message==="limit")limited=true;return undefined;});
     // Built is not yet published: wait until the subject's page answers before calling it live.
     if(st&&st.stage==="live"&&st.subject&&!r.published){
       const up=await fetch(`${st.subject}/api/v1/all.json?t=${Date.now()}`,{method:"HEAD",cache:"no-store"}).then(x=>x.ok).catch(()=>false);
       if(up){r.published=true;changed=true;}else st.stage="build",st.publishing=true;
     }
+    if(st&&st.subject&&r.subject!==st.subject){r.subject=st.subject;changed=true;}
     if(st&&st.subject&&!m.subjects.includes(st.subject)&&st.stage==="live"){m.subjects.push(st.subject);changed=true;}
     if(st&&(st.stage==="live"||st.stage==="failed")&&!r.done){r.done=Date.now();changed=true;}
     return{r,st};
@@ -433,7 +435,7 @@ async function googleButton(el,r){
   await loadGis();
   google.accounts.id.initialize({client_id:HUB.googleClientId,callback:async({credential})=>{
     el.innerHTML=`<span class="meta"><span class="spin"></span>Turning it on…</span>`;
-    try{ await relay("/daily",{rid:r.rid,key:r.key,credential}); const m=me(); m.requests.find(x=>x.rid===r.rid).daily=true; saveMe(m); renderProgress(); }
+    try{ await relay("/daily",{rid:r.rid,key:r.key,credential,subject:r.subject}); const m=me(); m.requests.find(x=>x.rid===r.rid).daily=true; saveMe(m); renderProgress(); }
     catch(err){ el.innerHTML=`<span class="meta">${esc(err.message)}</span>`; }
   }});
   google.accounts.id.renderButton(el,{theme:"outline",size:"large",text:"continue_with",shape:"pill"});
@@ -463,7 +465,7 @@ function renderProgress(){
   $$("[data-forget]").forEach(b=>b.onclick=()=>{const m=me();m.requests=m.requests.filter(x=>x.rid!==b.dataset.forget);saveMe(m);web=web.filter(w=>w.r.rid!==b.dataset.forget);renderProgress();});
   $("#how-sec").hidden=items.length>0;
   clearTimeout(timer);
-  if(items.some(t=>(t.at<4&&t.at!==2&&!t.fail)))timer=setTimeout(poll,8000);
+  if(items.some(t=>(t.at<4&&t.at!==2&&!t.fail)))timer=setTimeout(poll,web.some(w=>!w.st)?12000:5000);
   else if(items.some(t=>t.at===2&&t.url))timer=setTimeout(poll,20000);
 }
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)poll();});

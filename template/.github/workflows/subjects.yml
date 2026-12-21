@@ -263,6 +263,7 @@ jobs:
       - name: Turn on the morning refresh
         run: |
           [[ "$RID" =~ ^[a-f0-9]{16}$ ]] && [[ "$ID" =~ ^[a-z0-9-]+$ ]] && [[ "$OWNER" =~ ^[a-f0-9]{64}$ ]] && [ -d "subjects/$ID" ] || { echo "::error::Bad request"; exit 1; }
+          [ "$(jq -r .subject "requests/$RID.json")" = "$ID" ] || { echo "::error::That subject isn't this request's"; exit 1; }
           jq -n --arg o "$OWNER" '{web: true, daily: true, owner: $o}' > "subjects/$ID/topic/owner.json"
           jq '.daily = true' "requests/$RID.json" > "$RUNNER_TEMP/s.json" && mv "$RUNNER_TEMP/s.json" "requests/$RID.json"
           git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"

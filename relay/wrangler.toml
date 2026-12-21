@@ -14,7 +14,11 @@ name = "LIMITER"
 namespace_id = "1001"
 simple = { limit = 6, period = 60 }
 
-# The request queue the hub's inbox workflow reads.
-[[kv_namespaces]]
-binding = "QUEUE"
-id = "562ab3341a534f549afa674753593a56"
+# The request queue the hub's inbox workflow reads (free plan: SQLite-backed Durable Object).
+[[durable_objects.bindings]]
+name = "INBOX"
+class_name = "Inbox"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Inbox"]
