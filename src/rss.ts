@@ -87,11 +87,11 @@ export function summaryFromFields(description: unknown, encoded: unknown): strin
 export interface FeedReport { items: FeedItem[]; error?: string }
 
 /** Fetches one RSS or Atom feed. On failure logs, returns no items, and keeps the error for feed health. */
-export async function fetchFeedReport(name: string, url: string): Promise<FeedReport> {
+export async function fetchFeedReport(name: string, url: string, timeoutMs = 20000): Promise<FeedReport> {
   try {
     const res = await fetch(url, {
       headers: { "user-agent": "Mozilla/5.0 (anu news collector)", "cache-control": "no-cache", pragma: "no-cache" },
-      signal: AbortSignal.timeout(20000),
+      signal: AbortSignal.timeout(timeoutMs),
     });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const xml = parser.parse(await res.text());

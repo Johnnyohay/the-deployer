@@ -22,7 +22,7 @@ import { stringify } from "yaml";
 import { z } from "zod/v4";
 import { askJson } from "./ai.ts";
 import { discoverFeed, pool, resolveYouTube, siteUrl } from "./discover.ts";
-import { fetchFeed } from "./rss.ts";
+import { fetchFeed, fetchFeedReport } from "./rss.ts";
 import { compileRule, feedUrl, loadTopic, loadSources, scopeRule, type Feed } from "./topic.ts";
 import { slug } from "./store.ts";
 import { runStep } from "./run-step.ts";
@@ -161,13 +161,22 @@ async function describeInteractively(): Promise<string> {
   return [`Follow: ${what}`, who && `For: ${who}`, name && `Name: ${name}`, reads && `Sources I read: ${reads}`, tubes && `YouTube channels: ${tubes}`].filter(Boolean).join("\n");
 }
 
-/** Counts stories per theme and per source on the live feeds, and keeps headlines no theme caught. */
-async function coverage(sectors: { id: string; name: string; keywords: string[] }[], feeds: Feed[], feedUrlOf: (f: Feed) => string, noise: RegExp, scope: RegExp) {
+/** This week's items from each feed, fetched once (8 seconds each, all at once), with why any came back empty. */
+async function weekOfNews(feeds: Feed[], feedUrlOf: (f: Feed) => string) {
   const since = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
   const warn = console.warn;
   console.warn = () => {};
-  const perSource = (await pool(feeds, 8, (f) => fetchFeed(f.name, feedUrlOf(f)))).map((list) => list.filter((i) => i.date >= since && !noise.test(i.title)));
+  const reports = await pool(feeds, 24, (f) => fetchFeedReport(f.name, feedUrlOf(f), 8000));
   console.warn = warn;
+  const failed = reports.map((r, i) => (r.error ? `${feeds[i].name} (${r.error})` : "")).filter(Boolean);
+  return { lists: reports.map((r) => r.items.filter((i) => i.date >= since)), failed };
+}
+
+/** Counts stories per theme and per source, and keeps headlines no theme caught. */
+function coverage(sectors: { id: string; name: string; keywords: string[] }[], lists: { title: string; summary: string }[][], noise: RegExp, scope: RegExp) {
+  // A noise rule that drops most of the news is a bad rule, not bad news: ignore it then.
+  const kept = lists.map((l) => l.filter((i) => !noise.test(i.title)));
+  const perSource = kept.flat().length * 2 >= lists.flat().length ? kept : lists;
   const rules = sectors.map((s) => ({ id: s.id, re: compileRule({ keywords: s.keywords }, s.name) }));
   const counts = Object.fromEntries(sectors.map((s) => [s.id, 0]));
   const unmatched: string[] = [];
@@ -317,11 +326,34 @@ if (phase === "sources" || phase === "all") {
   const gnQuery = (keywords: string[]) => keywords.slice(0, 5).map((k) => (k.includes(" ") ? `"${k}"` : k)).join(" OR ");
   const themeFeeds = (list: typeof sectors): Feed[] => list.map((x) => ({ name: `Google News: ${x.name}`, googleNews: gnQuery(x.keywords), tier: "news" as const, lang }));
   const noiseRe = compileRule({ keywords: clean(o.noise) }, "noise");
-  const scope = await scopeP;
-  const scopeRe = scopeRule({ keywords: scope }) ?? /(?:)/;
+  const all = [...feeds, ...siteFeeds, ...themeFeeds(sectors)];
+  const themeId = (n: string) => sectors.find((x) => x.name.toLowerCase() === n.toLowerCase())?.id;
 
-  console.log("3/5 Testing the keywords on this week's news…");
-  let cov = await coverage(sectors, [...feeds, ...siteFeeds, ...themeFeeds(sectors)], feedUrl, noiseRe, scopeRe);
+  // This week's news, the YouTube channels and the data series are checked all at once.
+  console.log("3/5 Testing the keywords on this week's news, and checking channels and numbers…");
+  const newsP = weekOfNews(all, feedUrl);
+  const channelsP = pool(s.youtube, 8, async (y) => ({ y, ch: await within(8_000, resolveYouTube(y.handle)).catch(() => null) }))
+    .then((list) => list.filter((c) => c.ch).map(({ y, ch }) => ({ name: y.name, id: ch!.id, topic: themeId(y.theme) ?? sectors[0].id })));
+  const fresh = new Date(Date.now() - 2 * 365 * 864e5).toISOString().slice(0, 10);
+  process.env.SERIES_TIMEOUT_MS ??= "8000";
+  const seriesP = seriesDraftP.then(async (sd) => {
+    const { fetchSeries } = await import("./series.ts");
+    const found = (await pool(sd.series, 8, async (x) => {
+      try {
+        const pts = await fetchSeries({ kind: "fred", code: x.code.trim().toUpperCase() });
+        const last = pts.at(-1)!;
+        return last[0] >= fresh ? { ...x, code: x.code.trim().toUpperCase(), theme: themeId(x.theme), latest: last } : null;
+      } catch {
+        return null;
+      }
+    })).filter((x): x is NonNullable<typeof x> => !!x).filter((x, i, all) => all.findIndex((y) => y.code === x.code) === i);
+    return { asked: sd.series.length, found };
+  });
+
+  const [scope, news] = await Promise.all([scopeP, newsP]);
+  const scopeRe = scopeRule({ keywords: scope }) ?? /(?:)/;
+  if (news.failed.length) console.log(`    ${news.failed.length} of ${all.length} feeds didn't answer: ${news.failed.slice(0, 6).join("; ")}`);
+  let cov = coverage(sectors, news.lists, noiseRe, scopeRe);
   const weak = sectors.filter((x) => cov.counts[x.id] < 3);
   if (weak.length && cov.unmatched.length) {
     const fix = await askJson(KeywordFix, {
@@ -333,37 +365,20 @@ if (phase === "sources" || phase === "all") {
       const t = sectors.find((x) => x.name.toLowerCase() === f.name.toLowerCase());
       if (t) t.keywords = clean([...f.keywords, ...t.keywords]).slice(0, 24);
     }
-    if (fix) cov = await coverage(sectors, [...feeds, ...siteFeeds, ...themeFeeds(sectors)], feedUrl, noiseRe, scopeRe);
+    if (fix) cov = coverage(sectors, news.lists, noiseRe, scopeRe);
   }
   console.log(`    ${cov.total} stories this week; per ${o.vocab.theme.toLowerCase()}: ${sectors.map((x) => `${x.name} ${cov.counts[x.id]}`).join(", ")}`);
 
-  console.log("4/5 Checking channels and numbers…");
+  console.log("4/5 Putting the checklist together…");
   const e = await entitiesP;
-  const themeId = (n: string) => sectors.find((x) => x.name.toLowerCase() === n.toLowerCase())?.id;
   const entities = e.entities.map((x) => {
     const kind = kinds.find((k) => k.id === x.kind || k.label.toLowerCase() === x.kind.toLowerCase()) ?? kinds[0];
     return { id: slug(x.name), name: x.name, kind: kind.id, type: kind.label, sectors: x.themes.map(themeId).filter(Boolean), about: x.about, aliases: clean(x.aliases), latest: "" };
   });
-  const channels = (await pool(s.youtube, 4, async (y) => ({ y, ch: await resolveYouTube(y.handle) })))
-    .filter((c) => c.ch)
-    .map(({ y, ch }) => ({ name: y.name, id: ch!.id, topic: themeId(y.theme) ?? sectors[0].id }));
+  const [channels, sr] = await Promise.all([channelsP, seriesP]);
+  const series = sr.found;
   if (s.youtube.length) console.log(`    ${channels.length} of ${s.youtube.length} YouTube channels found`);
-  // Numbers for the data desk: FRED series the AI suggests, each fetched to prove it exists and is current.
-  const sd = await seriesDraftP;
-  const { fetchSeries } = await import("./series.ts");
-  const fresh = new Date(Date.now() - 2 * 365 * 864e5).toISOString().slice(0, 10);
-  // All at once, 8 seconds each: a series that doesn't answer by then is left out of the checklist.
-  process.env.SERIES_TIMEOUT_MS ??= "8000";
-  const series = (await pool(sd.series, 8, async (x) => {
-    try {
-      const pts = await fetchSeries({ kind: "fred", code: x.code.trim().toUpperCase() });
-      const last = pts.at(-1)!;
-      return last[0] >= fresh ? { ...x, code: x.code.trim().toUpperCase(), theme: themeId(x.theme), latest: last } : null;
-    } catch {
-      return null;
-    }
-  })).filter((x): x is NonNullable<typeof x> => !!x).filter((x, i, all) => all.findIndex((y) => y.code === x.code) === i);
-  if (sd.series.length) console.log(`    ${series.length} of ${sd.series.length} suggested data series exist and are current`);
+  if (sr.asked) console.log(`    ${series.length} of ${sr.asked} suggested data series exist and are current`);
 
   const a = await askP;
   const modeIds = new Set<string>();
@@ -375,7 +390,6 @@ if (phase === "sources" || phase === "all") {
   });
 
   // Every source with this week's catch; the checklist ticks the ones that caught something.
-  const all = [...feeds, ...siteFeeds, ...themeFeeds(sectors)];
   const candidates = {
     feeds: all.map((f, i) => ({ feed: f, stories: cov.perFeed[i] ?? 0, kind: "url" in f ? "feed" : f.name.startsWith("Google News: ") ? "theme search" : "site search" })),
     channels,
