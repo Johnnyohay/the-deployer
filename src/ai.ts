@@ -58,8 +58,8 @@ export async function aiAvailable(): Promise<string | null> {
 }
 
 /** One JSON request. Ollama gets the schema as its output format (constrained decoding). */
-async function complete(p: Provider, messages: { role: "system" | "user" | "assistant"; content: string }[], schema: unknown, temperature: number): Promise<string> {
-  if (p.id !== "ollama") return (await chat(p, { messages: messages as never, json: true, temperature }, { signal: AbortSignal.timeout(180000) })).content;
+async function complete(p: Provider, messages: { role: "system" | "user" | "assistant"; content: string }[], schema: unknown, temperature: number, maxWait?: number): Promise<string> {
+  if (p.id !== "ollama") return (await chat(p, { messages: messages as never, json: true, temperature }, { signal: AbortSignal.timeout(180000), maxWait })).content;
   // Some models can't take a schema as the format; plain JSON mode still works, and the
   // reply is validated (and sent back to fix) the same way.
   for (const format of [schema, "json", undefined]) {
@@ -92,12 +92,14 @@ export async function askJson<S extends z.ZodType>(
   const jsonSchema = z.toJSONSchema(schema);
   const system = `${task.system}\n\nReply with one JSON object only, matching this JSON Schema:\n${JSON.stringify(jsonSchema)}`;
   const errors: string[] = [];
-  for (const p of list) {
+  for (const [n, p] of list.entries()) {
+    // Busy (rate-limited) for more than a few seconds: the next free model answers sooner than waiting.
+    const maxWait = list.slice(n + 1).some((q) => q.id !== "ollama") ? 4 : undefined;
     const messages: { role: "system" | "user" | "assistant"; content: string }[] = [{ role: "system", content: system }, { role: "user", content: task.user }];
     for (let attempt = 0; attempt <= (task.retries ?? 2); attempt++) {
       let content: string;
       try {
-        content = await complete(p, messages, jsonSchema, task.temperature ?? 0.3);
+        content = await complete(p, messages, jsonSchema, task.temperature ?? 0.3, maxWait);
       } catch (err) {
         errors.push(`${p.label}: ${(err as Error).message}`);
         break; // this provider is down, unknown or out of quota: try the next one

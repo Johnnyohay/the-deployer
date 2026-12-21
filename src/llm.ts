@@ -88,7 +88,7 @@ export async function slowFetch(url: string, init: RequestInit): Promise<Respons
 export async function chat(
   p: Provider,
   body: { messages: ChatMsg[]; tools?: ToolDef[]; json?: boolean; temperature?: number; reasoningEffort?: "low" | "medium" | "high" },
-  opts: { signal?: AbortSignal; onWait?: (seconds: number) => void } = {},
+  opts: { signal?: AbortSignal; onWait?: (seconds: number) => void; maxWait?: number } = {},
 ): Promise<{ content: string; toolCalls: ToolCall[]; finishReason: string }> {
   for (let attempt = 0; ; attempt++) {
     const res = await (p.id === "ollama" ? slowFetch : fetch)(`${p.baseUrl}/chat/completions`, {
@@ -114,6 +114,8 @@ export async function chat(
         const base = Number.isFinite(header) && header > 0 ? header : Number.isFinite(fromText) && fromText > 0 ? fromText : 10;
         // Spread the retries, so requests sent together don't all come back at the same moment.
         const seconds = Math.min(Math.ceil(base) + Math.floor(Math.random() * 6), 60);
+        // A caller with another model to fall back on would rather move on than wait long.
+        if (opts.maxWait !== undefined && seconds > opts.maxWait) throw new LlmError(`${p.label}: 429 busy for ${seconds}s`, 429);
         opts.onWait?.(seconds);
         await new Promise((r) => setTimeout(r, seconds * 1000));
         continue;
