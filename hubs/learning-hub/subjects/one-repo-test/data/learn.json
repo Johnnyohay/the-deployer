@@ -1,0 +1,428 @@
+{
+ "builtAt": "2026-12-21T21:02:33.184Z",
+ "basis": "bc03175949ae",
+ "goal": "I know the basics.",
+ "level": "intermediate",
+ "intro": "This path walks you from a quick refresher on EV battery and charging basics to the latest industry developments, each module building on the previous one. You’ll finish able to explain current trends, policies, and emerging technologies shaping EV adoption.",
+ "modules": [
+  {
+   "id": "ev-battery-fundamentals-refresher",
+   "title": "EV Battery Fundamentals Refresher",
+   "level": "basics",
+   "goal": "Explain the key concepts of lithium‑ion batteries and how they store and deliver energy in EVs.",
+   "themes": [
+    "batterychemistry",
+    "batterymanufacturing"
+   ],
+   "terms": [
+    "lithium‑ion",
+    "energy density",
+    "capacity",
+    "voltage",
+    "cycle life"
+   ],
+   "searches": [
+    "EV battery basics",
+    "lithium‑ion battery fundamentals"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "CATL advances solid-state battery development with seven patent applications",
+     "date": "2026-12-17",
+     "source": "electrive.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS0IyWDhSYmt5YU1LVGVfY3FtVFZVSU8ycjdDbkZ2U3o3UGRrRy1QclpzN3dOYlMtM2Q1RWFOQ3JpdG9MNG1rZlZ2OGVRVEpJd05HZlR1ZTUtd1RCc0pKN0w1Ym54bWFGX3N0b3NQZV9PVS1Pc3RlZXN6T3BwQXhOR2daSndhSUMzaWNmd3NSMU15eDE3Y0pwSWhCb0U2Mmt3RnVJR01KOUxhRmRRX3Z5anFNb2c?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Aluminum Air EV Battery Manufacturing Plant Setup in India",
+     "date": "2026-12-15",
+     "source": "IMARC Group",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZThJUGhzY2Vpd3RhSG52anI1eEtwNlNMNDVXcVVzZDlZdHJJUTFaN0dwa1h5M3JUd1k5Uk5mamE3cVVoSUNqWENuNHJyZDdwU0VlQzA0NEQxb1FVZnBMZHgtU0dEQW4zVE9hMlVYbmpJRk8taDlyUU1Ca0dyQUpPRk5HeTVtbnlZZW5GakxZYjBGOVJoTG16NGZWSQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "CATL ships first sodium-ion grid battery at twice LFP price with winter as the payback test",
+     "date": "2026-12-21",
+     "source": "Notebookcheck",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb042S1ljcV9TOVF2U1dveHpLNkgwZE1fdU03X3NxX08ycE8wZ2NuSmM1WVBSTllnVDUzMlExNkt1Rm5DZzFMUkNmX3Iyb3N3dTVza0ZiTUVMRWRHcGEwYVdHZ1FZcWlObWdQWHBZWk9KMUlhc3duVmxrT2VpODFtS3FDcVBHa2FsMmQyYUpNT0Y0RWYzcmxuWTBWODZLOXV3b05DYXlnSmx3d1ZQWHJVWFp0YTRRR2RqczhoQWpVZGZWSlFCYXVEek5GTWRDYjBBX1E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "South Korea's L&F Lands 1.035 Trillion Won LFP Cathode Supply Deal With LG Energy Solution, Completing Sweep of All Three Korean Battery Makers",
+     "date": "2026-12-18",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oRE9sakVVd2ZMOXhQUzdxSlhVeDRFWmdtNnhSTHN1Y0VXVWZPaHVDMkhXUk8yUW10Z09sYW1qUXVYV19SLVFvTmt2d1pYZlphdVB5MTZNZnMtdXRJQXJSYkQyOWRzMXZjbHBOank1LURTemZlRVE?oc=5"
+    }
+   ],
+   "lesson": "Lithium‑ion (Li‑ion) batteries are the workhorse of modern electric cars. They store energy by moving lithium ions between two electrodes: a graphite anode and a metal‑oxide cathode. When the car drives, ions flow back, creating electric current.\n\nEnergy density tells how much energy fits in a given weight or volume. Higher energy density means a lighter pack for the same range. Capacity is the total charge a pack can hold, measured in ampere‑hours (Ah). A 60 kWh pack might contain 200 cells, each 3.0 Ah at 3.6 V, giving roughly 2.2 kWh per cell.\n\nVoltage is the electrical pressure that pushes current through the motor. One Li‑ion cell provides about 3.6 V; many cells are wired in series to reach 350–400 V for a vehicle.\n\nCycle life counts how many full charge‑discharge cycles a battery can endure before its capacity falls below 80 % of the original. LFP (lithium‑iron‑phosphate) chemistry, used in many new models, offers long cycle life but lower energy density [BigGo Finance].\n\nRecent work pushes the limits. CATL filed seven patents on solid‑state designs that could raise energy density and safety [electrive.com]. These advances aim to keep EV ranges growing while keeping packs durable.",
+   "check": [
+    {
+     "q": "What are the two electrodes in a lithium‑ion cell and how do they store energy?",
+     "a": "The anode is graphite and the cathode is a metal‑oxide; lithium ions move between them during charge and discharge, storing and releasing energy."
+    },
+    {
+     "q": "How does energy density influence an EV's range and battery weight?",
+     "a": "Higher energy density packs more kilowatt‑hours per kilogram, so the vehicle can travel farther with a lighter battery."
+    },
+    {
+     "q": "Why does LFP chemistry give longer cycle life but lower energy density?",
+     "a": "LFP uses a stable iron‑phosphate structure that tolerates many cycles, but its chemistry stores less energy per unit mass than nickel‑rich lithium chemistries."
+    }
+   ],
+   "ask": [
+    "How might solid‑state batteries change vehicle design and charging needs?",
+    "What trade‑offs should a fleet manager consider when selecting between LFP and higher‑energy chemistries?",
+    "In what ways could sodium‑ion or aluminum‑air technologies complement lithium‑ion batteries in future EVs?"
+   ],
+   "writtenAt": "2026-12-21T21:02:35.931Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "charging-basics-and-standards",
+   "title": "Charging Basics and Standards",
+   "level": "basics",
+   "goal": "Identify the main charging levels and global connector standards used for EVs.",
+   "themes": [
+    "charginginfrastructure",
+    "policyregulation"
+   ],
+   "terms": [
+    "AC charging",
+    "DC fast charging",
+    "CCS",
+    "CHAdeMO",
+    "Level 2",
+    "Level 3"
+   ],
+   "searches": [
+    "EV charging standards",
+    "Level 2 vs DC fast charging"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Hyundai Adds 20,000+ Tesla Supercharger Points to Charge myHyundai",
+     "date": "2026-12-18",
+     "source": "The EV Report",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10WVkwTWc2N2lITzFkSjk0U2M3UERPWkliekRHMmZWYzVoSzdhY0ctb3ozb3VwOUtRcnVGLWZ1M1hLaU5sOXdkZlNRZS1SYVZDUUFvQUpLNlN3dThDd1NFdkNtNDFEcjVBc1h3YTVrZDNnX1pJcHBaTlZsVjZIdHM?oc=5"
+    }
+   ],
+   "lesson": "AC charging means the car receives alternating current from the grid and its onboard charger converts it to DC for the battery. Level 2 is the most common AC level for homes and workplaces; it uses 240 V (or 400 V in some regions) and can add 10‑30 kWh per hour.\n\nDC fast charging skips the onboard charger and feeds direct current straight to the battery. This is called Level 3 because it can add 50‑200 kWh in minutes. Two global standards dominate Level 3: CCS (Combined Charging System) and CHAdeMO. CCS adds two extra DC pins to the familiar Type 1 or Type 2 AC plug, letting one cable handle both AC and DC. CHAdeMO, developed in Japan, uses a distinct round plug.\n\nThe standards are region‑specific. Europe and North America mainly use CCS, while Japan still relies on CHAdeMO. Some cars support both.\n\nA concrete example: Hyundai announced that its owners can now add more than 20,000 Tesla Supercharger points to the myHyundai app, letting them locate and pay for fast charging on a network originally built for a different connector type [The EV Report]. This shows how software can bridge hardware standards, but the physical plug still follows CCS or CHAdeMO rules.",
+   "check": [
+    {
+     "q": "What is the difference between AC Level 2 and DC Level 3 charging?",
+     "a": "Level 2 uses AC power and an onboard charger, adding 10‑30 kWh per hour; Level 3 uses DC power directly, adding 50‑200 kWh in minutes."
+    },
+    {
+     "q": "Name the two main global standards for DC fast charging and one key feature of each.",
+     "a": "CCS adds DC pins to a standard AC plug; CHAdeMO uses a dedicated round plug developed in Japan."
+    }
+   ],
+   "ask": [
+    "How might expanding software access to different charger networks affect EV adoption?",
+    "What challenges remain when a car supports multiple connector standards?",
+    "Why is it important for drivers to know which standard their vehicle uses?"
+   ],
+   "writtenAt": "2026-12-21T21:02:34.517Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "cell-chemistry-landscape-2024",
+   "title": "Cell Chemistry Landscape 2024",
+   "level": "core",
+   "goal": "Compare the dominant battery chemistries and their trade‑offs for range, cost, and charging speed.",
+   "themes": [
+    "batterychemistry",
+    "rawmaterialssupply"
+   ],
+   "terms": [
+    "NMC",
+    "NCA",
+    "LFP",
+    "solid‑state",
+    "cobalt",
+    "nickel"
+   ],
+   "searches": [
+    "2024 EV battery chemistries",
+    "NMC vs LFP performance"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "CATL advances solid-state battery development with seven patent applications",
+     "date": "2026-12-17",
+     "source": "electrive.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS0IyWDhSYmt5YU1LVGVfY3FtVFZVSU8ycjdDbkZ2U3o3UGRrRy1QclpzN3dOYlMtM2Q1RWFOQ3JpdG9MNG1rZlZ2OGVRVEpJd05HZlR1ZTUtd1RCc0pKN0w1Ym54bWFGX3N0b3NQZV9PVS1Pc3RlZXN6T3BwQXhOR2daSndhSUMzaWNmd3NSMU15eDE3Y0pwSWhCb0U2Mmt3RnVJR01KOUxhRmRRX3Z5anFNb2c?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "CATL ships first sodium-ion grid battery at twice LFP price with winter as the payback test",
+     "date": "2026-12-21",
+     "source": "Notebookcheck",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb042S1ljcV9TOVF2U1dveHpLNkgwZE1fdU03X3NxX08ycE8wZ2NuSmM1WVBSTllnVDUzMlExNkt1Rm5DZzFMUkNmX3Iyb3N3dTVza0ZiTUVMRWRHcGEwYVdHZ1FZcWlObWdQWHBZWk9KMUlhc3duVmxrT2VpODFtS3FDcVBHa2FsMmQyYUpNT0Y0RWYzcmxuWTBWODZLOXV3b05DYXlnSmx3d1ZQWHJVWFp0YTRRR2RqczhoQWpVZGZWSlFCYXVEek5GTWRDYjBBX1E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "South Korea's L&F Lands 1.035 Trillion Won LFP Cathode Supply Deal With LG Energy Solution, Completing Sweep of All Three Korean Battery Makers",
+     "date": "2026-12-18",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oRE9sakVVd2ZMOXhQUzdxSlhVeDRFWmdtNnhSTHN1Y0VXVWZPaHVDMkhXUk8yUW10Z09sYW1qUXVYV19SLVFvTmt2d1pYZlphdVB5MTZNZnMtdXRJQXJSYkQyOWRzMXZjbHBOank1LURTemZlRVE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "South Korea's POSCO Future M Doubles LFP Cathode Supply Deal with Samsung SDI to approximately $4.5 Billion",
+     "date": "2026-12-18",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tQ0hITk5TaUt6eWVfamY2cE9ScHpVXzNwMWQtb2t1R2x4R3htWE82V19IaVFVQ2J4elhibkRKYnZOLTJFTHJyS0U0RUNLUkRtNWdNY3NGaWFlSy1uRy1rMGZDZklrem1VeF9pY2xEem5EamllQ2c?oc=5"
+    }
+   ],
+   "lesson": "NMC, NMC stands for nickel‑manganese‑cobalt chemistry. It mixes three metals to store energy. NCA, nickel‑cobalt‑aluminum, swaps manganese for aluminum, giving slightly higher energy density. LFP, lithium‑iron‑phosphate, replaces nickel and cobalt with iron and phosphate, making the cell safer and cheaper. Solid‑state batteries use a solid electrolyte instead of liquid, promising higher safety and faster charging. Cobalt and nickel are the expensive metals that drive cost and affect how much energy a cell can hold.\n\nRange: NMC and NCA cells hold more energy per kilogram, so a car can travel farther on a single charge. An example is the Tesla Model 3, which uses NCA chemistry to reach about 350 km per charge. LFP cells store less energy, so range drops, but the lower cost can offset the need for a larger pack.\n\nCost: LFP avoids cobalt and uses cheap iron, cutting material cost. Recent Korean deals show massive LFP cathode supply commitments – L&F with LG Energy Solution and POSCO Future M with Samsung SDI – underscoring the price advantage [BigGo Finance].\n\nCharging speed: Solid‑state designs aim for very fast charging because the solid electrolyte can tolerate higher currents. CATL filed seven solid‑state patents, indicating rapid progress toward commercial fast‑charge cells [electrive.com]. LFP can charge quickly too, but its lower energy density means a full charge adds less range per minute.\n\nTrade‑offs: Choose NMC/NCA for longest range, accept higher cost and reliance on cobalt/nickel. Choose LFP for low cost and safety, accept lower range. Choose solid‑state for future fast charging, but expect higher price and limited availability today.",
+   "check": [
+    {
+     "q": "What do the letters NMC and NCA represent and how do they differ?",
+     "a": "NMC is nickel‑manganese‑cobalt; NCA is nickel‑cobalt‑aluminum. Both use nickel and cobalt, but NCA replaces manganese with aluminum, giving slightly higher energy density."
+    },
+    {
+     "q": "Why is LFP considered cheaper than NMC or NCA?",
+     "a": "LFP uses iron and phosphate instead of costly nickel and cobalt, reducing material costs and allowing large supply deals like those in Korea [BigGo Finance]."
+    }
+   ],
+   "ask": [
+    "How might the growing supply of LFP cathodes affect EV pricing in the next few years?",
+    "What challenges must solid‑state batteries overcome before they replace liquid‑electrolyte cells?"
+   ],
+   "writtenAt": "2026-12-21T21:02:34.766Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "manufacturing-scale-and-cost-trends",
+   "title": "Manufacturing Scale and Cost Trends",
+   "level": "core",
+   "goal": "Describe how gigafactory scale and automation are driving down the cost per kWh.",
+   "themes": [
+    "batterymanufacturing",
+    "markettrends"
+   ],
+   "terms": [
+    "gigafactory",
+    "economies of scale",
+    "cost per kWh",
+    "vertical integration",
+    "automation"
+   ],
+   "searches": [
+    "EV battery cost per kWh 2024",
+    "battery gigafactory capacity"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Aluminum Air EV Battery Manufacturing Plant Setup in India",
+     "date": "2026-12-15",
+     "source": "IMARC Group",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZThJUGhzY2Vpd3RhSG52anI1eEtwNlNMNDVXcVVzZDlZdHJJUTFaN0dwa1h5M3JUd1k5Uk5mamE3cVVoSUNqWENuNHJyZDdwU0VlQzA0NEQxb1FVZnBMZHgtU0dEQW4zVE9hMlVYbmpJRk8taDlyUU1Ca0dyQUpPRk5HeTVtbnlZZW5GakxZYjBGOVJoTG16NGZWSQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Top EV battery makers' market share in China in November 2026: CATL 42.74%, BYD 18.65%",
+     "date": "2026-12-15",
+     "source": "CnEVPost",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZHpfZnoyWWdwWDQ1MjhnUTU0cGRlM0RGT0JjX1FDV3NYd2l0dWlpa3ByVXJmczREa0JlYktiREJsRlY2WnJKRVFDenFSQ0wxLWNoZmxYM0YzSmhLa0xMMVZSeVdnbU5vT1FTNFJqUkhubWxYYnc2OHB2NUZkZWRwQw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "charging-network-evolution-and-speed",
+   "title": "Charging Network Evolution and Speed",
+   "level": "deeper",
+   "goal": "Assess how ultra‑fast chargers and network density affect real‑world EV usability.",
+   "themes": [
+    "charginginfrastructure",
+    "markettrends",
+    "policyregulation"
+   ],
+   "terms": [
+    "ultra‑fast charging",
+    "350 kW",
+    "network density",
+    "roaming",
+    "load management",
+    "public vs private"
+   ],
+   "searches": [
+    "350 kW charging rollout 2024",
+    "EV charging network density"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Hyundai Adds 20,000+ Tesla Supercharger Points to Charge myHyundai",
+     "date": "2026-12-18",
+     "source": "The EV Report",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10WVkwTWc2N2lITzFkSjk0U2M3UERPWkliekRHMmZWYzVoSzdhY0ctb3ozb3VwOUtRcnVGLWZ1M1hLaU5sOXdkZlNRZS1SYVZDUUFvQUpLNlN3dThDd1NFdkNtNDFEcjVBc1h3YTVrZDNnX1pJcHBaTlZsVjZIdHM?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Top EV battery makers' market share in China in November 2026: CATL 42.74%, BYD 18.65%",
+     "date": "2026-12-15",
+     "source": "CnEVPost",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZHpfZnoyWWdwWDQ1MjhnUTU0cGRlM0RGT0JjX1FDV3NYd2l0dWlpa3ByVXJmczREa0JlYktiREJsRlY2WnJKRVFDenFSQ0wxLWNoZmxYM0YzSmhLa0xMMVZSeVdnbU5vT1FTNFJqUkhubWxYYnc2OHB2NUZkZWRwQw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "raw-materials-outlook-and-recycling",
+   "title": "Raw Materials Outlook and Recycling",
+   "level": "deeper",
+   "goal": "Evaluate supply risks and recycling advances that influence battery cost and sustainability.",
+   "themes": [
+    "rawmaterialssupply",
+    "environmentalimpact",
+    "policyregulation"
+   ],
+   "terms": [
+    "lithium supply",
+    "cobalt mining",
+    "recycling rates",
+    "circular economy",
+    "ESG",
+    "supply chain risk"
+   ],
+   "searches": [
+    "lithium supply forecast 2024",
+    "EV battery recycling technologies"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Canada’s EV battery recycling gap is a sovereignty problem",
+     "date": "2026-12-17",
+     "source": "Electric Autonomy Canada",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbHlvVENiM00tQy1pRWRSQzBNbGZGQWxwYmVmMDB5MXpYdlczS3BTWmN1bnRzT1FYc0NENWFiVkRISnN2aUNGLUd3TE5hcGxqZklQaV91Tk9MLVR3dGhSU01QRi1rV3habFVWbWhUOVdySy11NzZJX21zREY0RnBSLVJmLU9uNlBfbk90cDVPdEF4bzNBTmJEVXBZbnBaNmYwdzN2QUxoelFvcHU3TzBF?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "A second life for Hong Kong’s EV batteries | FHKI Industry Connect | Prof Jude Chow, Executive Deputy Chairman",
+     "date": "2026-12-17",
+     "source": "The Standard (HK)",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTS0wanI5aTlHV1phQ3FNbl9LZF8tMl9YckVKR2x5MEdBVFU3Mzc4c0dVNU11aG1mQ3JnY01IVUtXUF9MdElxS1NodHpsMnh3WExNVmZaYWdPbTZVd1VEcFpZWnU3TFBpTGlvWGp1cVc4SnRCenY5bTVqUF9nWmpaVE5ZWHdFX29JVUE0c2thR3JwLUdhTVkzdHN0eXVldVQ0YTZFRG1pYVMwbDgyTVc5c0o5em85MDhYUHZTWUZ4eGd2Z3NwQTJRcldnYjZVQkx4NGxEVUJvYVFuVEZpNjlQWnItd0Z3ZFVRTnJMNDZ6VXc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "EPA offers $6.6 million in grants for critical minerals research",
+     "date": "2026-12-20",
+     "source": "Gulf Coast Media",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjJqMjVxa1ZlSlByelY0TUNhZmZoUDdpR3hBdm4xVVhrTE9XRlAwMnUyNkg2VDNGZnQyNGpUZi01aEhfU0hzUV9UUEx3LUQweFYzbFZkSkJNajRfczZ0R1V2TjQzZnMya3plNGdhOEpOcmpIOUh3MXVfVHVPaGhpaWJKSi05VHFMak1aS2NTTzBWYnFmb1Frc09NNzFjUzdFYnU3d0RuWQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "policy-landscape-and-incentives-2024",
+   "title": "Policy Landscape and Incentives 2024",
+   "level": "now",
+   "goal": "Summarize the major government incentives and regulations shaping EV adoption this year.",
+   "themes": [
+    "policyregulation",
+    "markettrends",
+    "competitorlandscape"
+   ],
+   "terms": [
+    "tax credits",
+    "ZEV mandates",
+    "infrastructure funding",
+    "EU Green Deal",
+    "US Inflation Reduction Act",
+    "state subsidies"
+   ],
+   "searches": [
+    "2024 EV incentives US",
+    "EU EV charging policy 2024"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "The World’s Biggest EV Battery Maker Just Sued The Pentagon",
+     "date": "2026-12-18",
+     "source": "InsideEVs",
+     "url": "https://insideevs.com/news/819380/catl-sues-the-pentagon/"
+    },
+    {
+     "kind": "story",
+     "title": "BYD Denza Z Crushes Porsche's Nürburgring EV Record",
+     "date": "2026-12-17",
+     "source": "Motor1.com",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NbHdwMnNDSVVDVFFZVWtyMUZkSGtZamFfMmtvU3RCcmFHZFZYN3ZjMHcyMnpYQVlRV0ZXVnZWRHVqMTZMaWpqdHlXWVRSaGZLRFhBXzhyV1V4bkFSNDg3dXc1Y285SmF5cGF1LW5ZT29RcWJsSTJxQw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "BYD’s 1,600-HP Hypercar Just Broke Porsche’s Nürburgring EV Record",
+     "date": "2026-12-17",
+     "source": "Autoblog",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa19rYVhIOUdYSFpFSzlUcXpycjFMVnZBd1JUanRFVTlYNVo1UmtwLXJOLXR2SUE5cVFqZG1MZVYwa05YQ1RIclFudWdNeGNPdEEtc1IxaUJpQldHUTNNVVlmc3pKOTE0RnJzX2FobW5QOF84cGE2czUtcmh0NGp3OU5KSnJhQUpUX2RpVFRhNS1xc2ZQMXl6eQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "BYD proves its Flash Charging tech is a game-changer, even with a frozen EV at -22°F [Video]",
+     "date": "2026-12-20",
+     "source": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRXVPb3hIaFZnR2ZRRko4Sng2Q25yQTdVTFktTWNJZGRfOExQLXlfT0xGcUNnVVF6d3JTSUpBb0MzblNhVDZ1ZS1ObURWYmc2bDFPOXYzeFZyY0RhR2VUcjZMbUkwa3RVRnV2RTBtaDVqbUUxZnNPWGZxcHB0Z0VkTEN2SVg5ZWlTanV0bkk4bXFDLW13akE0ODJOTzV0aUo1Z1pDeFNoYkhIdw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "current-market-moves-and-emerging-players",
+   "title": "Current Market Moves and Emerging Players",
+   "level": "now",
+   "goal": "Identify the key players, new chemistries, and pricing trends driving the 2024 EV battery market.",
+   "themes": [
+    "competitorlandscape",
+    "markettrends",
+    "batterychemistry"
+   ],
+   "terms": [
+    "solid‑state startups",
+    "Chinese battery giants",
+    "Tesla tabless",
+    "Northvolt",
+    "supply contracts",
+    "pricing trends"
+   ],
+   "searches": [
+    "2024 solid‑state battery news",
+    "EV battery market Q4 2024"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "CATL advances solid-state battery development with seven patent applications",
+     "date": "2026-12-17",
+     "source": "electrive.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS0IyWDhSYmt5YU1LVGVfY3FtVFZVSU8ycjdDbkZ2U3o3UGRrRy1QclpzN3dOYlMtM2Q1RWFOQ3JpdG9MNG1rZlZ2OGVRVEpJd05HZlR1ZTUtd1RCc0pKN0w1Ym54bWFGX3N0b3NQZV9PVS1Pc3RlZXN6T3BwQXhOR2daSndhSUMzaWNmd3NSMU15eDE3Y0pwSWhCb0U2Mmt3RnVJR01KOUxhRmRRX3Z5anFNb2c?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "CATL Pioneers Rail-Sea Battery Shipments to Germany Using Standard Containers",
+     "date": "2026-12-21",
+     "source": "Gasgoo",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMDhMWTkyNTFqZkY2ZWd0aTlvdGpzejRkeG84YTZpUjl5R2JzU3hxZWdELWRQdHlnUzZNYkZsVnRNSlZtNWw3QmUtampWb1kyVi13Y1I3SW5mYlFQM0JmTkF1RUhiQVJOVmxxZGdrSU55SktFeldNZGNOTm5vaXZLTC1Tbnl0ZjFnV1YtemF6WHZfUWEtRnB6MlljWG1Yb25UUExpR3pONEpSVVhkN3cwb0VXR2ZhcGFCU1lVbUFnbWdQeVNfNVhhZ3NoS3Bxc3JUNk1CMVl3?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "CATL ships first sodium-ion grid battery at twice LFP price with winter as the payback test",
+     "date": "2026-12-21",
+     "source": "Notebookcheck",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb042S1ljcV9TOVF2U1dveHpLNkgwZE1fdU03X3NxX08ycE8wZ2NuSmM1WVBSTllnVDUzMlExNkt1Rm5DZzFMUkNmX3Iyb3N3dTVza0ZiTUVMRWRHcGEwYVdHZ1FZcWlObWdQWHBZWk9KMUlhc3duVmxrT2VpODFtS3FDcVBHa2FsMmQyYUpNT0Y0RWYzcmxuWTBWODZLOXV3b05DYXlnSmx3d1ZQWHJVWFp0YTRRR2RqczhoQWpVZGZWSlFCYXVEek5GTWRDYjBBX1E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Top EV battery makers' market share in China in November 2026: CATL 42.74%, BYD 18.65%",
+     "date": "2026-12-15",
+     "source": "CnEVPost",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZHpfZnoyWWdwWDQ1MjhnUTU0cGRlM0RGT0JjX1FDV3NYd2l0dWlpa3ByVXJmczREa0JlYktiREJsRlY2WnJKRVFDenFSQ0wxLWNoZmxYM0YzSmhLa0xMMVZSeVdnbU5vT1FTNFJqUkhubWxYYnc2OHB2NUZkZWRwQw?oc=5"
+    }
+   ]
+  }
+ ]
+}

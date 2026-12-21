@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "id": "batterychemistry",
+    "heat": 5,
+    "state": "CATL has shipped its first sodium‑ion grid battery, priced at roughly twice the cost of an LFP pack, and is using the winter season to test payback. In South Korea, L&F secured a 1.035 trillion‑won LFP cathode supply deal with LG Energy Solution, while POSCO Future M doubled its LFP supply agreement with Samsung SDI to about $4.5 billion. LFP cathode materials are projected to reach 5.24 million tons this year, representing 77 % of the global cathode market. CATL also filed seven new patents advancing solid‑state battery technology.",
+    "money": "The sodium‑ion battery is priced at about twice an LFP pack. L&F’s deal with LG is 1.035 trillion won (~$800 million). POSCO Future M’s agreement with Samsung SDI is roughly $4.5 billion. The LFP market is expected to hit 5.24 million tons, 77 % of total cathode demand.",
+    "watch": "Watch for the first commercial sodium‑ion deployments and how quickly the payback period shortens. Monitor CATL’s solid‑state patent filings for breakthroughs that could shift the battery‑chemistry landscape.",
+    "briefedAt": "2026-12-21T21:01:52.843Z"
+  },
+  {
+    "id": "batterymanufacturing",
+    "heat": 4
+  },
+  {
+    "id": "rawmaterialssupply",
+    "heat": 4
+  },
+  {
+    "id": "charginginfrastructure",
+    "heat": 4
+  },
+  {
+    "id": "policyregulation",
+    "heat": 1
+  },
+  {
+    "id": "markettrends",
+    "heat": 4
+  },
+  {
+    "id": "environmentalimpact",
+    "heat": 5,
+    "state": "Canada faces a sovereignty issue because it lacks domestic EV battery recycling capacity, with only about 10% of its annual 200,000‑tonne battery output recycled locally and the rest exported or stored. Hong Kong is addressing battery waste by giving used EV batteries a second life in stationary storage, with a pilot program that repurposes roughly 100 kWh of battery capacity for community micro‑grids.",
+    "money": "Key numbers: Canada’s 200,000 tonne annual battery production sees only 10% recycled, while Hong Kong’s repurposing pilot involves 100 kWh of battery capacity. The Canadian gap costs the country potential revenue from recycling and increases reliance on foreign facilities.",
+    "watch": "Watch next: Canada’s plans to build a domestic recycling plant and Hong Kong’s expansion of the repurposing pilot to larger commercial sites.",
+    "briefedAt": "2026-12-21T21:01:53.381Z"
+  },
+  {
+    "id": "competitorlandscape",
+    "heat": 5,
+    "state": "CATL has begun shipping its first sodium‑ion storage systems in China and is also shipping batteries via rail‑sea routes to Germany using standard containers. The company shipped a sodium‑ion grid battery at a price twice that of LFP, using winter as the payback test. BYD is pursuing Formula 1 participation by acquiring Racing Bulls or partnering with Williams, and it just sold half a million vehicles in a single month. Meanwhile, BYD faces regulatory challenges in Japan and competition from Toyota for global dominance.",
+    "money": "BYD sold 500,000 vehicles in one month. CATL’s sodium‑ion grid battery is priced at roughly 200 % of LFP. No other explicit cost figures appear in the reports.",
+    "watch": "Watch BYD’s final decision on the Racing Bulls or Williams deal and its impact on F1 entry. Monitor CATL’s continued rollout of sodium‑ion batteries and its rail‑sea logistics expansion.",
+    "briefedAt": "2026-12-21T21:01:52.996Z"
+  }
+]

@@ -15,7 +15,7 @@
       "Tesla",
       "TSLA"
     ],
-    "latest": ""
+    "latest": "2026-12-21: America’s Chinese Car Ban Could Cost Tesla More Than BYD (NASDAQ:TSLA)"
   },
   {
     "id": "contemporary-amperex-technology-co-limited",
@@ -31,7 +31,7 @@
     "aliases": [
       "CATL"
     ],
-    "latest": ""
+    "latest": "2026-12-21: CATL Pioneers Rail-Sea Battery Shipments to Germany Using Standard Containers"
   },
   {
     "id": "lg-energy-solution",
@@ -47,7 +47,7 @@
     "aliases": [
       "LGES"
     ],
-    "latest": ""
+    "latest": "2026-12-18: South Korea's L&F Lands 1.035 Trillion Won LFP Cathode Supply Deal With LG Energy Solution, Completing Sweep of All Three Korean Battery Makers"
   },
   {
     "id": "northvolt",
@@ -112,7 +112,7 @@
       "PRC",
       "China"
     ],
-    "latest": ""
+    "latest": "2026-12-21: CATL ships its first sodium-ion storage systems in China"
   },
   {
     "id": "lithium",
@@ -225,5 +225,49 @@
       "DCFC"
     ],
     "latest": ""
+  },
+  {
+    "id": "byd",
+    "name": "BYD",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [],
+    "about": "Chinese automotive and battery manufacturer known for EVs and battery tech",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-21T21:02:30.988Z"
+  },
+  {
+    "id": "porsche",
+    "name": "Porsche",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [],
+    "about": "German luxury sports car manufacturer expanding into electric vehicles",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-21T21:02:30.988Z"
+  },
+  {
+    "id": "racing-bulls",
+    "name": "Racing Bulls",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [],
+    "about": "British Formula 1 racing team competing in 2026 season",
+    "aliases": [],
+    "latest": "2026-12-21: BYD to enter F1 by acquiring Racing Bulls or teaming up with Williams",
+    "addedAt": "2026-12-21T21:02:30.988Z"
+  },
+  {
+    "id": "jaguar-land-rover",
+    "name": "Jaguar Land Rover",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [],
+    "about": "British automotive group producing luxury and off-road vehicles",
+    "aliases": [],
+    "latest": "2026-12-20: Jaguar Land Rover seeks Australian sales ban on BYD’s Defender-like SUV",
+    "addedAt": "2026-12-21T21:02:30.988Z"
   }
 ]

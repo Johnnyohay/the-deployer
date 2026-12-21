@@ -7,5 +7,45 @@
   "feedHealth": {
     "checkedAt": "2026-12-21T21:00:52.740Z",
     "flags": []
-  }
+  },
+  "headline": "CATL’s launch of sodium‑ion batteries and rail‑sea container shipments marks the most significant shift in EV battery chemistry and logistics this fortnight.",
+  "forces": [
+    {
+      "t": "Sodium‑Ion Battery Rollout",
+      "b": "CATL shipped its first sodium‑ion storage systems in China and announced rail‑sea container shipments to Germany, noting the batteries cost twice as much as LFP but aim to prove performance in winter conditions. This move highlights a diversification from lithium‑ion chemistries and could impact raw‑material demand.",
+      "s": [
+        "batterychemistry",
+        "rawmaterialssupply",
+        "markettrends"
+      ]
+    },
+    {
+      "t": "Flash Charging in Extreme Cold",
+      "b": "BYD showcased its Flash Charging technology by rapidly charging a frozen EV at –22 °F, demonstrating viability of ultra‑fast charging under harsh conditions. The test supports BYD’s push to expand high‑speed charging networks and compete with Tesla.",
+      "s": [
+        "charginginfrastructure",
+        "markettrends",
+        "competitorlandscape"
+      ]
+    },
+    {
+      "t": "Hyundai Adds 20k Tesla Supercharger Points",
+      "b": "Hyundai integrated over 20,000 Tesla Supercharger locations into its Charge myHyundai app, giving owners broader access to fast chargers across North America. This partnership reflects growing collaboration between automakers and existing charging operators.",
+      "s": [
+        "charginginfrastructure",
+        "markettrends"
+      ]
+    },
+    {
+      "t": "EPA Grants Boost Critical Minerals",
+      "b": "The U.S. EPA announced $6.6 million in grants to fund research on critical mineral extraction and processing, aiming to secure supply chains for battery materials. This funding could accelerate domestic production of lithium, nickel, and cobalt, reducing reliance on overseas sources.",
+      "s": [
+        "rawmaterialssupply",
+        "policyregulation",
+        "environmentalimpact"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-21T21:01:53.913Z",
+  "curatedAt": "2026-12-21T21:02:35.932Z"
 }
