@@ -29,6 +29,7 @@ on:
         default: "3"
 
 permissions:
+  models: read
   contents: write
   pages: write
   id-token: write

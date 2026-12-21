@@ -9,6 +9,10 @@ inputs:
     description: Set to "false" for steps that need no AI (building the site), to skip starting a model.
     required: false
     default: "true"
+  local-model:
+    description: Set to "true" to also start a small model inside the job (slow; GitHub Models is used first).
+    required: false
+    default: "false"
   ollama-model:
     description: The model to run inside the job when there is no key.
     required: false
@@ -46,15 +50,22 @@ runs:
       shell: bash
       run: echo "GROQ_API_KEY=${{ inputs.groq-key }}" >> "$GITHUB_ENV"
 
+    # No Groq key: GitHub Models, free with this workflow's own token (the job needs
+    # `permissions: models: read`). The model inside the job below stays as the last fallback.
+    - name: Use GitHub Models
+      if: inputs.groq-key == '' && inputs.ai != 'false'
+      shell: bash
+      run: echo "GITHUB_TOKEN=${{ github.token }}" >> "$GITHUB_ENV"
+
     # No key: a free open model inside this job. Its weights are cached between runs.
     - name: Cache the local model
-      if: inputs.groq-key == '' && inputs.ai != 'false'
+      if: inputs.groq-key == '' && inputs.ai != 'false' && inputs.local-model == 'true'
       uses: actions/cache@v4
       with:
         path: ~/.ollama/models
         key: ollama-${{ inputs.ollama-model }}
     - name: Start a local model (no Groq key set)
-      if: inputs.groq-key == '' && inputs.ai != 'false'
+      if: inputs.groq-key == '' && inputs.ai != 'false' && inputs.local-model == 'true'
       shell: bash
       run: |
         curl -fsSL https://ollama.com/install.sh | sh

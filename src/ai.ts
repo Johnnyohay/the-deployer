@@ -22,6 +22,9 @@ const GROQ: Record<Tier, string[]> = {
   smart: ["openai/gpt-oss-120b", "openai/gpt-oss-20b"],
   fast: ["openai/gpt-oss-20b", "llama-3.1-8b-instant", "openai/gpt-oss-120b"],
 };
+// GitHub Models: free inside GitHub Actions with the workflow's own token (permissions: models: read),
+// so a hub runs without any AI key. Small models first: their free daily quota is the largest.
+const GITHUB_MODELS: Record<Tier, string[]> = { smart: ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"], fast: ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"] };
 const GEMINI: Record<Tier, string[]> = { smart: ["gemini-2.5-flash"], fast: ["gemini-2.5-flash-lite", "gemini-2.5-flash"] };
 
 /** The providers to try for a tier, best first. */
@@ -34,6 +37,7 @@ export function providers(tier: Tier): Provider[] {
     out.push(...GEMINI[tier].map((m) => ({ id: "groq" as const, label: `${m} on Google Gemini (free tier)`, baseUrl: "https://generativelanguage.googleapis.com/v1beta/openai", apiKey: env("GEMINI_API_KEY"), model: env("GEMINI_MODEL") ?? m })));
   if (want("custom") && env("DEPLOYER_AI_URL"))
     out.push({ id: "groq", label: `${env("DEPLOYER_AI_MODEL")} at ${env("DEPLOYER_AI_URL")}`, baseUrl: env("DEPLOYER_AI_URL")!, apiKey: env("DEPLOYER_AI_KEY"), model: env("DEPLOYER_AI_MODEL") ?? "" });
+  if (want("github") && env("GITHUB_ACTIONS") && env("GITHUB_TOKEN")) out.push(...GITHUB_MODELS[tier].map((m) => PROVIDERS.github(m)));
   if (want("ollama")) out.push(PROVIDERS.ollama(env("OLLAMA_MODEL") ?? "qwen3.5:9b"));
   return out;
 }
