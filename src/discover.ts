@@ -28,7 +28,7 @@ export async function checkFeed(url: string): Promise<FeedCheck | null> {
 
 async function getText(url: string): Promise<string | null> {
   try {
-    const res = await fetch(url, { headers: UA, redirect: "follow", signal: AbortSignal.timeout(15000) });
+    const res = await fetch(url, { headers: UA, redirect: "follow", signal: AbortSignal.timeout(7000) });
     return res.ok ? await res.text() : null;
   } catch {
     return null;
@@ -82,11 +82,11 @@ export async function discoverFeed(src: { feed?: string; homepage?: string }): P
       if (ok) return ok;
     }
   }
-  for (const p of ["/feed/", "/feeds/news/", "/rss", "/feed", "/rss.xml", "/index.xml", "/atom.xml", "/news/rss", "/blog/feed/"]) {
-    const ok = await attempt(new URL(p, home.origin).href);
-    if (ok) return ok;
-  }
-  return null;
+  // The usual feed addresses, all at once (one by one took up to a minute on slow sites);
+  // the first in this order that works wins.
+  const guesses = ["/feed/", "/feeds/news/", "/rss", "/feed", "/rss.xml", "/index.xml", "/atom.xml", "/news/rss", "/blog/feed/"].map((p) => new URL(p, home.origin).href);
+  const found = await Promise.all(guesses.map((u) => attempt(u).catch(() => null)));
+  return found.find(Boolean) ?? null;
 }
 
 /** A YouTube channel id (UC…) from a handle like "@CNBC", a channel URL or an id. */

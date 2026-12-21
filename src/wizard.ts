@@ -293,7 +293,9 @@ if (phase === "sources" || phase === "all") {
   });
   // The AI sometimes names a publication twice; check each one once.
   const publications = s.publications.filter((p, i, all) => all.findIndex((x) => x.name.toLowerCase() === p.name.toLowerCase()) === i);
-  const checked = await pool(publications, 8, async (p) => ({ p, feed: await discoverFeed(p) }));
+  // At most ~10 seconds per source: a site that slow wouldn't make a reliable daily feed anyway.
+  const within = <T,>(ms: number, p: Promise<T>) => Promise.race([p, new Promise<null>((ok) => setTimeout(() => ok(null), ms).unref())]);
+  const checked = await pool(publications, 16, async (p) => ({ p, feed: await within(10_000, discoverFeed(p)) }));
   const feeds: Feed[] = [];
   for (const { p, feed } of checked) {
     if (feed && !feeds.some((f) => "url" in f && f.url === feed.url)) feeds.push({ name: p.name, url: feed.url, tier: p.tier });
@@ -350,7 +352,9 @@ if (phase === "sources" || phase === "all") {
   const sd = await seriesDraftP;
   const { fetchSeries } = await import("./series.ts");
   const fresh = new Date(Date.now() - 2 * 365 * 864e5).toISOString().slice(0, 10);
-  const series = (await pool(sd.series, 4, async (x) => {
+  // All at once, 8 seconds each: a series that doesn't answer by then is left out of the checklist.
+  process.env.SERIES_TIMEOUT_MS ??= "8000";
+  const series = (await pool(sd.series, 8, async (x) => {
     try {
       const pts = await fetchSeries({ kind: "fred", code: x.code.trim().toUpperCase() });
       const last = pts.at(-1)!;

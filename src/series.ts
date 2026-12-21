@@ -34,7 +34,7 @@ const UA = { "User-Agent": "the-deployer (data desk; github.com/Johnnyohay/the-d
 const MAX_POINTS = 600;
 
 async function get(url: string): Promise<string> {
-  const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(30_000) });
+  const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(Number(process.env.SERIES_TIMEOUT_MS ?? 30_000)) });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.text();
 }
