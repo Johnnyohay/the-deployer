@@ -67,7 +67,6 @@ Anyone with the hub's link can add a subject from its page; nothing needs a GitH
 | Folder | What it is | Site |
 |---|---|---|
 | `hubs/learning-hub/` | A hub of subjects: `hub.yaml`, `subjects/<id>/` (one pack each), `requests/` (web requests) | [/learning-hub/](https://johnnyohay.github.io/the-deployer/learning-hub/) |
-| `hubs/anu/` | A single-desk hub: ANU (defense tech and US housing) as one pack with its own pages | [/anu/](https://johnnyohay.github.io/the-deployer/anu/) |
 
 - **A new hub of subjects:** `mkdir hubs/<name> && cd hubs/<name> && deployer hub init`, commit, push. The next publish puts it at `/<name>/`.
 - **The workflows** (`.github/workflows/`) serve every hub: `daily` (11:00 UTC hubs of subjects, 14:00 UTC single-desk hubs), `subjects` (Learn/Change/Remove issues and web requests), `inbox` (collects web requests from the relay), `ask`, `publish` (builds every hub into one site), `ci`. Each job runs inside `hubs/<hub>/` with the engine from the same commit (`.github/actions/setup`).
@@ -84,5 +83,5 @@ Anyone with the hub's link can add a subject from its page; nothing needs a GitH
 | `.github/` | The workflows and request forms for every hub, and the shared setup step |
 | `relay/` | The relay for visitors without GitHub (Cloudflare Worker), deployed by `deployer relay` |
 | `.github/actions/setup` | Shared setup step: readies this engine (same commit) and an AI |
-| `packs/anu-defense-housing` | A frozen copy of ANU's pack for the golden test (the live one is `hubs/anu/`) |
+| `packs/anu-defense-housing` | A frozen copy of ANU's pack for the golden test (ANU itself lives in Johnnyohay/anu) |
 | `test/golden` | Recorded feeds and ANU's own output: `npm test` checks the engine still does exactly what ANU does |
