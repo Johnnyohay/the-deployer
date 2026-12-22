@@ -1,0 +1,250 @@
+# What Uranium Brief follows: nuclear energy, uranium and policy
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: nuclear energy, uranium and policy
+audience: energy investors and policy watchers who need early signals on reactor builds, fuel supply and regulatory moves
+vocab:
+  theme: Sector
+  themes: Sectors
+  entity: Player
+  entities: Players
+  state: Where it stands
+  money: Where the money is
+  watch: What to watch
+  ideas: Plays
+  ideasIntro: Actionable signals for fuel buyers, investors and policy teams.
+  updatesIntro: Every sourced story, newest first.
+  searchExample: SMR order, uranium mine restart, enrichment capacity, nuclear policy target
+entityKinds:
+  - id: reactor
+    label: Reactor
+    plural: Reactors
+  - id: mine
+    label: Mine
+    plural: Mines
+  - id: utility
+    label: Utility
+    plural: Utilities
+  - id: regulator
+    label: Regulator
+    plural: Regulators
+  - id: nation
+    label: Nation
+    plural: Nations
+scope:
+  keywords: []
+sectors:
+  - id: smallmodularreactors
+    name: Small Modular Reactors
+    keywords:
+      - SMR
+      - small modular reactor
+      - NuScale
+      - GE Hitachi BWRX-300
+      - Rolls-Royce SMR
+      - X-energy
+      - Holtec SMR-160
+      - Terrestrial Energy IMSR
+      - microreactor
+    soWhat: SMR orders and deployments set the pace for new uranium demand and supply-chain investments.
+  - id: largereactorprojects
+    name: Large Reactor Projects
+    keywords:
+      - AP1000
+      - EPR
+      - VVER
+      - APR1400
+      - Hualong One
+      - reactor restart
+      - unit commissioning
+      - grid connection
+    soWhat: Large builds lock in multi-decade uranium offtake and shape national energy mixes.
+  - id: uraniumminingreserves
+    name: Uranium Mining & Reserves
+    keywords:
+      - uranium mine
+      - yellowcake
+      - U3O8
+      - ISR
+      - McArthur River
+      - Cigar Lake
+      - Husab
+      - Langer Heinrich
+      - Rössing
+      - Four Mile
+    soWhat: Mine restarts, expansions and depletion directly move spot and term prices.
+  - id: uraniumconversionenrichm
+    name: Uranium Conversion & Enrichment
+    keywords:
+      - conversion
+      - UF6
+      - enrichment
+      - SWU
+      - centrifuge
+      - Orano
+      - Urenco
+      - CNNC enrichment
+      - Rosatom enrichment
+    soWhat: Fuel-cycle bottlenecks can delay fuel deliveries even when mined supply is ample.
+  - id: nationalnuclearpolicy
+    name: National Nuclear Policy
+    keywords:
+      - nuclear phase-out
+      - nuclear renaissance
+      - energy security bill
+      - nuclear subsidy
+      - reactor lifetime extension
+      - new nuclear target
+    soWhat: Policy shifts open or close markets and alter long-term uranium demand forecasts.
+  - id: exportcontrolsnonprolife
+    name: Export Controls & Non-Proliferation
+    keywords:
+      - Section 232
+      - uranium ban
+      - export license
+      - 123 Agreement
+      - IAEA safeguard
+      - fuel bank
+      - HEU down-blend
+    soWhat: Trade restrictions re-route supply and create price premiums for compliant fuel.
+  - id: spentfuelwastemanagement
+    name: Spent Fuel & Waste Management
+    keywords:
+      - spent fuel pool
+      - dry cask
+      - reprocessing
+      - deep geological repository
+      - waste fund
+      - MOX fuel
+    soWhat: Waste solutions affect public acceptance and the economics of new builds.
+  - id: nuclearfinancederisking
+    name: Nuclear Finance & De-Risking
+    keywords:
+      - green bond
+      - SMR fund
+      - DOE loan guarantee
+      - regulated asset base
+      - power purchase agreement
+      - cost overrun
+    soWhat: Financing structures determine which projects reach fuel-loading and how much uranium they will need.
+storyTypes:
+  - name: Reactor Order
+    weight: 3
+    keywords:
+      - order
+      - selected
+      - EPC contract
+      - preferred bidder
+  - name: Reactor Commissioning
+    weight: 3
+    keywords:
+      - first criticality
+      - grid connection
+      - commercial operation
+  - name: Mine Restart
+    weight: 3
+    keywords:
+      - restart
+      - production restart
+      - resume mining
+  - name: Policy Change
+    weight: 3
+    keywords:
+      - law passed
+      - target set
+      - subsidy approved
+      - phase-out reversed
+  - name: Uranium Trade Deal
+    weight: 2
+    keywords:
+      - term contract
+      - of-take agreement
+      - spot purchase
+      - supply pact
+  - name: Regulatory Ruling
+    weight: 2
+    keywords:
+      - license granted
+      - permit issued
+      - safety review complete
+  - name: Financing Close
+    weight: 2
+    keywords:
+      - final investment decision
+      - loan signed
+      - bond issued
+defaultType:
+  name: Update
+  weight: 1
+noise:
+  keywords:
+    - personnel change
+    - new hire
+    - webinar
+    - podcast
+    - roundup
+    - sponsored
+    - opinion
+    - commentary
+    - press release distribution
+collect:
+  lookbackDays: 3
+curate:
+  ideas: true
+brief:
+  title: Today in nuclear energy, uranium and policy
+  stories: 5
+learn:
+  goal: ""
+  level: beginner
+  modules: 8
+ask:
+  intro: Uranium Brief is a personal nuclear-energy desk that tracks reactor builds, uranium supply chains and regulatory moves for energy investors and policy watchers who need early signals on fuel availability, project milestones and policy shifts.
+  rules:
+    - Always cite sources in brackets, e.g. [Reuters] or [NEI].
+    - Flag any material change in project timelines, fuel contracts or regulatory rulings within the last 30 days.
+    - Separate technical facts from policy speculation; label each clearly.
+    - When discussing uranium volumes, state both tonnes U₃O₈ and conversion to UF₆ where relevant.
+    - Highlight export-control or non-proliferation implications for any cross-border fuel or technology deal.
+  examples:
+    cite: "[Reuters] or [Supply Chain Dive]"
+    query: "'SMR supply agreement' or 'conversion bottleneck'"
+    company: NuScale
+    paper: "'HALEU supply gap' or 'spent-fuel fund sizing'"
+  modes:
+    - id: learn
+      label: Teach me
+      instruction: Explain the chosen theme in plain language, focusing on cost drivers, fuel requirements and regulatory checkpoints.
+      suggest:
+        - Walk me through the fuel cycle for {scope} SMRs
+        - What are the main cost uncertainties for {scope} projects?
+        - How do export controls affect {scope} deployment timelines?
+    - id: news
+      label: Latest signals
+      instruction: Summarize the past {when} developments on {scope}, highlighting any new reactor orders, mining permits, policy drafts or fuel-supply contracts.
+      suggest:
+        - Any new offtake agreements signed in the last {when}?
+        - Regulatory dockets opened or closed for {scope}?
+        - Mine capacity additions or delays announced?
+    - id: advise
+      label: Investor lens
+      instruction: Assess the investment implications of {scope} over the next {when}, focusing on fuel-price exposure, policy risk and financing structures.
+      suggest:
+        - How sensitive are project IRRs to a 20 % swing in U₃O₈ prices?
+        - Which policy scenarios would de-risk or re-risk {scope}?
+        - Are there upcoming offtake tenders I should monitor?
+    - id: company
+      label: Deep dive
+      instruction: Provide a concise dossier on {entity}, covering ownership, key assets, recent contracts, regulatory status and fuel-supply strategy.
+      suggest:
+        - Update on {entity}’s latest fuel procurement contracts
+        - Status of {entity}’s flagship {scope} project milestones
+        - Any new export-control or non-proliferation hurdles for {entity}?
+    - id: compare
+      label: Compare options
+      instruction: Compare two or more {scope} technologies, mines or national policies across cost, schedule, fuel needs and regulatory pathway.
+      suggest:
+        - Compare {entity} vs. alternative SMR on LCOE and HALEU demand
+        - How do U.S. vs. Canadian conversion capacity plans differ?
+        - Which national waste-fund model looks more financeable?

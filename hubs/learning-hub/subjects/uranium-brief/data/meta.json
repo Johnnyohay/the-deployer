@@ -1,0 +1,16 @@
+{
+  "createdAt": "2026-12-22T18:19:16.513Z",
+  "request": "### What do you want to follow and learn about?\n\nnuclear energy: small reactors, uranium and policy\n\n### Who is it for, and what do you want from it?\n\n_No response_\n\n### What do you want to be able to do, and where are you starting from?\n\n_No response_\n\n### A name for this subject\n\n_No response_\n\n### Sources you already read or trust\n\n_No response_\n\n### YouTube channels you like\n\n_No response_",
+  "collectedAt": "2026-12-22T18:19:27.122Z",
+  "week": "19 stories since 2026-12-08, led by small modular reactors (16), uranium conversion & enrichment (2), large reactor projects (1).",
+  "weekAsOf": "2026-12-22",
+  "feedHealth": {
+    "checkedAt": "2026-12-22T18:19:27.122Z",
+    "flags": [
+      {
+        "name": "U.S. Department of Energy – Nuclear",
+        "flag": "stale: newest item 2026-12-18 is more than 2 days old"
+      }
+    ]
+  }
+}
