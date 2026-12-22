@@ -1,0 +1,108 @@
+[
+  {
+    "term": "Crop rotation",
+    "aliases": [
+      "Crop sequencing"
+    ],
+    "topic": "main",
+    "short": "Changing the type of crop grown on a field each season helps keep soil fertile and reduces pests.",
+    "long": "Crop rotation is the practice of planting different crops in the same field across successive seasons. By alternating crops such as cereals, legumes, and root vegetables, farmers break pest and disease cycles because many insects and pathogens specialize in a single host. The varied root structures also improve soil structure and increase organic matter, which boosts nutrient availability. Over time, this reduces the need for chemical fertilizers and pesticides, lowering production costs and environmental impact. Understanding crop rotation helps readers see why yields can stay stable while input use declines, a key trend in sustainable agriculture.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-22"
+  },
+  {
+    "term": "Precision agriculture",
+    "aliases": [],
+    "topic": "main",
+    "short": "Using GPS and sensors to apply water, fertilizer, and pesticides only where needed improves efficiency.",
+    "long": "Precision agriculture combines satellite positioning, drones, soil sensors, and data analytics to treat each part of a field as a unique zone. Farmers collect real‑time information on moisture, nutrient levels, and plant health, then use equipment that can vary the amount of water, fertilizer, or pesticide applied across the field. This targeted approach reduces waste, cuts input costs, and minimizes runoff that can harm waterways. It also allows growers to respond quickly to stress signals, improving overall yields. As technology costs fall, precision tools become a mainstream way to make farming more productive and environmentally responsible.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-22"
+  },
+  {
+    "term": "Soil health",
+    "aliases": [
+      "Soil quality",
+      "Soil fertility"
+    ],
+    "topic": "main",
+    "short": "The overall condition of soil, including its structure, organic matter, and ability to support plant growth.",
+    "long": "Soil health describes how well soil performs its natural functions: supporting plant roots, storing water, cycling nutrients, and hosting beneficial organisms. Key indicators include organic matter content, aggregate stability, pH balance, and the diversity of microbes and earthworms. Healthy soil retains moisture longer, reducing irrigation needs, and supplies nutrients more efficiently, which can lower fertilizer use. Practices such as reduced tillage, cover cropping, and organic amendments boost these attributes. Monitoring soil health is essential for farmers because it directly influences crop productivity, resilience to extreme weather, and long‑term land viability.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-22"
+  },
+  {
+    "term": "Livestock feed efficiency",
+    "aliases": [
+      "Feed conversion ratio",
+      "Feed efficiency"
+    ],
+    "topic": "main",
+    "short": "Measuring how much animal weight gain is achieved per unit of feed consumed.",
+    "long": "Feed efficiency, often expressed as the feed conversion ratio (FCR), quantifies the amount of feed required for an animal to gain a kilogram of body weight. Lower FCR values mean animals turn feed into meat, milk, or eggs more effectively, reducing feed costs, which are the largest expense in livestock production. Improving feed efficiency can be achieved through better genetics, optimized diets, and health management. Higher efficiency also lessens the environmental footprint because fewer resources—land, water, and fertilizer—are needed to produce the same amount of animal protein. Tracking this metric helps producers stay competitive and meet sustainability goals.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-22"
+  },
+  {
+    "term": "Carbon pricing",
+    "aliases": [
+      "Carbon tax"
+    ],
+    "topic": "main",
+    "short": "A policy that puts a cost on greenhouse‑gas emissions to encourage lower‑carbon farming practices.",
+    "long": "Carbon pricing assigns a monetary value to each ton of carbon dioxide or equivalent gases released into the atmosphere. In agriculture, this can take the form of a carbon tax on emissions or a cap‑and‑trade system where farms earn credits for sequestering carbon in soils or vegetation. By making emissions financially consequential, the policy incentivizes practices such as reduced tillage, cover cropping, and methane‑capture technologies. Farmers can offset costs by selling carbon credits if they demonstrate measurable sequestration. Understanding carbon pricing helps readers see how market mechanisms are shaping climate‑friendly farming and creating new revenue streams for producers.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-22"
+  },
+  {
+    "term": "Commodity futures",
+    "aliases": [
+      "Agricultural futures",
+      "Crop futures"
+    ],
+    "topic": "main",
+    "short": "Contracts that lock in a price for a crop months before it is harvested, helping farmers manage price risk.",
+    "long": "Commodity futures are standardized contracts traded on exchanges that obligate the buyer to purchase, and the seller to deliver, a specific quantity of a crop at a predetermined price on a set future date. Farmers use futures to hedge against price volatility; by locking in a price before harvest, they protect revenue from sudden market drops. Conversely, buyers secure supply and price certainty. Futures prices also reflect market expectations about supply, demand, and weather, providing valuable signals to producers. While futures can reduce financial risk, they require understanding of margin requirements and potential price movements, making them an important tool in modern farm management.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-22"
+  },
+  {
+    "term": "Cold chain logistics",
+    "aliases": [
+      "Cold storage"
+    ],
+    "topic": "main",
+    "short": "The system of keeping perishable farm products cool from farm to market to preserve quality.",
+    "long": "Cold chain logistics refers to the temperature‑controlled network that moves fresh produce, dairy, meat, and other perishable items from the field or processing plant to the consumer. It includes refrigerated trucks, insulated containers, cold storage warehouses, and monitoring devices that track temperature throughout the journey. Maintaining consistent low temperatures slows microbial growth, preserves nutritional value, and reduces spoilage, which can otherwise lead to significant economic losses. Advances such as IoT sensors and solar‑powered refrigeration are extending cold chain reach into remote rural areas, enabling smallholders to access distant markets while meeting safety standards.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-22"
+  },
+  {
+    "term": "Microfinance for farmers",
+    "aliases": [],
+    "topic": "main",
+    "short": "Small loans designed for farmers who lack access to traditional bank credit, supporting planting and equipment purchases.",
+    "long": "Microfinance provides modest, short‑term loans to farmers who cannot secure conventional bank financing due to lack of collateral or credit history. These loans often come with flexible repayment schedules aligned with planting and harvest cycles, and may include financial literacy training. By enabling purchase of seeds, tools, or irrigation equipment, microfinance helps increase productivity and income for smallholders. Some programs also bundle insurance or savings components, offering a safety net against crop failure. Understanding microfinance is key to recognizing how financial inclusion drives rural development and supports the transition to more resilient agricultural practices.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-22"
+  },
+  {
+    "term": "Sustainable intensification",
+    "aliases": [],
+    "topic": "main",
+    "short": "Increasing food output from existing farmland while reducing environmental impact.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-22"
+  },
+  {
+    "term": "Agri‑insurance",
+    "aliases": [
+      "Crop insurance",
+      "Farm insurance"
+    ],
+    "topic": "main",
+    "short": "Insurance policies that protect farmers against losses from weather, pests, or market fluctuations.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-22"
+  }
+]

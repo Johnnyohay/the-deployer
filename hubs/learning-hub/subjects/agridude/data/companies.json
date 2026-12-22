@@ -13,7 +13,7 @@
     "aliases": [
       "USDA"
     ],
-    "latest": ""
+    "latest": "2026-12-22: USDA audits JBS, National Beef amid record beef imports"
   },
   {
     "id": "food-and-agriculture-organization",
@@ -231,5 +231,20 @@
       "NFU"
     ],
     "latest": ""
+  },
+  {
+    "id": "wright-s-dairy-farm",
+    "name": "Wright's Dairy Farm",
+    "kind": "livestock",
+    "type": "Livestock",
+    "sectors": [
+      "livestock",
+      "supplychain",
+      "sustainability"
+    ],
+    "about": "A multi‑generation dairy farm in Rhode Island that is ending on‑site milking and selling its herd to a Maine family farm.",
+    "aliases": [],
+    "latest": "2026-12-19: Cows are leaving Wright's Dairy Farm in RI. Here's what's next",
+    "addedAt": "2026-12-22T16:48:53.948Z"
   }
 ]

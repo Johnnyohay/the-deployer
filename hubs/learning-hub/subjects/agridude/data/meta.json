@@ -7,5 +7,48 @@
   "feedHealth": {
     "checkedAt": "2026-12-22T16:47:51.821Z",
     "flags": []
-  }
+  },
+  "headline": "Tight cattle supplies drive strong beef prices and market uncertainty",
+  "forces": [
+    {
+      "t": "Cattle shortages push beef prices higher",
+      "b": "USDA audits of JBS and National Beef come as record beef imports strain the market, and analysts expect beef prices to stay strong into 2027. November cattle placements fell 5% and hit a record low, while futures traders summed up 2026 with a single word reflecting tight supplies.",
+      "s": [
+        "livestock",
+        "marketsprices",
+        "supplychain"
+      ]
+    },
+    {
+      "t": "Crop insurance fraud and payment errors expose $755 million loss",
+      "b": "Federal crop insurance programs reported $755 million in improper payments in 2025, prompting new USDA guidance to discourage fraud. A North Carolina arbitration ruling and recent disputes underscore the need for stronger oversight and accurate claim processing.",
+      "s": [
+        "policytrade",
+        "marketsprices",
+        "ruralfinance"
+      ]
+    },
+    {
+      "t": "Soil health gains focus as growers adopt regenerative practices",
+      "b": "Articles from No‑Till Farmer and Vietnam.vn stress that maintaining soil health is essential for sustainable agriculture and climate resilience. Farmers are experimenting with tree‑based grazing and crop‑residue management to improve fertility and reduce emissions.",
+      "s": [
+        "soilclimate",
+        "sustainability",
+        "crops"
+      ]
+    },
+    {
+      "t": "Oklahoma poultry pollution lawsuit settles after two decades",
+      "b": "A $44 million settlement ends a 21‑year legal battle over poultry waste runoff, marking a major policy win for environmental groups. The case highlights growing regulatory pressure on livestock operations to manage nutrient pollution.",
+      "s": [
+        "policytrade",
+        "sustainability",
+        "livestock"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-22T16:48:54.356Z",
+  "glossaryAt": "2026-12-22T16:48:57.485Z",
+  "ideasAt": "2026-12-22T16:49:17.920Z",
+  "curatedAt": "2026-12-22T16:50:22.874Z"
 }

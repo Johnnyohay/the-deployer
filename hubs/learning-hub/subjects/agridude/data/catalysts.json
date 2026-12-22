@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "c-20270115-beef-prices-expected-to-remain-strong-in-2027-as-t",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Beef Prices Expected to Remain Strong in 2027 as Tight Cattle Supplies Continue",
+    "why": "Strong prices affect cattle producers' revenue expectations.",
+    "sectors": [
+      "livestock",
+      "marketsprices"
+    ],
+    "ref": "u-20261222-beef-prices-expected-to-remain-strong-in-2027-as-t"
+  },
+  {
+    "id": "c-20270115-will-2027-bring-cattle-herd-expansion",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Will 2027 bring cattle herd expansion?",
+    "why": "Potential herd growth impacts supply and market dynamics.",
+    "sectors": [
+      "livestock",
+      "marketsprices"
+    ],
+    "ref": "u-20261221-will-2027-bring-cattle-herd-expansion"
+  },
+  {
+    "id": "c-20270115-supply-demand-imbalance-challenge-beef-sector-into",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Supply, demand imbalance challenge beef sector into 2027",
+    "why": "Imbalance could drive price volatility and production decisions.",
+    "sectors": [
+      "livestock",
+      "marketsprices"
+    ],
+    "ref": "u-20261221-supply-demand-imbalance-challenge-beef-sector-into"
+  },
+  {
+    "id": "c-20270115-5-ways-crop-residue-breakdown-can-sharpen-your-202",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "5 Ways Crop Residue Breakdown Can Sharpen Your 2027 Corn Fertility Program",
+    "why": "Guidance for optimizing corn fertility in the 2027 growing season.",
+    "sectors": [
+      "crops",
+      "soilclimate"
+    ],
+    "ref": "u-20261221-5-ways-crop-residue-breakdown-can-sharpen-your-202"
+  },
+  {
+    "id": "c-20270115-leadsconnect-undp-india-digit-insurance-launch-tec",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "LeadsConnect, UNDP India & Digit Insurance launch tech‑backed individual farm‑level Crop insurance",
+    "why": "Launch introduces a new insurance product for farmers, improving risk management in 2027.",
+    "sectors": [
+      "ruralfinance",
+      "agtech"
+    ],
+    "ref": "u-20261221-leadsconnect-undp-india-digit-insurance-launch-tec"
+  }
+]

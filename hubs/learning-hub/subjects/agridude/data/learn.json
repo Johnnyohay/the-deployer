@@ -1,0 +1,471 @@
+{
+ "builtAt": "2026-12-22T16:49:32.062Z",
+ "basis": "ce12ea7bad19",
+ "goal": "I'm new to it. I want to understand the basics.",
+ "level": "beginner",
+ "intro": "This path guides you from the fundamentals of farming to the latest trends shaping agriculture today. Each module builds on the previous, moving from basic concepts to current developments.",
+ "modules": [
+  {
+   "id": "what-is-agriculture",
+   "title": "What is Agriculture?",
+   "level": "basics",
+   "goal": "Explain the core components and purpose of agriculture.",
+   "themes": [
+    "crops",
+    "livestock",
+    "soilclimate"
+   ],
+   "terms": [
+    "Crop rotation",
+    "Soil health"
+   ],
+   "searches": [
+    "definition of agriculture",
+    "basic components of farming"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "USDA audits JBS, National Beef amid record beef imports",
+     "date": "2026-12-22",
+     "source": "Farm Progress",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcWFXaV9vRXRVbkJ2ak9wa25qLUVsV2YzaThRbEdTbkRGZzJkS2VELW5OWlpUX0VZNlpuQkJSNlZnV3ZBZ1RjSm95OF9feEUwSVE5RTFQd2dDYTNZV3RIRTBMV2dkVXdSYUtCR2VDZ0FPc0ZuWUpqOF9yQlAtNnlaNFFiWlZMeGVuaEJmWnhyaTFKc0JQTGdkTHJLa2M?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "USDA to change producer and packer sold swine reporting",
+     "date": "2026-12-22",
+     "source": "National Hog Farmer",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQanZpUUVzQVhXcEF2Y2xacE42eVQ0QjNMa2YtSWt5cUs2QVdSRkU0dGdiZHBoeWVKQ3VYbTlqWFdQOGp5MWFmbGpfRXhSVV9heGdOdEZyclgwUVNoM2dxUVcxempxSnF2ZXpxVzdranVURzUzcm9VX3ZfSDBkdkt4c2V5bVNBOW1LZ2p0TTZmOGVUd0RBNFpieU10NmNobGI3Zllv?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Grain Market Outlook: Technical Selling Hits Wheat and Soybeans Ahead of Key USDA Reports",
+     "date": "2026-12-19",
+     "source": "Oklahoma Farm Report",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNm4yTVRkd0xVbmpTWkFCYTZBUEh0VndaUExINzZMRmh0eXhyOExYQ1ozT2NiRG5fNmFHN2wtRVVFSXBlLTVvNV9GelBGdzdrcjhTWDRJYnkxVGZtVjdLVFFkZnNOUjE3TXRUaEhDSTJLX0hQbkxWZGxSZHpPTjQ5M1hublJQb2FPbXhMdy1pVTZQeTBHR05yd3VhNzY2eDdxZlh0T21zRzIzVHotbW9EdVF0M1lQNTV4c1pPeTY0MllTQ2tNWlh4N3RxdDNDX3p4VGJkWmxn?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Wisconsin Nonprofit Cattle Farm Donates 800 Pounds of Beef to The Gathering of Southeast Wisconsin",
+     "date": "2026-12-22",
+     "source": "American Ag Network",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONVdvaE1PTEhQd2xSVnpXdXlqaUJxRTEtREFERzVzUUh1d0RBSlVzUUEteXl5RVJKd0NQVnZhLUNLb0dqcXRNWVkyaDlLc2tvcTRvOUFiMFM2WTlPUzFGSGhScTlNRV9uVWRBVUtmSWpGQmpGRVlmSjl1eXFVcTl2aEptUm95bWNraXhyRE82UzRIcmdxUGZnamN2bVN4UnNTVEFIY1J0UmxPaEdOYUR5MFlmSHRMMHR6X21BY3d6X0FhZWRtSnlTWk9nQ2JJRkFuR1F5MGI3MjlVaTRz?oc=5"
+    }
+   ],
+   "lesson": "Agriculture is the science and practice of growing plants and raising animals for food, fiber, and other products. It includes farming, ranching, and horticulture.\n\nThe main purpose is to supply the world with food, feed, and raw materials while also protecting the environment.\n\nCrop rotation means changing the crop on a field each season. For example, a farmer might plant corn one year, then soybeans the next, which keeps soil fertile and cuts pest problems.\n\nSoil health is the overall condition of soil, including its structure, organic matter, and ability to support plant growth. A healthy soil has good texture, plenty of microbes, and enough nutrients.\n\nRecent news shows how agriculture changes. USDA audits JBS and National Beef after record beef imports [Farm Progress]. USDA will change swine reporting rules for producers and packers [National Hog Farmer]. Grain markets are shifting as wheat and soybeans sell ahead of USDA reports [Oklahoma Farm Report]. A Wisconsin nonprofit cattle farm donated 800 pounds of beef to a local charity, showing community support [American Ag Network].",
+   "check": [
+    {
+     "q": "What is crop rotation?",
+     "a": "Changing the crop on a field each season to keep soil fertile and reduce pests, e.g., corn one year, soybeans the next."
+    },
+    {
+     "q": "Why is soil health important?",
+     "a": "It ensures soil can support plant growth, has good structure, organic matter, and microbes."
+    },
+    {
+     "q": "Name one recent story about agriculture changes.",
+     "a": "USDA audits JBS and National Beef after record beef imports [Farm Progress]."
+    }
+   ],
+   "ask": [
+    "How does crop rotation affect pest populations?",
+    "What factors influence soil health beyond crop choice?",
+    "What are the benefits of community donations like the Wisconsin cattle farm?"
+   ],
+   "writtenAt": "2026-12-22T16:50:02.188Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "farm-ecosystem-and-inputs",
+   "title": "Farm Ecosystem and Inputs",
+   "level": "basics",
+   "goal": "Identify the main inputs and outputs of a typical farm.",
+   "themes": [
+    "crops",
+    "livestock",
+    "soilclimate"
+   ],
+   "terms": [
+    "Precision agriculture",
+    "Livestock feed efficiency"
+   ],
+   "searches": [
+    "farm inputs",
+    "agriculture ecosystem"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Wisconsin Nonprofit Cattle Farm Donates 800 Pounds of Beef to The Gathering of Southeast Wisconsin",
+     "date": "2026-12-22",
+     "source": "American Ag Network",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONVdvaE1PTEhQd2xSVnpXdXlqaUJxRTEtREFERzVzUUh1d0RBSlVzUUEteXl5RVJKd0NQVnZhLUNLb0dqcXRNWVkyaDlLc2tvcTRvOUFiMFM2WTlPUzFGSGhScTlNRV9uVWRBVUtmSWpGQmpGRVlmSjl1eXFVcTl2aEptUm95bWNraXhyRE82UzRIcmdxUGZnamN2bVN4UnNTVEFIY1J0UmxPaEdOYUR5MFlmSHRMMHR6X21BY3d6X0FhZWRtSnlTWk9nQ2JJRkFuR1F5MGI3MjlVaTRz?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Soybeans Rally on Brazil Weather Concerns, Pulling Up Corn, Wheat: Cattle Rally",
+     "date": "2026-12-22",
+     "source": "AgWeb",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa2VsRXV4emdfUW10OHFDLXJZaG1ZOEZyTVlrWUF2SHVWUkUzcml1dDVOTHRBR095cTdUWk9Ua1Z1VWZrYzFjcFhkVWQ3MXFTdUFqLXpMSTZ6S2s5dmM4WWNYTDhxWTRQQ3JoUkJGcmJid0NMdDlPWERGVTFjYXNVWjRRWS1OY3BCRUpCOGp1eDB6VHhSUy1TMWQ5SmVEMElhMWM2VVFKTQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Poultry farms keep offering me a tour and then chickening out. We know what they don’t want me to see, don’t we?",
+     "date": "2026-12-22",
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWlwNi1tcUhaMllOcGxOV0dXalpsbWFVaWNZVHh5UmFQTWtNRTh2a04xMmw4V1JGUWtPWmpOajhLemdoakxPSVRuVzhzOC1ISEJNeGJ1eE04WXdLTnhVbGp5a1U0SlUzUXJwZXA0QUxHWjNoVEpINXQyY25fYU56RWg4dkpXUUFOcUtXZDVsMXAwcDlJVlhJd0FoMXRSd2M3cml5MExn?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "USDA audits JBS, National Beef amid record beef imports",
+     "date": "2026-12-22",
+     "source": "Farm Progress",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcWFXaV9vRXRVbkJ2ak9wa25qLUVsV2YzaThRbEdTbkRGZzJkS2VELW5OWlpUX0VZNlpuQkJSNlZnV3ZBZ1RjSm95OF9feEUwSVE5RTFQd2dDYTNZV3RIRTBMV2dkVXdSYUtCR2VDZ0FPc0ZuWUpqOF9yQlAtNnlaNFFiWlZMeGVuaEJmWnhyaTFKc0JQTGdkTHJLa2M?oc=5"
+    }
+   ],
+   "lesson": "Farm Ecosystem and Inputs\n\nA farm is a system that takes inputs and produces outputs. Inputs are the things a farmer needs to grow food or raise animals. Outputs are the food, fiber, or other products that leave the farm.\n\nTypical inputs include land, water, seeds, fertilizer, pesticides, labor, machinery, and animal feed. Each input has a purpose. For example, seeds start the crop, while fertilizer supplies nutrients.\n\nTypical outputs are crops like corn or soybeans, livestock such as cattle or chickens, and by‑products like milk or eggs. These outputs are sold or used by the farmer.\n\nPrecision agriculture is a modern method that uses GPS and sensors. It helps farmers apply water, fertilizer, and pesticides only where needed. This saves resources and improves yield. For instance, a tractor can spray fertilizer in a narrow band over a field, reducing waste.\n\nLivestock feed efficiency measures how much animal weight gain is achieved per unit of feed. It tells farmers if their feed program is economical. If a cow gains 0.5 kg per day on 10 kg of feed, the efficiency is 0.05 kg/kg.\n\nA Wisconsin nonprofit cattle farm donated 800 pounds of beef to a local charity [American Ag Network]. This shows a farm output being shared for community benefit.\n\nSoybean prices rose in Brazil because of weather concerns, causing farmers to switch from corn and wheat to soybeans [AgWeb]. This illustrates how input choices change with market signals.\n\nA poultry farm offered a tour that highlighted hidden practices, showing the labor input and egg output [The Guardian].\n\nThe USDA audited JBS and National Beef amid record beef imports, reviewing input quality and output safety [Farm Progress].",
+   "check": [
+    {
+     "q": "What are the main inputs of a typical farm?",
+     "a": "Land, water, seeds, fertilizer, pesticides, labor, machinery, and animal feed."
+    },
+    {
+     "q": "How does precision agriculture improve farm efficiency?",
+     "a": "It uses GPS and sensors to apply inputs only where needed, reducing waste and increasing yield."
+    },
+    {
+     "q": "What does livestock feed efficiency measure?",
+     "a": "The amount of animal weight gain per unit of feed consumed."
+    }
+   ],
+   "ask": [
+    "How can a farmer use data from precision agriculture to decide where to plant crops?",
+    "What factors affect livestock feed efficiency besides feed quality?",
+    "Why might a farm choose to donate its produce to a community organization?"
+   ],
+   "writtenAt": "2026-12-22T16:49:44.809Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "crop-production-systems",
+   "title": "Crop Production Systems",
+   "level": "core",
+   "goal": "Describe how crops are grown and managed from planting to harvest.",
+   "themes": [
+    "crops",
+    "agtech",
+    "soilclimate"
+   ],
+   "terms": [
+    "Crop rotation",
+    "Precision agriculture",
+    "Sustainable intensification"
+   ],
+   "searches": [
+    "crop production methods",
+    "crop management"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Farmers in Upper East Region hail biochar technology rice production and soil health",
+     "date": "2026-12-21",
+     "source": "3News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZlc3eHNYaF94SXNXOTFLOHh3Zmdiem83SGhzLXl1em0yMnkzc1JLekFfWFVWVmVXWGN6bWpKN2d5cEVuZ1NReEh3ZlRlc0xkX05UZXMxUVBIX1NQOVlwaHhwQ1VXQ0ZsTjh0SVpqaDJqbEItS3VaUDBPTlJKa1hZQVYxRUV4bzNpdzc3YTJvX0FvZWVORFFWVXln?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Soybeans Rally on Brazil Weather Concerns, Pulling Up Corn, Wheat: Cattle Rally",
+     "date": "2026-12-22",
+     "source": "AgWeb",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa2VsRXV4emdfUW10OHFDLXJZaG1ZOEZyTVlrWUF2SHVWUkUzcml1dDVOTHRBR095cTdUWk9Ua1Z1VWZrYzFjcFhkVWQ3MXFTdUFqLXpMSTZ6S2s5dmM4WWNYTDhxWTRQQ3JoUkJGcmJid0NMdDlPWERGVTFjYXNVWjRRWS1OY3BCRUpCOGp1eDB6VHhSUy1TMWQ5SmVEMElhMWM2VVFKTQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "A Haryana farmer's 90% cotton crop damaged by heavy rain, Reliance General Insurance rejected his PMFBY",
+     "date": "2026-12-21",
+     "source": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxORWpJazZZeEcyUzdPTWlYUlhFVVMwamU3S0FzQ2IyNEhVNVk4TkxPTjdMYWMtUUxXWm1fdWJIVlJvd3ZDRWhlLUtEbU1oUEJfNXBySmxvcjZ5RTY1ekxiaHA3bDdibTdtdTFOZXZRdGV5MjNBNmNZWGlKdXc2X0VfLU8xRFpxMGkwa3ViTU03aUtlMDhrU084cjVkU2x0VExHZVNNcEZ0Q2oxS1otX1NkbktNNlZVeEM5UWdRdW1pUFg2T3ZVM2Y2RVNRRXpGTVdsWmhzY2dXTHRuUW9FbTFhYWp4UEpYU3FQR1FkOWZJVVhHbjYwWEpGajdnVmFTczVkN195bmFveEpEYWY2cjZKYko0T0d2NmJPMjdUendlcHRaRFd2MmJxM1diSE9NdFV3NVVXYXg3TWU1RmRUSjV4b3hVLU1aMHZraWhDR1BUb3dRa1NwQ2tmUDUwQXFBNXNaWElBOUZGU29CR1lZeENUR1F1QUJmUTRqUWFpdGJGVVZPYTNqaXNoZ291M1J2eUFxMGFlbVFJNm5KQUgyWUV3MFhLUVRqOWcxNUJ4S9IBsgNBVV95cUxNVkZBc1Z4QVV6dWF4SzVUMThTOWY2aVNwZ3F3dEExZTMxZW1jR0NtQ2hobHNyekk2bmNYd1cyUWZsV2dTajMtWjl6WWhmanJXcU9pUWlXUjl1RTI3MlJFQThQRWIyT1JEMWF0UGVsdlBIaUlLSElDVWpLdWtrakRwS3hHOVI4Vm1YM3k5OTJGa3dHQ2M5YTk3eVo1WGh1NmczVkYtTmNYY0ZvQ01lZXJzaGQ4NEJHVGhTTnNOVzUyd3FTaGs0Q04yYk9SclpIeTlhaUtEbVpUVFVJRlBodGJ3bWl2akZsMDZMcVpMcnF3UU8yRnBZS2FJSmNsTlJUNG93SmdFY0hqYnp6V3RMZWdpTFgxNTZ3TlNDRWJiMW9hYWdGWFlJNlBibnVwMUNxVVlpR2U4WTZpelcweWVTbHpzcW1pa0MxV0pMcTJTSFJ3U2oyWGJZZkVKaV8tNGJoT0RnS09fRzgzalg2UTVnZ3NUSEFXWGgtcTNiVHFPbXdQSGtHNl9KRHVNQzctcV85N3Z2cU1UbnZJUnpQWlF5dXVrOVVsRVR0TDJVNV9hdE9qSG1IUQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "MSU researchers receive $2M for weed management and soil health in organic soybean research",
+     "date": "2026-12-18",
+     "source": "Mississippi State University",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlRZNmFjRHA5cFJaaWZub2RNTWlaYzN6T252ckpFVTc2SmtjbXhoOVJIb1padlgyMkN6TVpjcUVmd3p3Y3ppQi1FZG01UWgxSDV5Tk83aW9DRUVRZVhLWHVUNG95V1VoUXg1dVg5dmtacU85djhsaUpBTmlEanY2Wm1jdHZtSlF3Q01MTUM0NmFIM01SSEN4OWU4SXI1VktkWm5kNUw4bmtsMUYwZUZZaWtGQ0M3clFvaHJrUnIyQQ?oc=5"
+    }
+   ],
+   "lesson": "Crop production systems show how farmers grow and manage crops from planting to harvest. They use three key ideas: crop rotation, precision agriculture, and sustainable intensification. Crop rotation means farmers plant a different crop each season on the same field. For example, a farmer might grow corn one year, then beans the next, which keeps soil nutrients balanced and stops pests from building up.\n\nPrecision agriculture uses GPS and sensors to apply water, fertilizer, and pesticides only where needed. A farmer can spray fertilizer only on the driest spots of a field, saving money and reducing runoff.\n\nSustainable intensification aims to produce more food on the same land while cutting environmental harm. One way is using biochar, a charcoal added to soil, which improves water retention and reduces fertilizer use. Recent news shows these ideas in action: biochar technology helped rice farmers in Upper East Region improve soil health [3News]; soybean growers in Brazil switched to corn and wheat to cope with weather changes [AgWeb]; a Haryana farmer’s cotton crop suffered heavy rain, highlighting the need for better weather‑resilient practices [The Times of India]; and Mississippi State University researchers received funding to study weed control and soil health in organic soybeans [Mississippi State University].",
+   "check": [
+    {
+     "q": "What is crop rotation and why is it useful?",
+     "a": "Crop rotation is planting a different crop each season on the same field. It keeps soil nutrients balanced and reduces pest buildup."
+    },
+    {
+     "q": "How does precision agriculture improve farming efficiency?",
+     "a": "It uses GPS and sensors to apply water, fertilizer, and pesticides only where needed, saving resources and reducing runoff."
+    },
+    {
+     "q": "Give an example of sustainable intensification.",
+     "a": "Adding biochar to soil improves water retention and cuts fertilizer use, increasing yield while lowering environmental impact."
+    }
+   ],
+   "ask": [
+    "What are some challenges farmers face when implementing precision agriculture?",
+    "How can small farms benefit from crop rotation in regions with limited land?"
+   ],
+   "writtenAt": "2026-12-22T16:50:22.873Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "livestock-production-systems",
+   "title": "Livestock Production Systems",
+   "level": "core",
+   "goal": "Explain how livestock are raised and managed for meat, dairy, and other products.",
+   "themes": [
+    "livestock",
+    "agtech",
+    "sustainability"
+   ],
+   "terms": [
+    "Livestock feed efficiency",
+    "Sustainable intensification"
+   ],
+   "searches": [
+    "livestock production",
+    "animal husbandry"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "New Business Model: Mud Creek Dairy And Livestock selling dairy operation, continuing livestock production",
+     "date": "2026-12-19",
+     "source": "Post Journal",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaGpoN0FPSEwzMGlRU3R4QnR4SlgtVC1SRHZuZEF1YW5vcTVaSWlOWV9UYmdUNi1IaDJvbktYT1dieTBCTGtGZkgzWnB2cTZraFJaNnZrYWtpUnJlcmJta2RGLXI3SGRpQ29XVTU2cUJVa2U1dDVVY3dQQ0tOa1c2ZE1UZDVuZXV3dHNWbXdQOHNaTFJqVmlVUEdMbElVa0d3MjE4cmtIYnBMeHVRaXduS1J3SWFCMWNfbUV1VlYzV1JxQUJENk44S1gzWFNuUlRrc1F3X2FUbGpnZ3k4aURDMXBnYnVuVTlLMmJ5eXUtbVA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Corteva Focuses on Pasture Management to Help Cattle Producers Maximize Grass Production",
+     "date": "2026-12-18",
+     "source": "Oklahoma Farm Report",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMTVHZ1pmb1ZGY3ZLMlE1akJ3cWE3SXlPR3I4eHRaMUNZWll4RFVYbVNhSHJVRm83cFZkc3UwNGN4UTZZbF9fNnhBYVVlWm4xekNHcldWM3Q0N3JkRjBXM21fN3liaVJhNVVRWHNVbUpaZFVMYlJMYWRMTzRkVHFtZHhaWG45d2tqVWJMbmJhc08wWFRCTC1SWEo4MFIyTVlxOFp2UDdPWTYxalZza09La0tEYUhrUWdWajFrd1h3NTBsdnJvdHA5c29fLThKMkFuMjFMel9B?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Wisconsin Nonprofit Cattle Farm Donates 800 Pounds of Beef to The Gathering of Southeast Wisconsin",
+     "date": "2026-12-22",
+     "source": "American Ag Network",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONVdvaE1PTEhQd2xSVnpXdXlqaUJxRTEtREFERzVzUUh1d0RBSlVzUUEteXl5RVJKd0NQVnZhLUNLb0dqcXRNWVkyaDlLc2tvcTRvOUFiMFM2WTlPUzFGSGhScTlNRV9uVWRBVUtmSWpGQmpGRVlmSjl1eXFVcTl2aEptUm95bWNraXhyRE82UzRIcmdxUGZnamN2bVN4UnNTVEFIY1J0UmxPaEdOYUR5MFlmSHRMMHR6X21BY3d6X0FhZWRtSnlTWk9nQ2JJRkFuR1F5MGI3MjlVaTRz?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "America’s cattle are bigger than ever. Animals are paying the price.",
+     "date": "2026-12-16",
+     "source": "Nebraska Examiner",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaHQ3WlJQN0duLVo1bmkwMnU2TGtYOWcyVGl4T1hZT0NMVXVqSV85S2ZsbjJfTkdrMEFEaDhmSWYyaDdZOS1QazIzN1lNMlBnREM2Y2VkSEhpV2wwV2tNYlVPaDM0UnA2Y0x6cW1FanpuUjhDcnJEVC1PZFRxZlpWN2dpS0M3NEdiWVg1LVlLUWJNWElIZjhyaGpDRkd4dWJQZHJJTzdldDMtQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "market-dynamics-and-pricing",
+   "title": "Market Dynamics and Pricing",
+   "level": "deeper",
+   "goal": "Analyze how commodity prices are set and influenced by supply and demand.",
+   "themes": [
+    "marketsprices",
+    "policytrade",
+    "supplychain"
+   ],
+   "terms": [
+    "Commodity futures",
+    "Cold chain logistics",
+    "Carbon pricing"
+   ],
+   "searches": [
+    "commodity futures",
+    "food price volatility"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Grain Market Outlook: Technical Selling Hits Wheat and Soybeans Ahead of Key USDA Reports",
+     "date": "2026-12-19",
+     "source": "Oklahoma Farm Report",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNm4yTVRkd0xVbmpTWkFCYTZBUEh0VndaUExINzZMRmh0eXhyOExYQ1ozT2NiRG5fNmFHN2wtRVVFSXBlLTVvNV9GelBGdzdrcjhTWDRJYnkxVGZtVjdLVFFkZnNOUjE3TXRUaEhDSTJLX0hQbkxWZGxSZHpPTjQ5M1hublJQb2FPbXhMdy1pVTZQeTBHR05yd3VhNzY2eDdxZlh0T21zRzIzVHotbW9EdVF0M1lQNTV4c1pPeTY0MllTQ2tNWlh4N3RxdDNDX3p4VGJkWmxn?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "USDA cash grain market",
+     "date": "2026-12-17",
+     "source": "High Plains Journal",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wT1dQSkNHcWs2Q0Z5NTNlSGh0TlMwREQxdGxoMmg0OVBlcml1cmZVMUpXaFpCRmY5WkJHSWVlNHl5anVfa0NScDFjZFI0SmpzMjBwZXhVSkFBNTlRT1hN?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "US eyes agri, cold chain, ICT investment in Bangladesh, envoy says",
+     "date": "2026-12-22",
+     "source": "New Age BD",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcFZXT3Jsam5CbUp4RTgtcTdDRjJReU1hTVZ4aHBYX1dMQmRIZGU3LWJOX1ZkN3VoLTdNVnFxMElpU3hCRlpSZ1MyTF9KbkJMYXhIZDhablN1ei0zaXR6RG1Uc20xZnJVNEcxemJEWVlJMEMtVE5JWlBwT1R6R2VuMlJrOTQ4THRKVzZ6eXN6aWdLMnF0a1B6c2lCYXNfNVdHOE1fVVd3MWtkS2tGTGM3bzBxUDFGNUE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "U.S. Congress passes farm bill supporting specialty crops, organic farming, and cold chain logistics",
+     "date": "2026-12-21",
+     "source": "FreshPlaza",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUTdPVHpyTHNKaUdYVE9EMUhMS3phWXVBeFRsV2pFZFIwakFIMU5KcEtudDhRbmxUUmNULUtXMzBVZWtCTXNKRFRPeHJ3Yk5CVVk5cjJIVmV3OWpoa3laYlotQ0FCRkZvbEZqSXhZTnN4cW92NVNKbEtvMDVNd1M2LUJjZk1EcnZ4SEU4ZjA2WnhYXzh4LUV5VHJScUNxME9VQ0ZzOVNuLVRaeV94VGxQXzVQRjdzbUlMQllWZEZ1SEZ2eUpjbGxHZFNPZG5EaGRvWlo4MDhlQXhfWnVEUmVaRUJndE5lQ3ZYSTRj?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "policy-trade-and-finance",
+   "title": "Policy, Trade, and Finance",
+   "level": "deeper",
+   "goal": "Evaluate how policy decisions and financial tools shape agricultural outcomes.",
+   "themes": [
+    "policytrade",
+    "ruralfinance",
+    "sustainability"
+   ],
+   "terms": [
+    "Microfinance for farmers",
+    "Agri‑insurance",
+    "Carbon pricing"
+   ],
+   "searches": [
+    "agricultural policy",
+    "farm financing"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "New Congress, Farm Bill open doors for sustainable agriculture",
+     "date": "2026-12-21",
+     "source": "The New Lede",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNVZOSDExU3QyTHZDZWJfR1I4Ti1GYVJjeWkwMHFTYXFCYmRneWF0SXN4R0tBbkl2cmd1aFlkSDZkOHFvTE1ZeUJfeE1GOXIzN1JNNmFnWDVfcHczdWtzekVwVlJsN2NGb0ZmMVJvTFlkdGVSNDFBMnBOcjZzNWFpSlVyOTA3bGVxN01MQ2FuV3MtTF9qWGdJUmlrNDZBUQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "New Farm Bill Worsens Hazards of Agriculture to Water, Land, People",
+     "date": "2026-12-21",
+     "source": "Circle of Blue",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSVItM1FmWm1PMWFDdWNsUkYxNklma0FPcUoxQzhwV2ZzYUNLOXFtdXA4QWw1QThkd2FMUW9BMGZUdGFBc0dORUJ5NEFBZklXM0xGSWNobWRiX1JOMHhtaDJmMmMtWGlOb2MyNVcwVFJMRXFMMGpaWlVsQ1ZxdWwwZ0FCT1FNVjFpanVneDF3RDJpczJGcTZRRllnOVdnM1lJNnc0djlQWDZScVQt?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "U.S. Congress passes farm bill supporting specialty crops, organic farming, and cold chain logistics",
+     "date": "2026-12-21",
+     "source": "FreshPlaza",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUTdPVHpyTHNKaUdYVE9EMUhMS3phWXVBeFRsV2pFZFIwakFIMU5KcEtudDhRbmxUUmNULUtXMzBVZWtCTXNKRFRPeHJ3Yk5CVVk5cjJIVmV3OWpoa3laYlotQ0FCRkZvbEZqSXhZTnN4cW92NVNKbEtvMDVNd1M2LUJjZk1EcnZ4SEU4ZjA2WnhYXzh4LUV5VHJScUNxME9VQ0ZzOVNuLVRaeV94VGxQXzVQRjdzbUlMQllWZEZ1SEZ2eUpjbGxHZFNPZG5EaGRvWlo4MDhlQXhfWnVEUmVaRUJndE5lQ3ZYSTRj?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "How does USDA discourage crop insurance fraud?",
+     "date": "2026-12-22",
+     "source": "Farm Progress",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcmtHWXVRZHFxU0NzczljV1VsQmlPRklYbW0ybE1maldTYk1lWDhBTkdKdHNraTdiS3A5NVVzSVZ1aFZxaFRSUzVxYXhNcHlhZ1VOaENKVzRQTjJKNmc1cFNBQW81bUI3by1ZRzkzRVI5b2hucjFmZ1J1bzY5SUUtb2ZVMU16Z0FBcmdTSTdsaXkzcW8?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "agtech-innovations-2024",
+   "title": "AgTech Innovations 2024",
+   "level": "now",
+   "goal": "Summarize the most impactful agtech breakthroughs of the current year.",
+   "themes": [
+    "agtech",
+    "sustainability",
+    "soilclimate"
+   ],
+   "terms": [
+    "Precision agriculture",
+    "Sustainable intensification",
+    "Carbon pricing"
+   ],
+   "searches": [
+    "2024 agtech trends",
+    "precision farming 2024"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Japan Agricultural Robots Market: Precision Farming,",
+     "date": "2026-12-21",
+     "source": "openPR.com",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2Q3M3VoQUtlaTZHYkY5QXBkZzhnOFlnX1BYT1h4UGdpb3Q5STJFaFRQSzRHYWpXVS0xVm5SUGh4NXBEZHR1U2hOb2VzT2xkcEdYZnlFTklPN05SUHZ6RUJ2OHpYeVFkZ3ZsUjI5ZUtzSVNOeDVwWHp0TXBBeUMwdnl3SWlSbUxsU09laFRpOA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "How Precision Farming Equipment Supports Sustainable Land Use",
+     "date": "2026-12-17",
+     "source": "Inhabitat",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWldRdS1pYlhfTGdGdWczTVZlWXdVZzlkelpDWmJGaG9zRUJwZndKVmRjMVI5LXJwTkJ3M1JKRmZnVDAzQUE1cmtFZWttMGdXbllHV3kyZ3VScWFGMlc2QVJhM2x3UktEQ2N0cjVTUHBkZlRUWjFIa2FuWnZBeUt5N0duRlhMWldBQ1ptTA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Field validation pushes precision farming technology clos...",
+     "date": "2026-12-17",
+     "source": "London School of Business and Research (LSBR)",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPalFESWtJRzllYVdrTXRjUWJUSXlIVXJtcWxXNEtxQmJkSU85VzhCX2ItTU9wSl9JYTBGdVVMT2JKUUVtdC05c3NpQTRjNDBEV05rWEdsTmZqR2Y0djJSYlpXR0RyclpIMDdoQm4zMllVdkVJNjBfN1hkMDM5bDFaYXdCTk04a0lUUm91U244MHQ0MFdmdG1EV2tPbWhrcWI0dHY1aA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Kayunga Farmers to Benefit from Solar-Powered Irrigation, Regenerative Agriculture Programme",
+     "date": "2026-12-20",
+     "source": "Nilepost",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQkt4OVVHTi11bWlZQnVVckhpbUgyU2h6UzZYVV9kaXgwLTZmczhVTFE2WWxBVWNyV3daNXZ2clhKNkhfNTZXTS1PVmFaMFRweF9VZ1p1Q2QyamE1V095Z0NMd3dUV2dNNTEtVjlZVXpkMVpneUQxSnRHbDlQSTVUTWlDSDk1ak94dnJwQ1YxajYxTm91SWhqTm5WVjFHdG16c2MtclZQY3YtR096NW9XRldFMWFnUGk3MzhjSlJqMHhvbkdOVkpXaXZhQ3cwd9IB1gFBVV95cUxNaV9wNG1XSGNrSXJQUEhCbVRtR2V5SDR3Z3lPR3hscS16OWVDbkdHVXhkWnl6eEgtdTlCM2F0SEFpOW9RaUxTUUdXYXQ4SFdxd0ZtODBsekVjVWMxaHpjbXJYZDBYZHVGYkQ0UXRacXFWUENORkdLMXAyVFRTelZUQjJReUpaaVFBWGxKVzZhUldETEROVDREUC1lZWpKLThfZTFjNHU0OTJ3U2dyWnExTDhldFh3cmVqcWdWdkZxandJTHFkY1hZUzYxc1UxWngxQkMxTmFB?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "climate-change-and-adaptation",
+   "title": "Climate Change and Adaptation",
+   "level": "now",
+   "goal": "Explain how farms are adapting to climate change and what strategies are emerging.",
+   "themes": [
+    "soilclimate",
+    "sustainability",
+    "policytrade"
+   ],
+   "terms": [
+    "Soil health",
+    "Carbon pricing",
+    "Sustainable intensification"
+   ],
+   "searches": [
+    "climate adaptation in agriculture",
+    "farm resilience 2024"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "EU launches soil health framework amid €50b degradation costs hitting agriculture",
+     "date": "2026-12-19",
+     "source": "The Brussels Times",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmo2S25mQm9OLUZyOENicHFKZldpZHdldDJXX2llOEY4SDJaVThBd3lPSTVzdUxlYmVmWjJWV2dvdWliR2o4X2J6Z3h0eF9ORGliUFRJNWR2enpnYlk2QzhhOTdwRGRCbmgzUldIR3JPSExSRUEzUm9lV0pLS3ZXWFc0Y3FrakstcE8zdUYwTElsYUl2WkV6dmhqZGllQzhpTnEteEd6dUVxU0JKT01XWldKMmY5eHlIbnE0?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "WWEA and NOW Partners launch regenerative agriculture and community energy initiative",
+     "date": "2026-12-18",
+     "source": "Windtech International",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcm12d1ZoVnA5QXhhdXZOMkg3NUpsb0JzNUNrM2dzc3hON090TXZIZUxlczR0Y3dnQ1lRSE40eVBLeEF1bFJsYzNoVlFMc3NVYkdfMGdRYlgzX1BaejBWMVkxTlQwaUpTemZLTG5RZmN2VTFiRmJ6UWd0N3VBVHFqNTRWYS1xSW9vME1Hb3BPQ2NwZXFEMTc0UzNuUUdsbmdQUE9pVEU0SFZtcm9sOGxyY0k5ZURhcDR0UUxJZ1JsMmQwWF9ZR0N0dzV0UTFudkk?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Can APAC turn regenerative agriculture into mainstream business model?",
+     "date": "2026-12-17",
+     "source": "AgroSpectrum India",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcy1LZDB3RERNZHU3b1JYcUQ1TTR4NVM1SGJEWWxrVHJDdi1pWC1FVURhZ1dXTHlaQURkTDN3RGNBcVJTdWw5ZnF1ZlBwUUd1aUVjcGtONE9ycGhSbHVSTFZqZ2FldXI0N1dpT1pqYjB3dzhzcHlMaWkzUzJzTWhzTC1SVlpSYWJFT3J6MDZPaFhhOXRXckIzRWlpNTgycXJOM0p5ZEp6UWhZS0tmLVo0ejJKRTFjOU83bm1wUFdlZG5UUQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Feeding Cows With Trees, Racing the Freeze & Making Soil Health Pay",
+     "date": "2026-12-22",
+     "source": "No-Till Farmer",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWWtKMHpXYlhZZXB6WC1rVFVjU1V1U1B2OS1lWllvS2FLYlpOemR3NXZJYm9RSjljUXVYVmFaUzJfSk4wZkRpdEdpUnlDd1NuTHFsWWphZmQ2TUV2VWJxY1EzQmVmMlFEaW5ub1RFeE9ld1FFanpmaDBVelk2dlk4bldCbDMzVlB3aDQ0dlVTNXRTc25UUnZBWnJmVHRDaGd6SlVnV3N0b0tURHFRU29wUHZ2RWFzZ0pnb1hjbVhrVW9QbGRxdjZQY1RnZVh4NTA?oc=5"
+    }
+   ]
+  }
+ ]
+}
