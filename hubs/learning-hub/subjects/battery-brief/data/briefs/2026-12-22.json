@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-22",
+  "title": "Today in EV battery makers, prices and supply chain",
+  "big": "2 new stories. The top two are about battery manufacturers, policy & regulation.",
+  "stories": [
+    {
+      "tag": "Battery Manufacturers",
+      "h": "CATL’s 350Wh/kg condensed battery powers AutoFlight’s 10-seat V5000 MATRIX eVTOL",
+      "what": "CATL's 350Wh/kg condensed battery powers AutoFlight's 10-seat V5000 MATRIX eVTOL.",
+      "you": "Knowing which firms are scaling production reveals capacity growth and competitive pressure",
+      "ref": "u-20261216-catl-s-350wh-kg-condensed-battery-powers-autofligh"
+    },
+    {
+      "tag": "Policy & Regulation",
+      "h": "EV battery supply chains need stronger safety standards, localisation and industry collaboration, say expert..",
+      "what": "EV battery supply chains need stronger safety standards, localisation and industry collaboration, say expert..",
+      "you": "Policy shapes investment, pricing and market entry",
+      "ref": "u-20261218-ev-battery-supply-chains-need-stronger-safety-stan"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "",
+    "why": ""
+  },
+  "auto": true
+}

@@ -1,0 +1,54 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: Electrek
+    url: https://electrek.co/feed/
+    tier: news
+  - name: U.S. DOE Office of Energy Efficiency & Renewable Energy
+    url: https://www.energy.gov/rss
+    tier: research
+  - name: International Council on Clean Transportation
+    url: https://theicct.org/feed/
+    tier: research
+  - name: "Google News: Battery Manufacturers"
+    googleNews: CATL OR "LG Energy Solution" OR Panasonic OR "Samsung SDI" OR Northvolt
+    tier: news
+    lang: en-US
+  - name: "Google News: Raw Materials"
+    googleNews: '"Lithium carbonate" OR "Nickel sulfate" OR "Cobalt hydroxide" OR "Graphite anode" OR "Lithium supply"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Battery Prices"
+    googleNews: $/kWh OR "battery cost per kWh" OR "price drop" OR "cost reduction" OR "price forecast"
+    tier: news
+    lang: en-US
+  - name: "Google News: Supply Chain Logistics"
+    googleNews: '"cell shipping" OR "battery plant logistics" OR "port delays" OR "freight rates" OR "supply bottleneck"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Recycling & Second Life"
+    googleNews: '"battery recycling" OR "second‑life use" OR "recycled cathode" OR "circular economy" OR "recycling capacity"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Technology Innovations"
+    googleNews: '"solid‑state battery" OR "silicon anode" OR lithium‑sulfur OR "fast charging" OR "energy density"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Policy & Regulation"
+    googleNews: '"EU battery regulation" OR "US Inflation Reduction Act" OR "subsidy for batteries" OR "emissions standards" OR "safety standards"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Market Demand"
+    googleNews: '"EV sales forecast" OR "fleet electrification" OR "bus battery demand" OR "truck battery demand" OR "consumer EV adoption"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Investment & Funding"
+    googleNews: '"battery venture capital" OR "IPO battery company" OR "private equity battery" OR "government funding battery" OR "R&D grant"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Safety & Standards"
+    googleNews: '"thermal runaway" OR "battery fire incident" OR "safety test" OR "UL 2580" OR "ISO 26262"'
+    tier: news
+    lang: en-US

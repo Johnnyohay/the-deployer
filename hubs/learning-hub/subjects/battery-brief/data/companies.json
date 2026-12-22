@@ -1,0 +1,259 @@
+[
+  {
+    "id": "tesla-inc",
+    "name": "Tesla, Inc.",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "batterymanufacturers",
+      "marketdemand",
+      "investmentfunding"
+    ],
+    "about": "Tesla is a leading EV maker and operates the Gigafactory Nevada producing lithium‑ion cells for its vehicles.",
+    "aliases": [
+      "Tesla",
+      "TSLA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "contemporary-amperex-technology-co-ltd",
+    "name": "Contemporary Amperex Technology Co. Ltd.",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "batterymanufacturers",
+      "rawmaterials",
+      "supplychainlogistics",
+      "investmentfunding"
+    ],
+    "about": "CATL is the world’s largest lithium‑ion battery supplier for EVs, sourcing lithium and nickel globally.",
+    "aliases": [
+      "CATL"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "lg-energy-solution",
+    "name": "LG Energy Solution",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "batterymanufacturers",
+      "rawmaterials",
+      "technologyinnovations",
+      "supplychainlogistics"
+    ],
+    "about": "LGES produces EV batteries and operates multiple plants in South Korea, Poland, and the US.",
+    "aliases": [
+      "LGES",
+      "LG Energy Solution"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "panasonic-corporation",
+    "name": "Panasonic Corporation",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "batterymanufacturers",
+      "technologyinnovations",
+      "supplychainlogistics"
+    ],
+    "about": "Panasonic partners with Tesla at the Nevada Gigafactory, supplying cylindrical 2170 cells.",
+    "aliases": [
+      "Panasonic"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "northvolt-ab",
+    "name": "Northvolt AB",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "batterymanufacturers",
+      "rawmaterials",
+      "recyclingsecondlife",
+      "investmentfunding"
+    ],
+    "about": "Northvolt builds sustainable lithium‑ion factories in Sweden and plans a closed‑loop recycling plant.",
+    "aliases": [
+      "Northvolt"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "lithium-carbonate",
+    "name": "Lithium carbonate",
+    "kind": "material",
+    "type": "Material",
+    "sectors": [
+      "rawmaterials",
+      "batteryprices",
+      "supplychainlogistics",
+      "safetystandards"
+    ],
+    "about": "Lithium carbonate is a primary cathode material for lithium‑ion batteries, with prices driven by Chilean and Australian mines.",
+    "aliases": [
+      "Li2CO3"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "class-1-nickel",
+    "name": "Class 1 Nickel",
+    "kind": "material",
+    "type": "Material",
+    "sectors": [
+      "rawmaterials",
+      "batteryprices",
+      "supplychainlogistics",
+      "policyregulation"
+    ],
+    "about": "High‑purity Class 1 nickel is essential for NMC cathodes, sourced mainly from Indonesia and the Philippines.",
+    "aliases": [
+      "Nickel"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "cobalt-sulfate",
+    "name": "Cobalt sulfate",
+    "kind": "material",
+    "type": "Material",
+    "sectors": [
+      "rawmaterials",
+      "supplychainlogistics",
+      "safetystandards",
+      "policyregulation"
+    ],
+    "about": "Cobalt sulfate is used in NCA/NMC cathodes, with supply risk concentrated in the Democratic Republic of Congo.",
+    "aliases": [
+      "Cobalt"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "tesla-gigafactory-berlin",
+    "name": "Tesla Gigafactory Berlin",
+    "kind": "plant",
+    "type": "Plant",
+    "sectors": [
+      "batterymanufacturers",
+      "supplychainlogistics",
+      "technologyinnovations",
+      "marketdemand"
+    ],
+    "about": "The Berlin Gigafactory produces 4680 cells for European EVs, reducing reliance on Asian imports.",
+    "aliases": [
+      "Gigafactory Berlin"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "lg-energy-solution-battery-plant-in-poland",
+    "name": "LG Energy Solution Battery Plant in Poland",
+    "kind": "plant",
+    "type": "Plant",
+    "sectors": [
+      "batterymanufacturers",
+      "supplychainlogistics",
+      "investmentfunding",
+      "safetystandards"
+    ],
+    "about": "The Wrocław plant supplies EV batteries to European OEMs and includes an on‑site recycling line.",
+    "aliases": [
+      "LGES Poland"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "us-inflation-reduction-act",
+    "name": "US Inflation Reduction Act",
+    "kind": "policy",
+    "type": "Policy",
+    "sectors": [
+      "policyregulation",
+      "investmentfunding",
+      "rawmaterials",
+      "supplychainlogistics"
+    ],
+    "about": "The IRA provides tax credits for EVs assembled with North American‑sourced battery components, reshaping supply chains.",
+    "aliases": [
+      "IRA",
+      "Inflation Reduction Act"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "european-battery-alliance",
+    "name": "European Battery Alliance",
+    "kind": "policy",
+    "type": "Policy",
+    "sectors": [
+      "policyregulation",
+      "investmentfunding",
+      "recyclingsecondlife",
+      "technologyinnovations"
+    ],
+    "about": "The EBA coordinates EU funding to build a competitive battery value chain and recycling network.",
+    "aliases": [
+      "EBA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "solid-state-battery-technology",
+    "name": "Solid‑state battery technology",
+    "kind": "technology",
+    "type": "Technology",
+    "sectors": [
+      "technologyinnovations",
+      "safetystandards",
+      "batteryprices",
+      "marketdemand"
+    ],
+    "about": "Solid‑state batteries replace liquid electrolyte with solid ceramic, promising higher energy density and safety.",
+    "aliases": [
+      "Solid‑state batteries"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "advanced-battery-recycling",
+    "name": "Advanced battery recycling",
+    "kind": "technology",
+    "type": "Technology",
+    "sectors": [
+      "recyclingsecondlife",
+      "rawmaterials",
+      "supplychainlogistics",
+      "safetystandards"
+    ],
+    "about": "Hydrometallurgical processes recover lithium, nickel, and cobalt from spent EV batteries for reuse.",
+    "aliases": [
+      "Battery recycling",
+      "Recycling tech"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "asia-pacific-region",
+    "name": "Asia Pacific region",
+    "kind": "region",
+    "type": "Region",
+    "sectors": [
+      "rawmaterials",
+      "supplychainlogistics",
+      "marketdemand",
+      "investmentfunding"
+    ],
+    "about": "Asia Pacific dominates global lithium‑ion battery production, hosting key miners, manufacturers, and demand centers.",
+    "aliases": [
+      "APAC"
+    ],
+    "latest": ""
+  }
+]
