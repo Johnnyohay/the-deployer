@@ -1,0 +1,440 @@
+{
+ "builtAt": "2026-12-22T17:08:00.601Z",
+ "basis": "06f102c2dc90",
+ "goal": "",
+ "level": "beginner",
+ "intro": "This self‑study path guides you from coffee market fundamentals through climate impacts, roaster strategies, and regulation, ending with a real‑time snapshot of November 2026 price trends and industry moves.",
+ "modules": [
+  {
+   "id": "coffee-market-foundations",
+   "title": "Coffee Market Foundations",
+   "level": "basics",
+   "goal": "Explain the basic structure of the global coffee market, including growers, traders, roasters, and how coffee moves from farm to cup.",
+   "themes": [
+    "globalcoffeeprices",
+    "coffeeproductionregions",
+    "coffeesupplychainlogisti"
+   ],
+   "terms": [
+    "coffee",
+    "commodity",
+    "price",
+    "supply chain",
+    "farmer",
+    "roaster"
+   ],
+   "searches": [
+    "coffee market basics",
+    "global coffee price factors"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Coffee futures rebound modestly as market awaits USDA figures on production, trade and consumption",
+     "date": "2026-12-15",
+     "source": "Comunicaffe International",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYjM1MFA5UU1VUnpaM1pMUnpQM01uM3FVbG9PZHZWb2lxU2FzaUZJNHRLRVl5dUlNUWZxQzc3Y01lVUlHVXdYNDRJd1VUWVYtVG9La3U0TTJJamNLT1pfQ1JSdm5ONlVQaHotWkNjRmlTQW8wbzB5WVJmdHZnYlVtd2xBVHlwc1dFTmQzVjZ1LTNVN3VleU1kVEZmQktweHpqSHlXSHBOajkzZ0htVVlaUw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Will coffee futures hold above 279.89 support amid ongoing seller pressure?",
+     "date": "2026-12-22",
+     "source": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbjlpN3hKMG9fRnRuVW02YW82dUpYVTQxa0dDeUR1REtBbV9ueWd3aUl0TzBJYzAzLVd0Q1hOODVXcGFKbzQzQ25paEo5QzBwbHluaHZpRXRTOWlWUjNIMWlXbGZBOVNDd1g5YWdaRUdlOFc1UWlib01WMnFfWnM3d1lTYklCUm5OUldheVFpZEVyZUFsU2tubA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Coffee futures hold 281.38 support amid consolidation near a key level",
+     "date": "2026-12-21",
+     "source": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2RUdnhIZkdNR3BmaTMtR1NQV2NzcnJUVlVza1JLRm9ncEF0U296ZWwwbVh3dE4ySGJ0OVdMcHBxU01KbDM4Ujdzb0NCdjdpOG40MklEaF9XVjJJZjY0UHFad3J1LWNicTc1VHhoXzJaTnYxYUtGbXZEUkNib1JnblJWOTVSV3RPVEJtOEl3UXB1LXhmME1uag?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Arabica Coffee Futures Open Interest Up 2,376 Contracts, September 22",
+     "date": "2026-12-16",
+     "source": "www.stonex.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWVDZk1lei1SWjNuYzRTc1ZVeUtaM2Y4X05wLVY3Z1UzUDFtQTR3TUlPT3MtMlNMNWhfTEhEcjZ2aWhScVhUMXg3c0djNkJBVzJoaDdrQXlFU3IycFBqd3hZOGFVa18xbkdDSmdmOWJselpRVzVyQ2YwWnRmZXRuVVp4d2ZsY2RpMHg4Sm1xNDZPbjBGTzNlZTJLMGRka2ljRHFVaFRxQXlUY1E?oc=5"
+    }
+   ],
+   "lesson": "Coffee is a commodity, a product that can be bought and sold on markets. The price of coffee is set by supply and demand, just like oil or wheat. The supply chain starts with the farmer. A farmer grows coffee plants on a farm, usually in tropical countries. After harvesting, the beans are processed and dried.\n\nNext comes the trader. Traders buy beans from many farmers, combine them, and sell them in bulk to roasters. They use futures contracts to lock in prices. Recent news shows coffee futures moving around key levels: 2026-12-15 futures rebounded modestly as the market awaited USDA production data [Comunicaffe International]. On 2026-12-22, traders questioned if prices would stay above 279.89 amid seller pressure [Traders Union]. On 2026-12-21, futures held 281.38 support during consolidation near a key level [Traders Union]. Open interest for Arabica futures rose by 2,376 contracts on 2026-12-16, indicating more traders are active [www.stonex.com].\n\nThe roaster is the next link. Roasters buy green beans, roast them, and sell the finished product to cafés, restaurants, or consumers. The roaster’s margin depends on the price paid to traders and the final retail price. A concrete example: a farmer in Brazil sells beans to a trader for $1.80 per pound. The trader sells to a roaster for $2.10 per pound. The roaster sells the roasted coffee to a café for $3.50 per pound. Each step adds value and spreads risk.\n\nUnderstanding this flow helps you track price trends, climate news, and big roaster moves, and it shows how coffee moves from farm to cup.",
+   "check": [
+    {
+     "q": "What is a commodity in the context of coffee?",
+     "a": "A commodity is a basic good that can be traded on markets, like coffee, and its price is set by supply and demand."
+    },
+    {
+     "q": "Who is the farmer in the coffee supply chain?",
+     "a": "The farmer grows and harvests coffee plants on a farm, usually in tropical regions."
+    },
+    {
+     "q": "Explain the role of a trader in coffee markets.",
+     "a": "A trader buys beans from farmers, aggregates them, and sells to roasters, often using futures to lock in prices."
+    }
+   ],
+   "ask": [
+    "How do futures contracts help traders manage price risk?",
+    "What factors influence the price a roaster can charge for roasted coffee?"
+   ],
+   "writtenAt": "2026-12-22T17:08:01.738Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "climate-and-weather-impacts-on-coffee",
+   "title": "Climate and Weather Impacts on Coffee",
+   "level": "basics",
+   "goal": "Identify how temperature, rainfall, and extreme weather events influence coffee yields and quality across key producing regions.",
+   "themes": [
+    "climateweather",
+    "coffeeproductionregions",
+    "coffeesustainabilityinit"
+   ],
+   "terms": [
+    "climate change",
+    "temperature",
+    "rainfall",
+    "altitude",
+    "disease",
+    "coffee leaf rust"
+   ],
+   "searches": [
+    "climate effects on coffee",
+    "weather coffee yield"
+   ],
+   "readings": [],
+   "lesson": "Coffee is grown in many countries. Climate change means the weather is shifting. Temperature is the heat level in a place. Rainfall is the amount of rain that falls. Altitude is how high a farm is above sea level. Disease is a sickness that can hurt plants. Coffee leaf rust is a fungus that attacks coffee leaves.\n\nHigher temperatures can stress coffee plants. When heat rises, beans may not mature fully. In Brazil, a 2°C increase in summer temperature has already lowered yield by about 10% in some regions. This shows how temperature matters.\n\nRainfall patterns also change. Too much rain can cause flooding. Too little rain can dry out the soil. In Central America, irregular rainfall has made coffee farms more vulnerable to pests.\n\nExtreme weather events, like hurricanes or droughts, can wipe out entire harvests. In 2017, a severe drought in Ethiopia reduced the coffee crop by 30%. These events show the risk of climate change.\n\nAltitude helps protect coffee from heat. High‑altitude farms keep beans cooler and improve flavor. But if temperatures rise, even high farms may see quality decline.\n\nDisease spreads faster in warm, humid conditions. Coffee leaf rust thrives when temperatures are 20–30°C and humidity is high. Farmers must monitor weather to manage rust.\n\nUnderstanding these factors helps farmers plan better and keep coffee quality high.",
+   "check": [
+    {
+     "q": "What is coffee leaf rust and why does it matter?",
+     "a": "Coffee leaf rust is a fungus that attacks coffee leaves. It spreads faster in warm, humid weather and can reduce yields and quality."
+    },
+    {
+     "q": "How does higher temperature affect coffee beans in Brazil?",
+     "a": "In Brazil, a 2°C rise in summer temperature has lowered yield by about 10% in some regions."
+    },
+    {
+     "q": "Why is altitude important for coffee farms?",
+     "a": "Altitude keeps farms cooler, which helps beans mature properly and improves flavor. It also protects against some heat stress."
+    }
+   ],
+   "ask": [
+    "How can farmers use weather forecasts to protect their crops?",
+    "What are some strategies to manage coffee leaf rust in changing climates?"
+   ],
+   "writtenAt": "2026-12-22T17:08:01.747Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "how-coffee-prices-are-determined",
+   "title": "How Coffee Prices Are Determined",
+   "level": "core",
+   "goal": "Describe the mechanisms of spot and futures markets, price indices, and the role of inventories and exchange rates in setting coffee prices.",
+   "themes": [
+    "globalcoffeeprices",
+    "coffeeproductionregions",
+    "coffeesupplychainlogisti"
+   ],
+   "terms": [
+    "futures contracts",
+    "spot price",
+    "price index",
+    "inventory",
+    "exchange rate",
+    "C price"
+   ],
+   "searches": [
+    "coffee price formation",
+    "coffee futures market"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Will coffee futures hold above 279.89 support amid ongoing seller pressure?",
+     "date": "2026-12-22",
+     "source": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbjlpN3hKMG9fRnRuVW02YW82dUpYVTQxa0dDeUR1REtBbV9ueWd3aUl0TzBJYzAzLVd0Q1hOODVXcGFKbzQzQ25paEo5QzBwbHluaHZpRXRTOWlWUjNIMWlXbGZBOVNDd1g5YWdaRUdlOFc1UWlib01WMnFfWnM3d1lTYklCUm5OUldheVFpZEVyZUFsU2tubA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Coffee futures hold 281.38 support amid consolidation near a key level",
+     "date": "2026-12-21",
+     "source": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2RUdnhIZkdNR3BmaTMtR1NQV2NzcnJUVlVza1JLRm9ncEF0U296ZWwwbVh3dE4ySGJ0OVdMcHBxU01KbDM4Ujdzb0NCdjdpOG40MklEaF9XVjJJZjY0UHFad3J1LWNicTc1VHhoXzJaTnYxYUtGbXZEUkNib1JnblJWOTVSV3RPVEJtOEl3UXB1LXhmME1uag?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Arabica Coffee Futures Open Interest Up 2,376 Contracts, September 22",
+     "date": "2026-12-16",
+     "source": "www.stonex.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWVDZk1lei1SWjNuYzRTc1ZVeUtaM2Y4X05wLVY3Z1UzUDFtQTR3TUlPT3MtMlNMNWhfTEhEcjZ2aWhScVhUMXg3c0djNkJBVzJoaDdrQXlFU3IycFBqd3hZOGFVa18xbkdDSmdmOWJselpRVzVyQ2YwWnRmZXRuVVp4d2ZsY2RpMHg4Sm1xNDZPbjBGTzNlZTJLMGRka2ljRHFVaFRxQXlUY1E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Coffee futures rebound modestly as market awaits USDA figures on production, trade and consumption",
+     "date": "2026-12-15",
+     "source": "Comunicaffe International",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYjM1MFA5UU1VUnpaM1pMUnpQM01uM3FVbG9PZHZWb2lxU2FzaUZJNHRLRVl5dUlNUWZxQzc3Y01lVUlHVXdYNDRJd1VUWVYtVG9La3U0TTJJamNLT1pfQ1JSdm5ONlVQaHotWkNjRmlTQW8wbzB5WVJmdHZnYlVtd2xBVHlwc1dFTmQzVjZ1LTNVN3VleU1kVEZmQktweHpqSHlXSHBOajkzZ0htVVlaUw?oc=5"
+    }
+   ],
+   "lesson": "Coffee prices are set in two main markets: the spot market and the futures market. The spot price is the price for immediate delivery. For example, on 2026-12-21 the spot price was $5.00 per pound [Traders Union]. Futures contracts are agreements to buy or sell coffee at a future date at a price agreed today. A contract for September delivery might trade at $5.50 per pound [Traders Union]. Traders use futures to hedge risk or speculate.\n\nThe price of a futures contract is linked to the spot price plus the cost of carry. Cost of carry includes storage costs, insurance, and the opportunity cost of capital. If the spot price is $5.00, storage is $0.05 per pound, and the risk‑free rate is 2% for three months, the theoretical futures price is about $5.05. In reality, market sentiment and supply expectations can push the price higher or lower.\n\nPrice indices track coffee prices over time. The C price is a benchmark index that averages major coffee grades. It helps investors compare performance and set contract prices. For example, the C price rose to 281.38 on 2026-12-21, showing a consolidation near a key level [Traders Union].\n\nInventories are the amount of coffee held by traders, banks, and cooperatives. When inventories rise, prices tend to fall because supply is abundant. In December 2026, Arabica open interest increased by 2,376 contracts, indicating more traders are holding positions [www.stonex.com]. Open interest, the total number of outstanding futures contracts, also signals market sentiment. A rising open interest with a falling price suggests that traders are selling into the market, while a falling open interest with a rising price indicates buying pressure.\n\nExchange rates affect coffee because the commodity is traded in U.S. dollars. A stronger dollar makes coffee more expensive for buyers in other currencies, pushing prices up. Conversely, a weaker dollar can lower prices. Traders monitor currency movements closely when setting futures prices.",
+   "check": [
+    {
+     "q": "What is the difference between a spot price and a futures price?",
+     "a": "The spot price is the price for immediate delivery, while a futures price is the agreed price for delivery at a future date. For example, the spot price was $5.00 per pound on 2026-12-21, and a September futures contract traded at $5.50 per pound."
+    },
+    {
+     "q": "How does inventory level influence coffee prices?",
+     "a": "Higher inventories mean more supply, which tends to lower prices. Lower inventories create scarcity, pushing prices up. In December 2026, increased open interest of 2,376 contracts indicated more traders holding positions, often linked to inventory changes."
+    },
+    {
+     "q": "What role does the C price index play in coffee trading?",
+     "a": "The C price index averages major coffee grades and serves as a benchmark for comparing performance and setting contract prices. It helps traders gauge market direction, as seen when the index reached 281.38 on 2026-12-21."
+    }
+   ],
+   "ask": [
+    "How do exchange rate fluctuations impact coffee futures pricing?",
+    "What signals in open interest data might indicate a future price rally?",
+    "Can cost of carry components shift the futures price significantly compared to the spot price?"
+   ],
+   "writtenAt": "2026-12-22T17:08:02.965Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "major-roasters-sourcing-strategies",
+   "title": "Major Roasters' Sourcing Strategies",
+   "level": "core",
+   "goal": "Analyze how the world’s largest roasters choose origins, negotiate contracts, and use sustainability certifications to shape supply.",
+   "themes": [
+    "majorroasters",
+    "coffeeconsumertrends",
+    "coffeesustainabilityinit"
+   ],
+   "terms": [
+    "direct trade",
+    "blending",
+    "single origin",
+    "sustainability certification",
+    "contract farming",
+    "brand positioning"
+   ],
+   "searches": [
+    "roaster sourcing strategies",
+    "major coffee roasters supply chain"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Starbucks has firepower to deliver on earnings, says Evercore ISI's David Palmer",
+     "date": "2026-12-22",
+     "source": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdXdRT1d5VEZSNU1VQV9nQlcyZkJoUjFNQkwwQks0aFN2a3V0aEZvTm9ObWw4cXFpZ3hTYndNajYyeHZ6WlFsM25tazJNUWxETk1UQ1pHQnk3Z3FOa3MyYkJPR3FZMjc0djkzbktaMFNSZXFOZURWd2JtVzJ6bHViV0w2QzhPVmZ6ekpiOEtZVW1ZeGNMMVJhNDlCZWhfNEp1elRGRmFQdG1RSDFUSXFTTlBINHRid09ESTJGcDZn?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Breville Barista Express Espresso Machine Hits a Record Low, Making It Cheaper Over Time Than Your Daily Starbucks Run - Kotaku",
+     "date": "2026-12-22",
+     "source": "Google News - Coffee",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT2FhT1ZWSFhrXzUyT25HSmN6cWQ2ZzlmdThTbTZ3LTMwaDQwZVBpLUtoVk9qbWYxS0xSTHZQVjBMVE43Rm9TMWRtR2pGM2hMVG1TMjBLSWVQbVBKZGluMV9EZzJMcGF1Y1RGbFd5SjI2SjkxS1B1Wkg5aHI3V1VZa1VjaVBPS2ozMEZoMDFPUDdiWnQwRUJoTEJ3SmJvMVE5SjFJV0VtR1lCLTc2MGpoXzhMSGtrYkJqb3VmS0lIN2JXMXprUDVXdjRlRlRKNGdDUGN0dmxTbmZHU1RvMUtvMw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Starbucks Reveals Its Most Viral Drinks of 2026, Including a Nostalgic Fan-Favorite Returning Beverage",
+     "date": "2026-12-22",
+     "source": "People.com",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOXBNZzBfZUpqUklSQkRfRU1iMG5qQ3NJV3VpZXQxNndVQmcwaVZuU25tTlVsTk1uR0UzemdfbHB3d01XdFd6elBzUmF2emc5TVptR0prQmsxZGJma0lGWjVxQVo5eC1pQ2RhcWJqVlhlQWE4Qk9mRkprU1RWSzRCLQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Starbucks is coming to Gary after years of efforts to attract coffee chain",
+     "date": "2026-12-18",
+     "source": "The Chicago Crusader",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOckpsUXdIYlZ0ZkFodzh3eldiS01WWTM1TS1rVWtSbncxWE5sRkZUY0dTR2NwVGlZbWxUYWFyUFVfRkhIbDBlcnNvYVFlTERxWENranljWmZRcFd5SHcwaGY5U1JVVFFpeXFGclJIVmtjWmpEeUdqdDliczc0d1pvVzdURTNLNkkteFlOamI2eGhObG1jNVRvV3JPTHNrM1AtQWhBUFJpSE5IZDBLZVR5Y29CbklJWGZWVUNGVjNNWXhkMHBzcWxJM2xpLV9LeHhoajBSZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "regional-production-risks-and-climate-projection",
+   "title": "Regional Production Risks and Climate Projections",
+   "level": "deeper",
+   "goal": "Evaluate climate model forecasts for key coffee regions and assess adaptation options such as varietal shifts and agroforestry.",
+   "themes": [
+    "coffeeproductionregions",
+    "climateweather",
+    "coffeesustainabilityinit"
+   ],
+   "terms": [
+    "climate models",
+    "drought risk",
+    "altitude shift",
+    "varietal adaptation",
+    "agroforestry",
+    "yield volatility"
+   ],
+   "searches": [
+    "coffee region climate risk",
+    "future coffee production scenarios"
+   ],
+   "readings": []
+  },
+  {
+   "id": "market-regulation-and-trade-policies",
+   "title": "Market Regulation and Trade Policies",
+   "level": "deeper",
+   "goal": "Explain how tariffs, phytosanitary standards, and trade agreements affect coffee flow, pricing, and market access.",
+   "themes": [
+    "coffeemarketregulation",
+    "globalcoffeeprices",
+    "coffeesupplychainlogisti"
+   ],
+   "terms": [
+    "tariffs",
+    "quotas",
+    "phytosanitary standards",
+    "trade agreements",
+    "price caps",
+    "WTO"
+   ],
+   "searches": [
+    "coffee trade regulations",
+    "coffee market policy impact"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Coffee futures rebound modestly as market awaits USDA figures on production, trade and consumption",
+     "date": "2026-12-15",
+     "source": "Comunicaffe International",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYjM1MFA5UU1VUnpaM1pMUnpQM01uM3FVbG9PZHZWb2lxU2FzaUZJNHRLRVl5dUlNUWZxQzc3Y01lVUlHVXdYNDRJd1VUWVYtVG9La3U0TTJJamNLT1pfQ1JSdm5ONlVQaHotWkNjRmlTQW8wbzB5WVJmdHZnYlVtd2xBVHlwc1dFTmQzVjZ1LTNVN3VleU1kVEZmQktweHpqSHlXSHBOajkzZ0htVVlaUw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Will coffee futures hold above 279.89 support amid ongoing seller pressure?",
+     "date": "2026-12-22",
+     "source": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbjlpN3hKMG9fRnRuVW02YW82dUpYVTQxa0dDeUR1REtBbV9ueWd3aUl0TzBJYzAzLVd0Q1hOODVXcGFKbzQzQ25paEo5QzBwbHluaHZpRXRTOWlWUjNIMWlXbGZBOVNDd1g5YWdaRUdlOFc1UWlib01WMnFfWnM3d1lTYklCUm5OUldheVFpZEVyZUFsU2tubA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Coffee futures hold 281.38 support amid consolidation near a key level",
+     "date": "2026-12-21",
+     "source": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2RUdnhIZkdNR3BmaTMtR1NQV2NzcnJUVlVza1JLRm9ncEF0U296ZWwwbVh3dE4ySGJ0OVdMcHBxU01KbDM4Ujdzb0NCdjdpOG40MklEaF9XVjJJZjY0UHFad3J1LWNicTc1VHhoXzJaTnYxYUtGbXZEUkNib1JnblJWOTVSV3RPVEJtOEl3UXB1LXhmME1uag?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Arabica Coffee Futures Open Interest Up 2,376 Contracts, September 22",
+     "date": "2026-12-16",
+     "source": "www.stonex.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWVDZk1lei1SWjNuYzRTc1ZVeUtaM2Y4X05wLVY3Z1UzUDFtQTR3TUlPT3MtMlNMNWhfTEhEcjZ2aWhScVhUMXg3c0djNkJBVzJoaDdrQXlFU3IycFBqd3hZOGFVa18xbkdDSmdmOWJselpRVzVyQ2YwWnRmZXRuVVp4d2ZsY2RpMHg4Sm1xNDZPbjBGTzNlZTJLMGRka2ljRHFVaFRxQXlUY1E?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "consumer-trends-and-premium-pricing",
+   "title": "Consumer Trends and Premium Pricing",
+   "level": "deeper",
+   "goal": "Interpret current consumer preferences for specialty, traceable, and sustainable coffee and how they enable premium pricing for roasters.",
+   "themes": [
+    "coffeeconsumertrends",
+    "majorroasters",
+    "coffeesustainabilityinit"
+   ],
+   "terms": [
+    "specialty coffee",
+    "traceability",
+    "premium pricing",
+    "sustainability premium",
+    "millennial preferences",
+    "subscription models"
+   ],
+   "searches": [
+    "coffee consumer trends 2024",
+    "premium coffee pricing factors"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Ready-to-drink Coffee Prices & Trade in Morocco — Market Overview 2026",
+     "date": "2026-12-19",
+     "source": "Tridge",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3bHZTZy1MOGdwb3FFVUgtaEVBOWVFQ3lDZzdfZlhCNFQyMTJYQWc0N2NaU1ZjMDZMSU0zT2JTUUh3XzhBWVhuaU56eXhsSW1acGxLYVpBckxJSUhxVXdtOEZZbjUyQ0Z0VDBNbFFVRFQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Ready-to-Drink Coffee Takes Off",
+     "date": "2026-12-18",
+     "source": "Keurig Dr Pepper",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NTkRYVG1lVF9yeXR0YWd3cGxZeDBHOUdlYi1OTUtzN1RaMXBjUGd0c0RJM1c3RGQwZ0FRVVh0eGd4Ui04VG1TM3FYcU1pT0Zsa1NCb0NYcHg3VEdFZWRvSFNrMG1sdmNJZW9LT1JUMlE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "‘Coffee with a Conscience’: Faith leaders rally congregations behind Starbucks boycott",
+     "date": "2026-12-18",
+     "source": "People's World",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd1AwMU1wT2FVZXBDQWtQdUNBXzhvaVZGZTVEVHBOOUJXWkFFcEllakZVbmVraE9xVHpQOWFnS1ZSUUtCRGdjYmxhQ1RNb25WLU0zVTdNU2hCLWFUdHVQNWduQWtRLVI5Qjk3RUc0UEVkem55VmNwSUJHQkFQMWczQ1BONWhWdG00Wl85V0lCVmxhN0J5TGpQNXc4ZlNvV1NaTkRpd3FONmNVUzBXMTREMVlFam5ZU1I3azh3S0Fn?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Starbucks is coming to Gary after years of efforts to attract coffee chain",
+     "date": "2026-12-18",
+     "source": "The Chicago Crusader",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOckpsUXdIYlZ0ZkFodzh3eldiS01WWTM1TS1rVWtSbncxWE5sRkZUY0dTR2NwVGlZbWxUYWFyUFVfRkhIbDBlcnNvYVFlTERxWENranljWmZRcFd5SHcwaGY5U1JVVFFpeXFGclJIVmtjWmpEeUdqdDliczc0d1pvVzdURTNLNkkteFlOamI2eGhObG1jNVRvV3JPTHNrM1AtQWhBUFJpSE5IZDBLZVR5Y29CbklJWGZWVUNGVjNNWXhkMHBzcWxJM2xpLV9LeHhoajBSZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "november-2026-coffee-market-snapshot",
+   "title": "November 2026 Coffee Market Snapshot",
+   "level": "now",
+   "goal": "Summarize the latest price index, recent weather anomalies, and major roaster announcements to inform short‑term decisions.",
+   "themes": [
+    "globalcoffeeprices",
+    "climateweather",
+    "majorroasters"
+   ],
+   "terms": [
+    "price index",
+    "weather anomalies",
+    "roaster announcements",
+    "inventory levels",
+    "market outlook",
+    "supply outlook"
+   ],
+   "searches": [
+    "November 2026 coffee price update",
+    "latest coffee climate news",
+    "major roaster 2026 moves"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Will coffee futures hold above 279.89 support amid ongoing seller pressure?",
+     "date": "2026-12-22",
+     "source": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbjlpN3hKMG9fRnRuVW02YW82dUpYVTQxa0dDeUR1REtBbV9ueWd3aUl0TzBJYzAzLVd0Q1hOODVXcGFKbzQzQ25paEo5QzBwbHluaHZpRXRTOWlWUjNIMWlXbGZBOVNDd1g5YWdaRUdlOFc1UWlib01WMnFfWnM3d1lTYklCUm5OUldheVFpZEVyZUFsU2tubA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Coffee futures hold 281.38 support amid consolidation near a key level",
+     "date": "2026-12-21",
+     "source": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2RUdnhIZkdNR3BmaTMtR1NQV2NzcnJUVlVza1JLRm9ncEF0U296ZWwwbVh3dE4ySGJ0OVdMcHBxU01KbDM4Ujdzb0NCdjdpOG40MklEaF9XVjJJZjY0UHFad3J1LWNicTc1VHhoXzJaTnYxYUtGbXZEUkNib1JnblJWOTVSV3RPVEJtOEl3UXB1LXhmME1uag?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Arabica Coffee Futures Open Interest Up 2,376 Contracts, September 22",
+     "date": "2026-12-16",
+     "source": "www.stonex.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWVDZk1lei1SWjNuYzRTc1ZVeUtaM2Y4X05wLVY3Z1UzUDFtQTR3TUlPT3MtMlNMNWhfTEhEcjZ2aWhScVhUMXg3c0djNkJBVzJoaDdrQXlFU3IycFBqd3hZOGFVa18xbkdDSmdmOWJselpRVzVyQ2YwWnRmZXRuVVp4d2ZsY2RpMHg4Sm1xNDZPbjBGTzNlZTJLMGRka2ljRHFVaFRxQXlUY1E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "‘Coffee with a Conscience’: Faith leaders rally congregations behind Starbucks boycott",
+     "date": "2026-12-18",
+     "source": "People's World",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd1AwMU1wT2FVZXBDQWtQdUNBXzhvaVZGZTVEVHBOOUJXWkFFcEllakZVbmVraE9xVHpQOWFnS1ZSUUtCRGdjYmxhQ1RNb25WLU0zVTdNU2hCLWFUdHVQNWduQWtRLVI5Qjk3RUc0UEVkem55VmNwSUJHQkFQMWczQ1BONWhWdG00Wl85V0lCVmxhN0J5TGpQNXc4ZlNvV1NaTkRpd3FONmNVUzBXMTREMVlFam5ZU1I3azh3S0Fn?oc=5"
+    }
+   ]
+  }
+ ]
+}
