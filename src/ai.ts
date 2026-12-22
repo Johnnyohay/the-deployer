@@ -23,10 +23,10 @@ const GROQ: Record<Tier, string[]> = {
   smart: ["openai/gpt-oss-120b", "openai/gpt-oss-20b"],
   fast: ["openai/gpt-oss-20b", "llama-3.1-8b-instant", "openai/gpt-oss-120b"],
 };
-// Fast tasks on the cheap fast model; smart tasks (drafting, the curator, Ask) on the flagship,
-// then the fast model. XAI_MODEL / XAI_SMART_MODEL change them.
+// Every task on Grok's fast model: the flagship (grok-4.7) took 3-4 minutes a draft step against
+// seconds, at ten times the price. XAI_SMART_MODEL puts the flagship back on smart tasks.
 const GROK: Record<Tier, string[]> = {
-  smart: [env("XAI_SMART_MODEL") ?? "grok-4.7", env("XAI_MODEL") ?? "grok-4-1-fast-non-reasoning"],
+  smart: [env("XAI_SMART_MODEL") ?? env("XAI_MODEL") ?? "grok-4-1-fast-non-reasoning"],
   fast: [env("XAI_MODEL") ?? "grok-4-1-fast-non-reasoning"],
 };
 const GEMINI: Record<Tier, string[]> = { smart: ["gemini-2.5-flash"], fast: ["gemini-2.5-flash-lite", "gemini-2.5-flash"] };

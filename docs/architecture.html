@@ -281,7 +281,7 @@ rows('ph',[
 
 /* ---------- AI ---------- */
 rows('aimod',[
- ['0. Grok (xAI)','Does every task when the secret XAI_API_KEY is set. Fast tasks: grok-4-1-fast-non-reasoning. Drafting, curator, Ask: grok-4.7, then the fast model. Hard cap: XAI_MAX_TOKENS a run (150,000); then Groq answers'],
+ ['0. Grok (xAI)','Does every task when the secret XAI_API_KEY is set. Every task: grok-4-1-fast-non-reasoning. Hard cap: XAI_MAX_TOKENS a run (150,000); then Groq answers'],
  ['1. Groq','Free tier, key GROQ_API_KEY (GitHub secret). Smart tasks: openai/gpt-oss-120b, then gpt-oss-20b. Fast tasks: gpt-oss-20b, llama-3.1-8b-instant, gpt-oss-120b'],
  ['2. Gemini','Optional, GEMINI_API_KEY. Not set'],
  ['3. Any OpenAI-compatible','Optional, DEPLOYER_AI_URL. Not set'],
