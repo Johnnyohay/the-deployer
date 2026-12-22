@@ -1,0 +1,41 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: "Google News: Crops"
+    googleNews: wheat OR corn OR rice OR soybean OR maize
+    tier: news
+    lang: en-US
+  - name: "Google News: Livestock"
+    googleNews: cattle OR dairy OR beef OR poultry OR swine
+    tier: news
+    lang: en-US
+  - name: "Google News: AgTech"
+    googleNews: '"precision farming" OR "drone agriculture" OR "satellite imaging" OR "IoT sensors" OR "AI crop monitoring"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Soil & Climate"
+    googleNews: '"soil health" OR "regenerative agriculture" OR "carbon sequestration" OR "cover crops" OR "soil moisture"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Policy & Trade"
+    googleNews: '"farm bill" OR "agricultural subsidy" OR "export quota" OR "tariff on soy" OR "EU CAP"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Markets & Prices"
+    googleNews: '"commodity price" OR "futures wheat" OR "soybean futures" OR "grain market" OR "livestock price index"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Supply Chain"
+    googleNews: '"logistics bottleneck" OR "cold chain" OR "grain elevator" OR "port congestion" OR "shipping container agriculture"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Rural Finance"
+    googleNews: '"farm loan" OR "agricultural credit" OR "microfinance farmer" OR "rural banking" OR "crop insurance"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Sustainability"
+    googleNews: '"organic farming" OR no‑till OR "integrated pest management" OR "water stewardship" OR agroforestry'
+    tier: news
+    lang: en-US

@@ -1,0 +1,235 @@
+[
+  {
+    "id": "united-states-department-of-agriculture",
+    "name": "United States Department of Agriculture",
+    "kind": "policybody",
+    "type": "Policy Body",
+    "sectors": [
+      "policytrade",
+      "sustainability",
+      "soilclimate"
+    ],
+    "about": "Federal agency that sets U.S. agriculture policy, provides data, and supports farmers.",
+    "aliases": [
+      "USDA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "food-and-agriculture-organization",
+    "name": "Food and Agriculture Organization",
+    "kind": "policybody",
+    "type": "Policy Body",
+    "sectors": [
+      "policytrade",
+      "sustainability",
+      "soilclimate"
+    ],
+    "about": "UN agency leading global efforts to eradicate hunger and improve agricultural practices.",
+    "aliases": [
+      "FAO"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "bayer-crop-science",
+    "name": "Bayer Crop Science",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "crops",
+      "agtech",
+      "sustainability"
+    ],
+    "about": "Major multinational corporation producing seeds, traits, and crop protection products.",
+    "aliases": [
+      "Bayer",
+      "Monsanto"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "john-deere",
+    "name": "John Deere",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "agtech",
+      "soilclimate",
+      "supplychain"
+    ],
+    "about": "Leading manufacturer of agricultural machinery and precision farming technology.",
+    "aliases": [
+      "Deere"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "corteva-agriscience",
+    "name": "Corteva Agriscience",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "crops",
+      "agtech",
+      "sustainability"
+    ],
+    "about": "Independent agriculture company focusing on seeds, traits, and crop protection solutions.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "international-maize-and-wheat-improvement-center",
+    "name": "International Maize and Wheat Improvement Center",
+    "kind": "researchinstitution",
+    "type": "Research Institution",
+    "sectors": [
+      "crops",
+      "sustainability",
+      "soilclimate"
+    ],
+    "about": "Global research center developing higher-yielding, climate-resilient maize and wheat varieties.",
+    "aliases": [
+      "CIMMYT"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "chicago-board-of-trade",
+    "name": "Chicago Board of Trade",
+    "kind": "market",
+    "type": "Market",
+    "sectors": [
+      "marketsprices",
+      "supplychain"
+    ],
+    "about": "Primary futures exchange where corn, soybeans, wheat and other commodities are traded.",
+    "aliases": [
+      "CBOT"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "the-climate-corporation",
+    "name": "The Climate Corporation",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "agtech",
+      "soilclimate",
+      "sustainability"
+    ],
+    "about": "Provides digital farming platforms that use data analytics to optimize field decisions.",
+    "aliases": [
+      "Climate Corp"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "international-fund-for-agricultural-development",
+    "name": "International Fund for Agricultural Development",
+    "kind": "policybody",
+    "type": "Policy Body",
+    "sectors": [
+      "ruralfinance",
+      "sustainability",
+      "policytrade"
+    ],
+    "about": "UN agency that finances agricultural development projects to reduce rural poverty.",
+    "aliases": [
+      "IFAD"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "european-union-common-agricultural-policy",
+    "name": "European Union Common Agricultural Policy",
+    "kind": "policybody",
+    "type": "Policy Body",
+    "sectors": [
+      "policytrade",
+      "sustainability"
+    ],
+    "about": "EU’s system of subsidies and programs that shape European farming and rural development.",
+    "aliases": [
+      "CAP"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "world-trade-organization",
+    "name": "World Trade Organization",
+    "kind": "policybody",
+    "type": "Policy Body",
+    "sectors": [
+      "policytrade",
+      "marketsprices"
+    ],
+    "about": "International body that sets rules for global trade, including agricultural tariffs and subsidies.",
+    "aliases": [
+      "WTO"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "international-livestock-research-institute",
+    "name": "International Livestock Research Institute",
+    "kind": "researchinstitution",
+    "type": "Research Institution",
+    "sectors": [
+      "livestock",
+      "sustainability",
+      "ruralfinance"
+    ],
+    "about": "Research organization improving livestock productivity and health in developing countries.",
+    "aliases": [
+      "ILRI"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "soil-health-institute",
+    "name": "Soil Health Institute",
+    "kind": "researchinstitution",
+    "type": "Research Institution",
+    "sectors": [
+      "soilclimate",
+      "sustainability"
+    ],
+    "about": "Nonprofit advancing science and practices to improve soil health and carbon sequestration.",
+    "aliases": [
+      "SHI"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "indigo-agriculture",
+    "name": "Indigo Agriculture",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "agtech",
+      "sustainability",
+      "marketsprices"
+    ],
+    "about": "Develops microbial seed treatments and a digital marketplace to boost farmer profits.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "national-farmers-union-uk",
+    "name": "National Farmers Union (UK)",
+    "kind": "policybody",
+    "type": "Policy Body",
+    "sectors": [
+      "policytrade",
+      "ruralfinance",
+      "supplychain"
+    ],
+    "about": "Advocacy group representing British farmers and influencing agricultural policy.",
+    "aliases": [
+      "NFU"
+    ],
+    "latest": ""
+  }
+]
