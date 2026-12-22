@@ -354,7 +354,7 @@ let web=[],issues=[],timer=null,limited=false,lastIssues=0;
 /* Requests from this browser, through the hub's relay. */
 async function pollWeb(){
   const m=me(); let changed=false;
-  web=await Promise.all(m.requests.filter(r=>!r.done||Date.now()-r.done<15*6e4).map(async r=>{
+  web=await Promise.all(m.requests.filter(r=>!r.done||(r.failed&&Date.now()-r.done<15*6e4)).map(async r=>{
     // The API is current (raw files are cached for minutes); unchanged answers (304) don't count
     // toward its 60 an hour, and a request changes only 4 times.
     const st=await gh(`${HUB.repo}/contents/${HUB.dir?HUB.dir+"/":""}requests/${r.rid}.json?ref=main`,"application/vnd.github.raw+json").catch(e=>{if(e.message==="limit")limited=true;return undefined;});
@@ -365,7 +365,7 @@ async function pollWeb(){
     }
     if(st&&st.subject&&r.subject!==st.subject){r.subject=st.subject;changed=true;}
     if(st&&st.subject&&!m.subjects.includes(st.subject)&&st.stage==="live"){m.subjects.push(st.subject);changed=true;}
-    if(st&&(st.stage==="live"||st.stage==="failed")&&!r.done){r.done=Date.now();changed=true;}
+    if(st&&(st.stage==="live"||st.stage==="failed")&&!r.done){r.done=Date.now();r.failed=st.stage==="failed";changed=true;}
     return{r,st};
   }));
   if(changed){saveMe(m);refreshHub();}
