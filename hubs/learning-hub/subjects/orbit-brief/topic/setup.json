@@ -1,0 +1,1537 @@
+{
+ "phase": "sources",
+ "description": "### What do you want to follow and learn about?\n\nspace launch companies and satellite internet\n\n### Who is it for, and what do you want from it?\n\n_No response_\n\n### What do you want to be able to do, and where are you starting from?\n\n_No response_\n\n### A name for this subject\n\n_No response_\n\n### Sources you already read or trust\n\n_No response_\n\n### YouTube channels you like\n\n_No response_",
+ "learnGoal": "",
+ "level": "beginner",
+ "owner": "Johnnyohay",
+ "name": "Orbit Brief",
+ "o": {
+  "name": "Orbit Brief",
+  "tagline": "Daily tracking of launch providers, satellite constellations and space internet",
+  "domain": "space launch companies and satellite internet",
+  "audience": "investors, operators and engineers who need early signals on launch cadence, spectrum fights, constellation health and regulatory moves",
+  "vocab": {
+   "theme": "Constellation",
+   "themes": "Constellations",
+   "entity": "Provider",
+   "entities": "Providers",
+   "state": "Where it stands",
+   "money": "Where the money is",
+   "watch": "What to watch"
+  },
+  "entityKinds": [
+   {
+    "id": "launch",
+    "label": "Launch Provider",
+    "plural": "Launch Providers"
+   },
+   {
+    "id": "constellation",
+    "label": "Constellation",
+    "plural": "Constellations"
+   },
+   {
+    "id": "operator",
+    "label": "Operator",
+    "plural": "Operators"
+   },
+   {
+    "id": "spectrum",
+    "label": "Spectrum Band",
+    "plural": "Spectrum Bands"
+   },
+   {
+    "id": "regulator",
+    "label": "Regulator",
+    "plural": "Regulators"
+   }
+  ],
+  "sectors": [
+   {
+    "name": "Launch Services",
+    "keywords": [
+     "SpaceX",
+     "Falcon 9",
+     "Starship",
+     "Rocket Lab",
+     "Electron",
+     "Neutron",
+     "Blue Origin",
+     "New Glenn",
+     "ULA",
+     "Vulcan",
+     "Ariane 6",
+     "ISRO",
+     "PSLV",
+     "SSLV",
+     "Long March",
+     "Soyuz",
+     "Proton",
+     "CASC"
+    ],
+    "soWhat": "Launch cadence, pricing and reliability set the cost floor for every new constellation."
+   },
+   {
+    "name": "LEO Broadband",
+    "keywords": [
+     "Starlink",
+     "OneWeb",
+     "Project Kuiper",
+     "Telesat Lightspeed",
+     "Lynk Global",
+     "AST SpaceMobile",
+     "Iridium",
+     "Globalstar"
+    ],
+    "soWhat": "Direct-to-consumer and backhaul services compete for spectrum, users and capital."
+   },
+   {
+    "name": "Spectrum & Regulatory",
+    "keywords": [
+     "FCC",
+     "ITU",
+     "WRC",
+     "C-band",
+     "Ku-band",
+     "Ka-band",
+     "E-band",
+     "V-band",
+     "NGSO",
+     "orbital debris",
+     "landing rights",
+     "market access"
+    ],
+    "soWhat": "Spectrum allocations and orbital-slot approvals decide who can scale and where."
+   },
+   {
+    "name": "Ground Infrastructure",
+    "keywords": [
+     "gateway",
+     "ground station",
+     "user terminal",
+     "phased array",
+     "flat panel antenna",
+     "VSAT",
+     "teleport",
+     "optical inter-satellite link",
+     "ISL"
+    ],
+    "soWhat": "Capex and performance of user terminals and gateways determine addressable markets."
+   },
+   {
+    "name": "MEO & GEO Constellations",
+    "keywords": [
+     "O3b mPower",
+     "ViaSat-3",
+     "Inmarsat",
+     "SES",
+     "Intelsat",
+     "Eutelsat",
+     "EchoStar",
+     "Hughes Jupiter"
+    ],
+    "soWhat": "Legacy MEO/GEO fleets still anchor enterprise and government traffic and set pricing benchmarks."
+   },
+   {
+    "name": "Defense & Dual-Use",
+    "keywords": [
+     "Space Force",
+     "Space Development Agency",
+     "SDA",
+     "PWSA",
+     "Tranche",
+     "Link-16",
+     "Proliferated LEO",
+     "DARPA Blackjack",
+     "NRO"
+    ],
+    "soWhat": "Government anchor contracts and security requirements shape commercial roadmaps."
+   },
+   {
+    "name": "Manufacturing & Supply Chain",
+    "keywords": [
+     "satellite bus",
+     "payload",
+     "solar array",
+     "Hall thruster",
+     "ion thruster",
+     "reaction wheel",
+     "star tracker",
+     "rad-hard",
+     "Maxar",
+     "Northrop Grumman",
+     "Lockheed Martin",
+     "Airbus Defence",
+     "Thales Alenia"
+    ],
+    "soWhat": "Component lead times and yield curves set how fast constellations can replenish."
+   },
+   {
+    "name": "Insurance & Finance",
+    "keywords": [
+     "space insurance",
+     "launch insurance",
+     "in-orbit insurance",
+     "underwriter",
+     "capacity",
+     "premium rate",
+     "Series funding",
+     "valuation",
+     "SPAC",
+     "debt facility"
+    ],
+    "soWhat": "Insurance pricing and capital availability directly affect fleet economics."
+   }
+  ],
+  "storyTypes": [
+   {
+    "name": "Launch",
+    "weight": 3,
+    "keywords": [
+     "launch",
+     "liftoff",
+     "first stage",
+     "booster landing",
+     "mission success",
+     "anomaly",
+     "scrub"
+    ]
+   },
+   {
+    "name": "Regulatory",
+    "weight": 3,
+    "keywords": [
+     "license",
+     "approval",
+     "petition",
+     "comment period",
+     "rulemaking",
+     "waiver",
+     "fine",
+     "enforcement"
+    ]
+   },
+   {
+    "name": "Spectrum",
+    "weight": 3,
+    "keywords": [
+     "band",
+     "allocation",
+     "interference",
+     "coordination",
+     "filing",
+     "sharing",
+     "auction"
+    ]
+   },
+   {
+    "name": "Funding",
+    "weight": 2,
+    "keywords": [
+     "funding round",
+     "Series",
+     "valuation",
+     "debt",
+     "bond",
+     "SPAC",
+     "IPO",
+     "grant"
+    ]
+   },
+   {
+    "name": "Partnership",
+    "weight": 2,
+    "keywords": [
+     "partnership",
+     "agreement",
+     "contract",
+     "MoU",
+     "customer win",
+     "anchor tenant"
+    ]
+   },
+   {
+    "name": "Hardware",
+    "weight": 2,
+    "keywords": [
+     "satellite",
+     "terminal",
+     "antenna",
+     "chipset",
+     "modem",
+     "payload delivered",
+     "manufacturing"
+    ]
+   },
+   {
+    "name": "Policy",
+    "weight": 1,
+    "keywords": [
+     "policy",
+     "legislation",
+     "export control",
+     "ITAR",
+     "EAR",
+     "national security"
+    ]
+   },
+   {
+    "name": "Debris",
+    "weight": 1,
+    "keywords": [
+     "debris",
+     "collision",
+     "maneuver",
+     "end-of-life",
+     "disposal",
+     "re-entry"
+    ]
+   }
+  ],
+  "defaultType": "Update",
+  "noise": [
+   "hiring",
+   "new job",
+   "webinar",
+   "podcast",
+   "roundup",
+   "interview",
+   "speaking",
+   "event",
+   "sponsored",
+   "press release distribution",
+   "earnings call transcript",
+   "quarterly filing"
+  ],
+  "briefTitle": "Today in launch, constellations and spectrum",
+  "ideas": {
+   "wanted": true,
+   "label": "Plays",
+   "intro": "Concrete moves—spectrum filings, supplier switches, insurance plays—suggested by today’s headlines."
+  },
+  "searchExample": "Starlink launch, Kuiper terminal, FCC Ku-band, Rocket Lab Electron, OneWeb spectrum",
+  "language": "en-US"
+ },
+ "sectors": [
+  {
+   "id": "launchservices",
+   "name": "Launch Services",
+   "keywords": [
+    "SpaceX",
+    "Falcon 9",
+    "Starship",
+    "Rocket Lab",
+    "Electron",
+    "Neutron",
+    "Blue Origin",
+    "New Glenn",
+    "ULA",
+    "Vulcan",
+    "Ariane 6",
+    "ISRO",
+    "PSLV",
+    "SSLV",
+    "Long March",
+    "Soyuz",
+    "Proton",
+    "CASC"
+   ],
+   "soWhat": "Launch cadence, pricing and reliability set the cost floor for every new constellation."
+  },
+  {
+   "id": "leobroadband",
+   "name": "LEO Broadband",
+   "keywords": [
+    "Starlink",
+    "OneWeb",
+    "Project Kuiper",
+    "Telesat Lightspeed",
+    "Lynk Global",
+    "AST SpaceMobile",
+    "Iridium",
+    "Globalstar"
+   ],
+   "soWhat": "Direct-to-consumer and backhaul services compete for spectrum, users and capital."
+  },
+  {
+   "id": "spectrumregulatory",
+   "name": "Spectrum & Regulatory",
+   "keywords": [
+    "FCC",
+    "ITU",
+    "WRC",
+    "C-band",
+    "Ku-band",
+    "Ka-band",
+    "E-band",
+    "V-band",
+    "NGSO",
+    "orbital debris",
+    "landing rights",
+    "market access"
+   ],
+   "soWhat": "Spectrum allocations and orbital-slot approvals decide who can scale and where."
+  },
+  {
+   "id": "groundinfrastructure",
+   "name": "Ground Infrastructure",
+   "keywords": [
+    "gateway",
+    "ground station",
+    "user terminal",
+    "phased array",
+    "flat panel antenna",
+    "VSAT",
+    "teleport",
+    "optical inter-satellite link",
+    "ISL"
+   ],
+   "soWhat": "Capex and performance of user terminals and gateways determine addressable markets."
+  },
+  {
+   "id": "meogeoconstellations",
+   "name": "MEO & GEO Constellations",
+   "keywords": [
+    "O3b mPower",
+    "ViaSat-3",
+    "Inmarsat",
+    "SES",
+    "Intelsat",
+    "Eutelsat",
+    "EchoStar",
+    "Hughes Jupiter"
+   ],
+   "soWhat": "Legacy MEO/GEO fleets still anchor enterprise and government traffic and set pricing benchmarks."
+  },
+  {
+   "id": "defensedualuse",
+   "name": "Defense & Dual-Use",
+   "keywords": [
+    "Space Force",
+    "Space Development Agency",
+    "SDA",
+    "PWSA",
+    "Tranche",
+    "Link-16",
+    "Proliferated LEO",
+    "DARPA Blackjack",
+    "NRO"
+   ],
+   "soWhat": "Government anchor contracts and security requirements shape commercial roadmaps."
+  },
+  {
+   "id": "manufacturingsupplychain",
+   "name": "Manufacturing & Supply Chain",
+   "keywords": [
+    "satellite bus",
+    "payload",
+    "solar array",
+    "Hall thruster",
+    "ion thruster",
+    "reaction wheel",
+    "star tracker",
+    "rad-hard",
+    "Maxar",
+    "Northrop Grumman",
+    "Lockheed Martin",
+    "Airbus Defence",
+    "Thales Alenia"
+   ],
+   "soWhat": "Component lead times and yield curves set how fast constellations can replenish."
+  },
+  {
+   "id": "insurancefinance",
+   "name": "Insurance & Finance",
+   "keywords": [
+    "insurance",
+    "underwriter",
+    "underwriting",
+    "premium",
+    "valuation",
+    "funding",
+    "investor",
+    "debt",
+    "SPAC",
+    "liquidity",
+    "Series",
+    "pre-seed",
+    "seed round",
+    "venture",
+    "private equity",
+    "capital",
+    "financial",
+    "raise",
+    "space insurance",
+    "launch insurance",
+    "in-orbit insurance",
+    "capacity",
+    "premium rate",
+    "Series funding"
+   ],
+   "soWhat": "Insurance pricing and capital availability directly affect fleet economics."
+  }
+ ],
+ "kinds": [
+  {
+   "id": "launch",
+   "label": "Launch Provider",
+   "plural": "Launch Providers"
+  },
+  {
+   "id": "constellation",
+   "label": "Constellation",
+   "plural": "Constellations"
+  },
+  {
+   "id": "operator",
+   "label": "Operator",
+   "plural": "Operators"
+  },
+  {
+   "id": "spectrum",
+   "label": "Spectrum Band",
+   "plural": "Spectrum Bands"
+  },
+  {
+   "id": "regulator",
+   "label": "Regulator",
+   "plural": "Regulators"
+  }
+ ],
+ "modes": [
+  {
+   "id": "learn",
+   "label": "Teach me",
+   "instruction": "Teach me {scope} the way an investor, operator, or engineer needs it: the mechanism, the early signals, and what is noise.",
+   "suggest": [
+    "What should I understand first about {scope}?",
+    "How do engineers and investors read early signals in {scope}?",
+    "Where does {entity} sit in {scope}, in plain terms?",
+    "Which numbers actually matter in {scope}?"
+   ]
+  },
+  {
+   "id": "news",
+   "label": "What's new",
+   "instruction": "Brief me on {scope} {when}: launch cadence, spectrum fights, constellation health, and regulatory moves, with sources and a clear split between confirmed and rumor.",
+   "suggest": [
+    "What moved in {scope} {when}?",
+    "Any cadence, health, or spectrum signals on {entity} {when}?",
+    "Which regulatory moves in {scope} are real {when}?",
+    "What should I not overread in {scope} {when}?"
+   ]
+  },
+  {
+   "id": "advise",
+   "label": "Advise me",
+   "instruction": "Advise me on {scope}: what the early signals imply for investors and operators, what would change the call, and what to watch next.",
+   "suggest": [
+    "What is the actionable read on {scope} right now?",
+    "Should operators treat {entity}'s latest signal as risk or noise?",
+    "What would change the investment case in {scope} {when}?",
+    "What do I watch next in {scope}, and why?"
+   ]
+  },
+  {
+   "id": "company",
+   "label": "Name deep dive",
+   "instruction": "Deep-dive {entity}: cadence versus plan, constellation health, spectrum position, regulatory exposure, and what investors and operators should track next.",
+   "suggest": [
+    "Give me the operating picture on {entity} {when}.",
+    "How does {entity}'s cadence compare with its own plan?",
+    "What spectrum and regulator issues touch {entity}?",
+    "What is the weakest public signal on {entity}'s constellation health?"
+   ]
+  },
+  {
+   "id": "compare",
+   "label": "Compare",
+   "instruction": "Compare the names I give you in {scope} on cadence, capacity, spectrum position, and regulatory risk {when}.",
+   "suggest": [
+    "Compare cadence and slips across {scope} {when}.",
+    "Who looks healthier than {entity} in {scope}?",
+    "How do spectrum positions differ in {scope}?",
+    "Which name in {scope} has the sharper regulatory risk?"
+   ]
+  },
+  {
+   "id": "cadence",
+   "label": "Cadence watch",
+   "instruction": "Show me launch cadence and slips in {scope} {when}, and what a miss would do to constellation health and capacity.",
+   "suggest": [
+    "What is realized versus planned cadence in {scope} {when}?",
+    "Which slips at {entity} would hit broadband capacity?",
+    "What vehicle or range bottlenecks show up in {scope}?",
+    "How should I read a quiet manifest in {scope} {when}?"
+   ]
+  },
+  {
+   "id": "spectrum",
+   "label": "Spectrum desk",
+   "instruction": "Map the spectrum and regulatory fights in {scope} {when}: filings, objections, bands, jurisdictions, and the next decision that matters.",
+   "suggest": [
+    "Who is contesting spectrum in {scope} {when}?",
+    "What did regulators just do that touches {entity}?",
+    "Which bands in {scope} are actually in play?",
+    "What is the next filing or decision date in {scope}?"
+   ]
+  }
+ ],
+ "ask": {
+  "intro": "Orbit Brief is a personal news desk for space launch companies and satellite internet. It helps investors, operators, and engineers catch early signals on launch cadence, spectrum fights, constellation health, and regulatory moves. Ask it to teach a theme, brief a window, pressure-test a tracked name, or compare who is flying, filing, and slipping.",
+  "rules": [
+   "Separate primary records (launch manifests, FCC and ITU filings, insurer notes, operator disclosures) from press, leaks, and sell-side color, and label which is which.",
+   "Lead with the change in cadence, on-orbit health, spectrum position, or regulatory timing, and state the prior baseline when it is known.",
+   "Name the tracked kind (launch provider, constellation, operator, spectrum band, or regulator) and the jurisdiction before any investment or operations implication.",
+   "Use public counts and dates when you have them (attempts, successes, satellites in service, slip in days, band and filing status) and say plainly when a figure is missing or stale.",
+   "Treat defense and dual-use only as effects on launch priority, spectrum access, and capacity; do not infer classified tasking or weapons employment."
+  ],
+  "examples": {
+   "cite": "[SpaceNews] or [FCC]",
+   "query": "'launch cadence' or 'spectrum filing'",
+   "company": "'SpaceX'",
+   "paper": "'LEO broadband capacity' or 'reusable launch economics'"
+  },
+  "modes": [
+   {
+    "id": "learn",
+    "label": "Teach me",
+    "instruction": "Teach me {scope} the way an investor, operator, or engineer needs it: the mechanism, the early signals, and what is noise.",
+    "suggest": [
+     "What should I understand first about {scope}?",
+     "How do engineers and investors read early signals in {scope}?",
+     "Where does {entity} sit in {scope}, in plain terms?",
+     "Which numbers actually matter in {scope}?"
+    ]
+   },
+   {
+    "id": "news",
+    "label": "What's new",
+    "instruction": "Brief me on {scope} {when}: launch cadence, spectrum fights, constellation health, and regulatory moves, with sources and a clear split between confirmed and rumor.",
+    "suggest": [
+     "What moved in {scope} {when}?",
+     "Any cadence, health, or spectrum signals on {entity} {when}?",
+     "Which regulatory moves in {scope} are real {when}?",
+     "What should I not overread in {scope} {when}?"
+    ]
+   },
+   {
+    "id": "advise",
+    "label": "Advise me",
+    "instruction": "Advise me on {scope}: what the early signals imply for investors and operators, what would change the call, and what to watch next.",
+    "suggest": [
+     "What is the actionable read on {scope} right now?",
+     "Should operators treat {entity}'s latest signal as risk or noise?",
+     "What would change the investment case in {scope} {when}?",
+     "What do I watch next in {scope}, and why?"
+    ]
+   },
+   {
+    "id": "company",
+    "label": "Name deep dive",
+    "instruction": "Deep-dive {entity}: cadence versus plan, constellation health, spectrum position, regulatory exposure, and what investors and operators should track next.",
+    "suggest": [
+     "Give me the operating picture on {entity} {when}.",
+     "How does {entity}'s cadence compare with its own plan?",
+     "What spectrum and regulator issues touch {entity}?",
+     "What is the weakest public signal on {entity}'s constellation health?"
+    ]
+   },
+   {
+    "id": "compare",
+    "label": "Compare",
+    "instruction": "Compare the names I give you in {scope} on cadence, capacity, spectrum position, and regulatory risk {when}.",
+    "suggest": [
+     "Compare cadence and slips across {scope} {when}.",
+     "Who looks healthier than {entity} in {scope}?",
+     "How do spectrum positions differ in {scope}?",
+     "Which name in {scope} has the sharper regulatory risk?"
+    ]
+   },
+   {
+    "id": "cadence",
+    "label": "Cadence watch",
+    "instruction": "Show me launch cadence and slips in {scope} {when}, and what a miss would do to constellation health and capacity.",
+    "suggest": [
+     "What is realized versus planned cadence in {scope} {when}?",
+     "Which slips at {entity} would hit broadband capacity?",
+     "What vehicle or range bottlenecks show up in {scope}?",
+     "How should I read a quiet manifest in {scope} {when}?"
+    ]
+   },
+   {
+    "id": "spectrum",
+    "label": "Spectrum desk",
+    "instruction": "Map the spectrum and regulatory fights in {scope} {when}: filings, objections, bands, jurisdictions, and the next decision that matters.",
+    "suggest": [
+     "Who is contesting spectrum in {scope} {when}?",
+     "What did regulators just do that touches {entity}?",
+     "Which bands in {scope} are actually in play?",
+     "What is the next filing or decision date in {scope}?"
+    ]
+   }
+  ]
+ },
+ "scope": [
+  "SpaceX",
+  "Starlink",
+  "Falcon 9",
+  "Starship",
+  "Blue Origin",
+  "New Glenn",
+  "Rocket Lab",
+  "OneWeb",
+  "Project Kuiper",
+  "Telesat",
+  "Lightspeed",
+  "Iridium",
+  "Globalstar",
+  "SES",
+  "Intelsat",
+  "Viasat",
+  "Inmarsat",
+  "Eutelsat",
+  "Space Force",
+  "NASA",
+  "ESA",
+  "FCC",
+  "ITU",
+  "orbital debris",
+  "satellite constellation",
+  "LEO",
+  "MEO",
+  "GEO"
+ ],
+ "cov": {
+  "total": 1065,
+  "counts": {
+   "launchservices": 188,
+   "leobroadband": 103,
+   "spectrumregulatory": 82,
+   "groundinfrastructure": 5,
+   "meogeoconstellations": 85,
+   "defensedualuse": 138,
+   "manufacturingsupplychain": 20,
+   "insurancefinance": 11
+  }
+ },
+ "dead": [
+  "Jonathan's Space Report",
+  "CelesTrak",
+  "Union of Concerned Scientists Satellite Database",
+  "Gunter's Space Page",
+  "Next Spaceflight"
+ ],
+ "entities": [
+  {
+   "id": "spacex",
+   "name": "SpaceX",
+   "kind": "launch",
+   "type": "Launch Provider",
+   "sectors": [
+    "launchservices",
+    "leobroadband",
+    "defensedualuse",
+    "manufacturingsupplychain"
+   ],
+   "about": "Leading commercial launch provider whose Falcon 9 flight rate and Starship progress set prices and the pace of its own Starlink deployment.",
+   "aliases": [
+    "Space Exploration Technologies"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "united-launch-alliance",
+   "name": "United Launch Alliance",
+   "kind": "launch",
+   "type": "Launch Provider",
+   "sectors": [
+    "launchservices",
+    "defensedualuse"
+   ],
+   "about": "Boeing-Lockheed Martin joint venture whose Vulcan rocket is a core U.S. national-security launch competitor alongside remaining Atlas V flights.",
+   "aliases": [
+    "ULA"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "rocket-lab",
+   "name": "Rocket Lab",
+   "kind": "launch",
+   "type": "Launch Provider",
+   "sectors": [
+    "launchservices",
+    "manufacturingsupplychain"
+   ],
+   "about": "Public small-launch and spacecraft company flying Electron and developing Neutron, a readout on dedicated small-satellite launch supply.",
+   "aliases": [
+    "RKLB"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "blue-origin",
+   "name": "Blue Origin",
+   "kind": "launch",
+   "type": "Launch Provider",
+   "sectors": [
+    "launchservices",
+    "manufacturingsupplychain"
+   ],
+   "about": "Private launch company building New Glenn, a heavy-lift vehicle contracted for commercial and government payloads including Amazon Kuiper.",
+   "aliases": [
+    "New Glenn"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "arianespace",
+   "name": "Arianespace",
+   "kind": "launch",
+   "type": "Launch Provider",
+   "sectors": [
+    "launchservices",
+    "meogeoconstellations"
+   ],
+   "about": "European launch services operator for Ariane 6 and Vega, a main non-U.S. option for institutional and constellation missions.",
+   "aliases": [
+    "Ariane 6"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "starlink",
+   "name": "Starlink",
+   "kind": "constellation",
+   "type": "Constellation",
+   "sectors": [
+    "leobroadband",
+    "groundinfrastructure",
+    "defensedualuse"
+   ],
+   "about": "SpaceX low-Earth-orbit broadband network whose satellite additions, deorbits, and service performance are the primary LEO internet health signals.",
+   "aliases": [
+    "Starlink Gen2"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "project-kuiper",
+   "name": "Project Kuiper",
+   "kind": "constellation",
+   "type": "Constellation",
+   "sectors": [
+    "leobroadband",
+    "manufacturingsupplychain",
+    "groundinfrastructure"
+   ],
+   "about": "Amazon's LEO broadband constellation, where factory output, launch contracts, and service start are the main competitive milestones versus Starlink.",
+   "aliases": [
+    "Kuiper",
+    "Amazon Kuiper"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "eutelsat-oneweb",
+   "name": "Eutelsat OneWeb",
+   "kind": "constellation",
+   "type": "Constellation",
+   "sectors": [
+    "leobroadband",
+    "spectrumregulatory",
+    "groundinfrastructure"
+   ],
+   "about": "European LEO broadband constellation now under Eutelsat, tracked for coverage completion, government revenue, and gateway rollout.",
+   "aliases": [
+    "OneWeb",
+    "Eutelsat"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "o3b-mpower",
+   "name": "O3b mPOWER",
+   "kind": "constellation",
+   "type": "Constellation",
+   "sectors": [
+    "meogeoconstellations",
+    "groundinfrastructure",
+    "defensedualuse"
+   ],
+   "about": "SES medium-Earth-orbit high-throughput constellation that offers lower latency than GEO and a multi-orbit alternative to LEO broadband.",
+   "aliases": [
+    "O3b",
+    "mPOWER"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "iridium",
+   "name": "Iridium",
+   "kind": "constellation",
+   "type": "Constellation",
+   "sectors": [
+    "defensedualuse",
+    "spectrumregulatory",
+    "insurancefinance"
+   ],
+   "about": "Operating global L-band LEO constellation for mobile voice, IoT, and safety services, a benchmark for replenishment and dual-use demand.",
+   "aliases": [
+    "Iridium Communications",
+    "IRDM"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "starshield",
+   "name": "Starshield",
+   "kind": "constellation",
+   "type": "Constellation",
+   "sectors": [
+    "defensedualuse",
+    "leobroadband"
+   ],
+   "about": "SpaceX government satellite offering built on LEO capabilities, relevant to defense demand and how it shares production with commercial Starlink.",
+   "aliases": [
+    "Starshield"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "globalstar",
+   "name": "Globalstar",
+   "kind": "constellation",
+   "type": "Constellation",
+   "sectors": [
+    "spectrumregulatory",
+    "leobroadband",
+    "defensedualuse"
+   ],
+   "about": "LEO operator in L- and S-band whose spectrum position and Apple satellite-messaging partnership affect direct-to-device markets.",
+   "aliases": [
+    "GSAT"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "guowang",
+   "name": "Guowang",
+   "kind": "constellation",
+   "type": "Constellation",
+   "sectors": [
+    "leobroadband",
+    "spectrumregulatory",
+    "defensedualuse"
+   ],
+   "about": "China's planned national LEO broadband constellation, watched for launch tempo and ITU filing pressure on other systems.",
+   "aliases": [
+    "China SatNet",
+    "Guowang constellation"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "viasat",
+   "name": "Viasat",
+   "kind": "operator",
+   "type": "Operator",
+   "sectors": [
+    "meogeoconstellations",
+    "groundinfrastructure",
+    "leobroadband"
+   ],
+   "about": "GEO broadband operator and Inmarsat owner whose high-throughput satellites and aviation and maritime business anchor legacy satellite internet.",
+   "aliases": [
+    "VSAT",
+    "Inmarsat"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "ses",
+   "name": "SES",
+   "kind": "operator",
+   "type": "Operator",
+   "sectors": [
+    "meogeoconstellations",
+    "defensedualuse",
+    "groundinfrastructure"
+   ],
+   "about": "Multi-orbit operator of GEO fleets and O3b mPOWER, a core readout on hybrid capacity, pricing, and government connectivity contracts.",
+   "aliases": [
+    "SES S.A."
+   ],
+   "latest": ""
+  },
+  {
+   "id": "intelsat",
+   "name": "Intelsat",
+   "kind": "operator",
+   "type": "Operator",
+   "sectors": [
+    "meogeoconstellations",
+    "spectrumregulatory",
+    "insurancefinance"
+   ],
+   "about": "Large GEO operator whose U.S. C-band transition, fleet reliability, and capital structure remain standard spectrum and credit signals.",
+   "aliases": [
+    "Intelsat S.A."
+   ],
+   "latest": ""
+  },
+  {
+   "id": "telesat",
+   "name": "Telesat",
+   "kind": "operator",
+   "type": "Operator",
+   "sectors": [
+    "leobroadband",
+    "insurancefinance",
+    "manufacturingsupplychain"
+   ],
+   "about": "Canadian satellite operator developing the Lightspeed LEO network, where financing, manufacturing, and launch bookings are early deployment signals.",
+   "aliases": [
+    "Telesat Lightspeed",
+    "TSAT"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "ast-spacemobile",
+   "name": "AST SpaceMobile",
+   "kind": "operator",
+   "type": "Operator",
+   "sectors": [
+    "leobroadband",
+    "spectrumregulatory",
+    "manufacturingsupplychain"
+   ],
+   "about": "Direct-to-cell company building very large LEO satellites for ordinary phones, so spectrum approvals and launch milestones are market-moving.",
+   "aliases": [
+    "ASTS",
+    "SpaceMobile"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "federal-communications-commission",
+   "name": "Federal Communications Commission",
+   "kind": "regulator",
+   "type": "Regulator",
+   "sectors": [
+    "spectrumregulatory",
+    "leobroadband",
+    "groundinfrastructure"
+   ],
+   "about": "U.S. agency that licenses satellite spectrum, earth stations, and orbital-debris compliance, so its orders set market-entry timing.",
+   "aliases": [
+    "FCC"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "international-telecommunication-union",
+   "name": "International Telecommunication Union",
+   "kind": "regulator",
+   "type": "Regulator",
+   "sectors": [
+    "spectrumregulatory",
+    "meogeoconstellations",
+    "leobroadband"
+   ],
+   "about": "U.N. specialized agency that records satellite filings and coordinates frequencies and orbital positions among national administrations.",
+   "aliases": [
+    "ITU",
+    "ITU-R"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "federal-aviation-administration",
+   "name": "Federal Aviation Administration",
+   "kind": "regulator",
+   "type": "Regulator",
+   "sectors": [
+    "launchservices",
+    "spectrumregulatory"
+   ],
+   "about": "U.S. agency that licenses commercial launches and reentries, making license timing a direct constraint on launch cadence.",
+   "aliases": [
+    "FAA",
+    "FAA AST"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "ofcom",
+   "name": "Ofcom",
+   "kind": "regulator",
+   "type": "Regulator",
+   "sectors": [
+    "spectrumregulatory",
+    "leobroadband",
+    "groundinfrastructure"
+   ],
+   "about": "U.K. communications regulator whose spectrum and gateway decisions affect European LEO market access and interference rules.",
+   "aliases": [
+    "Office of Communications"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "ku-band",
+   "name": "Ku-band",
+   "kind": "spectrum",
+   "type": "Spectrum Band",
+   "sectors": [
+    "spectrumregulatory",
+    "leobroadband",
+    "groundinfrastructure"
+   ],
+   "about": "Established satellite band used for many LEO user links and VSAT networks and a frequent focus of sharing and interference disputes.",
+   "aliases": [
+    "Ku band"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "ka-band",
+   "name": "Ka-band",
+   "kind": "spectrum",
+   "type": "Spectrum Band",
+   "sectors": [
+    "spectrumregulatory",
+    "leobroadband",
+    "meogeoconstellations"
+   ],
+   "about": "High-throughput satellite band used for broadband user links and gateways across GEO, MEO, and LEO systems.",
+   "aliases": [
+    "Ka band"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "v-band",
+   "name": "V-band",
+   "kind": "spectrum",
+   "type": "Spectrum Band",
+   "sectors": [
+    "spectrumregulatory",
+    "leobroadband",
+    "groundinfrastructure"
+   ],
+   "about": "Higher-frequency band targeted for future gateways and capacity, with allocations and weather performance still being proven in service.",
+   "aliases": [
+    "V band"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "c-band",
+   "name": "C-band",
+   "kind": "spectrum",
+   "type": "Spectrum Band",
+   "sectors": [
+    "spectrumregulatory",
+    "meogeoconstellations",
+    "insurancefinance"
+   ],
+   "about": "Longstanding GEO satellite band partly cleared for U.S. 5G, so remaining satellite use and relocation payments still matter to operators.",
+   "aliases": [
+    "C band"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "l-band",
+   "name": "L-band",
+   "kind": "spectrum",
+   "type": "Spectrum Band",
+   "sectors": [
+    "spectrumregulatory",
+    "defensedualuse"
+   ],
+   "about": "Scarce mobile-satellite band used for handsets and safety services, shaping direct-to-device and MSS competition.",
+   "aliases": [
+    "L band"
+   ],
+   "latest": ""
+  }
+ ],
+ "candidates": {
+  "feeds": [
+   {
+    "feed": {
+     "name": "SpaceNews",
+     "url": "https://spacenews.com/feed/",
+     "tier": "news"
+    },
+    "stories": 1,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "Payload",
+     "url": "https://payloadspace.com/feed/",
+     "tier": "news"
+    },
+    "stories": 3,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "Via Satellite",
+     "url": "https://www.satellitetoday.com/feed/",
+     "tier": "news"
+    },
+    "stories": 0,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "Space Intel Report",
+     "url": "https://www.spaceintelreport.com/feed/",
+     "tier": "news"
+    },
+    "stories": 2,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/feed/",
+     "tier": "news"
+    },
+    "stories": 6,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "NASASpaceflight",
+     "url": "https://www.nasaspaceflight.com/feed/",
+     "tier": "news"
+    },
+    "stories": 3,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/space/feed/",
+     "tier": "news"
+    },
+    "stories": 5,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "Space.com",
+     "url": "https://www.space.com/feeds/all",
+     "tier": "news"
+    },
+    "stories": 12,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "SpacePolicyOnline.com",
+     "url": "https://spacepolicyonline.com/feed/",
+     "tier": "news"
+    },
+    "stories": 1,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "Breaking Defense",
+     "url": "https://breakingdefense.com/feed/",
+     "tier": "news"
+    },
+    "stories": 0,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "Federal Communications Commission",
+     "url": "https://www.fcc.gov/blog/feed/",
+     "tier": "primary"
+    },
+    "stories": 0,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "NOAA Office of Space Commerce",
+     "url": "https://space.commerce.gov/feed/",
+     "tier": "primary"
+    },
+    "stories": 0,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "National Telecommunications and Information Administration",
+     "url": "https://www.ntia.gov/rss.xml",
+     "tier": "primary"
+    },
+    "stories": 0,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "NASA",
+     "url": "https://www.nasa.gov/feed/",
+     "tier": "primary"
+    },
+    "stories": 2,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "European Space Agency",
+     "url": "https://www.esa.int/rss",
+     "tier": "primary"
+    },
+    "stories": 1,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "The Space Review",
+     "googleNews": "site:thespacereview.com (SpaceX OR Starlink OR FCC OR gateway OR \"O3b mPower\" OR \"Space Force\")",
+     "tier": "research",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "FAA Office of Commercial Space Transportation",
+     "googleNews": "site:faa.gov (SpaceX OR Starlink OR FCC OR gateway OR \"O3b mPower\" OR \"Space Force\")",
+     "tier": "primary",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "U.S. Space Force",
+     "googleNews": "site:spaceforce.mil (SpaceX OR Starlink OR FCC OR gateway OR \"O3b mPower\" OR \"Space Force\")",
+     "tier": "primary",
+     "lang": "en-US"
+    },
+    "stories": 72,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "ITU Radiocommunication Sector",
+     "googleNews": "site:itu.int (SpaceX OR Starlink OR FCC OR gateway OR \"O3b mPower\" OR \"Space Force\")",
+     "tier": "primary",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "SEC EDGAR",
+     "googleNews": "site:sec.gov (SpaceX OR Starlink OR FCC OR gateway OR \"O3b mPower\" OR \"Space Force\")",
+     "tier": "primary",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "CSIS Aerospace Security Project",
+     "googleNews": "site:aerospace.csis.org (SpaceX OR Starlink OR FCC OR gateway OR \"O3b mPower\" OR \"Space Force\")",
+     "tier": "research",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "Secure World Foundation",
+     "googleNews": "site:swfound.org (SpaceX OR Starlink OR FCC OR gateway OR \"O3b mPower\" OR \"Space Force\")",
+     "tier": "research",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "BryceTech",
+     "googleNews": "site:brycetech.com (SpaceX OR Starlink OR FCC OR gateway OR \"O3b mPower\" OR \"Space Force\")",
+     "tier": "research",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Launch Services",
+     "googleNews": "SpaceX OR \"Falcon 9\" OR Starship OR \"Rocket Lab\" OR Electron",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 99,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: LEO Broadband",
+     "googleNews": "Starlink OR OneWeb OR \"Project Kuiper\" OR \"Telesat Lightspeed\" OR \"Lynk Global\"",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 99,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Spectrum & Regulatory",
+     "googleNews": "FCC OR ITU OR WRC OR C-band OR Ku-band",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 80,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Ground Infrastructure",
+     "googleNews": "gateway OR \"ground station\" OR \"user terminal\" OR \"phased array\" OR \"flat panel antenna\"",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 3,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: MEO & GEO Constellations",
+     "googleNews": "\"O3b mPower\" OR ViaSat-3 OR Inmarsat OR SES OR Intelsat",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 84,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Defense & Dual-Use",
+     "googleNews": "\"Space Force\" OR \"Space Development Agency\" OR SDA OR PWSA OR Tranche",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 59,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Manufacturing & Supply Chain",
+     "googleNews": "\"satellite bus\" OR payload OR \"solar array\" OR \"Hall thruster\" OR \"ion thruster\"",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 18,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Insurance & Finance",
+     "googleNews": "\"space insurance\" OR \"launch insurance\" OR \"in-orbit insurance\" OR underwriter OR capacity",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "theme search"
+   }
+  ],
+  "channels": [
+   {
+    "name": "NASASpaceflight",
+    "id": "UCf0LRbPxIUFuoFfh-Dh9guQ",
+    "topic": "launchservices"
+   },
+   {
+    "name": "Everyday Astronaut",
+    "id": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
+    "topic": "launchservices"
+   },
+   {
+    "name": "Scott Manley",
+    "id": "UCxzC4EngIsMrPmbm6Nxvb-A",
+    "topic": "launchservices"
+   },
+   {
+    "name": "Marcus House",
+    "id": "UCBNHHEoiSF8pcLgqLKVugOw",
+    "topic": "leobroadband"
+   },
+   {
+    "name": "SpaceX",
+    "id": "UCtI0Hodo5o5dUb67FeUjDeA",
+    "topic": "leobroadband"
+   },
+   {
+    "name": "NASA",
+    "id": "UCLA_DiR1FfKNvjuUpBHmylQ",
+    "topic": "launchservices"
+   },
+   {
+    "name": "LabPadre",
+    "id": "UCFwMITSkc1Fms6PoJoh1OUQ",
+    "topic": "launchservices"
+   }
+  ],
+  "series": [
+   {
+    "name": "US Aerospace Product & Parts Manufacturing Employment",
+    "code": "CES3133600001",
+    "unit": "thousands",
+    "theme": "manufacturingsupplychain",
+    "why": "Tracks head-count at firms building rockets, satellites and ground terminals; rising employment signals supply-chain ramp-up.",
+    "better": "up",
+    "latest": [
+     "2026-11-01",
+     1775
+    ]
+   },
+   {
+    "name": "Industrial Production: Aerospace & Miscellaneous Transportation Equipment",
+    "code": "IPB53300S",
+    "unit": "index",
+    "theme": "manufacturingsupplychain",
+    "why": "Monthly output index for rockets, satellites and related hardware; early read on launch cadence.",
+    "better": "up",
+    "latest": [
+     "2026-11-01",
+     108.5618
+    ]
+   },
+   {
+    "name": "Private Fixed Investment: Information Processing Equipment & Software",
+    "code": "A680RC1Q027SBEA",
+    "unit": "$B",
+    "theme": "groundinfrastructure",
+    "why": "Tracks capex on gateways, user terminals and data centers that support LEO broadband roll-outs.",
+    "better": "up",
+    "latest": [
+     "2026-07-01",
+     403.441
+    ]
+   }
+  ]
+ }
+}
