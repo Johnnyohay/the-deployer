@@ -76,7 +76,7 @@
     ],
     "about": "Kazakhstan’s national uranium company, the single largest producer, influencing global spot-price and supply forecasts.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-16: Kazakhstan, USA sign SMR agreements"
   },
   {
     "id": "nrc",
@@ -104,7 +104,7 @@
     "aliases": [
       "International Atomic Energy Agency"
     ],
-    "latest": ""
+    "latest": "2026-12-17: Lithuania Explores Small Modular Reactor Options with IAEA Support"
   },
   {
     "id": "lectricit-de-france",
@@ -149,7 +149,7 @@
     "aliases": [
       "USA"
     ],
-    "latest": ""
+    "latest": "2026-12-18: US data centre developer to evaluate Xe-100 deployment"
   },
   {
     "id": "china",
@@ -176,7 +176,7 @@
     ],
     "about": "French nuclear fuel cycle company operating conversion and enrichment plants, a bellwether for Western fuel services availability.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-22: Pre-licence milestones for Orano's US enrichment project"
   },
   {
     "id": "urenco",
@@ -202,5 +202,18 @@
     "about": "Reviving the Palisades restart and developing SMR-160, linking restart economics with spent-fuel strategies.",
     "aliases": [],
     "latest": ""
+  },
+  {
+    "id": "idaho-national-laboratory",
+    "name": "Idaho National Laboratory",
+    "kind": "reactor",
+    "type": "Reactor",
+    "sectors": [
+      "smallmodularreactors"
+    ],
+    "about": "US DOE site hosting the MARVEL microreactor test bed for advanced nuclear technologies",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-22T18:20:30.373Z"
   }
 ]
