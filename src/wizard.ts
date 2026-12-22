@@ -399,7 +399,8 @@ if (phase === "sources" || phase === "all") {
     channels,
     series,
   };
-  await saveState({ ...st, phase: "sources", modes, ask: a, sectors, scope, cov: { total: cov.total, counts: cov.counts }, dead, entities, candidates });
+  // A subject rule the checklist ignored (too narrow) must not filter the daily news either.
+  await saveState({ ...st, phase: "sources", modes, ask: a, sectors, scope: cov.useScope ? scope : [], cov: { total: cov.total, counts: cov.counts }, dead, entities, candidates });
   const tick = (on: boolean) => (on ? "x" : " ");
   const proposal = `## ${name}: choose your sources
 
