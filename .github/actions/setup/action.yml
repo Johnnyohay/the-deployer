@@ -5,6 +5,14 @@ inputs:
     description: A free Groq API key (console.groq.com). Without one, a small open model runs inside the job (slower).
     required: false
     default: ""
+  xai-key:
+    description: An xAI API key. When set, Grok does every AI task (Groq is the fallback).
+    required: false
+    default: ""
+  xai-max-tokens:
+    description: The most Grok tokens one run may use; after that Groq answers.
+    required: false
+    default: "150000"
   ai:
     description: Set to "false" for steps that need no AI (building the site), to skip starting a model.
     required: false
@@ -45,6 +53,13 @@ runs:
       if: inputs.groq-key != ''
       shell: bash
       run: echo "GROQ_API_KEY=${{ inputs.groq-key }}" >> "$GITHUB_ENV"
+
+    - name: Use Grok
+      if: inputs.xai-key != ''
+      shell: bash
+      run: |
+        echo "XAI_API_KEY=${{ inputs.xai-key }}" >> "$GITHUB_ENV"
+        echo "XAI_MAX_TOKENS=${{ inputs.xai-max-tokens }}" >> "$GITHUB_ENV"
 
     # No key: a free open model inside this job. Its weights are cached between runs.
     - name: Cache the local model

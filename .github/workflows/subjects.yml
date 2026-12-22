@@ -65,6 +65,7 @@ jobs:
       - uses: ./.github/actions/setup
         with:
           groq-key: ${{ secrets.GROQ_API_KEY }}
+          xai-key: ${{ secrets.XAI_API_KEY }}
       - name: Read the request
         env:
           BODY: ${{ github.event.issue.body }}
@@ -196,6 +197,7 @@ jobs:
       - uses: ./.github/actions/setup
         with:
           groq-key: ${{ secrets.GROQ_API_KEY }}
+          xai-key: ${{ secrets.XAI_API_KEY }}
       - name: "Phases 1-2: draft the subject, find and check its sources"
         id: propose
         run: deployer hub propose --from-file "$RUNNER_TEMP/request.md" --issue "web-$RID" --owner "${{ github.repository_owner }}"
@@ -325,6 +327,7 @@ jobs:
       - uses: ./.github/actions/setup
         with:
           groq-key: ${{ secrets.GROQ_API_KEY }}
+          xai-key: ${{ secrets.XAI_API_KEY }}
           ai: ${{ startsWith(github.event.issue.title, 'Change') }}
       - name: Read the request
         id: which

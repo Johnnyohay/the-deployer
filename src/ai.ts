@@ -1,11 +1,12 @@
 /**
  * The AI the setup wizard and the curator use to write a pack and keep it current. It uses
  * whatever is available, best first:
+ *   0. Grok by xAI (XAI_API_KEY): does every task when set, within XAI_MAX_TOKENS a run
  *   1. Groq (GROQ_API_KEY: free at console.groq.com, no card)
  *   2. Google Gemini (GEMINI_API_KEY: free at aistudio.google.com)
  *   3. Any OpenAI-compatible service (DEPLOYER_AI_URL, DEPLOYER_AI_KEY, DEPLOYER_AI_MODEL)
  *   4. Ollama, a free model on this computer or inside the GitHub job (no key; slower)
- * Force one with DEPLOYER_AI=groq|gemini|custom|ollama. (GitHub Models, the old free option,
+ * Force one with DEPLOYER_AI=grok|groq|gemini|custom|ollama. (GitHub Models, the old free option,
  * was retired on 2026-07-30.)
  *
  * Every answer is JSON checked against a zod schema; a reply that doesn't fit is sent back
@@ -22,6 +23,12 @@ const GROQ: Record<Tier, string[]> = {
   smart: ["openai/gpt-oss-120b", "openai/gpt-oss-20b"],
   fast: ["openai/gpt-oss-20b", "llama-3.1-8b-instant", "openai/gpt-oss-120b"],
 };
+// Fast tasks on the cheap fast model; smart tasks (drafting, the curator, Ask) on the flagship,
+// then the fast model. XAI_MODEL / XAI_SMART_MODEL change them.
+const GROK: Record<Tier, string[]> = {
+  smart: [env("XAI_SMART_MODEL") ?? "grok-4.7", env("XAI_MODEL") ?? "grok-4-1-fast-non-reasoning"],
+  fast: [env("XAI_MODEL") ?? "grok-4-1-fast-non-reasoning"],
+};
 const GEMINI: Record<Tier, string[]> = { smart: ["gemini-2.5-flash"], fast: ["gemini-2.5-flash-lite", "gemini-2.5-flash"] };
 
 /** The providers to try for a tier, best first. */
@@ -29,6 +36,7 @@ export function providers(tier: Tier): Provider[] {
   const forced = env("DEPLOYER_AI");
   const want = (id: string) => !forced || forced === id;
   const out: Provider[] = [];
+  if (want("grok") && env("XAI_API_KEY")) out.push(...GROK[tier].map((m) => PROVIDERS.xai(m)));
   if (want("groq") && env("GROQ_API_KEY")) out.push(...GROQ[tier].map((m) => PROVIDERS.groq(env("GROQ_MODEL") ?? m)));
   if (want("gemini") && env("GEMINI_API_KEY"))
     out.push(...GEMINI[tier].map((m) => ({ id: "groq" as const, label: `${m} on Google Gemini (free tier)`, baseUrl: "https://generativelanguage.googleapis.com/v1beta/openai", apiKey: env("GEMINI_API_KEY"), model: env("GEMINI_MODEL") ?? m })));

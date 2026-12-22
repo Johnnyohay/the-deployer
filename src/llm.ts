@@ -30,9 +30,9 @@ export const PROVIDERS = {
     apiKey: env("GROQ_API_KEY"),
     model,
   }),
-  xai: (model = env("XAI_MODEL") ?? "grok-4.3"): Provider => ({
+  xai: (model = env("XAI_MODEL") ?? "grok-4-1-fast-non-reasoning"): Provider => ({
     id: "xai",
-    label: `${model} by xAI (paid)`,
+    label: `${model} on Grok (xAI)`,
     baseUrl: "https://api.x.ai/v1",
     apiKey: env("XAI_API_KEY"),
     model,
@@ -85,11 +85,21 @@ export async function slowFetch(url: string, init: RequestInit): Promise<Respons
   return patient(url, init);
 }
 
+/**
+ * Grok (xAI) is paid per token, so every run has a hard cap: XAI_MAX_TOKENS (default 150,000,
+ * about $0.10 on grok-4-1-fast). Once a run has used it, Grok refuses and the next model
+ * (Groq, free) answers instead. The xAI console's monthly spending limit is the second stop.
+ */
+let grokUsed = 0;
+export const grokCap = () => Number(process.env.XAI_MAX_TOKENS) || 150000;
+export const grokTokensUsed = () => grokUsed;
+
 export async function chat(
   p: Provider,
   body: { messages: ChatMsg[]; tools?: ToolDef[]; json?: boolean; temperature?: number; reasoningEffort?: "low" | "medium" | "high" },
   opts: { signal?: AbortSignal; onWait?: (seconds: number) => void; maxWait?: number } = {},
 ): Promise<{ content: string; toolCalls: ToolCall[]; finishReason: string }> {
+  if (p.id === "xai" && grokUsed >= grokCap()) throw new LlmError(`${p.label}: this run's Grok token cap (${grokCap()}) is used up`, 429);
   for (let attempt = 0; ; attempt++) {
     const res = await (p.id === "ollama" ? slowFetch : fetch)(`${p.baseUrl}/chat/completions`, {
       method: "POST",
@@ -126,7 +136,8 @@ export async function chat(
       const detail = /"message"\s*:\s*"([^"]+)"/.exec(text)?.[1] ?? text.slice(0, 300);
       throw new LlmError(`${p.label}: ${res.status} ${detail}`, res.status);
     }
-    const data = (await res.json()) as { choices: { message: { content: string | null; tool_calls?: ToolCall[] }; finish_reason: string }[] };
+    const data = (await res.json()) as { choices: { message: { content: string | null; tool_calls?: ToolCall[] }; finish_reason: string }[]; usage?: { total_tokens?: number } };
+    if (p.id === "xai") grokUsed += data.usage?.total_tokens ?? 0;
     const choice = data.choices[0];
     return { content: choice.message.content ?? "", toolCalls: choice.message.tool_calls ?? [], finishReason: choice.finish_reason };
   }

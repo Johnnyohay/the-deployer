@@ -58,7 +58,9 @@ Anyone with the hub's link can add a subject from its page; nothing needs a GitH
 
 ## Grok
 
-Every subject page has a Grok menu (ask with context, what's new since the brief, who to follow, conversation prep, debate a theme, a daily Grok task), stories have *What's X saying?* and lessons *Quiz me* / *Explain it simply*. Each one opens Grok with a short prompt (about 100-320 tokens) built from the subject's data (`site/grok.js`), on the visitor's own Grok account: the hub never calls Grok's paid API.
+**Grok does the work.** With the secret `XAI_API_KEY` set, Grok (xAI) is the first AI for every task: drafting a subject and finding its sources, the curator (brief, theme summaries, names, glossary), lessons, Ask and the fact check. Fast tasks use `grok-4-1-fast-non-reasoning`, the rest `grok-4.7` (change them with `XAI_MODEL`, `XAI_SMART_MODEL`). Each run may use at most `XAI_MAX_TOKENS` Grok tokens (150,000 by default); after that, or if Grok is down, Groq (free) answers. Set a monthly spending limit in the xAI console as the second stop. Without the key, Groq does everything.
+
+**Grok for readers.** Every subject page has a Grok menu (ask with context, what's new since the brief, who to follow, conversation prep, debate a theme, a daily Grok task), stories have *What's X saying?* and lessons *Quiz me* / *Explain it simply*. Each one opens Grok with a short prompt (about 100-320 tokens) built from the subject's data (`site/grok.js`), on the visitor's own Grok account: the hub never calls Grok's paid API.
 
 ## Hubs
 

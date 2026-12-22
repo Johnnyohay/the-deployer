@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Deployer architecture</title>
+<meta name="claude:search" content="A technical architecture page for The Deployer, a no-code tool that turns a plain-English interest into a self-updating briefing site. A line diagram shows the visitor browser, a Cloudflare relay with a queue, GitHub Actions workflows, the TypeScript engine, the repo, GitHub Pages, and free AI and news sources. Sections list workflows, request stages, relay endpoints, AI providers, storage and the daily schedule.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#e6e8eb);--mut:light-dark(#5d646d,#9aa2ab);--rule:light-dark(#dde1e5,#2a2e33);--soft:light-dark(#f6f7f9,#181b1e);--blue:light-dark(#1d5bd8,#6f9dff);--red:light-dark(#c62f2f,#ff7b72);--grn:light-dark(#0f7b4f,#4cc98f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.4vw,44px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2{font-weight:700;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,3.6vw,42px);max-width:26ch}
+h2{font-size:clamp(22px,2.2vw,27px);margin-bottom:6px}
+h3{font-size:16px;margin:18px 0 6px}
+p{margin:0 0 12px;max-width:72ch}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:2px}
+code,.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:13.5px;overflow-wrap:anywhere}
+code{background:var(--soft);padding:1px 4px;border-radius:3px}
+.lede{color:var(--mut);font-size:17px;margin-top:12px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));border-top:1px solid var(--ink);margin-top:22px}
+.figs div{padding:10px 12px 0 0}
+.figs b{display:block;font-size:clamp(24px,2.6vw,30px);font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.figs span{font-size:14px;color:var(--mut)}
+section+section{border-top:1px solid var(--rule)}
+.dia{overflow-x:auto;border:1px solid var(--rule);border-radius:6px;margin-top:22px}
+.dia svg{display:block;width:100%;min-width:900px;height:auto}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--mut);margin-top:10px}
+.key i{display:inline-block;width:26px;border-top:2px solid var(--ink);vertical-align:middle;margin-right:7px}
+.key i.b{border-top:2px dashed var(--blue)}.key i.g{border-top:2px dotted var(--mut)}.key i.r{border-top:2px solid var(--red)}.key i.a{border-top:2px solid var(--grn)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin-top:10px}
+th{text-align:left;font-weight:600;font-size:13px;color:var(--mut);border-bottom:1px solid var(--ink);padding:6px 12px 6px 0}
+td{border-bottom:1px solid var(--rule);padding:9px 12px 9px 0;vertical-align:top}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th.n{text-align:right}
+.eq{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:clamp(13px,1.5vw,15px);line-height:1.8;background:var(--soft);border-left:3px solid var(--blue);padding:14px 18px;margin:12px 0 4px;overflow-x:auto;white-space:pre}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,48px)}
+.trace{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--rule);border-radius:6px;margin-top:12px}
+.trace>div{padding:14px 16px;border-right:1px solid var(--rule)}
+.trace>div:last-child{border-right:0}
+.trace h3{margin:0 0 2px}
+.trace .w{font-size:13px;color:var(--mut);margin-bottom:6px}
+.trace dl{margin:0;font-size:14px}
+.trace dt{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--mut);margin-top:7px}
+.trace dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.time{list-style:none;margin:10px 0 0;padding:0}
+.time li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.time b{font-family:"IBM Plex Mono",monospace;font-weight:500;white-space:nowrap}
+.note{font-size:14px;color:var(--mut)}
+.red{color:var(--red);font-weight:600}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.node{cursor:pointer}
+.node:hover rect,.node:focus-visible rect{stroke:var(--blue);stroke-width:2.4;fill:var(--soft)}
+.node:focus{outline:none}
+.hit{animation:hit 2.2s ease-out}
+@keyframes hit{0%,35%{background:color-mix(in srgb,var(--blue) 16%,transparent)}100%{background:transparent}}
+@media(prefers-reduced-motion:reduce){.hit{animation:none;outline:2px solid var(--blue)}}
+tr[id] td:first-child{scroll-margin-top:20px}
+@media(max-width:780px){.two,.trace{grid-template-columns:minmax(0,1fr)}.trace>div{border-right:0;border-bottom:1px solid var(--rule)}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:2px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mut);font-size:13px}.stack td:empty{display:none}}
+.simple{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:2px solid var(--ink);border-radius:6px;margin-top:22px}
+.simple>div{padding:14px 18px;border-right:1px solid var(--rule)}.simple>div:last-child{border-right:0}
+.simple .k{font-size:13px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.simple .v{font-size:19px;font-weight:700;margin:4px 0}
+.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:12px}
+.side>div{border:1px solid var(--rule);border-radius:6px;padding:12px 16px;font-size:15px}
+@media(max-width:780px){.simple,.side{grid-template-columns:minmax(0,1fr)}.simple>div{border-right:0;border-bottom:1px solid var(--rule)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;const h=c.closest('table').rows[0].cells[i];c.dataset.l=(h&&h.tagName==='TH')?h.textContent:''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<section class="band">
+ <div class="wrap">
+  <h1>The Deployer: architecture, request flow, workflows and AI</h1>
+  <p class="lede">One GitHub repo runs everything: the TypeScript engine and every hub as a folder in <code>hubs/</code>. A visitor asks for a subject on the hub page. A free Cloudflare relay queues the request. A GitHub workflow collects it every 5 seconds and runs the engine. The engine writes the subject to the repo, and GitHub Pages serves it. Every morning a scheduled run refreshes each subject. Grok agents do the AI work, capped per run. No GitHub account is needed to add a subject.</p>
+  <div class="figs">
+   <div><b>1</b><span>repo: Johnnyohay/the-deployer</span></div>
+   <div><b>2</b><span>hubs: learning-hub, anu</span></div>
+   <div><b>6</b><span>subjects in learning-hub</span></div>
+   <div><b>6</b><span>workflows</span></div>
+   <div><b>5 s</b><span>queue check by the inbox</span></div>
+   <div><b>40-70 s</b><span>request to checklist</span></div>
+   <div><b>11:00</b><span>UTC, daily refresh</span></div>
+  </div>
+
+  <div class="simple" aria-label="How the hub's data is made">
+   <div><div class="k">1. The job that makes the data</div><div class="v"><code>daily.yml</code></div>Every morning, 11:00 UTC. For each subject: collects news, videos and numbers, then <b>Grok</b> writes the brief and lessons.</div>
+   <div><div class="k">2. Where the data is stored</div><div class="v"><code>hubs/learning-hub/subjects/&lt;id&gt;/data/</code></div>In the-deployer repo. Example: <code>subjects/radar/data/updates.json</code>.</div>
+   <div><div class="k">3. Where people see it</div><div class="v">GitHub Pages</div><code>publish.yml</code> turns the data folders into the site: johnnyohay.github.io/the-deployer/learning-hub/</div>
+  </div>
+  <div class="side">
+   <div><b>Grok agents</b> do every AI task: draft a new subject and pick its sources, write the brief, theme summaries and lessons, and answer Ask. Key: GitHub secret <code>XAI_API_KEY</code>. Cap: 150,000 tokens a run; after that Groq (free) takes over. Readers also get Grok buttons on the pages, on their own account.</div>
+   <div><b>Relay</b>: only for adding a <b>new</b> subject from the hub page without GitHub. <b>Not part of the daily data.</b></div>
+  </div>
+  <figure style="margin:0">
+   <div class="dia">
+   <svg viewBox="0 0 1100 500" role="img" aria-label="Three lanes. Add a subject: hub page, relay, inbox, build subject, saved in the repo. Every morning: daily job, collect, AI writes, saved in the repo, publish, website. Services and reading: news sources and Groq feed the morning run; the reader reads the website and can open Grok.">
+    <defs><marker id="mk" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs>
+    <g id="zones"></g><g id="tracks" fill="none"></g><g id="nodes"></g><g id="tl"></g>
+   </svg>
+   </div>
+   <p class="note" style="margin:10px 0 0">Click any box to open its details below.</p>
+  </figure>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2 id="flow">Request flow: from "Learn something new" to a live subject</h2>
+  <p>Each web request has an id (<code>rid</code>) and a status file, <code>hubs/&lt;hub&gt;/requests/&lt;rid&gt;.json</code>. The jobs write the stage; the hub page reads it through GitHub's API and shows progress. Times are from the test on Dec 21 with Groq.</p>
+  <ol class="time" id="chain" aria-label="request flow"></ol>
+  <h3>Request stages</h3>
+  <div class="eq">draft  →  choose  →  build  →  live
+                                    ↘  failed   (any stage; the page shows the run log)</div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2 id="relay">Relay: how visitors without GitHub reach the repo</h2>
+  <p>A Cloudflare Worker (<code>relay/worker.js</code>), free plan, no card. Address: <code class="mono">relay-the-deployer.learninghub-relay.workers.dev</code>. One relay serves every hub; each request names its hub. The relay holds no GitHub key: GitHub pulls from it.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Endpoint</th><th>Called by</th><th>What it does</th></tr></thead><tbody id="rel"></tbody></table></div>
+  <p class="note" style="margin-top:10px">Limit: 6 requests a minute per visitor (Cloudflare rate limit). Queue: a Durable Object (SQLite-backed, free plan). Each request stores a hash of the visitor's key, so only that browser can build or change it.</p>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2 id="workflows">Workflows: what runs on GitHub Actions</h2>
+  <div class="scroll"><table class="stack"><thead><tr><th>Workflow</th><th>Starts on</th><th>What it does</th><th>Output</th></tr></thead><tbody id="wf"></tbody></table></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2 id="engine">Engine: phases of a subject</h2>
+  <p>TypeScript on Node 22, run with tsx as the <code>deployer</code> command (<code>src/cli.ts</code>). Each phase is its own command, so a failure in one does not stop the others. A subject is a pack: <code>hubs/&lt;hub&gt;/subjects/&lt;id&gt;/</code>.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Phase</th><th>Command</th><th>Code</th><th>Writes</th></tr></thead><tbody id="ph"></tbody></table></div>
+  <h3 id="pack">One subject pack</h3>
+  <div class="trace">
+   <div><h3>topic/</h3><div class="w mono">what the subject is</div>
+    <dl><dt>topic.yaml</dt><dd>scope, themes, story types, kinds of names, site words, brief, Ask, learning goal</dd><dt>owner.json</dt><dd>daily: true after Google sign-in</dd></dl></div>
+   <div><h3>sources</h3><div class="w mono">what you ticked</div>
+    <dl><dt>sources.yaml</dt><dd>RSS feeds, Google News searches</dd><dt>videos.yaml</dt><dd>YouTube channels</dd><dt>series.yaml</dt><dd>data series</dd><dt>library/</dt><dd>your documents</dd></dl></div>
+   <div><h3>data/</h3><div class="w mono">what it collected</div>
+    <dl><dt>updates.json</dt><dd>stories, scored and tagged</dd><dt>brief, themes, names</dt><dd>written by the curator</dd><dt>lessons</dt><dd>learning path from the library</dd></dl></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2 id="ai">AI: providers, order and limits</h2>
+  <p>The AI writes text and JSON only, always against a schema (<code>src/ai.ts</code>, <code>src/llm.ts</code>). Each call tries the providers in order. A missing key or a model that is busy for more than 4 seconds moves the call to the next model instead of waiting.</p>
+  <div class="two">
+   <div>
+    <h3>Order</h3>
+    <table class="stack"><tbody id="aimod"></tbody></table>
+   </div>
+   <div>
+    <h3 id="grok">Grok</h3>
+    <table class="stack"><tbody id="grk"></tbody></table>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap two">
+  <div>
+   <h2 id="schedule">Daily schedule (UTC)</h2>
+   <ol class="time" id="time" aria-label="schedule"></ol>
+   <h2 id="safety" style="margin-top:26px">Safety and limits</h2>
+   <table class="stack"><tbody id="guards"></tbody></table>
+  </div>
+  <div>
+   <h2 id="storage">Storage</h2>
+   <table class="stack"><thead><tr><th>Store</th><th>Holds</th><th>Access</th></tr></thead><tbody id="stores"></tbody></table>
+  </div>
+ </div>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const rows=(id,data,f)=>{const el=$(id);(el.tagName==='TABLE'?el.tBodies[0]:el).innerHTML=data.map(f).join('')};
+
+/* ---------- diagram: three lanes, one arrow style ---------- */
+const CX=[100,280,460,640,820,1000],W=150,H=56;
+const lanes=[{y:40,t:'ADD A SUBJECT (once, from the hub page)'},{y:190,t:'EVERY MORNING (makes the data)'},{y:340,t:'AI, SOURCES AND READING'}];
+const LY=[125,275,425];
+$('zones').innerHTML=lanes.map((l,i)=>`<rect x="14" y="${l.y}" width="1072" height="130" rx="6" fill="${i===1?'color-mix(in srgb,var(--blue) 7%,transparent)':'var(--soft)'}" stroke="var(--rule)"/><text x="28" y="${l.y+22}" font-size="12.5" font-weight="700" letter-spacing=".04em" fill="var(--mut)">${esc(l.t)}</text>`).join('');
+const N={
+ page:[0,0,'Hub page','Learn something new','flow'],
+ relay:[1,0,'Relay','Cloudflare, free','relay'],
+ inbox:[2,0,'Inbox','inbox.yml, every 5 s','wf-inbox'],
+ build:[3,0,'Grok builds subject','subjects.yml','wf-subjects'],
+ daily:[0,1,'Daily job','daily.yml, 11:00 UTC','wf-daily'],
+ collect:[1,1,'Collect','news, videos, data','engine'],
+ write:[2,1,'Grok writes','brief, lessons','engine'],
+ repo:[3,1,'Saved in repo','subjects/<id>/data/','pack'],
+ pub:[4,1,'Publish','publish.yml','wf-publish'],
+ web:[5,1,'Website','GitHub Pages','storage'],
+ news:[1,2,'News sources','RSS, YouTube, data','engine'],
+ groq:[2,2,'Grok agents','xAI, capped a run','ai'],
+ grok:[4,2,'Grok buttons',"reader's own account",'grok'],
+ reader:[5,2,'Reader','subject pages','pack']};
+const X=k=>CX[N[k][0]],Y=k=>LY[N[k][1]];
+const T=[],L=[];
+const ar=d=>T.push(`<path d="${d}" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#mk)"/>`);
+const lb=(x,y,t)=>L.push(`<text x="${x}" y="${y}" font-size="11.5" fill="var(--mut)" font-family="IBM Plex Mono,monospace">${esc(t)}</text>`);
+const right=(a,b)=>ar(`M${X(a)+W/2} ${Y(a)} L${X(b)-W/2-1} ${Y(b)}`);
+right('page','relay');right('relay','inbox');right('inbox','build');
+right('daily','collect');right('collect','write');right('write','repo');right('repo','pub');right('pub','web');
+ar(`M${X('build')} ${Y('build')+H/2} L${X('repo')} ${Y('repo')-H/2-1}`); lb(X('build')+10,207,'new subject saved');
+ar(`M${X('news')} ${Y('news')-H/2} L${X('collect')} ${Y('collect')+H/2+1}`); lb(X('news')+10,357,'news in');
+ar(`M${X('groq')} ${Y('groq')-H/2} L${X('write')} ${Y('write')+H/2+1}`); lb(X('groq')+10,357,'AI text (Groq if capped)');
+ar(`M${X('web')} ${Y('web')+H/2} L${X('reader')} ${Y('reader')-H/2-1}`); lb(X('web')+10,357,'reads');
+ar(`M${X('reader')-W/2} ${Y('reader')} L${X('grok')+W/2+1} ${Y('grok')}`);
+$('tracks').innerHTML=T.join(''); $('tl').innerHTML=L.join('');
+$('nodes').innerHTML=Object.keys(N).map(k=>{const [c,r,a,b,go]=N[k],x=CX[c],y=LY[r],main=r===1;
+ return `<g class="node" data-go="${go}" tabindex="0" role="link" aria-label="${esc(a)}: details"><rect x="${x-W/2}" y="${y-H/2}" width="${W}" height="${H}" rx="6" fill="var(--bg)" stroke="${main?'var(--blue)':'var(--ink)'}" stroke-width="${main?2:1.2}"/>`+
+ `<text x="${x}" y="${y-4}" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">${esc(a)}</text>`+
+ `<text x="${x}" y="${y+14}" text-anchor="middle" font-size="11.5" fill="var(--mut)" font-family="IBM Plex Mono,monospace">${esc(b)}</text></g>`}).join('');
+const go=id=>{const el=document.getElementById(id);if(!el)return;el.scrollIntoView({block:'start'});el.classList.remove('hit');void el.offsetWidth;el.classList.add('hit');try{history.replaceState(null,'','#'+id)}catch(e){}};
+$('nodes').addEventListener('click',e=>{const g=e.target.closest('.node');if(g)go(g.dataset.go)});
+$('nodes').addEventListener('keydown',e=>{const g=e.target.closest('.node');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();go(g.dataset.go)}});
+
+/* ---------- request flow ---------- */
+rows('chain',[
+ ['0 s','Visitor types what they want to learn on the hub page and presses Learn. The page sends POST /learn to the relay with a new rid and a key'],
+ ['+ 0-5 s','Inbox (inbox.yml) reads GET /queue and sends repository_dispatch web-learn to the repo'],
+ ['+ 15 s','subjects.yml starts. Stage draft: phase 1 drafts themes, keywords, kinds of names and the site words (Groq)'],
+ ['+ 40-70 s','Phase 2 finds feeds, Google News searches, YouTube channels and data series, and tests them all at once on this week\'s news. Stage choose: the page shows a checklist'],
+ ['Build','Visitor ticks sources and presses Build: POST /build, then web-build. Stage build: phase 3 writes subjects/<id>/ and this week\'s news'],
+ ['+ 36 s','Stage live. publish.yml deploys the hub; the subject page is up about 70 s after Build'],
+ ['sign-in','Google sign-in sends POST /daily, then web-daily: owner.json gets daily: true, and the morning run includes the subject from then on'],
+ ['on error','Stage failed with a link to the run log']],
+ r=>`<li><b>${esc(r[0])}</b><span>${esc(r[1])}</span></li>`);
+
+/* ---------- relay ---------- */
+rows('rel',[
+ ['POST /learn','Hub page','Queues web-learn with the request text, the hub and a hash of the visitor\'s key'],
+ ['POST /build','Hub page, same browser only','Checks the key hash, then queues web-build with the ticked sources'],
+ ['POST /daily','Hub page after Google sign-in','Checks the Google token with Google (tokeninfo), then queues web-daily'],
+ ['GET /queue','inbox.yml only','Returns the waiting requests; the inbox keeps a cursor, so each one starts once']],
+ r=>`<tr><td class="mono">${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`);
+
+/* ---------- workflows ---------- */
+rows('wf',[
+ ['inbox.yml','Every 15 min, and it restarts itself','Listens for about 50 min, reading the relay queue every 5 s; sends repository_dispatch for each request','web-learn, web-build, web-daily events'],
+ ['subjects.yml','repository_dispatch web-*; issues "Learn:", "Change:", "Remove:"; Build ticked on the checklist','Phases 1-2 (propose), phase 3 (build-subject), changes and removals. Writes the stage to requests/<rid>.json','subjects/<id>/, requests/<rid>.json, a commit'],
+ ['daily.yml','11:00 UTC hubs of subjects; 14:00 UTC single-desk hubs (ANU); by hand','plan, then gather (collect, videos, series), publish the news, then write (library, curate), publish again','data/ of each subject, a commit per subject'],
+ ['publish.yml','After a refresh or a build; a push to src/, site/, app/ or a hub\'s settings; by hand','Builds every hub into one site: deployer hub site for hubs of subjects, pages and Ask app for ANU','GitHub Pages /the-deployer/<hub>/'],
+ ['ask.yml','An issue titled "Ask: ..." by the owner, or a comment on it','Answers from the subject\'s data and documents, with sources and a second-opinion check','A comment on the issue'],
+ ['ci.yml','Every push and pull request','Typecheck, 65 tests, test build of the API and pages','Pass or fail']],
+ (r,i)=>`<tr id="wf-${['inbox','subjects','daily','publish','ask','ci'][i]}"><td class="mono">${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`);
+
+/* ---------- phases ---------- */
+rows('ph',[
+ ['1. Draft','deployer hub propose','wizard.ts, scope.ts, topic.ts','Themes, keywords, kinds of names, the site words, Ask'],
+ ['2. Sources','(same run)','discover.ts, rss.ts, feed-health.ts, videos.ts, series.ts','A checklist: every source tested on this week\'s news, one fetch each, pool of 24, 8 s timeout'],
+ ['3. Build','deployer hub build-subject','hub.ts, config.ts','subjects/<id>/ from the ticked sources'],
+ ['Collect','deployer collect','collect.ts, classify.ts, rules.ts','data/updates.json: stories scored and tagged'],
+ ['Videos','deployer videos','videos.ts','data/ videos'],
+ ['Data','deployer series','series.ts','data/ numbers'],
+ ['Documents','deployer library','library.ts, kb.ts','library/ summaries'],
+ ['Curator and lessons','deployer curate','curate.ts, learn.ts, brief.ts','brief, theme summaries, names, glossary, learning path'],
+ ['Change','deployer change','change.ts','Edits to one subject from a plain request'],
+ ['Site','deployer hub site','hub.ts, build-pages.ts, build-api.ts','Home page, every subject\'s pages, API and Ask app']],
+ r=>`<tr><td>${esc(r[0])}</td><td class="mono">${esc(r[1])}</td><td class="mono">${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`);
+
+/* ---------- AI ---------- */
+rows('aimod',[
+ ['0. Grok (xAI)','Does every task when the secret XAI_API_KEY is set. Fast tasks: grok-4-1-fast-non-reasoning. Drafting, curator, Ask: grok-4.7, then the fast model. Hard cap: XAI_MAX_TOKENS a run (150,000); then Groq answers'],
+ ['1. Groq','Free tier, key GROQ_API_KEY (GitHub secret). Smart tasks: openai/gpt-oss-120b, then gpt-oss-20b. Fast tasks: gpt-oss-20b, llama-3.1-8b-instant, gpt-oss-120b'],
+ ['2. Gemini','Optional, GEMINI_API_KEY. Not set'],
+ ['3. Any OpenAI-compatible','Optional, DEPLOYER_AI_URL. Not set'],
+ ['4. Ollama','No key. qwen3.5:9b, on the computer or inside the GitHub job. Slower; the last fallback'],
+ ['Busy','A 429 that asks to wait more than 4 s moves to the next model'],
+ ['Force one','DEPLOYER_AI=groq|gemini|custom|ollama']],
+ r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td></tr>`);
+rows('grk',[
+ ['Where','A Grok menu on every subject page; "What\'s X saying?" on stories; "Quiz me" and "Explain it simply" on lessons'],
+ ['How','site/grok.js builds a short prompt (about 100-320 tokens) from the page\'s data and opens Grok'],
+ ['Account','The visitor\'s own Grok account. The hub never calls Grok\'s paid API'],
+ ['Cost','$0 to the hub']],
+ r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td></tr>`);
+
+/* ---------- schedule, safety, storage ---------- */
+rows('time',[
+ ['always','Inbox listens to the relay (every 5 s, a new run every 15 min if the chain breaks)'],
+ ['11:00','Daily refresh of every subject in hubs of subjects. Web subjects only after Google sign-in'],
+ ['+ gather','collect, videos, series per subject in parallel; news is on the site within minutes'],
+ ['+ write','documents, curator and lessons; the second publish adds the AI\'s writing'],
+ ['14:00','Single-desk hubs (ANU): news, housing, videos'],
+ ['late start','GitHub can start scheduled runs late; nothing depends on the exact time']],
+ r=>`<li><b>${esc(r[0])}</b><span>${esc(r[1])}</span></li>`);
+rows('guards',[
+ ['Tests','ci.yml: typecheck and 65 tests on every push'],
+ ['Rate limit','6 requests a minute per visitor at the relay'],
+ ['Owner key','Build and changes need the key hash of the browser that asked'],
+ ['Refresh','A web subject refreshes daily only after Google sign-in'],
+ ['Sources down','Yesterday\'s data stays; each phase runs on its own'],
+ ['Push','Retries with pull --rebase, 5 to 6 times'],
+ ['Order','Concurrency groups per request, per refresh and for Pages']],
+ r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td></tr>`);
+rows('stores',[
+ ['GitHub repo','engine, hubs/<hub>/, each subject pack, requests/<rid>.json','Public'],
+ ['GitHub Pages','the built site of every hub','Public'],
+ ['Relay queue (Durable Object)','waiting requests, key hashes','Relay only'],
+ ['Browser localStorage','"Your subjects" and the visitor key','That browser'],
+ ['Actions cache','inbox cursor, Hugging Face model files (ANU)','Workflows only'],
+ ['GitHub Secrets','XAI_API_KEY (Grok), GROQ_API_KEY','Owner only']],
+ r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`);
+}
+</script>
+</body>
+</html>
