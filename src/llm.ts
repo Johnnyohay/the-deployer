@@ -91,6 +91,13 @@ export async function slowFetch(url: string, init: RequestInit): Promise<Respons
  * (Groq, free) answers instead. The xAI console's monthly spending limit is the second stop.
  */
 let grokUsed = 0;
+// Which AI answered, for the run's log: "AI: 14 calls on grok-4-1-fast… (Grok), 120,431 Grok tokens".
+const answered = new Map<string, number>();
+process.on("exit", () => {
+  if (!answered.size) return;
+  const list = [...answered].map(([label, n]) => `${n} on ${label}`).join(", ");
+  console.log(`AI: ${list}${grokUsed ? `; ${grokUsed.toLocaleString("en-US")} Grok tokens (cap ${grokCap().toLocaleString("en-US")})` : ""}`);
+});
 export const grokCap = () => Number(process.env.XAI_MAX_TOKENS) || 150000;
 export const grokTokensUsed = () => grokUsed;
 
@@ -138,6 +145,7 @@ export async function chat(
     }
     const data = (await res.json()) as { choices: { message: { content: string | null; tool_calls?: ToolCall[] }; finish_reason: string }[]; usage?: { total_tokens?: number } };
     if (p.id === "xai") grokUsed += data.usage?.total_tokens ?? 0;
+    answered.set(p.label, (answered.get(p.label) ?? 0) + 1);
     const choice = data.choices[0];
     return { content: choice.message.content ?? "", toolCalls: choice.message.tool_calls ?? [], finishReason: choice.finish_reason };
   }
