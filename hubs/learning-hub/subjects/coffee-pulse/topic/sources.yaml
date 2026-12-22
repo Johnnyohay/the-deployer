@@ -1,0 +1,44 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: Google News - Coffee
+    url: https://news.google.com/rss/search?q=coffee
+    tier: aggregator
+  - name: Reuters - Coffee News
+    googleNews: site:reuters.com ("coffee futures" OR "El Niño coffee" OR Starbucks OR "Brazil coffee harvest" OR "shipping coffee" OR "Fairtrade coffee")
+    tier: news
+    lang: en-US
+  - name: "Google News: Global Coffee Prices"
+    googleNews: '"coffee futures" OR "C coffee" OR "Arabica price" OR "Robusta price" OR "ICE coffee"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Climate & Weather"
+    googleNews: '"El Niño coffee" OR "drought coffee" OR "rainfall Brazil coffee" OR "climate change coffee" OR "temperature impact coffee"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Major Roasters"
+    googleNews: Starbucks OR Nestlé OR JDE OR Lavazza OR Peet's
+    tier: news
+    lang: en-US
+  - name: "Google News: Coffee Production Regions"
+    googleNews: '"Brazil coffee harvest" OR "Colombia coffee" OR "Ethiopia coffee" OR "Vietnam coffee" OR "Central America coffee"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Coffee Supply Chain Logistics"
+    googleNews: '"shipping coffee" OR "container rates coffee" OR "port congestion coffee" OR "logistics bottleneck coffee" OR "freight cost coffee"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Coffee Sustainability Initiatives"
+    googleNews: '"Fairtrade coffee" OR "Rainforest Alliance coffee" OR "carbon neutral coffee" OR "zero deforestation coffee" OR "sustainable farming coffee"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Coffee Market Regulation"
+    googleNews: '"coffee import tariff" OR "trade policy coffee" OR "EU coffee regulation" OR "US coffee standards" OR "food safety coffee"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Coffee Consumer Trends"
+    googleNews: '"cold brew popularity" OR "specialty coffee growth" OR "ready-to-drink coffee" OR "coffee subscription" OR "plant-based coffee"'
+    tier: news
+    lang: en-US
