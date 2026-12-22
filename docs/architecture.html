@@ -23,7 +23,7 @@ a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:2px}
 code,.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:13.5px;overflow-wrap:anywhere}
 code{background:var(--soft);padding:1px 4px;border-radius:3px}
 .lede{color:var(--mut);font-size:17px;margin-top:12px}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));border-top:1px solid var(--ink);margin-top:22px}
+.figs{display:grid;margin-top:28px!important;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));border-top:1px solid var(--ink);margin-top:22px}
 .figs div{padding:10px 12px 0 0}
 .figs b{display:block;font-size:clamp(24px,2.6vw,30px);font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
 .figs span{font-size:14px;color:var(--mut)}
@@ -81,6 +81,15 @@ tr[id] td:first-child{scroll-margin-top:20px}
  <div class="wrap">
   <h1>The Deployer: architecture, request flow, workflows and AI</h1>
   <p class="lede">One GitHub repo runs everything: the TypeScript engine and every hub as a folder in <code>hubs/</code>. A visitor asks for a subject on the hub page. A free Cloudflare relay queues the request. A GitHub workflow collects it every 5 seconds and runs the engine. The engine writes the subject to the repo, and GitHub Pages serves it. Every morning a scheduled run refreshes each subject. Grok agents do the AI work, capped per run. No GitHub account is needed to add a subject.</p>
+  <figure style="margin:0">
+   <div class="dia">
+   <svg viewBox="0 0 1100 500" role="img" aria-label="Three lanes. Add a subject: hub page, relay, inbox, build subject, saved in the repo. Every morning: daily job, collect, AI writes, saved in the repo, publish, website. Services and reading: news sources and Groq feed the morning run; the reader reads the website and can open Grok.">
+    <defs><marker id="mk" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs>
+    <g id="zones"></g><g id="tracks" fill="none"></g><g id="nodes"></g><g id="tl"></g>
+   </svg>
+   </div>
+   <p class="note" style="margin:10px 0 0">Click any box to open its details below.</p>
+  </figure>
   <div class="figs">
    <div><b>1</b><span>repo: Johnnyohay/the-deployer</span></div>
    <div><b>2</b><span>hubs: learning-hub, anu</span></div>
@@ -100,15 +109,6 @@ tr[id] td:first-child{scroll-margin-top:20px}
    <div><b>Grok agents</b> do every AI task: draft a new subject and pick its sources, write the brief, theme summaries and lessons, and answer Ask. Key: GitHub secret <code>XAI_API_KEY</code>. Cap: 150,000 tokens a run; after that Groq (free) takes over. Readers also get Grok buttons on the pages, on their own account.</div>
    <div><b>Relay</b>: only for adding a <b>new</b> subject from the hub page without GitHub. <b>Not part of the daily data.</b></div>
   </div>
-  <figure style="margin:0">
-   <div class="dia">
-   <svg viewBox="0 0 1100 500" role="img" aria-label="Three lanes. Add a subject: hub page, relay, inbox, build subject, saved in the repo. Every morning: daily job, collect, AI writes, saved in the repo, publish, website. Services and reading: news sources and Groq feed the morning run; the reader reads the website and can open Grok.">
-    <defs><marker id="mk" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs>
-    <g id="zones"></g><g id="tracks" fill="none"></g><g id="nodes"></g><g id="tl"></g>
-   </svg>
-   </div>
-   <p class="note" style="margin:10px 0 0">Click any box to open its details below.</p>
-  </figure>
  </div>
 </section>
 
