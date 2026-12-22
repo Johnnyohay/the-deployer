@@ -1,0 +1,972 @@
+{
+ "phase": "sources",
+ "description": "### What do you want to follow and learn about?\n\nnuclear energy: small reactors, uranium and policy\n\n### Who is it for, and what do you want from it?\n\n_No response_\n\n### What do you want to be able to do, and where are you starting from?\n\n_No response_\n\n### A name for this subject\n\n_No response_\n\n### Sources you already read or trust\n\n_No response_\n\n### YouTube channels you like\n\n_No response_",
+ "learnGoal": "",
+ "level": "beginner",
+ "owner": "Johnnyohay",
+ "name": "Uranium Brief",
+ "o": {
+  "name": "Uranium Brief",
+  "tagline": "Small reactors, uranium markets and nuclear policy",
+  "domain": "nuclear energy, uranium and policy",
+  "audience": "energy investors and policy watchers who need early signals on reactor builds, fuel supply and regulatory moves",
+  "vocab": {
+   "theme": "Sector",
+   "themes": "Sectors",
+   "entity": "Player",
+   "entities": "Players",
+   "state": "Where it stands",
+   "money": "Where the money is",
+   "watch": "What to watch"
+  },
+  "entityKinds": [
+   {
+    "id": "reactor",
+    "label": "Reactor",
+    "plural": "Reactors"
+   },
+   {
+    "id": "mine",
+    "label": "Mine",
+    "plural": "Mines"
+   },
+   {
+    "id": "utility",
+    "label": "Utility",
+    "plural": "Utilities"
+   },
+   {
+    "id": "regulator",
+    "label": "Regulator",
+    "plural": "Regulators"
+   },
+   {
+    "id": "nation",
+    "label": "Nation",
+    "plural": "Nations"
+   }
+  ],
+  "sectors": [
+   {
+    "name": "Small Modular Reactors",
+    "keywords": [
+     "SMR",
+     "small modular reactor",
+     "NuScale",
+     "GE Hitachi BWRX-300",
+     "Rolls-Royce SMR",
+     "X-energy",
+     "Holtec SMR-160",
+     "Terrestrial Energy IMSR",
+     "microreactor"
+    ],
+    "soWhat": "SMR orders and deployments set the pace for new uranium demand and supply-chain investments."
+   },
+   {
+    "name": "Large Reactor Projects",
+    "keywords": [
+     "AP1000",
+     "EPR",
+     "VVER",
+     "APR1400",
+     "Hualong One",
+     "reactor restart",
+     "unit commissioning",
+     "grid connection"
+    ],
+    "soWhat": "Large builds lock in multi-decade uranium offtake and shape national energy mixes."
+   },
+   {
+    "name": "Uranium Mining & Reserves",
+    "keywords": [
+     "uranium mine",
+     "yellowcake",
+     "U3O8",
+     "ISR",
+     "McArthur River",
+     "Cigar Lake",
+     "Husab",
+     "Langer Heinrich",
+     "Rössing",
+     "Four Mile"
+    ],
+    "soWhat": "Mine restarts, expansions and depletion directly move spot and term prices."
+   },
+   {
+    "name": "Uranium Conversion & Enrichment",
+    "keywords": [
+     "conversion",
+     "UF6",
+     "enrichment",
+     "SWU",
+     "centrifuge",
+     "Orano",
+     "Urenco",
+     "CNNC enrichment",
+     "Rosatom enrichment"
+    ],
+    "soWhat": "Fuel-cycle bottlenecks can delay fuel deliveries even when mined supply is ample."
+   },
+   {
+    "name": "National Nuclear Policy",
+    "keywords": [
+     "nuclear phase-out",
+     "nuclear renaissance",
+     "energy security bill",
+     "nuclear subsidy",
+     "reactor lifetime extension",
+     "new nuclear target"
+    ],
+    "soWhat": "Policy shifts open or close markets and alter long-term uranium demand forecasts."
+   },
+   {
+    "name": "Export Controls & Non-Proliferation",
+    "keywords": [
+     "Section 232",
+     "uranium ban",
+     "export license",
+     "123 Agreement",
+     "IAEA safeguard",
+     "fuel bank",
+     "HEU down-blend"
+    ],
+    "soWhat": "Trade restrictions re-route supply and create price premiums for compliant fuel."
+   },
+   {
+    "name": "Spent Fuel & Waste Management",
+    "keywords": [
+     "spent fuel pool",
+     "dry cask",
+     "reprocessing",
+     "deep geological repository",
+     "waste fund",
+     "MOX fuel"
+    ],
+    "soWhat": "Waste solutions affect public acceptance and the economics of new builds."
+   },
+   {
+    "name": "Nuclear Finance & De-Risking",
+    "keywords": [
+     "green bond",
+     "SMR fund",
+     "DOE loan guarantee",
+     "regulated asset base",
+     "power purchase agreement",
+     "cost overrun"
+    ],
+    "soWhat": "Financing structures determine which projects reach fuel-loading and how much uranium they will need."
+   }
+  ],
+  "storyTypes": [
+   {
+    "name": "Reactor Order",
+    "weight": 3,
+    "keywords": [
+     "order",
+     "selected",
+     "EPC contract",
+     "preferred bidder"
+    ]
+   },
+   {
+    "name": "Reactor Commissioning",
+    "weight": 3,
+    "keywords": [
+     "first criticality",
+     "grid connection",
+     "commercial operation"
+    ]
+   },
+   {
+    "name": "Mine Restart",
+    "weight": 3,
+    "keywords": [
+     "restart",
+     "production restart",
+     "resume mining"
+    ]
+   },
+   {
+    "name": "Policy Change",
+    "weight": 3,
+    "keywords": [
+     "law passed",
+     "target set",
+     "subsidy approved",
+     "phase-out reversed"
+    ]
+   },
+   {
+    "name": "Uranium Trade Deal",
+    "weight": 2,
+    "keywords": [
+     "term contract",
+     "of-take agreement",
+     "spot purchase",
+     "supply pact"
+    ]
+   },
+   {
+    "name": "Regulatory Ruling",
+    "weight": 2,
+    "keywords": [
+     "license granted",
+     "permit issued",
+     "safety review complete"
+    ]
+   },
+   {
+    "name": "Financing Close",
+    "weight": 2,
+    "keywords": [
+     "final investment decision",
+     "loan signed",
+     "bond issued"
+    ]
+   }
+  ],
+  "defaultType": "Update",
+  "noise": [
+   "personnel change",
+   "new hire",
+   "webinar",
+   "podcast",
+   "roundup",
+   "sponsored",
+   "opinion",
+   "commentary",
+   "press release distribution"
+  ],
+  "briefTitle": "Today in nuclear energy, uranium and policy",
+  "ideas": {
+   "wanted": true,
+   "label": "Plays",
+   "intro": "Actionable signals for fuel buyers, investors and policy teams."
+  },
+  "searchExample": "SMR order, uranium mine restart, enrichment capacity, nuclear policy target",
+  "language": "en-US"
+ },
+ "sectors": [
+  {
+   "id": "smallmodularreactors",
+   "name": "Small Modular Reactors",
+   "keywords": [
+    "SMR",
+    "small modular reactor",
+    "NuScale",
+    "GE Hitachi BWRX-300",
+    "Rolls-Royce SMR",
+    "X-energy",
+    "Holtec SMR-160",
+    "Terrestrial Energy IMSR",
+    "microreactor"
+   ],
+   "soWhat": "SMR orders and deployments set the pace for new uranium demand and supply-chain investments."
+  },
+  {
+   "id": "largereactorprojects",
+   "name": "Large Reactor Projects",
+   "keywords": [
+    "AP1000",
+    "EPR",
+    "VVER",
+    "APR1400",
+    "Hualong One",
+    "reactor restart",
+    "unit commissioning",
+    "grid connection"
+   ],
+   "soWhat": "Large builds lock in multi-decade uranium offtake and shape national energy mixes."
+  },
+  {
+   "id": "uraniumminingreserves",
+   "name": "Uranium Mining & Reserves",
+   "keywords": [
+    "uranium mine",
+    "yellowcake",
+    "U3O8",
+    "ISR",
+    "McArthur River",
+    "Cigar Lake",
+    "Husab",
+    "Langer Heinrich",
+    "Rössing",
+    "Four Mile"
+   ],
+   "soWhat": "Mine restarts, expansions and depletion directly move spot and term prices."
+  },
+  {
+   "id": "uraniumconversionenrichm",
+   "name": "Uranium Conversion & Enrichment",
+   "keywords": [
+    "conversion",
+    "UF6",
+    "enrichment",
+    "SWU",
+    "centrifuge",
+    "Orano",
+    "Urenco",
+    "CNNC enrichment",
+    "Rosatom enrichment"
+   ],
+   "soWhat": "Fuel-cycle bottlenecks can delay fuel deliveries even when mined supply is ample."
+  },
+  {
+   "id": "nationalnuclearpolicy",
+   "name": "National Nuclear Policy",
+   "keywords": [
+    "nuclear phase-out",
+    "nuclear renaissance",
+    "energy security bill",
+    "nuclear subsidy",
+    "reactor lifetime extension",
+    "new nuclear target"
+   ],
+   "soWhat": "Policy shifts open or close markets and alter long-term uranium demand forecasts."
+  },
+  {
+   "id": "exportcontrolsnonprolife",
+   "name": "Export Controls & Non-Proliferation",
+   "keywords": [
+    "Section 232",
+    "uranium ban",
+    "export license",
+    "123 Agreement",
+    "IAEA safeguard",
+    "fuel bank",
+    "HEU down-blend"
+   ],
+   "soWhat": "Trade restrictions re-route supply and create price premiums for compliant fuel."
+  },
+  {
+   "id": "spentfuelwastemanagement",
+   "name": "Spent Fuel & Waste Management",
+   "keywords": [
+    "spent fuel pool",
+    "dry cask",
+    "reprocessing",
+    "deep geological repository",
+    "waste fund",
+    "MOX fuel"
+   ],
+   "soWhat": "Waste solutions affect public acceptance and the economics of new builds."
+  },
+  {
+   "id": "nuclearfinancederisking",
+   "name": "Nuclear Finance & De-Risking",
+   "keywords": [
+    "green bond",
+    "SMR fund",
+    "DOE loan guarantee",
+    "regulated asset base",
+    "power purchase agreement",
+    "cost overrun"
+   ],
+   "soWhat": "Financing structures determine which projects reach fuel-loading and how much uranium they will need."
+  }
+ ],
+ "kinds": [
+  {
+   "id": "reactor",
+   "label": "Reactor",
+   "plural": "Reactors"
+  },
+  {
+   "id": "mine",
+   "label": "Mine",
+   "plural": "Mines"
+  },
+  {
+   "id": "utility",
+   "label": "Utility",
+   "plural": "Utilities"
+  },
+  {
+   "id": "regulator",
+   "label": "Regulator",
+   "plural": "Regulators"
+  },
+  {
+   "id": "nation",
+   "label": "Nation",
+   "plural": "Nations"
+  }
+ ],
+ "modes": [
+  {
+   "id": "learn",
+   "label": "Teach me",
+   "instruction": "Explain the chosen theme in plain language, focusing on cost drivers, fuel requirements and regulatory checkpoints.",
+   "suggest": [
+    "Walk me through the fuel cycle for {scope} SMRs",
+    "What are the main cost uncertainties for {scope} projects?",
+    "How do export controls affect {scope} deployment timelines?"
+   ]
+  },
+  {
+   "id": "news",
+   "label": "Latest signals",
+   "instruction": "Summarize the past {when} developments on {scope}, highlighting any new reactor orders, mining permits, policy drafts or fuel-supply contracts.",
+   "suggest": [
+    "Any new offtake agreements signed in the last {when}?",
+    "Regulatory dockets opened or closed for {scope}?",
+    "Mine capacity additions or delays announced?"
+   ]
+  },
+  {
+   "id": "advise",
+   "label": "Investor lens",
+   "instruction": "Assess the investment implications of {scope} over the next {when}, focusing on fuel-price exposure, policy risk and financing structures.",
+   "suggest": [
+    "How sensitive are project IRRs to a 20 % swing in U₃O₈ prices?",
+    "Which policy scenarios would de-risk or re-risk {scope}?",
+    "Are there upcoming offtake tenders I should monitor?"
+   ]
+  },
+  {
+   "id": "company",
+   "label": "Deep dive",
+   "instruction": "Provide a concise dossier on {entity}, covering ownership, key assets, recent contracts, regulatory status and fuel-supply strategy.",
+   "suggest": [
+    "Update on {entity}’s latest fuel procurement contracts",
+    "Status of {entity}’s flagship {scope} project milestones",
+    "Any new export-control or non-proliferation hurdles for {entity}?"
+   ]
+  },
+  {
+   "id": "compare",
+   "label": "Compare options",
+   "instruction": "Compare two or more {scope} technologies, mines or national policies across cost, schedule, fuel needs and regulatory pathway.",
+   "suggest": [
+    "Compare {entity} vs. alternative SMR on LCOE and HALEU demand",
+    "How do U.S. vs. Canadian conversion capacity plans differ?",
+    "Which national waste-fund model looks more financeable?"
+   ]
+  }
+ ],
+ "ask": {
+  "intro": "Uranium Brief is a personal nuclear-energy desk that tracks reactor builds, uranium supply chains and regulatory moves for energy investors and policy watchers who need early signals on fuel availability, project milestones and policy shifts.",
+  "rules": [
+   "Always cite sources in brackets, e.g. [Reuters] or [NEI].",
+   "Flag any material change in project timelines, fuel contracts or regulatory rulings within the last 30 days.",
+   "Separate technical facts from policy speculation; label each clearly.",
+   "When discussing uranium volumes, state both tonnes U₃O₈ and conversion to UF₆ where relevant.",
+   "Highlight export-control or non-proliferation implications for any cross-border fuel or technology deal."
+  ],
+  "examples": {
+   "cite": "[Reuters] or [Supply Chain Dive]",
+   "query": "'SMR supply agreement' or 'conversion bottleneck'",
+   "company": "NuScale",
+   "paper": "'HALEU supply gap' or 'spent-fuel fund sizing'"
+  },
+  "modes": [
+   {
+    "id": "learn",
+    "label": "Teach me",
+    "instruction": "Explain the chosen theme in plain language, focusing on cost drivers, fuel requirements and regulatory checkpoints.",
+    "suggest": [
+     "Walk me through the fuel cycle for {scope} SMRs",
+     "What are the main cost uncertainties for {scope} projects?",
+     "How do export controls affect {scope} deployment timelines?"
+    ]
+   },
+   {
+    "id": "news",
+    "label": "Latest signals",
+    "instruction": "Summarize the past {when} developments on {scope}, highlighting any new reactor orders, mining permits, policy drafts or fuel-supply contracts.",
+    "suggest": [
+     "Any new offtake agreements signed in the last {when}?",
+     "Regulatory dockets opened or closed for {scope}?",
+     "Mine capacity additions or delays announced?"
+    ]
+   },
+   {
+    "id": "advise",
+    "label": "Investor lens",
+    "instruction": "Assess the investment implications of {scope} over the next {when}, focusing on fuel-price exposure, policy risk and financing structures.",
+    "suggest": [
+     "How sensitive are project IRRs to a 20 % swing in U₃O₈ prices?",
+     "Which policy scenarios would de-risk or re-risk {scope}?",
+     "Are there upcoming offtake tenders I should monitor?"
+    ]
+   },
+   {
+    "id": "company",
+    "label": "Deep dive",
+    "instruction": "Provide a concise dossier on {entity}, covering ownership, key assets, recent contracts, regulatory status and fuel-supply strategy.",
+    "suggest": [
+     "Update on {entity}’s latest fuel procurement contracts",
+     "Status of {entity}’s flagship {scope} project milestones",
+     "Any new export-control or non-proliferation hurdles for {entity}?"
+    ]
+   },
+   {
+    "id": "compare",
+    "label": "Compare options",
+    "instruction": "Compare two or more {scope} technologies, mines or national policies across cost, schedule, fuel needs and regulatory pathway.",
+    "suggest": [
+     "Compare {entity} vs. alternative SMR on LCOE and HALEU demand",
+     "How do U.S. vs. Canadian conversion capacity plans differ?",
+     "Which national waste-fund model looks more financeable?"
+    ]
+   }
+  ]
+ },
+ "scope": [],
+ "cov": {
+  "total": 764,
+  "counts": {
+   "smallmodularreactors": 112,
+   "largereactorprojects": 46,
+   "uraniumminingreserves": 32,
+   "uraniumconversionenrichm": 104,
+   "nationalnuclearpolicy": 6,
+   "exportcontrolsnonprolife": 18,
+   "spentfuelwastemanagement": 10,
+   "nuclearfinancederisking": 55
+  }
+ },
+ "dead": [
+  "Energy Intelligence – Nuclear",
+  "S&P Global Commodity Insights – Uranium",
+  "U.S. House Energy & Commerce Committee",
+  "OECD Nuclear Energy Agency"
+ ],
+ "entities": [
+  {
+   "id": "nuscale-power",
+   "name": "NuScale Power",
+   "kind": "reactor",
+   "type": "Reactor",
+   "sectors": [
+    "smallmodularreactors"
+   ],
+   "about": "U.S. SMR vendor whose VOYGR plant design is the first to receive NRC design approval, key for early deployment signals.",
+   "aliases": [],
+   "latest": ""
+  },
+  {
+   "id": "ge-hitachi-nuclear-energy",
+   "name": "GE Hitachi Nuclear Energy",
+   "kind": "reactor",
+   "type": "Reactor",
+   "sectors": [
+    "smallmodularreactors",
+    "largereactorprojects"
+   ],
+   "about": "Developer of the BWRX-300 SMR and supplier of large ABWR/ESBWR units, indicating supply-chain readiness.",
+   "aliases": [
+    "GEH"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "rosatom",
+   "name": "Rosatom",
+   "kind": "reactor",
+   "type": "Reactor",
+   "sectors": [
+    "largereactorprojects",
+    "nationalnuclearpolicy"
+   ],
+   "about": "Russian state nuclear corporation building VVER reactors globally and controlling uranium conversion/enrichment assets.",
+   "aliases": [],
+   "latest": ""
+  },
+  {
+   "id": "cnnc",
+   "name": "CNNC",
+   "kind": "reactor",
+   "type": "Reactor",
+   "sectors": [
+    "largereactorprojects",
+    "nationalnuclearpolicy"
+   ],
+   "about": "China National Nuclear Corporation constructing the majority of new large reactors in China and exporting Hualong One units.",
+   "aliases": [
+    "China National Nuclear Corporation"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "cameco",
+   "name": "Cameco",
+   "kind": "mine",
+   "type": "Mine",
+   "sectors": [
+    "uraniumminingreserves"
+   ],
+   "about": "World’s largest publicly traded uranium producer operating McArthur River and Cigar Lake, key supply signal.",
+   "aliases": [],
+   "latest": ""
+  },
+  {
+   "id": "kazatomprom",
+   "name": "Kazatomprom",
+   "kind": "mine",
+   "type": "Mine",
+   "sectors": [
+    "uraniumminingreserves"
+   ],
+   "about": "Kazakhstan’s national uranium company, the single largest producer, influencing global spot-price and supply forecasts.",
+   "aliases": [],
+   "latest": ""
+  },
+  {
+   "id": "nrc",
+   "name": "NRC",
+   "kind": "regulator",
+   "type": "Regulator",
+   "sectors": [
+    "nationalnuclearpolicy"
+   ],
+   "about": "U.S. Nuclear Regulatory Commission, whose licensing decisions and rulemaking directly affect reactor deployment timelines.",
+   "aliases": [
+    "U.S. Nuclear Regulatory Commission"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "iaea",
+   "name": "IAEA",
+   "kind": "regulator",
+   "type": "Regulator",
+   "sectors": [
+    "exportcontrolsnonprolife"
+   ],
+   "about": "International Atomic Energy Agency setting safeguards standards that govern uranium trade and non-proliferation compliance.",
+   "aliases": [
+    "International Atomic Energy Agency"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "lectricit-de-france",
+   "name": "Électricité de France",
+   "kind": "utility",
+   "type": "Utility",
+   "sectors": [
+    "largereactorprojects",
+    "nuclearfinancederisking"
+   ],
+   "about": "French utility operating the largest reactor fleet in Europe and leading the current French new-build program.",
+   "aliases": [
+    "EDF"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "tennessee-valley-authority",
+   "name": "Tennessee Valley Authority",
+   "kind": "utility",
+   "type": "Utility",
+   "sectors": [
+    "smallmodularreactors",
+    "nuclearfinancederisking"
+   ],
+   "about": "U.S. utility partnering on the first commercial NuScale SMR deployment at Clinch River, a key financing test case.",
+   "aliases": [
+    "TVA"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "united-states",
+   "name": "United States",
+   "kind": "nation",
+   "type": "Nation",
+   "sectors": [
+    "nationalnuclearpolicy",
+    "exportcontrolsnonprolife"
+   ],
+   "about": "Through DOE and Congress sets domestic fuel-cycle policy and export controls that ripple across global supply chains.",
+   "aliases": [
+    "USA"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "china",
+   "name": "China",
+   "kind": "nation",
+   "type": "Nation",
+   "sectors": [
+    "nationalnuclearpolicy",
+    "largereactorprojects"
+   ],
+   "about": "Fastest-growing nuclear market, its build-rate and domestic enrichment capacity dictate long-term uranium demand signals.",
+   "aliases": [
+    "PRC"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "orano",
+   "name": "Orano",
+   "kind": "mine",
+   "type": "Mine",
+   "sectors": [
+    "uraniumconversionenrichm"
+   ],
+   "about": "French nuclear fuel cycle company operating conversion and enrichment plants, a bellwether for Western fuel services availability.",
+   "aliases": [],
+   "latest": ""
+  },
+  {
+   "id": "urenco",
+   "name": "Urenco",
+   "kind": "mine",
+   "type": "Mine",
+   "sectors": [
+    "uraniumconversionenrichm"
+   ],
+   "about": "Tri-national uranium enrichment consortium whose capacity expansions signal Western supply security for utilities.",
+   "aliases": [],
+   "latest": ""
+  },
+  {
+   "id": "holtec-international",
+   "name": "Holtec International",
+   "kind": "reactor",
+   "type": "Reactor",
+   "sectors": [
+    "largereactorprojects",
+    "spentfuelwastemanagement"
+   ],
+   "about": "Reviving the Palisades restart and developing SMR-160, linking restart economics with spent-fuel strategies.",
+   "aliases": [],
+   "latest": ""
+  }
+ ],
+ "candidates": {
+  "feeds": [
+   {
+    "feed": {
+     "name": "Nuclear Engineering International",
+     "url": "https://www.neimagazine.com/news/rss",
+     "tier": "news"
+    },
+    "stories": 0,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "Nuclear Newswire (ANS)",
+     "url": "https://www.ans.org/news/feed/",
+     "tier": "news"
+    },
+    "stories": 4,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "U.S. Department of Energy – Nuclear",
+     "url": "https://www.energy.gov/ne/rss.xml",
+     "tier": "primary"
+    },
+    "stories": 2,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "International Atomic Energy Agency News",
+     "url": "https://www.iaea.org/feeds/news",
+     "tier": "primary"
+    },
+    "stories": 1,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "Nuclear Fuel Working Group (DOE)",
+     "url": "https://www.energy.gov/feed/",
+     "tier": "primary"
+    },
+    "stories": 0,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "World Nuclear News",
+     "url": "https://www.world-nuclear-news.org/rss",
+     "tier": "news"
+    },
+    "stories": 12,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "World Nuclear Association",
+     "googleNews": "site:world-nuclear.org (SMR OR AP1000 OR \"uranium mine\" OR conversion OR \"nuclear phase-out\" OR \"Section 232\")",
+     "tier": "research",
+     "lang": "en-US"
+    },
+    "stories": 3,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "U.S. Nuclear Regulatory Commission News",
+     "googleNews": "site:nrc.gov (SMR OR AP1000 OR \"uranium mine\" OR conversion OR \"nuclear phase-out\" OR \"Section 232\")",
+     "tier": "primary",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "Reuters – Nuclear Energy",
+     "googleNews": "site:reuters.com (SMR OR AP1000 OR \"uranium mine\" OR conversion OR \"nuclear phase-out\" OR \"Section 232\")",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 3,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "Financial Times – Nuclear",
+     "googleNews": "site:ft.com (SMR OR AP1000 OR \"uranium mine\" OR conversion OR \"nuclear phase-out\" OR \"Section 232\")",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 4,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "Uranium Energy Corp News",
+     "googleNews": "site:uraniumenergy.com (SMR OR AP1000 OR \"uranium mine\" OR conversion OR \"nuclear phase-out\" OR \"Section 232\")",
+     "tier": "primary",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "Canadian Nuclear Safety Commission",
+     "googleNews": "site:cnsc-ccsn.gc.ca (SMR OR AP1000 OR \"uranium mine\" OR conversion OR \"nuclear phase-out\" OR \"Section 232\")",
+     "tier": "primary",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "Nuclear Innovation Alliance",
+     "googleNews": "site:nuclearinnovationalliance.org (SMR OR AP1000 OR \"uranium mine\" OR conversion OR \"nuclear phase-out\" OR \"Section 232\")",
+     "tier": "research",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "Third Way – Clean Energy",
+     "googleNews": "site:thirdway.org (SMR OR AP1000 OR \"uranium mine\" OR conversion OR \"nuclear phase-out\" OR \"Section 232\")",
+     "tier": "research",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Small Modular Reactors",
+     "googleNews": "SMR OR \"small modular reactor\" OR NuScale OR \"GE Hitachi BWRX-300\" OR \"Rolls-Royce SMR\"",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 88,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Large Reactor Projects",
+     "googleNews": "AP1000 OR EPR OR VVER OR APR1400 OR \"Hualong One\"",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 45,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Uranium Mining & Reserves",
+     "googleNews": "\"uranium mine\" OR yellowcake OR U3O8 OR ISR OR \"McArthur River\"",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 31,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Uranium Conversion & Enrichment",
+     "googleNews": "conversion OR UF6 OR enrichment OR SWU OR centrifuge",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 93,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: National Nuclear Policy",
+     "googleNews": "\"nuclear phase-out\" OR \"nuclear renaissance\" OR \"energy security bill\" OR \"nuclear subsidy\" OR \"reactor lifetime extension\"",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 5,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Export Controls & Non-Proliferation",
+     "googleNews": "\"Section 232\" OR \"uranium ban\" OR \"export license\" OR \"123 Agreement\" OR \"IAEA safeguard\"",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 18,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Spent Fuel & Waste Management",
+     "googleNews": "\"spent fuel pool\" OR \"dry cask\" OR reprocessing OR \"deep geological repository\" OR \"waste fund\"",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 11,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Nuclear Finance & De-Risking",
+     "googleNews": "\"green bond\" OR \"SMR fund\" OR \"DOE loan guarantee\" OR \"regulated asset base\" OR \"power purchase agreement\"",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 54,
+    "kind": "theme search"
+   }
+  ],
+  "channels": [
+   {
+    "name": "World Nuclear Association",
+    "id": "UCgD5A0pDdQemlXUbIUDDkpQ",
+    "topic": "smallmodularreactors"
+   },
+   {
+    "name": "U.S. Department of Energy",
+    "id": "UC0JSwuJowYKwTeisyHEDaPQ",
+    "topic": "smallmodularreactors"
+   }
+  ],
+  "series": []
+ }
+}
