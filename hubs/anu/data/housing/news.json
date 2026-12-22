@@ -1,5 +1,69 @@
 [
  {
+  "id": "h-20261222-the-seller-is-stuck-the-buyer-is-scared-use-this-b",
+  "d": "2026-12-22",
+  "title": "The seller is stuck, the buyer is scared, use this buydown pitch",
+  "body": "The piece cites NAR sales at the slowest pace since 2010 and Freddie Mac rates near 7.28% as payments stall deals",
+  "topics": [
+   "rates",
+   "sales",
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/mortgage-buydown-agent-script/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261222-mortgage-m-a-heads-into-a-buyer-s-market-in-2027",
+  "d": "2026-12-22",
+  "title": "Mortgage M A heads into a buyer’s market in 2027",
+  "body": "Experts expect consolidation to continue in 2027 if rates remain elevated",
+  "topics": [
+   "rates",
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/mortgage-ma-outlook-2027/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261222-who-pays-for-the-dirt-when-home-sales-slow-horton-",
+  "d": "2026-12-22",
+  "title": "Who pays for the dirt when home sales slow? Horton, Pulte, Lennar",
+  "body": "Lot ownership ranges from about 45% at Pulte to under 3% at Lennar, shifting land risk and fees",
+  "topics": [
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/homebuilder-land-strategies/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261222-were-we-right-in-2026-bold-2027-predictions",
+  "d": "2026-12-22",
+  "title": "Were We Right in 2026? (+ Bold 2027 Predictions)",
+  "body": "2027 could be one of the easiest housing markets for average real estate investors. Sellers have nowhere to go, demand is down, overleveraged investors are beginning to default, and those [ ]",
+  "topics": [
+   "sales",
+   "investing"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/on-the-market-488",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261221-what-an-agent-s-first-listing-panic-reveals-about-",
   "d": "2026-12-21",
   "title": "What an agent’s first listing panic reveals about brokerage culture and training",
@@ -104,6 +168,81 @@
   "src": {
    "t": "HousingWire",
    "u": "https://www.housingwire.com/articles/mba-new-home-applications-drop/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261221-mortgage-credit-report-costs-to-rise-about-15-in-2",
+  "d": "2026-12-21",
+  "title": "Mortgage credit report costs to rise about 15% in 2027",
+  "body": "It comes amid regulatory changes and subdued origination market",
+  "topics": [
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261221-jpar-real-estate-to-close-texas-brokerage-operatio",
+  "d": "2026-12-21",
+  "title": "JPAR Real Estate to close Texas brokerage operations on Dec. 31",
+  "body": "Independently owned JPAR affiliate offices outside Texas will not be affected by the decision, CEO Rick Davidson said",
+  "topics": [],
+  "states": [
+   "TX"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/jpar-exits-texas-operations/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261221-homebuilder-land-strategy-in-2027-why-re-trading-o",
+  "d": "2026-12-21",
+  "title": "Homebuilder land strategy in 2027; why re-trading options is back",
+  "body": "Slow absorption raises carry costs, and public builders may buy once pricing turns fair, not distressed",
+  "topics": [
+   "construction"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/homebuilder-land-retrade-options/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261221-homebuilders-should-watch-these-six-policy-pressur",
+  "d": "2026-12-21",
+  "title": "Homebuilders should watch these six policy pressure points in 2027",
+  "body": "Rule on the Hill: ROAD roll-out, a ROAD 2.0 follow-up, BTR regs, manufactured home updates, tariffs and immigration",
+  "topics": [
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/2027-homebuilder-housing-policy-outlook/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261221-what-is-an-accredited-investor-requirements-and-ho",
+  "d": "2026-12-21",
+  "title": "What Is an Accredited Investor? Requirements and How to Become One",
+  "body": "Do your rentals make you an accredited investor? See the income, net worth, and license tests, how sponsors verify you, and what to invest in until you qualify.",
+  "topics": [
+   "investing"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/accredited-investor",
    "q": "news"
   }
  },
@@ -7393,144 +7532,6 @@
   "src": {
    "t": "HousingWire",
    "u": "https://www.housingwire.com/articles/builder-inventory-backlog-ratios/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261019-video-october-19-2026-economic-and-housing-market-",
-  "d": "2026-10-19",
-  "title": "Video: October 19, 2026, Economic and Housing Market Outlook",
-  "body": "The October 19, 2026 Housing Market Outlook video gives you the info you need to know to navigate the housing market as a homebuyer, home seller, renter, or industry professional.",
-  "topics": [
-   "sales"
-  ],
-  "states": [],
-  "src": {
-   "t": "Realtor.com Research",
-   "u": "https://www.realtor.com/research/video-economic-and-housing-market-update-october-19-2026/",
-   "q": "research"
-  }
- },
- {
-  "id": "h-20261019-market-clock-2026-q3-as-rates-top-7-buyers-gain-le",
-  "d": "2026-10-19",
-  "title": "Market Clock 2026 Q3: As Rates Top 7%, Buyers Gain Leverage but Lose Purchasing Power",
-  "body": "The Realtor.com® Market Clock® sits at 4 o’clock, and about two-thirds of the top 100 metros favor buyers or are moving that way. Mortgage rates above 7% mean buyers gain negotiating leverage while losing purchasing power.",
-  "topics": [
-   "rates",
-   "sales"
-  ],
-  "states": [],
-  "src": {
-   "t": "Realtor.com Research",
-   "u": "https://www.realtor.com/research/market-clock-report-2026q3/",
-   "q": "research"
-  }
- },
- {
-  "id": "h-20261019-3-paid-off-rentals-the-boring-but-proven-path-to-f",
-  "d": "2026-10-19",
-  "title": "3 Paid-Off Rentals: The “Boring” (But Proven) Path to Financial Freedom",
-  "body": "Financial freedom with three rental properties? It almost sounds too easy, but it’s reality for today’s guest, who went from making roughly $11 an hour to having more than enough [ ]",
-  "topics": [
-   "rents"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/real-estate-1345",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261019-builder-confidence-plunges-as-rate-shock-costs-squ",
-  "d": "2026-10-19",
-  "title": "Builder confidence plunges as rate shock, costs squeeze margins",
-  "body": "NAHB’s October Housing Market Index for builder confidence dropped three points to 29, a low since June 2012",
-  "topics": [
-   "rates",
-   "construction"
-  ],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/nahb-builder-confidence-14-year-low-october/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261019-first-american-s-odeta-kushi-on-how-labor-ai-and-m",
-  "d": "2026-10-19",
-  "title": "First American’s Odeta Kushi on how labor, AI and migration will impact the housing market",
-  "body": "Economist explains how 7% mortgage rates and lower home price growth are reshaping affordability and mobility",
-  "topics": [
-   "rates",
-   "prices"
-  ],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/odeta-kushi-labor-ai-migration/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261019-building-a-6-property-portfolio-while-working-a-w-",
-  "d": "2026-10-19",
-  "title": "Building a 6-Property Portfolio While Working a W-2 and Raising 6 Kids",
-  "body": "Ever made a money decision you’d give anything to redo? You can’t rewind the clock, but you can try again, even with a full-time job and a full house! Welcome [ ]",
-  "topics": [
-   "investing"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/rookie-785",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261017-can-mortgage-rates-get-under-7-for-the-holidays",
-  "d": "2026-10-17",
-  "title": "Can mortgage rates get under 7% for the holidays?",
-  "body": "A path back below 7% exists, but spreads and geopolitics still matter",
-  "topics": [
-   "rates"
-  ],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/mortgage-rates-below-7-holidays/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261016-candidates-pitch-housing-affordability-fixes-as-a-",
-  "d": "2026-10-16",
-  "title": "Candidates pitch housing affordability fixes as a midterm gambit",
-  "body": "Candidates pair pro-supply policies with populist proposals like investor limits, LIHTC expansion and down payment help",
-  "topics": [
-   "inventory",
-   "investing",
-   "policy"
-  ],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/housing-affordability-core-midterm-issue/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261016-ai-voice-agents-target-real-estate-s-next-conversi",
-  "d": "2026-10-16",
-  "title": "AI voice agents target real estate’s next conversion opportunity",
-  "body": "CINC’s Jeff Walker says the priority is recognizing lead intent during a 12-month sales cycle and acting at the right moment",
-  "topics": [],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/ai-voice-real-estate-leads/",
    "q": "news"
   }
  }

@@ -1,5 +1,340 @@
 [
   {
+    "id": "u-20261222-bae-systems-wins-spot-on-dmea-s-500m-rapid-assured",
+    "d": "2026-12-22",
+    "title": "BAE Systems Wins Spot on DMEA’s $500M Rapid Assured Access Semiconductor Foundry Vehicle",
+    "body": "BAE Systems joins Intel Federal, SkyWater Technology, HRL Laboratories, Anderon and two others on DMEA's Rapid Assured Access vehicle.",
+    "why": "DMEA's inclusion of BAE Systems in the Rapid Assured Access vehicle gives the U.S. defense supply chain faster, secure access to advanced semiconductor fabs, strengthening weapon‑system production.",
+    "sectors": [
+      "primes"
+    ],
+    "type": "Contract",
+    "companies": [
+      "BAE Systems",
+      "SkyWater Technology",
+      "HRL Laboratories"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/bae-systems-dmea-rapid-assured-access-semiconductor-foundry-vehicle",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "BAE Systems",
+      "DMEA",
+      "Intel Federal",
+      "SkyWater Technology",
+      "HRL Laboratories",
+      "Anderon"
+    ]
+  },
+  {
+    "id": "u-20261222-voyager-books-160m-nasa-order-for-moon-base-payloa",
+    "d": "2026-12-22",
+    "title": "Voyager Books $160M NASA Order for Moon Base Payload Delivery; Three Firms to Design Lunar Base Connectors",
+    "body": "NASA awarded Voyager a $160M CLPS task order to land Northrop Grumman's LID-1 payload by 2029 under its Moon Base program.",
+    "why": "NASA's $160 M award to Voyager secures a commercial partner to land a lunar‑base payload, accelerating Artemis infrastructure and creating new market opportunities for space‑flight providers.",
+    "sectors": [
+      "primes"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Northrop Grumman"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/voyager-nasa-moon-base-lid-1-task-order-award",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "Voyager",
+      "NASA",
+      "Northrop Grumman"
+    ]
+  },
+  {
+    "id": "u-20261222-ae-industrial-invests-in-us-shipbuilding-with-lake",
+    "d": "2026-12-22",
+    "title": "AE Industrial Invests in US Shipbuilding With Lake Shore Systems Acquisition",
+    "body": "AE Industrial launches Pelion Defense with six facilities, with plans for more acquisitions to add capacity for the Navy and shipyards.",
+    "why": "AE Industrial's acquisition of Lake Shore Systems expands Pelion Defense's ship‑building capacity, giving the Navy and domestic shipyards a larger, U.S.‑based source for naval platforms.",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [
+      "AE Industrial Invests",
+      "US Shipbuilding",
+      "Lake Shore Systems"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/ae-industrial-lake-shore-systems-pelion-defense-shipbuilding",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "AE Industrial Invests",
+      "US Shipbuilding",
+      "Lake Shore Systems",
+      "Pelion Defense",
+      "Navy"
+    ]
+  },
+  {
+    "id": "u-20261222-egypt-orders-four-nasams-fire-units-in-692-million",
+    "d": "2026-12-22",
+    "title": "Egypt orders four NASAMS fire units in $692 million Raytheon deal",
+    "body": "Raytheon has won a $692.4 million contract to build four National Advanced Surface-to-Air Missile System fire units for Egypt, moving the North African country's planned NASAMS purchase from congressional approval to production, according to a U.S.",
+    "why": "Egypt's $692 M purchase of four NASAMS fire units upgrades its air‑defense network, while Raytheon secures a high‑value production contract and deepens its foothold in the Middle East market.",
+    "sectors": [
+      "strike",
+      "primes"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/egypt-orders-four-nasams-fire-units-in-692-million-raytheon-deal/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "Raytheon"
+    ]
+  },
+  {
+    "id": "u-20261222-antenna-research-associates-cornet-technology-merg",
+    "d": "2026-12-22",
+    "title": "Antenna Research Associates, Cornet Technology Merge to Pair RF Subsystems C5ISR Networking",
+    "body": "The merger with Cornet follows ARA's combination with Empower RF Systems, adding high-power amplifiers to its defense portfolio.",
+    "why": "The ARA‑Cornet merger adds high‑power RF amplifiers to a C5ISR portfolio, giving defense integrators a tighter, domestically sourced solution for communications and electronic warfare.",
+    "sectors": [
+      "capital"
+    ],
+    "type": "",
+    "companies": [
+      "Antenna Research Associates",
+      "Empower RF Systems"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/antenna-research-associates-cornet-merge-rf-c5isr",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "Antenna Research Associates",
+      "ARA",
+      "Empower RF Systems"
+    ]
+  },
+  {
+    "id": "u-20261222-ukraine-confirms-first-successful-fp-7-ballistic-m",
+    "d": "2026-12-22",
+    "title": "Ukraine confirms first successful FP-7 ballistic missile strike",
+    "body": "Ukraine has struck a Russian military target with its own FP-7 ballistic missile, President Volodymyr Zelenskyy said Tuesday, calling it the first fully effective hit by a ballistic missile built in the country.",
+    "why": "Ukraine's first operational FP‑7 ballistic missile strike demonstrates a home‑grown long‑range capability that can target high‑value Russian assets.",
+    "sectors": [
+      "strike",
+      "global"
+    ],
+    "type": "Conflict & allies",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/ukraine-confirms-first-successful-fp-7-ballistic-missile-strike/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261222-analysis-chinese-satellite-weapon-test-marks-sputn",
+    "d": "2026-12-22",
+    "title": "Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race",
+    "body": "WASHINGTON — When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijing had beaten the U.S. to it.",
+    "why": "China's orbital missile test signals a new space‑based strike capability, prompting the U.S. to reassess space‑defense investments and doctrine.",
+    "sectors": [
+      "space",
+      "strike",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261222-marc-vogtman-joins-decision-lens-as-chief-product-",
+    "d": "2026-12-22",
+    "title": "Marc Vogtman Joins Decision Lens as Chief Product Technology Officer",
+    "body": "Decision Lens CPTO Marc Vogtman, a Deloitte alumnus, will guide the company's AI road map, platform architecture and product strategy.",
+    "why": "Marc Vogtman's AI roadmap at Decision Lens will deliver smarter procurement analytics, helping defense buyers evaluate technology investments faster.",
+    "sectors": [
+      "ai"
+    ],
+    "type": "",
+    "companies": [
+      "Decision Lens CPTO"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/marc-vogtman-named-decision-lens-cpto-product-strategy-ai",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "Decision Lens CPTO",
+      "Deloitte"
+    ]
+  },
+  {
+    "id": "u-20261222-how-space-m-a-reshaped-the-industry-in-2026",
+    "d": "2026-12-22",
+    "title": "How Space M A Reshaped the Industry in 2026",
+    "body": "Space companies spent 2026 buying the capabilities they had been sourcing from others, from components to spectrum.",
+    "why": "The wave of space‑sector M&A consolidates critical components in‑house, reducing reliance on external suppliers and lowering risk for satellite‑based defense programs.",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/space-industry-mergers-acquisitions-2026-review",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "Space"
+    ]
+  },
+  {
+    "id": "u-20261222-a-troubled-trainer-a-very-near-sighted-jet-and-ira",
+    "d": "2026-12-22",
+    "title": "A troubled trainer, a ‘very near-sighted’ jet and Iran war losses: 2026 in review",
+    "body": "A look at some of the top stories that defined the air beat this year.",
+    "why": "The 2026 review of trainer jet shortcomings alerts procurement officials to potential capability gaps, guiding future acquisition decisions.",
+    "sectors": [
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/a-troubled-trainer-a-very-near-sighted-jet-and-iran-war-losses-2026-in-review/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261222-mq-25-stingray-s-875-mile-non-stop-ferry-flight-is",
+    "d": "2026-12-22",
+    "title": "MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come",
+    "body": "A U.S. Navy MQ-25 Stingray drone tanker has made its first ferry flight, flying 875 miles from Boeing's facility at MidAmerica Airport in Illinois to Naval Air Station Patuxent River in Maryland.",
+    "why": "The 875‑mile nonstop ferry of the MQ‑25 demonstrates the drone tanker's endurance, promising sustained carrier‑group air‑refueling support.",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "S. Navy",
+      "Boeing"
+    ]
+  },
+  {
+    "id": "u-20261222-john-yokley-karl-garcia-on-ai-driven-content-manag",
+    "d": "2026-12-22",
+    "title": "John Yokley, Karl Garcia on AI-Driven Content Management for Agencies",
+    "body": "PTFS CEO John Yokley and former engineering head Karl Garcia said AI tagging and federated indexing can help agencies search records.",
+    "why": "AI‑driven tagging and federated indexing tools showcased by PTFS will let defense agencies locate critical records faster, improving mission‑critical decision making.",
+    "sectors": [
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/ptfs-yokley-garcia-knowvation-ai-metadata-federated-search",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "PTFS"
+    ]
+  },
+  {
+    "id": "u-20261222-rheinmetall-wins-swiss-order-for-32-truck-mounted-",
+    "d": "2026-12-22",
+    "title": "Rheinmetall wins Swiss order for 32 truck-mounted Skyrangers",
+    "body": "Switzerland has ordered 32 truck-mounted Skyranger 35 anti-aircraft guns to protect power plants, airfields and military supply centers from drones and cruise missiles, the country's defense procurement agency announced Tuesday.",
+    "why": "Switzerland's order for 32 Skyranger 35 systems strengthens its short‑range air defense, while Rheinmetall secures a lucrative export contract.",
+    "sectors": [
+      "strike",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/rheinmetall-wins-swiss-order-for-32-truck-mounted-skyrangers/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261222-lithuania-seeks-936-patria-6x6s-to-replace-aging-m",
+    "d": "2026-12-22",
+    "title": "Lithuania seeks 936 Patria 6x6s to replace aging M113 carriers",
+    "body": "Lithuania has joined the Finnish-led program behind the Patria 6 6 armored vehicle, becoming part of a nine-nation group as it prepares to buy 936 of the six-wheeled troop carriers, Finnish and Lithuanian defense officials announced Tuesday.",
+    "why": "Lithuania's procurement of 936 Patria 6×6 armored vehicles modernizes its ground forces, enhancing mobility and protection for NATO commitments.",
+    "sectors": [
+      "ground"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/lithuania-seeks-936-patria-6x6s-to-replace-aging-m113-carriers/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261221-red-hat-braingu-nutanix-secure-spots-on-820m-army-",
     "d": "2026-12-21",
     "title": "Red Hat, BrainGu Nutanix Secure Spots on $820M Army Virtualization IDIQ",
@@ -463,6 +798,329 @@
     "orgs": []
   },
   {
+    "id": "u-20261221-saildrone-and-six-other-firms-to-collect-ocean-dat",
+    "d": "2026-12-21",
+    "title": "Saildrone and six other firms to collect ocean data for NOAA",
+    "body": "The National Oceanic and Atmospheric Administration has picked seven companies, among them Saildrone, XOCEAN and Jaia Robotics, to provide uncrewed maritime systems and the data they collect under a new support services contract run by its Uncrewed Systems…",
+    "why": "NOAA's contract with Saildrone and peers provides uncrewed maritime data that improves ocean‑monitoring capabilities for climate research and naval operational planning.",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [
+      "Saildrone",
+      "Jaia Robotics",
+      "Uncrewed Systems"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/saildrone-and-six-other-firms-to-collect-ocean-data-for-noaa/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "NOAA",
+      "National Oceanic",
+      "Atmospheric Administration",
+      "Saildrone",
+      "XOCEAN",
+      "Jaia Robotics",
+      "Uncrewed Systems"
+    ]
+  },
+  {
+    "id": "u-20261221-darpa-to-map-out-u-s-military-s-scattered-multi-ti",
+    "d": "2026-12-21",
+    "title": "DARPA to map out U.S. military’s scattered, multi-tiered supply chain with AI",
+    "body": "The Defense Advanced Research Projects Agency opted to deploy Altana's AI-powered Network Intelligence platform to help uncover vulnerabilities in the U.S. military's complex, global supply chain before crises materialize.",
+    "why": "DARPA's deployment of Altana's AI‑driven network‑intelligence platform lets the DoD spot supply‑chain weak points early, protecting critical defense materiel from disruption.",
+    "sectors": [
+      "ai",
+      "mfg"
+    ],
+    "type": "",
+    "companies": [
+      "Network Intelligence"
+    ],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/21/darpa-military-supply-chain-mapping-ai/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "Defense Advanced Research Projects Agency",
+      "Altana",
+      "Network Intelligence"
+    ]
+  },
+  {
+    "id": "u-20261221-carrier-tracker-december-21-2026-uss-george-h-w-bu",
+    "d": "2026-12-21",
+    "title": "Carrier Tracker December 21, 2026: USS George H.W. Bush’s Middle East Combat Deployment Extended",
+    "body": "For the third time in less than a year, the deployment of the USS George H.W. Bush has been extended. In a letter sent to families on December 17, the commanding officer broke the news as open hostilities against Iran near the 10-month mark.",
+    "why": "The extended deployment of USS George H.W. Bush sustains U.S. naval presence in the Middle East, bolstering deterrence for regional allies and U.S. strategic objectives.",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [
+      "George H"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "George H"
+    ]
+  },
+  {
+    "id": "u-20261221-ukraine-has-kamikaze-drones-with-warheads-designed",
+    "d": "2026-12-21",
+    "title": "Ukraine Has Kamikaze Drones With Warheads Designed Specifically To Sever The Kerch Bridge",
+    "body": "Ukrainian defense contractor Fire Point has revealed a new member of its FP-1/2 series of kamikaze drones with a special warhead configuration designed to cut through reinforced concrete and metal sections of Russia's Kerch Bridge .",
+    "why": "Ukraine's fielding of Fire Point's bridge‑busting kamikaze drones gives Kyiv a new capability to strike the Kerch Bridge, potentially hampering Russian logistics and supply lines.",
+    "sectors": [
+      "air",
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "Fire Point"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "Fire Point"
+    ]
+  },
+  {
+    "id": "u-20261221-chinese-carrier-liaoning-wraps-record-breaking-pat",
+    "d": "2026-12-21",
+    "title": "Chinese Carrier Liaoning Wraps Record-Breaking Patrol",
+    "body": "The People's Liberation Army Navy (PLAN) Liaoning Carrier Strike Group (CSG) returned to its homeport of Qingdao, China on Monday after conducting a record-breaking two-month deployment, announced the PLA's official social media account China Military Bugle…",
+    "why": "China's record‑long Liaoning carrier patrol expands PLA Navy operational experience, reinforcing Beijing's power‑projection narrative in the Indo‑Pacific.",
+    "sectors": [
+      "sea",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "Liaoning Carrier Strike Group"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "People's Liberation Army Navy",
+      "PLAN",
+      "Liaoning Carrier Strike Group",
+      "CSG",
+      "China Military Bugle"
+    ]
+  },
+  {
+    "id": "u-20261221-f-16-fires-inert-stand-in-attack-weapon-in-key-dev",
+    "d": "2026-12-21",
+    "title": "F-16 Fires Inert Stand-In Attack Weapon in Key Developmental Test",
+    "body": "The Air Force and contractor Northrop Grumman recently completed a key test in the development of the new Stand-in Attack Weapon, a supersonic complement to the service's standoff missile arsenal.",
+    "why": "The Air Force's successful inert test of the Stand‑in Attack Weapon validates a new supersonic missile concept that could augment the F‑16's strike envelope in future conflicts.",
+    "sectors": [
+      "strike",
+      "air",
+      "primes"
+    ],
+    "type": "Conflict & allies",
+    "companies": [
+      "Northrop Grumman"
+    ],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/f-16-fires-inert-siaw-weapon-developmental-test/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "Air Force",
+      "Northrop Grumman"
+    ]
+  },
+  {
+    "id": "u-20261221-cyber-operations-take-a-higher-profile-role-as-pen",
+    "d": "2026-12-21",
+    "title": "Cyber operations take a higher-profile role as Pentagon pursues bigger outcomes: 2026 in review",
+    "body": "Top Pentagon officials went out of their way to highlight advances in cyber coordination and cyber's role in operations over the last year.",
+    "why": "Pentagon's emphasis on cyber operations highlights growing integration of digital attacks with kinetic missions, improving joint force effectiveness.",
+    "sectors": [
+      "cyber",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/cyber-operations-take-a-higher-profile-role-as-pentagon-pursues-bigger-outcomes-2026-in-review/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261221-b-21-raider-a-medium-range-bomber-according-to-ex-",
+    "d": "2026-12-21",
+    "title": "B-21 Raider A “Medium-Range Bomber” According To Ex-Secretary Of Air Force Frank Kendall",
+    "body": "Whether you agree with his decisions or not, it's hard to argue that Frank Kendall, who served as Air Force secretary from 2021 to 2025 and in other key roles prior to that, wasn't a transformative leader.",
+    "why": "Reclassifying the B‑21 as a medium‑range bomber expands its mission set, giving the Air Force a versatile platform for both strategic and regional strike roles.",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/b-21-raider-a-medium-range-bomber-according-to-ex-secretary-of-air-force-frank-kendall",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-starship-launches-on-flight-16-catches-booster",
+    "d": "2026-12-21",
+    "title": "Starship launches on Flight 16, catches booster",
+    "body": "SpaceX launched Starship Dec. 21 on a flight that included successfully catching the booster at the launch site, a key step in its efforts to make the vehicle fully reusable.",
+    "why": "SpaceX's successful booster catch on Starship Flight 16 cuts launch costs, making reusable heavy‑lift vehicles more attractive for defense payloads.",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "SpaceX"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/starship-launches-on-flight-16-catches-booster/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "SpaceX"
+    ]
+  },
+  {
+    "id": "u-20261221-canada-puts-five-local-drones-to-the-test-for-its-",
+    "d": "2026-12-21",
+    "title": "Canada puts five local drones to the test for its artillery",
+    "body": "Canadian artillery soldiers spent four days at Garrison Petawawa earlier this month flying target-finding drones built by five Canadian companies, as the Canadian Army looks for cheap aircraft that can find enemy positions and help its guns hit them, the Army…",
+    "why": "Canada's artillery units testing domestically built target‑finding drones creates a low‑cost, home‑grown UAV option that can improve fire‑control accuracy.",
+    "sectors": [
+      "air",
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/canada-puts-five-local-drones-to-the-test-for-its-artillery/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "Canadian Army"
+    ]
+  },
+  {
+    "id": "u-20261221-us-navy-s-mq-25a-stingray-flies-nearly-900-miles-n",
+    "d": "2026-12-21",
+    "title": "US Navy’s MQ-25A Stingray flies nearly 900 miles nonstop for first ferry flight",
+    "body": "The U.S. Navy's MQ-25A Stingray has notched another milestone, completing its first ferry flight on Dec. 20, the sea service announced .",
+    "why": "The MQ‑25A Stingray's 900‑mile ferry flight proves its long‑range refuel‑and‑recon capability, paving the way for operational tanker missions.",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "US Navy",
+      "U.S. Navy"
+    ]
+  },
+  {
+    "id": "u-20261221-usni-news-fleet-and-marine-tracker-dec-21-2026",
+    "d": "2026-12-21",
+    "title": "USNI News Fleet and Marine Tracker: Dec. 21, 2026",
+    "body": "These are the approximate positions of the U.S. Navy's deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 21, 2026, based on Navy and public data.",
+    "why": "USNI's fleet tracker offers analysts real‑time insight into U.S. naval deployments, enhancing strategic awareness for policymakers and industry partners.",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "USNI News",
+      "U.S. Navy"
+    ]
+  },
+  {
+    "id": "u-20261221-u-s-navy-s-mq-25-stingray-completes-first-ferry-fl",
+    "d": "2026-12-21",
+    "title": "U.S. Navy’s MQ-25 Stingray completes first ferry flight",
+    "body": "The U.S. Navy's MQ-25A Stingray unmanned tanker flew 1,408 km (875 miles) nonstop from Boeing's production site in Illinois to Naval Air Station Patuxent River, Maryland, on Dec.",
+    "why": "The MQ‑25's first ferry flight validates the unmanned tanker's operational readiness, promising increased sortie rates for carrier air wings.",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-navys-mq-25-stingray-completes-first-ferry-flight/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Navy",
+      "Boeing"
+    ]
+  },
+  {
     "id": "u-20261220-u-s-army-grows-google-cloud-order-from-47m-to-443m",
     "d": "2026-12-20",
     "title": "U.S. Army grows Google cloud order from $47M to $443M",
@@ -601,6 +1259,54 @@
     "addedAt": "2026-12-21T14:11:31.583Z",
     "auto": true,
     "orgs": []
+  },
+  {
+    "id": "u-20261220-senate-sends-trump-bill-to-extend-contentious-fore",
+    "d": "2026-12-20",
+    "title": "Senate sends Trump bill to extend contentious foreign surveillance program through June",
+    "body": "The Senate voted 73–25 early Sunday to send President Donald Trump a bill that would extend Section 702 of the Foreign Intelligence Surveillance Act through June 17, 2027, capping a year-end standoff over long-desired reforms sought for the program.",
+    "why": "Extending Section 702 through 2027 preserves the intelligence community's ability to collect foreign communications, supporting ongoing counter‑terror and espionage operations.",
+    "sectors": [
+      "policy",
+      "sensing"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/policy/2026/12/senate-sends-trump-bill-extend-contentious-foreign-surveillance-program-through-june/417945/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "Senate"
+    ]
+  },
+  {
+    "id": "u-20261220-senate-leaves-trump-s-pick-for-national-cyber-dire",
+    "d": "2026-12-20",
+    "title": "Senate leaves Trump’s pick for national cyber director unconfirmed",
+    "body": "The Senate wrapped its year-end voting early Sunday without confirming Kirsten Davies, President Donald Trump's pick to lead the White House Office of the National Cyber Director.",
+    "why": "The Senate's failure to confirm a national cyber director leaves the White House without a dedicated leader to coordinate cyber‑defense policy, potentially slowing unified response efforts.",
+    "sectors": [
+      "policy",
+      "cyber"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/technology/2026/12/senate-leaves-trumps-pick-national-cyber-director-unconfirmed/417944/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-22T14:07:51.860Z",
+    "auto": true,
+    "orgs": [
+      "Senate",
+      "Office",
+      "Cyber"
+    ]
   },
   {
     "id": "u-20261219-l3harris-breaks-ground-on-1b-rocket-motor-campus-a",
