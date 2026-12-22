@@ -30,7 +30,7 @@ jobs:
     timeout-minutes: 40
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url || steps.deployment-retry.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url || steps.deployment-retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -68,11 +68,27 @@ jobs:
         continue-on-error: true
         with:
           artifact_name: ${{ inputs.artifact || 'github-pages' }}
-      # GitHub's artifact list can lag behind the upload: wait, then deploy the same upload again.
+      # GitHub's artifact list can lag a few seconds behind the upload: try again soon, not after 2 minutes.
       - if: steps.deployment.outcome == 'failure'
-        run: sleep 120
-      - id: deployment-retry
+        run: sleep 10
+      - id: deploy2
         if: steps.deployment.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ inputs.artifact || 'github-pages' }}
+      - if: steps.deploy2.outcome == 'failure'
+        run: sleep 20
+      - id: deploy3
+        if: steps.deploy2.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ inputs.artifact || 'github-pages' }}
+      - if: steps.deploy3.outcome == 'failure'
+        run: sleep 40
+      - id: deployment-retry
+        if: steps.deploy3.outcome == 'failure'
         uses: actions/deploy-pages@v4
         with:
           artifact_name: ${{ inputs.artifact || 'github-pages' }}

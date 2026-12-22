@@ -223,6 +223,8 @@ jobs:
     if: github.event_name == 'repository_dispatch' && github.event.action == 'web-build'
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    outputs:
+      live: ${{ steps.save.outputs.live }}
     env:
       RID: ${{ github.event.client_payload.rid }}
       KEEP: ${{ github.event.client_payload.keep }}
@@ -267,6 +269,7 @@ jobs:
           [ -f "subjects/$ID/topic/series.yaml" ] && { deployer series --pack "subjects/$ID" || echo "::warning::Numbers failed"; }
           true
       - name: Save the subject
+        id: save
         if: steps.which.outputs.waiting == 'true' && always()
         env:
           ID: ${{ steps.which.outputs.id }}
@@ -281,11 +284,21 @@ jobs:
           git add -A subjects requests
           git diff --cached --quiet || git commit -q -m "Build $ID (web request $RID)"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
-          # The news is in already: publish now; the AI's writing (lessons, theme briefs) follows.
+          # The news is in already: the next job publishes it; the AI's writing (lessons, theme briefs) follows.
           if [ "$stage" = live ]; then
-            gh workflow run publish.yml --repo "${{ github.repository }}"
+            echo "live=true" >> "$GITHUB_OUTPUT"
             gh workflow run daily.yml --repo "${{ github.repository }}" -f hub="$(basename "$PWD")" -f subject="$ID" -f phase=write
           fi
+
+  # Straight after the build, in the same run: no second run to start and wait for.
+  web-publish:
+    needs: web-build
+    if: needs.web-build.outputs.live == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/publish.yml
 
   web-daily:
     defaults:
