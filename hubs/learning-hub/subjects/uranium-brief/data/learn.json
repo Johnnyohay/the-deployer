@@ -210,7 +210,29 @@
      "source": "World Nuclear News",
      "url": "https://www.world-nuclear-news.org/articles/tvo-westinghouse-sign-long-term-atlas-fuel-contract"
     }
-   ]
+   ],
+   "lesson": "A Large Reactor Project builds a plant rated above 1,000 megawatts on site. Construction takes many years and the plant runs at high output.\n\nA Small Modular Reactor is factory-built, smaller, and shipped in pieces. Modules can be added as demand grows.\n\nOvernight Cost is the capital cost if the plant were built instantly, ignoring interest during construction. Large projects often show higher overnight cost per kilowatt than SMRs because of scale, but SMRs must prove the factory savings.\n\nCapacity Factor is the share of full power a plant actually delivers over a year. Both designs aim for 90 percent or more.\n\nUranium consumption per TWh is similar for light-water designs. A 1,000 MW large reactor and an equal fleet of SMRs each need roughly the same fuel for the same electricity.\n\nRecent moves show SMR interest. X-energy is exploring Xe-100 sites in Pennsylvania and the western U.S. [Nuclear Newswire (ANS)]. Argentina invited SMR proposals [World Nuclear News]. Sweden’s SEALER project advanced with Peab [World Nuclear News].",
+   "check": [
+    {
+     "q": "What is the main difference in construction between a Large Reactor Project and an SMR?",
+     "a": "Large reactors are built on site over many years; SMRs are factory-built and shipped as modules."
+    },
+    {
+     "q": "How does overnight cost per kilowatt usually compare for SMRs versus large reactors?",
+     "a": "SMRs often show lower overnight cost per kilowatt if factory savings are realized, but this is not yet proven at scale."
+    },
+    {
+     "q": "Does uranium use per TWh differ greatly between large reactors and SMRs of the same design?",
+     "a": "No, light-water SMRs and large reactors consume similar amounts of uranium per TWh."
+    }
+   ],
+   "ask": [
+    "Which SMR overnight-cost claims have been verified by independent review?",
+    "How do utilities treat SMR modules in long-term capacity planning?",
+    "What fuel supply contracts are being signed for first SMR deployments?"
+   ],
+   "writtenAt": "2026-12-22T18:22:35.879Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
   },
   {
    "id": "fuel-cycle-back-end-spent-fuel-reprocessing-and-",
@@ -230,7 +252,29 @@
     "spent fuel management policy 2024",
     "geological repository status"
    ],
-   "readings": []
+   "readings": [],
+   "lesson": "Spent fuel is the used fuel rods removed from a reactor after three to six years. It is intensely radioactive and hot.\n\nA once-through cycle sends spent fuel straight to storage or disposal. A closed cycle sends it to reprocessing. Reprocessing dissolves the fuel in acid and separates usable uranium and plutonium from the waste.\n\nHigh-level waste is the small, highly radioactive liquid or solid left after reprocessing. It must be turned into stable glass logs before disposal.\n\nA deep geological repository is an underground mine 300-1000 metres deep in stable rock. It isolates waste for hundreds of thousands of years.\n\nOnce-through economics avoid reprocessing cost but need larger repository space. Closed-cycle economics pay for reprocessing but reduce repository volume by roughly a factor of five. Bankers therefore look at the chosen waste route when they assess project risk and long-term liability.\n\nFinland’s Onkalo repository shows that a licensed deep site can support financing. France’s reprocessing policy shows that closed-cycle costs can be passed to utilities under long-term contracts.",
+   "check": [
+    {
+     "q": "What is the main difference between once-through and closed fuel cycles?",
+     "a": "Once-through sends spent fuel directly to storage or disposal; closed cycle reprocesses spent fuel to recover uranium and plutonium."
+    },
+    {
+     "q": "Why do banks care about the waste route chosen for a new reactor?",
+     "a": "The route determines long-term costs and liability, which affect project risk and financing terms."
+    },
+    {
+     "q": "Name one country example for each cycle and its effect on financing.",
+     "a": "Finland’s licensed Onkalo repository supports financing; France’s reprocessing contracts shift closed-cycle costs to utilities."
+    }
+   ],
+   "ask": [
+    "Which waste-cost assumption is built into your model for a new large reactor?",
+    "How would a national reprocessing mandate change the LCOE of an SMR fleet?",
+    "What insurance or guarantee products exist today for deep-repository liabilities?"
+   ],
+   "writtenAt": "2026-12-22T18:22:36.373Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
   },
   {
    "id": "national-policies-and-non-proliferation-rules",
@@ -251,7 +295,29 @@
     "nuclear export control updates",
     "US uranium ban Russia"
    ],
-   "readings": []
+   "readings": [],
+   "lesson": "Export Controls & Non-Proliferation are laws and treaties that restrict the transfer of nuclear materials, equipment, and technology to prevent weapons spread.\n\nA 123 Agreement is a bilateral treaty between the United States and another country that sets the legal terms for civilian nuclear trade. It requires the partner nation to accept IAEA Safeguards, which are international inspections that verify nuclear material is not diverted to weapons.\n\nSection 232 is a U.S. trade law that lets the government impose tariffs or quotas on imports if they threaten national security. In 2018 the Department of Commerce opened a Section 232 case on uranium imports; the investigation found that reliance on foreign uranium could impair U.S. defense needs.\n\nThese rules shift uranium demand. Utilities in countries with 123 Agreements must buy fuel that meets both export-control and non-proliferation rules. This creates a compliant-fuel premium: a higher price for uranium traceable to suppliers whose enrichment plants and fabrication lines are under IAEA Safeguards.\n\nDomestic content rules add another layer. Some national programs require a minimum share of local fabrication or enrichment services. The result is segmented markets: compliant, premium-priced fuel versus lower-cost fuel that cannot legally enter certain reactors.",
+   "check": [
+    {
+     "q": "What is a 123 Agreement?",
+     "a": "A bilateral treaty between the U.S. and another country that sets legal terms for civilian nuclear trade and requires IAEA Safeguards."
+    },
+    {
+     "q": "How does Section 232 affect uranium supply?",
+     "a": "It can impose tariffs or quotas on imports if they are judged a threat to national security, raising the cost of foreign uranium."
+    },
+    {
+     "q": "Why does compliant fuel carry a premium?",
+     "a": "Utilities must prove the uranium meets export-control and non-proliferation rules, limiting supply sources and increasing price."
+    }
+   ],
+   "ask": [
+    "Which countries are currently negotiating new 123 Agreements with the U.S.?",
+    "How do domestic content rules in China or India affect global uranium trade flows?",
+    "What is the latest status of the U.S. Section 232 uranium investigation?"
+   ],
+   "writtenAt": "2026-12-22T18:22:35.828Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
   },
   {
    "id": "project-finance-risk-allocation-and-de-risking-t",
