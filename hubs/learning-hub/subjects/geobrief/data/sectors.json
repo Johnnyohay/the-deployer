@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "id": "globalconflicts",
+    "heat": 5,
+    "state": "US officials are weighing military intervention in Cuba, with Trump stating there is no immediate need but leaving the option open if weapons are found. Mexico’s President Sheinbaum and China have publicly opposed any US military action, warning it would lead to disaster. Russia is expanding spare-parts depots and protection shields near the Ukraine war zone.",
+    "money": "Key Players: US President Donald Trump and Ambassador Mike Waltz hold decision power; Mexican President Claudia Sheinbaum and China lead diplomatic opposition; Russia is investing in logistics near Ukraine.",
+    "watch": "Next moves: Trump’s final call on Cuba, any new US weapons claims, and Russia’s depot expansion near Ukraine.",
+    "briefedAt": "2026-12-23T18:22:44.210Z"
+  },
+  {
+    "id": "internationalrelations",
+    "heat": 5,
+    "state": "Wang Yi told the EU foreign policy chief that China is Europe’s partner, not a rival. Sergey Lavrov met Egypt’s Badr Abdelatty and Libya’s El-Taher El-Baour. Putin said strengthening CIS cooperation remains Russia’s foreign policy priority. Kazakhstan signed $60 billion in deals tying foreign policy to domestic development.",
+    "money": "Key Players: Wang Yi, Sergey Lavrov, Vladimir Putin, Badr Abdelatty, El-Taher El-Baour, and Kazakhstan’s government.",
+    "watch": "Trends to Watch: Russia’s shadow fleet sabotage attempts and U.S. congressional backing for the East Med as a foreign-policy priority.",
+    "briefedAt": "2026-12-23T18:22:45.269Z"
+  },
+  {
+    "id": "economicsanctions",
+    "heat": 5,
+    "state": "Trump warned that a bill passed unanimously by Congress to tighten AI chip exports to China could trigger a “large-scale trade war.” China is reportedly weighing a sweeping rare-earth export ban in retaliation. Stocks of Nvidia, AMD, and Micron fell on the news while rare-earth shares rose.",
+    "money": "Key Players: President Trump, Congress (both parties), Nvidia, AMD, Micron, and China’s rare-earth export regulators.",
+    "watch": "Trends to Watch: Final status of the chip-export bill, China’s decision on rare-earth curbs, and any new U.S. or Chinese tariff or licensing moves.",
+    "briefedAt": "2026-12-23T18:22:46.367Z"
+  },
+  {
+    "id": "terrorismandsecurity",
+    "heat": 5
+  },
+  {
+    "id": "globalgovernance",
+    "heat": 5
+  },
+  {
+    "id": "regionalpolitics",
+    "heat": 5
+  },
+  {
+    "id": "energyandresourcegeopoli",
+    "heat": 5
+  },
+  {
+    "id": "cybersecurityandespionag",
+    "heat": 5,
+    "state": "Multiple U.S. entities reported data breaches on 22-23 December 2026: United States Postal Service, Voya Financial (thousands affected), itch.io (early users), Compass Housing Alliance (SSNs), Fidelity UK (customer data), Sompo Japan (27.6 million records), CNY Fertility, Kansas unemployment system, Nestle (1 million emails), Abbott (14.5 million individuals), Erie Insurance, ACA Exchange (100,000+ in Illinois/Nevada), and Orlando Health hospitals. Hong Kong is advancing a 48-hour breach notification law.",
+    "money": "Key Players: Voya Financial faces lawsuits; Sompo Japan disclosed a breach of 27.6 million records; Fidelity UK reported customer data access; Abbott notified 14.5 million individuals; Erie Insurance shut down online services after disclosure.",
+    "watch": "Trends to Watch: Hong Kong’s 48-hour notification law and U.S. regulatory scrutiny (FCC-AT&T settlement) may drive faster disclosure timelines and higher compliance costs.",
+    "briefedAt": "2026-12-23T18:22:44.465Z"
+  },
+  {
+    "id": "migrationandrefugeecrisi",
+    "heat": 5,
+    "state": "U.S. authorities charged multiple individuals with human trafficking in North Carolina, Delaware, Nebraska, and California. Interpol rescued 148 victims across the Americas. In Thailand, hundreds were freed from jungle camps suspected of trafficking. Local governments awarded nearly $2 million to Lauderdale County and $75,000 to a Florida nonprofit for survivor services.",
+    "money": "Lauderdale County received $1.9 million to form a human-trafficking task force. A Florida nonprofit obtained a $75,000 grant to aid survivors statewide. San Joaquin County prosecutors filed charges in a multi-victim investigation.",
+    "watch": "Awareness events are scheduled in Missouri on January 26 and Louisiana on January 9. Climate-related disasters in Nepal are expected to raise trafficking risks.",
+    "briefedAt": "2026-12-23T18:22:44.331Z"
+  },
+  {
+    "id": "environmentalgeopolitics",
+    "heat": 5,
+    "state": "The EU Deforestation Regulation (EUDR) enters into application on 30 December 2026, banning products linked to post-2020 forest loss. Indonesia states it is ready to meet the new EU rules for exports. The Cerrado region recorded its lowest deforestation level since 2001.",
+    "money": "Key Players: EU institutions enforcing the EUDR, small farmers in producer countries concerned about compliance costs, Indonesian exporters preparing for the new standards, and European importers stockpiling soy ahead of the deadline.",
+    "watch": "Trends to Watch: Malaysian court rulings on deforestation cases and the impact of simplified rules for small businesses starting 30 December 2026.",
+    "briefedAt": "2026-12-23T18:22:43.943Z"
+  }
+]

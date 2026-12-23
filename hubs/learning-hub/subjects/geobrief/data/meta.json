@@ -7,5 +7,43 @@
   "feedHealth": {
     "checkedAt": "2026-12-23T18:21:43.390Z",
     "flags": []
-  }
+  },
+  "headline": "US-China tensions over AI chip export restrictions dominate global headlines as Trump warns of a potential large-scale trade war.",
+  "forces": [
+    {
+      "t": "US-China Tech Trade War",
+      "b": "Trump warns that a bipartisan bill restricting AI chip exports to China could trigger a large-scale trade war, with China reportedly considering retaliatory rare-earth export bans. Stocks of Nvidia, AMD, and Micron tumble as investors react to the escalating tech restrictions.",
+      "s": [
+        "economicsanctions",
+        "internationalrelations"
+      ]
+    },
+    {
+      "t": "Russia-Ukraine Conflict Logistics",
+      "b": "Russia is strengthening protection shields and expanding spare parts depots near the Ukraine war zone to sustain military operations. The move signals continued Russian commitment to prolonged conflict logistics.",
+      "s": [
+        "globalconflicts"
+      ]
+    },
+    {
+      "t": "Iran Policy Debates",
+      "b": "Israeli officials including Eisenkot argue against regime change in Iran, calling it a strategic mistake, while oil prices fall after Trump signals no immediate plans for strikes. Debates continue over long-term goals regarding Iran's government.",
+      "s": [
+        "regionalpolitics",
+        "energyandresourcegeopoli"
+      ]
+    },
+    {
+      "t": "Global Governance & Diplomacy",
+      "b": "China's Wang Yi tells the EU that China is Europe's partner, not a rival, while urging Cambodia and Thailand to resolve border disputes through dialogue. These moves highlight China's diplomatic engagement across multiple regions.",
+      "s": [
+        "globalgovernance",
+        "internationalrelations"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-23T18:22:47.849Z",
+  "ideasAt": "2026-12-23T18:22:49.663Z",
+  "glossaryAt": "2026-12-23T18:22:55.956Z",
+  "curatedAt": "2026-12-23T18:23:12.635Z"
 }

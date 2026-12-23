@@ -1,0 +1,80 @@
+[
+  {
+    "term": "Sovereignty",
+    "aliases": [
+      "State sovereignty"
+    ],
+    "topic": "main",
+    "short": "The idea that a country has full control over its land and decisions without outside interference.",
+    "long": "Sovereignty means a state can make its own laws, control its borders, and decide its foreign policy without outside approval. It is the foundation of the modern international system and appears in almost every news story about territory, intervention, or recognition. When one country questions another's sovereignty, tensions rise because the principle protects weaker states from stronger ones. Understanding sovereignty helps beginners see why disputes over borders, recognition of governments, or military bases matter.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Treaty",
+    "aliases": [],
+    "topic": "main",
+    "short": "A formal written deal between countries that sets rules they agree to follow.",
+    "long": "Treaties record promises on trade, arms control, human rights, or the environment and usually require approval by each country's own system. Once in force, they create expectations and sometimes penalties for breaking the rules. Beginners notice treaties when leaders sign climate accords or arms limits; these texts shape future news because governments refer to them to justify actions or to accuse others of violations. Knowing how treaties work shows why summits and ratifications receive coverage.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Sanctions",
+    "aliases": [
+      "Economic sanctions"
+    ],
+    "topic": "main",
+    "short": "Measures that restrict trade, finance, or travel to pressure a government or group.",
+    "long": "Sanctions aim to change behavior by cutting access to money, goods, or travel. They can target whole economies or specific leaders and firms. News often reports new sanctions after security crises or rights violations. For beginners, sanctions illustrate how states use economic tools instead of force; tracking which products or banks are restricted reveals which countries are aligned and how pressure is applied without open conflict.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Alliance",
+    "aliases": [],
+    "topic": "main",
+    "short": "An agreement where countries promise to support each other, especially in defense.",
+    "long": "Alliances like NATO or similar regional pacts state that an attack on one member is treated as an attack on all. They shape geopolitics by drawing lines of protection and deterrence. Beginners see alliances when joint military exercises occur or when members debate new applicants. Knowing the obligations helps explain why some countries receive security guarantees and why outsiders may view the group as a rival bloc.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Sphere of influence",
+    "aliases": [],
+    "topic": "main",
+    "short": "A region where a powerful country expects to have the main say in political or economic matters.",
+    "long": "A sphere of influence is not always written down but appears when a large power objects to outside military bases or trade deals near its borders. News stories about pipelines, ports, or political crises often mention this idea. For beginners, the term clarifies why events in small states can trigger reactions from bigger neighbors and why maps of bases or trade routes receive attention.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Refugee",
+    "aliases": [],
+    "topic": "main",
+    "short": "A person who flees their country because of war, persecution, or disaster and seeks safety elsewhere.",
+    "long": "Refugee flows affect relations between sending and receiving states, border policy, and international funding. Treaties define who qualifies and what protections states must give. Beginners encounter the term in coverage of camps, asylum rules, and aid appeals. Understanding the legal status helps explain why countries argue over responsibility and why refugee numbers appear in diplomatic talks.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Cyber attack",
+    "aliases": [
+      "Cyber operation"
+    ],
+    "topic": "main",
+    "short": "A deliberate digital action that disrupts, spies on, or damages another country's networks or data.",
+    "long": "Cyber attacks appear in news when power grids, banks, or government offices are targeted. Because attribution can be difficult, states may respond with sanctions or quiet expulsions rather than open conflict. Beginners notice these stories when elections or infrastructure are affected. Knowing the term shows how traditional security concerns now extend to digital systems and supply chains.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Energy security",
+    "aliases": [],
+    "topic": "main",
+    "short": "A country's ability to get reliable energy supplies at reasonable prices without dangerous dependence.",
+    "long": "Energy security links pipelines, shipping lanes, and supplier relationships to national stability. Countries worry when too much oil or gas comes from one place or crosses risky territory. Beginners see the topic in price spikes, new terminals, or contract disputes. Tracking energy routes helps explain alliances, sanctions on producers, and infrastructure investments reported in the news.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  }
+]

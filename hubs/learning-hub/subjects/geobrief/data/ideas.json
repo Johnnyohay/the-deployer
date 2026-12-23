@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "id": "i-20261223-us-china-tech-decoupling-accelerates",
+    "t": "US-China Tech Decoupling Accelerates",
+    "what": "The US Congress has passed a bill to tighten AI chip export controls to China, but President Trump warns this could trigger a large-scale trade war and is considering a veto. China is reportedly weighing retaliatory bans on rare-earth mineral exports, causing rare-earth stocks to surge.",
+    "why": "The unanimous passage of the chip export bill and Trump’s public warnings, alongside China’s potential rare-earth export ban, signal an escalation in the tech rivalry between the two superpowers.",
+    "sectors": [
+      "economicsanctions",
+      "internationalrelations"
+    ],
+    "at": "2026-12-23"
+  },
+  {
+    "id": "i-20261223-russia-fortifies-ukraine-war-logistics",
+    "t": "Russia Fortifies Ukraine War Logistics",
+    "what": "Russia is strengthening air-defense shields and expanding spare-parts depots near the Ukrainian front, indicating preparations for a prolonged conflict. This logistical buildup could sustain Russian operations despite Western sanctions.",
+    "why": "The latest reports of Russia’s defensive and supply-chain enhancements come as the war enters another winter, highlighting Moscow’s intent to maintain combat readiness.",
+    "sectors": [
+      "globalconflicts",
+      "energyandresourcegeopoli"
+    ],
+    "at": "2026-12-23"
+  },
+  {
+    "id": "i-20261223-iran-faces-internal-and-external-pressure",
+    "t": "Iran Faces Internal and External Pressure",
+    "what": "Israeli officials describe Iran as a “wounded animal” while human-rights groups report hundreds of years of jail time handed down to Iranian activists. Russia’s growing ties with Afghanistan add another layer of regional complexity.",
+    "why": "These concurrent developments—Israeli strategic commentary, documented crackdowns on dissent, and shifting alliances—suggest Iran’s regional influence and internal stability are under renewed scrutiny.",
+    "sectors": [
+      "globalconflicts",
+      "terrorismandsecurity",
+      "regionalpolitics"
+    ],
+    "at": "2026-12-23"
+  }
+]
