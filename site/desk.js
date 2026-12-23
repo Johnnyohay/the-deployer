@@ -2,6 +2,14 @@
    api/v1/config.json) and draws the tab switcher. Pages work with built-in defaults
    when the settings can't load. */
 window.DESK = window.ANU = (() => {
+  // This build's version (from desk.js?v=…). Tab links carry it, so after a publish a click loads
+  // the new page instead of one the browser kept (GitHub Pages lets browsers keep pages 10 minutes).
+  const VER = (() => { try { return new URL(document.currentScript.src).searchParams.get("v") || ""; } catch { return ""; } })();
+  const withV = (href) => {
+    if (!VER || !href || /^(https?:|mailto:|#)/.test(href)) return href;
+    const [p, h] = href.split("#");
+    return `${p || "./"}${p.includes("?") ? "&" : "?"}v=${VER}${h ? "#" + h : ""}`;
+  };
   const FALLBACK = {
     desks: [
       { id: "news", label: "Today", page: "./", enabled: true },
@@ -40,12 +48,12 @@ window.DESK = window.ANU = (() => {
     let curNow = curDesk;
     const isCur = (d) => d === curNow;
     const SHOW = 4, main = desks.slice(0, SHOW), rest = desks.slice(SHOW);
-    const a = (d) => `<a href="${esc(d.page)}"${isCur(d) ? ' aria-current="page"' : ""}>${esc(d.label)}</a>`;
+    const a = (d) => `<a href="${esc(withV(d.page))}"${isCur(d) ? ' aria-current="page"' : ""}>${esc(d.label)}</a>`;
     const name = cfg.site?.name || "";
     const bar = document.createElement("header");
     bar.className = "tbar";
-    bar.innerHTML = `<div class="in">${cfg.hub ? `<a class="back" href="../">← ${esc(cfg.hub.name || "All subjects")}</a>` : ""}
-      <a class="brand" href="./"><i>${esc(name.slice(0, 1).toUpperCase())}</i>${esc(name)}</a>
+    bar.innerHTML = `<div class="in">${cfg.hub ? `<a class="back" href="${withV("../")}">← ${esc(cfg.hub.name || "All subjects")}</a>` : ""}
+      <a class="brand" href="${withV("./")}"><i>${esc(name.slice(0, 1).toUpperCase())}</i>${esc(name)}</a>
       <nav class="tabs-r" aria-label="Pages"><span class="tmark" aria-hidden="true"></span>${main.map(a).join("")}${rest.length ? `<div class="tmore${rest.some(isCur) ? " cur" : ""}"><button type="button" aria-haspopup="true" aria-expanded="false">More</button><div class="menu" role="menu">${rest.map(a).join("")}</div></div>` : ""}</nav>
       </div><div class="tprog"></div>`;
     document.body.prepend(bar);
