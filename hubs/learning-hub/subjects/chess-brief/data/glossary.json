@@ -1,0 +1,110 @@
+[
+  {
+    "term": "Grandmaster",
+    "aliases": [
+      "GM"
+    ],
+    "topic": "main",
+    "short": "The highest official title awarded by FIDE to players who meet strict rating and norm requirements.",
+    "long": "Grandmaster is the top title FIDE grants to chess players. To earn it, a player must reach a FIDE rating of at least 2500 and complete three Grandmaster norms, each a high score against titled opponents in qualified tournaments. The title is held for life. When following elite news, the letters GM before a name signal that the player is among the strongest in the world and is regularly invited to major events. Knowing this helps beginners understand why certain names appear in tournament reports and why their results shape opening theory and rating lists.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Elo Rating",
+    "aliases": [
+      "Rating"
+    ],
+    "topic": "main",
+    "short": "A number that estimates a player’s strength based on results against other rated opponents.",
+    "long": "The Elo rating system, adopted by FIDE in 1970, converts tournament results into a single number that reflects playing strength. After each rated game the winner’s rating rises and the loser’s falls by an amount that depends on the rating gap. Top-player news often mentions ratings because pairings, invitations and prize eligibility are based on them. Beginners can track rating lists published monthly by FIDE to see who is rising or falling and to understand why certain players qualify for elite events while others do not.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "World Chess Championship",
+    "aliases": [
+      "World Championship"
+    ],
+    "topic": "main",
+    "short": "A match or tournament held to decide the official world champion recognized by FIDE.",
+    "long": "The World Chess Championship is the event that crowns the player who holds the official world title. Since 2013 it has been decided by a 14-game match between the reigning champion and a challenger who qualifies through a series of tournaments called the Candidates. The match is widely covered because the opening choices, time controls and final scores influence theory and rankings for years. Following championship news helps beginners understand the highest level of preparation and why certain variations suddenly appear in databases.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Chess Olympiad",
+    "aliases": [
+      "Olympiad"
+    ],
+    "topic": "main",
+    "short": "A biennial team competition in which national federations field four-player squads.",
+    "long": "The Chess Olympiad is held every two years and is the largest official team event in chess. More than 180 countries send teams that compete for gold, silver and bronze medals in an open section and a women’s section. Games are played on 40 boards simultaneously, and the results update national rating averages and individual titles. News coverage often highlights surprising upsets and new talents, giving beginners a broad view of global strength and the chance to see many different opening preferences in one event.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "FIDE",
+    "aliases": [],
+    "topic": "main",
+    "short": "The international governing body that awards titles, sets rules and organizes major events.",
+    "long": "FIDE is the worldwide organization recognized by the International Olympic Committee as the authority for chess. It maintains the international rating list, awards titles such as Grandmaster, writes the Laws of Chess and sanctions tournaments that count for ratings and norms. When reading elite news, mentions of FIDE decisions explain why a tournament qualifies for title norms, why a player’s rating changed, or why an event was postponed. Understanding FIDE’s role helps beginners separate official facts from unofficial commentary.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Engine",
+    "aliases": [
+      "Chess Engine"
+    ],
+    "topic": "main",
+    "short": "A computer program that calculates the strongest moves and evaluates positions.",
+    "long": "A chess engine is software that searches millions of positions per second and returns the move it judges best along with a numeric evaluation. Modern engines such as Stockfish are far stronger than any human. Elite players use them to check analysis and prepare openings, so post-game reports often cite “engine evaluation” or “novelty found by the engine.” Beginners who follow engine news learn why certain moves are called mistakes and how preparation has changed since computers surpassed human strength in the late 1990s.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Opening Novelty",
+    "aliases": [
+      "Theoretical Novelty",
+      "TN"
+    ],
+    "topic": "main",
+    "short": "A new move in the opening that has not appeared in high-level games before.",
+    "long": "An opening novelty is a move played for the first time in master practice or at least not previously recorded in major databases. Because top players prepare with engines, a novelty can suddenly change the assessment of a variation. When news sites report that a player uncorked a TN on move 12, it signals that the game may affect future theory and that the opponent was likely out of their pre-game preparation. Tracking novelties helps beginners see which lines are currently under investigation at the elite level.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Time Control",
+    "aliases": [],
+    "topic": "main",
+    "short": "The agreed amount of time each player has to complete a certain number of moves or the whole game.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Classical Chess",
+    "aliases": [],
+    "topic": "main",
+    "short": "Games played with long time limits, usually at least 90 minutes per player for 40 moves.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Blitz",
+    "aliases": [],
+    "topic": "main",
+    "short": "Very fast games, usually three or five minutes per player for the entire game.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Norm",
+    "aliases": [],
+    "topic": "main",
+    "short": "A required score against titled opponents in a qualified tournament needed for a FIDE title.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  }
+]

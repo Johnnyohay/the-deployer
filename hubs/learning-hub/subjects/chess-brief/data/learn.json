@@ -1,0 +1,465 @@
+{
+ "builtAt": "2026-12-23T16:09:14.522Z",
+ "basis": "b10c3b287ab1",
+ "goal": "",
+ "level": "beginner",
+ "intro": "This eight-module path teaches a beginner how to follow elite chess: first the vocabulary and structure, then the mechanics of ratings, tournaments and openings, and finally the live sources that show what is happening now.",
+ "modules": [
+  {
+   "id": "chess-titles-and-ratings",
+   "title": "Chess Titles and Ratings",
+   "level": "basics",
+   "goal": "Name the main FIDE titles and explain what an Elo rating measures.",
+   "themes": [
+    "topplayers"
+   ],
+   "terms": [
+    "Grandmaster",
+    "Elo Rating",
+    "FIDE"
+   ],
+   "searches": [
+    "FIDE titles explained",
+    "Elo rating system"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Chennai, home of Viswanathan Anand, to host inaugural round of the Total Chess World Championship Tour in March 2027",
+     "date": "2026-12-23",
+     "source": "FIDE Official",
+     "url": "https://www.fide.com/chennai-home-of-viswanathan-anand-to-host-inaugural-round-of-total-chess-world-championship-tour-in-march-2027/"
+    },
+    {
+     "kind": "story",
+     "title": "MrBeast really beat Magnus Carlsen blindfolded and immediately asked for a million dollars! 😭😂 The confidence, the bank account offer and the casual “I won” realization! 💰 #MrBeast #MagnusCarlsen #Chess",
+     "date": "2026-12-19",
+     "source": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPV0M5djgyWm9mWEkxMmNoUndCcncyYXkwMnpMU1R3VndDV1ZsTWVxSWlDSG84MUVBcFIwdEpvb1I1d0MySTRfTVMzT05VZThMa2JIaWtSREpZNmFRZG9XQXFQUVp4c1F0Yk15Qnp4aEFtUDBINVdlME9MWUpmVE1oTXg2VWp2Z21nc3ZxcnlaUGttNTRtLWxDWTV0TlpmbzFJeDdZRFdKM3p6dlFHV1IxdzZtSjVydkU0LXo5LTc3YXNmR1ctNjQ1S1daNDJhNFgwd3pwX0h0aU4xSTlqTHhPTWRNZTBjT3lES1pSWk5tZUhyM3ROMF9GRS1lWFFjVlhGdURrak5idGxIVFpZN3dxUWt4NnFHQnFlZHlIYVNCSkxNazBEX0hndVJEQ1R0Q2p4ZC1tODlDaXdCeG5TSEpFTWN5WFQzbG43aUt2YlpIQ1l0UjR5SVhnMXRmVGtiV29lNzQwaWxjWkpUVm5V?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Who did Magnus Carlsen defeat in his world championship matches?",
+     "date": "2026-12-18",
+     "source": "Britannica",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTWt2U2pDaEZYS0UyTGVUSkZXMXFpWTU0bVItV0Q2RnZGbDE3OER0U0xrWmFfa2xTSHZ0LVkya25kclFBWnVJYUNkYUV0LUR0SndmRWVUWXM0dFowaGJTbWplNFZpQldFbV9FZzRvQlc3T2w3RXpzdG43dWxyTXh3a21yX0JOdGJhTzlTbTZabWotTWxtRjdQM2ViazhPdkFraEE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Magnus Carlsen responds to rumours of $50 million showdown with world chess champion Javokhir Sindarov",
+     "date": "2026-12-23",
+     "source": "DAZN",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbl85MnItQ1lObk9reEFhZWx6SXlEY1VoYk93c0F3VVRGTDJQbTcwMExyUVk0ZUROMlRTZ2ZwRTY5TjdiTW9NMDFrQlAzd2JTY1dmcTNkSlVXeDVOM0NSRjFxa1NPdzVoLTNTd04tanNBd1RuV0RyRXN5RGwydTVaNWhsU3BLSlctaTNQeWp2a2JfcjF6UFA0b29RY3ZIaVlXeVpwa3BIcDQxTjNtZ3dCbTFNS3JPMnllZTQwMHJZVnNYQTd5R3c?oc=5"
+    },
+    {
+     "kind": "video",
+     "title": "HIKARU VS BLÜBAUM | 2026 FIDE CANDIDATES ROUND 7",
+     "url": "https://www.youtube.com/watch?v=lXWU85R2elA",
+     "source": "GM Hikaru Nakamura"
+    },
+    {
+     "kind": "video",
+     "title": "HIKARU VS SINDAROV | 2026 FIDE CANDIDATES ROUND 5",
+     "url": "https://www.youtube.com/watch?v=oj6XPW0i_sA",
+     "source": "GM Hikaru Nakamura"
+    }
+   ],
+   "lesson": "FIDE is the international chess federation. It awards official titles and runs major events.\n\nThe highest title is Grandmaster. A player earns it by reaching a 2500 Elo rating and scoring three Grandmaster norms in strong tournaments.\n\nAn Elo rating is a number that shows how strong a player is. It rises or falls after every rated game based on the result and the opponent’s rating.\n\nFIDE uses these ratings to rank players and to set entry rules for its events. The Chennai round of the 2027 Total Chess World Championship Tour shows how FIDE links titles, ratings and new competitions [FIDE Official].\n\nMagnus Carlsen’s name appears in recent stories because his high rating and Grandmaster title make him the reference point for strength comparisons [Britannica].",
+   "check": [
+    {
+     "q": "What does FIDE stand for and what does it do?",
+     "a": "FIDE is the international chess federation that awards titles and organizes major events."
+    },
+    {
+     "q": "How does a player become a Grandmaster?",
+     "a": "Reach 2500 Elo and score three Grandmaster norms in qualifying tournaments."
+    },
+    {
+     "q": "What does an Elo rating measure?",
+     "a": "It estimates a player’s strength based on results against other rated opponents."
+    }
+   ],
+   "ask": [
+    "Which current top-10 players hold the Grandmaster title?",
+    "How often are FIDE ratings updated?",
+    "What is the lowest possible Elo rating a new player can receive?"
+   ],
+   "writtenAt": "2026-12-23T16:09:18.459Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "world-championship-cycle",
+   "title": "World Championship Cycle",
+   "level": "basics",
+   "goal": "List the stages of the current world-championship cycle and the events that feed into it.",
+   "themes": [
+    "majortournaments"
+   ],
+   "terms": [
+    "World Chess Championship",
+    "Candidates Tournament",
+    "FIDE"
+   ],
+   "searches": [
+    "world chess championship cycle",
+    "Candidates qualification path"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Gukesh Reflects on World Chess Championship Defeat to Javokhir Sindarov",
+     "date": "2026-12-22",
+     "source": "INDIA New England News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY29yWVJzOTV4Z2JLYS05RVBObS1nenRiLURMeUl6Y3Q4VjNqU0RESGFhYlE3ZDJjTENkQTJQZEhMb2t0M1BIU2xRa1d5Z192bnJrZ2R2UzE3ZkNaUmlXZVZfMThZY3R5cGdrMS1TZ3lLX2w5U2VVU3hhSXJaVEVmaDh1R0RSYkkyOUZBenI5R0xUQnI5ZGNIWXpfTDY5OXJnUXc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Uzbekistan's Sindarov wins World Chess Championship",
+     "date": "2026-12-21",
+     "source": "AFP.com",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01RGc5QW9KbEF6UzBKV3NqS2JUYTdtWllibjdQQ3dXbzY4d29YOWRobjVPOTA4MXNsdkZvRzJDakZ3a2drcGtIQkdDaw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "The 2026 World Chess Championship: Character, Poise, and Humility of a New World Champion",
+     "date": "2026-12-21",
+     "source": "Townhall",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaUFRbFJsT21NLXVfenlmWFNHdnBueElHWWp0OEtsM2ZqN0h3eUZidUV5WC15NS1Ha180VzRNWkNQWmRfZDBHdWlwczlmYk85THNFb0hXa1JfSXpBTmF5aGh2VnM5UmNEM21rVll4NWZqdHRGWWdPVTA4R09YdERtemF6b243TzlfOTBnNGRvVGRrcXZKZU9wWTlJM1FxekFLcFItR0ZjQjBZTlNIR19uc2Q2Vmg5dmpXY1F4MllkQXJlcnZKa2JDdGhFUHk3eWo1SlhzSGc0MWwxWTVOU2VlSi11bVEyOGs?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Why did Bobby Fischer’s refusal to defend his title affect Viktor Korchnoi’s path to the world chess championship?",
+     "date": "2026-12-18",
+     "source": "Britannica",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMDBObnpaQllBS25TYlBsVnNpdl94NG1YdWN2VTA3Q21LbHhZU1lBdFowdVdBU0JQSVVUc0JQdDZyT3d2TDlKSVN6V3ItUG9JNGJzWF9sVVVLaFFPa1Nwc2UtdzVKOHMtclhuNUZOSTktcGM0UGhoWWxWRDFVX3F4RGhDenhoUkNhb1BGUWpsam5va2xpa2dLMjROdGdDOEh1YUdla3RvX1RDVDB4R2FUc2FUSHJKbFRROWJHZ3l5b2hsZjFMSXpqd2RRd1l6a3FnQTF6cl83RWlIZU1wTTNvTVJn?oc=5"
+    },
+    {
+     "kind": "video",
+     "title": "Game 13: Sindarov vs Gukesh | World Chess Championship 2026",
+     "url": "https://www.youtube.com/watch?v=DQuDF2puMWs",
+     "source": "ChessNetwork"
+    },
+    {
+     "kind": "video",
+     "title": "Game 12: Gukesh vs Sindarov | World Chess Championship 2026",
+     "url": "https://www.youtube.com/watch?v=q04TvlpmK4A",
+     "source": "ChessNetwork"
+    }
+   ],
+   "lesson": "The World Chess Championship is the match or tournament that decides the official world champion recognized by FIDE.\n\nFIDE is the international governing body that awards titles, sets rules and organizes major events.\n\nThe current cycle has three main stages.\n\nStage 1: FIDE Grand Swiss and Grand Prix series. Top players earn spots in the Candidates Tournament through these events.\n\nStage 2: Candidates Tournament. Eight players compete in a double round-robin. The winner becomes the official challenger.\n\nStage 3: World Chess Championship match. The champion plays the challenger over fourteen games. The winner is the new world champion.\n\nThe 2026 match was won by Uzbekistan’s Javokhir Sindarov, who defeated Gukesh [AFP.com]. Sindarov showed character and humility after his victory [Townhall].\n\nEarlier history shows how a champion’s refusal to defend the title can change the cycle. Bobby Fischer’s decision affected Viktor Korchnoi’s path [Britannica].\n\nPlayers track these stages to know when new theory appears and when elite games are played.",
+   "check": [
+    {
+     "q": "What are the three stages of the current world-championship cycle?",
+     "a": "Grand Swiss/Grand Prix, Candidates Tournament, and the World Championship match."
+    },
+    {
+     "q": "Who won the 2026 World Chess Championship and against whom?",
+     "a": "Javokhir Sindarov defeated Gukesh."
+    },
+    {
+     "q": "What does FIDE do in the cycle?",
+     "a": "FIDE organizes the events, awards titles, and sets the rules."
+    }
+   ],
+   "ask": [
+    "Which event gives the most rating points in Stage 1?",
+    "How many games are played in the Candidates Tournament?",
+    "When does the next cycle begin after a championship match?"
+   ],
+   "writtenAt": "2026-12-23T16:09:19.305Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "major-annual-tournaments",
+   "title": "Major Annual Tournaments",
+   "level": "core",
+   "goal": "Identify the biggest over-the-board events each year and what each winner receives.",
+   "themes": [
+    "majortournaments"
+   ],
+   "terms": [
+    "Chess Olympiad",
+    "Classical Chess",
+    "Time Control"
+   ],
+   "searches": [
+    "top chess tournaments 2024",
+    "Chess Olympiad schedule"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "\"I have never encountered such a talent before\" - What the coach of 7-year-old Sofia, who reached the top at the world chess championship, says",
+     "date": "2026-12-17",
+     "source": "Ink.com",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPemNUNVRYbjJMbmhpdG1rcEJSbHR0Y2s4STl6ek1mb0VweTBFZ21NY1VIdjZKNWs2eDZvMDA1aFZ1eTBDZ0lOeC0zczhsbkxpY1BmcUFmcnF4ZjhXSWFKY2J4MW1ZOEdlS3pkLWVseW9Nb1BUcFZ6YWxuSkI1elV4Y1BhSTNOSG82cU9yeV9pcGh5M0haZjREekZJNHZGa1JoQkl0dTBvcmNkZkY0dFhJT0l3d0MyUER3Z0Z5Mm55eDNpVmpEN3c?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Gukesh Reflects on World Chess Championship Defeat to Javokhir Sindarov",
+     "date": "2026-12-22",
+     "source": "INDIA New England News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY29yWVJzOTV4Z2JLYS05RVBObS1nenRiLURMeUl6Y3Q4VjNqU0RESGFhYlE3ZDJjTENkQTJQZEhMb2t0M1BIU2xRa1d5Z192bnJrZ2R2UzE3ZkNaUmlXZVZfMThZY3R5cGdrMS1TZ3lLX2w5U2VVU3hhSXJaVEVmaDh1R0RSYkkyOUZBenI5R0xUQnI5ZGNIWXpfTDY5OXJnUXc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Uzbekistan's Sindarov wins World Chess Championship",
+     "date": "2026-12-21",
+     "source": "AFP.com",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01RGc5QW9KbEF6UzBKV3NqS2JUYTdtWllibjdQQ3dXbzY4d29YOWRobjVPOTA4MXNsdkZvRzJDakZ3a2drcGtIQkdDaw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Shankar Pranav contra Diak Hryhorii - 3rd FIDE Chess Olympiad for People with Disabilities",
+     "date": "2026-12-18",
+     "source": "Chess.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRXZqa0pyX1Q5S0JmVS14LTRmREZWQ3RkRDY1bDhGYjYzMW4tX3J4dl90ZkJac2hQWG1lQnBRQWwzTkZiTjIxTkJleDlXSFhMV2NydmFUdlh0S0duMGprTUdGTHp4NkcwNVZNUDRDNjRSY0J2elBydWVxMXRyeGFqYXRDaXhfYnlJSVVaVGM5bGRsUzdrX0tfWThzbnU2Y1hQZFU4Y3ZteHl2c1h3TXVHYUVpRW5pZTg?oc=5"
+    }
+   ],
+   "lesson": "The Chess Olympiad is the largest team event. National federations send four-player squads. It is held every two years.\n\nClassical Chess uses long time limits. Each player usually gets at least 90 minutes for the first 40 moves. This format tests deep calculation.\n\nTime Control is the agreed amount of time for the game. It decides how many moves must be made before extra time is added.\n\nThe biggest annual individual title is the World Chess Championship. The winner becomes world champion and receives the title, prize money, and ranking points.\n\nThe Olympiad awards gold medals to the winning team and to the best individual players on each board. No single world champion is crowned at the Olympiad.\n\nRecent results show Uzbekistan’s Sindarov winning the 2026 World Championship [AFP.com]. The Olympiad for players with disabilities also ran in 2026 [Chess.com].",
+   "check": [
+    {
+     "q": "How often is the Chess Olympiad held?",
+     "a": "Every two years."
+    },
+    {
+     "q": "What is the minimum time control for Classical Chess?",
+     "a": "At least 90 minutes per player for 40 moves."
+    },
+    {
+     "q": "What does the winner of the World Chess Championship receive?",
+     "a": "The world champion title, prize money, and ranking points."
+    }
+   ],
+   "ask": [
+    "Which team won the most recent open section of the Chess Olympiad?",
+    "How does the prize fund at the World Championship compare with the Olympiad?"
+   ],
+   "writtenAt": "2026-12-23T16:09:18.558Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "top-players-and-rating-lists",
+   "title": "Top Players and Rating Lists",
+   "level": "core",
+   "goal": "Name the current top-five players on the live rating list and the events that most influence their positions.",
+   "themes": [
+    "topplayers"
+   ],
+   "terms": [
+    "Elo Rating",
+    "Classical Chess"
+   ],
+   "searches": [
+    "live chess ratings",
+    "top grandmasters ranking"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Speed Chess Championship live: Movahed challenges Carlsen",
+     "date": "2026-12-17",
+     "source": "ChessBase News",
+     "url": "https://en.chessbase.com/post/speed-chess-championship-live-movahed-challenges-carlsen"
+    },
+    {
+     "kind": "story",
+     "title": "Chennai, home of Viswanathan Anand, to host inaugural round of the Total Chess World Championship Tour in March 2027",
+     "date": "2026-12-23",
+     "source": "FIDE Official",
+     "url": "https://www.fide.com/chennai-home-of-viswanathan-anand-to-host-inaugural-round-of-total-chess-world-championship-tour-in-march-2027/"
+    },
+    {
+     "kind": "story",
+     "title": "Magnus Carlsen responds to rumours of $50 million showdown with world chess champion Javokhir Sindarov",
+     "date": "2026-12-23",
+     "source": "DAZN",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbl85MnItQ1lObk9reEFhZWx6SXlEY1VoYk93c0F3VVRGTDJQbTcwMExyUVk0ZUROMlRTZ2ZwRTY5TjdiTW9NMDFrQlAzd2JTY1dmcTNkSlVXeDVOM0NSRjFxa1NPdzVoLTNTd04tanNBd1RuV0RyRXN5RGwydTVaNWhsU3BLSlctaTNQeWp2a2JfcjF6UFA0b29RY3ZIaVlXeVpwa3BIcDQxTjNtZ3dCbTFNS3JPMnllZTQwMHJZVnNYQTd5R3c?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Vietnamese grandmaster Le Quang Liem beats world No. 1 Magnus Carlsen in online chess tournament",
+     "date": "2026-12-23",
+     "source": "Tuoi Tre News | The News Gateway to Vietnam",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVBEZFp3X01zT3k4a1R6dHFLM0p6OXVKS3hoM25SX1pJYnJBR3Y2ZlQ5YUtuLWhPa2N5T2pmdmk2RjZQREZOTEJCQndOVWNXUXRZUW11b0dsUDA0ZlkxbnVHMjJCSlVvbHYyNnBLekQ5emlFZ3VSeGFZQWRUc0pyQ1RXMFZESW9JdFBVWUxLOWtKX21iRXExRkU4VEZWci1uSXFxTTVueFBiZ01iWTdtRWNXSU91LU1nY1lhMWZzT1FMOERscExFNzBPR3g3emNwanZfSXUxeEpsZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "how-openings-are-studied",
+   "title": "How Openings Are Studied",
+   "level": "core",
+   "goal": "Describe where new opening ideas appear and how they are tested by engines and humans.",
+   "themes": [
+    "openingtheory"
+   ],
+   "terms": [
+    "Opening Novelty",
+    "Engine"
+   ],
+   "searches": [
+    "chess opening theory sources",
+    "engine analysis chess"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Aram Hakobyan: Marshall Repertoire - Vol.1+2: Main Lines & Sidelines",
+     "date": "2026-12-20",
+     "source": "ChessBase News",
+     "url": "https://en.chessbase.com/post/aram-hakobyan-marshall-repertoire-vol-1-2-main-lines-sidelines"
+    }
+   ]
+  },
+  {
+   "id": "women-s-titles-and-events",
+   "title": "Women’s Titles and Events",
+   "level": "deeper",
+   "goal": "Explain the separate women’s title system and the main events that decide the women’s world champion.",
+   "themes": [
+    "womenschess"
+   ],
+   "terms": [
+    "Women’s World Champion",
+    "Grandmaster"
+   ],
+   "searches": [
+    "women’s world chess championship",
+    "female grandmasters ranking"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "How many times did Hou Yifan win the Women’s World Chess Championship?",
+     "date": "2026-12-18",
+     "source": "Britannica",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYUhGdUR2RUVJSXBOZ1Bqb0J4RTV4SkFudjZBYUFRSXV3R0F0NWkwSkJRUnFfSWtWWkxKaWcwb2plS1g4Sm05d1o3LThvZXdwLVV5ZEZDVkliNFFYU0R3a25EendjUjB1V3BwWk5OV2QxZWZlaEM1RUdVNFliREhTN3Z2aDlQTG5yVkZXWTRGTHJ2TzJvZ05oSGVkSW1IUUpfY3hxVm4wV0I?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "\"True Stories\": Visual identity of the 2027 IHF Women's World Championship unveiled",
+     "date": "2026-12-21",
+     "source": "IHF",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb1hWUEE3cGhBUEZHZnVqR0xrdThQeVg3ZnlWYlBPVURKd2pkYV91RU5fRmRDbDVKU0xkMmpYNUFVMDZlWTVJTWdVQmtmZUdiclNnVzAzTzdhSEl2aTdfaGZqaDM2SnhNMnZ1SG1RaFBTbjBEdHVHdDM1bTRzdll0M0hxYWpPcnBoOXR2d3VEMXJGV3JmSzRmOExoY3dGWGdGejI0dDVObXR3MUpPLUp2cQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "2027 IHF Women's World Championship | Europe's play-off pairings set as 26 sides chase 13 tickets for Hungary",
+     "date": "2026-12-19",
+     "source": "IHF",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWhKcHBJc2xnU0VxVVIyYktlMjFETzJlVnNSeHY3c1ZXZDRDMjViSWZOUkRubjNLRUE1dm9veWRobHdoODFJX2JpUDZjOVlfd3hTS0NPQ2lucU9oRUprYUw4Tm53bW1tRjVSdWRFWUFPdllEQThuUE9haHZjTFdpb0lkS3pYWkF4NXVSQWtRWk5aTW9vVEFhZ2s4akgxNURFT0ZtYlJEclZPallvY2NLUmtaN1FCZWdT?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "2027 HSBC Women's World Championship Leaderboad, Tee Times and Schedule - Golf",
+     "date": "2026-12-17",
+     "source": "FOX Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdEtXME9IbU5aY0UzNzJEQXNPaVpZSy1sTTdIajV4T0xtNnJXSm1SZUdvb1lFakVtTTBFc0VySlJUMU9NdmhPLVM3bkJ3Q29aT2RyWlpXbDFoOElsUzlQenh3b0EtNGhQZ3g0NmtZSGYzaTRHZ1dMVTViRnpoRm9CQkpzdGdUSFlZa1RWUzhkMENaNE5lbzFxdkxJSHY5MmlsREE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "junior-events-and-emerging-talent",
+   "title": "Junior Events and Emerging Talent",
+   "level": "deeper",
+   "goal": "List the key junior world championships and describe how results there predict future elite careers.",
+   "themes": [
+    "junioryouth"
+   ],
+   "terms": [
+    "Norm",
+    "Grandmaster"
+   ],
+   "searches": [
+    "world junior chess championship",
+    "youngest chess grandmasters"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Speed Chess Championship live: Keymer vs Abdusattorov",
+     "date": "2026-12-17",
+     "source": "ChessBase News",
+     "url": "https://en.chessbase.com/post/speed-chess-championship-live-keymer-vs-abdusattorov"
+    },
+    {
+     "kind": "story",
+     "title": "+^^(+!LIVESTREAMs/FREE+)!*IIHF World Junior Championship Live free World Junior Full Match December, 26, 2026",
+     "date": "2026-12-23",
+     "source": "The Enterprise Journal",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlT2lqMUw4X0FIOEdhMGlUeGJuTVNId1lOSjdSbXM1LUNraURTWkpoZW9reTh3bFBRMkF1aUZOa1cwVm5JTGJLU0t2MmhpVmc2THVld1I1TGMwZw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "2027 IIHF World Junior Championship: Team Canada Betting Odds, Schedule and Roster",
+     "date": "2026-12-23",
+     "source": "Sports Interaction",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQllkdnJzOVk1ZldkcF82M2hUSHNzN1gtVVlxTlJONmozMlNIN3NnZDFRc3AzaXRpOVc0VThlMmltOVZadE9xNjVXaUtEXzhLTWtRaDV2SzZfcW53Y1pMMWRLYmFJbGtWNVRyZ3UxVTVLajhSREwzbW9SYkJaaXdmWE1PNUtjLWN1bS05aHhsWlBWbEdTekJtamsxRkNoVHBOcDVEN2phOFhpQ0NJal9ZQ3Rzemx6dENnaTA1U2JNWEJfYTZuTFFDVlJZTQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "A win off the chessboard: Nodirbek Abdusattorov becomes university grad",
+     "date": "2026-12-23",
+     "source": "Kursiv Media Узбекистан",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNakxCVDdpb2tzUWRWbGFYMVdqdUYwLUZrZnc2bTJqa1gxOWJ3NXMtd25HaVRZalFqOFNpUzRQWnluYlBXTExaRFBXMHVLUU1XSVJ6R3ZDTmxqVGVZcHNtbmpqMzRXREVONXZpLU1WVHRpeURWUDBLdk04TFdyUVZHLXZMM2N2VkZOTTB0SEtHOA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "current-month-in-elite-chess",
+   "title": "Current Month in Elite Chess",
+   "level": "now",
+   "goal": "Locate this month’s major games, novelties and rating changes using official feeds and engine reports.",
+   "themes": [
+    "majortournaments",
+    "openingtheory",
+    "enginecomputernews"
+   ],
+   "terms": [
+    "Opening Novelty",
+    "Engine",
+    "Blitz"
+   ],
+   "searches": [
+    "this month chess tournaments",
+    "latest chess opening novelties"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Gukesh Reflects on World Chess Championship Defeat to Javokhir Sindarov",
+     "date": "2026-12-22",
+     "source": "INDIA New England News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY29yWVJzOTV4Z2JLYS05RVBObS1nenRiLURMeUl6Y3Q4VjNqU0RESGFhYlE3ZDJjTENkQTJQZEhMb2t0M1BIU2xRa1d5Z192bnJrZ2R2UzE3ZkNaUmlXZVZfMThZY3R5cGdrMS1TZ3lLX2w5U2VVU3hhSXJaVEVmaDh1R0RSYkkyOUZBenI5R0xUQnI5ZGNIWXpfTDY5OXJnUXc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Uzbekistan's Sindarov wins World Chess Championship",
+     "date": "2026-12-21",
+     "source": "AFP.com",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01RGc5QW9KbEF6UzBKV3NqS2JUYTdtWllibjdQQ3dXbzY4d29YOWRobjVPOTA4MXNsdkZvRzJDakZ3a2drcGtIQkdDaw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "The 2026 World Chess Championship: Character, Poise, and Humility of a New World Champion",
+     "date": "2026-12-21",
+     "source": "Townhall",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaUFRbFJsT21NLXVfenlmWFNHdnBueElHWWp0OEtsM2ZqN0h3eUZidUV5WC15NS1Ha180VzRNWkNQWmRfZDBHdWlwczlmYk85THNFb0hXa1JfSXpBTmF5aGh2VnM5UmNEM21rVll4NWZqdHRGWWdPVTA4R09YdERtemF6b243TzlfOTBnNGRvVGRrcXZKZU9wWTlJM1FxekFLcFItR0ZjQjBZTlNIR19uc2Q2Vmg5dmpXY1F4MllkQXJlcnZKa2JDdGhFUHk3eWo1SlhzSGc0MWwxWTVOU2VlSi11bVEyOGs?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Aram Hakobyan: Marshall Repertoire - Vol.1+2: Main Lines & Sidelines",
+     "date": "2026-12-20",
+     "source": "ChessBase News",
+     "url": "https://en.chessbase.com/post/aram-hakobyan-marshall-repertoire-vol-1-2-main-lines-sidelines"
+    },
+    {
+     "kind": "video",
+     "title": "Hourly SuperBlitz Arena [287]",
+     "url": "https://www.youtube.com/watch?v=tMXw0QgMVgk",
+     "source": "ChessNetwork"
+    }
+   ]
+  }
+ ]
+}

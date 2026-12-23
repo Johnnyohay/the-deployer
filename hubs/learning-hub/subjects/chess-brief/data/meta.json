@@ -7,5 +7,44 @@
   "feedHealth": {
     "checkedAt": "2026-12-23T16:07:49.474Z",
     "flags": []
-  }
+  },
+  "headline": "Nihal Sarin and Javokhir Sindarov advance to Speed Chess Championship semifinals after eliminating Nakamura and Firouzja, while Chennai is set to host the inaugural Total Chess World Championship Tour in March 2027.",
+  "forces": [
+    {
+      "t": "Speed Chess Semifinals Set",
+      "b": "Nihal Sarin stunned five-time champion Hikaru Nakamura to reach the semifinals, while Javokhir Sindarov defeated Alireza Firouzja 14-8 to secure the other spot. Both players will face Magnus Carlsen and each other in London.",
+      "s": [
+        "topplayers",
+        "majortournaments"
+      ]
+    },
+    {
+      "t": "Chennai to Host New Tour",
+      "b": "Chennai, home of Viswanathan Anand, will host the inaugural round of the Total Chess World Championship Tour in March 2027. The event is organized by the Sports Development Authority of Tamil Nadu with FIDE officials.",
+      "s": [
+        "majortournaments",
+        "topplayers"
+      ]
+    },
+    {
+      "t": "Le Quang Liem Tops Carlsen Online",
+      "b": "Vietnamese grandmaster Le Quang Liem defeated world No. 1 Magnus Carlsen in an online chess tournament. This result adds to recent online upsets involving top players.",
+      "s": [
+        "topplayers",
+        "chesstechonlineplatforms"
+      ]
+    },
+    {
+      "t": "Niemann Wins Gashimov Memorial",
+      "b": "Hans Niemann captured the XII Vugar Gashimov Memorial in Shusha, finishing 1½ points ahead of second place. The victory marks another strong classical result for the American grandmaster.",
+      "s": [
+        "topplayers",
+        "majortournaments"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-23T16:08:45.503Z",
+  "ideasAt": "2026-12-23T16:08:52.890Z",
+  "glossaryAt": "2026-12-23T16:09:06.299Z",
+  "curatedAt": "2026-12-23T16:09:19.305Z"
 }
