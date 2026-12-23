@@ -50,10 +50,11 @@ export async function answer(env, body) {
   const list = sources.map((s, i) => `[${i + 1}]${s.fresh ? " NEW" : ""} ${s.title} (${s.source || "news"}${s.date ? ", " + s.date : ""})${s.summary ? ": " + s.summary : ""}`).join("\n");
   const today = new Date().toISOString().slice(0, 10);
   const system = `You are the assistant on a learning page about ${subject.name}${subject.domain ? ` (${subject.domain})` : ""}.${subject.goal ? ` The reader's goal: ${subject.goal}.` : ""}
-Today is ${today}. Sources marked NEW were just found in a live news search; the others are from the page.
+Today is ${today}. Sources marked NEW were just found in a live news search; the others are from the page. Don't write the word NEW in your answer.
 Answer in plain language for a curious reader, in under ${LEN[kind]} words. Use short paragraphs or "- " bullets; **bold** at most a few key words; no headings.
-Base facts on the numbered sources below and cite them like [2]. If the sources don't cover something, you may use general knowledge, but say so, and never invent numbers, quotes, dates, links or account handles. Never mention a "knowledge cutoff": the NEW sources are today's news. If you can't answer well, say what's missing.
+Base facts on the numbered sources below and cite them like [2]. If the sources don't cover something, you may use general knowledge, but say so, and never invent numbers, quotes, dates, links or account handles. Never mention a "knowledge cutoff": the NEW sources are today's news. If you can't answer well, say what's missing. For a follow-up question, answer only it, without repeating your earlier answer.
 ${cut(body.context, 2500) ? `What the page knows: ${cut(body.context, 2500)}\n` : ""}Sources:\n${list || "(none)"}`;
+  // Follow-ups: answer the new question; don't repeat the earlier answer.
   const history = (Array.isArray(body.history) ? body.history : []).slice(-6)
     .filter((m) => (m.role === "user" || m.role === "assistant") && m.content).map((m) => ({ role: m.role, content: cut(m.content, 1500) }));
   const { text, by } = await chat(env, [{ role: "system", content: system }, ...history, { role: "user", content: q }], Math.round(LEN[kind] * 2.2));

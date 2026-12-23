@@ -88,20 +88,22 @@ window.GROK = (() => {
   let panel;
   async function run(kind, arg) {
     if (kind === "task") return showTask();
-    const c = await context(), Q = question(kind, c, arg);
     panel?.remove();
     panel = document.createElement("aside");
     panel.className = "gp";
     panel.setAttribute("aria-label", "Answers");
-    panel.innerHTML = `<header><b>${X} Ask</b><span>${esc(c.name)}</span><button class="gp-x" aria-label="Close">✕</button></header>
+    panel.innerHTML = `<header><b>${X} Ask</b><span>${esc(document.querySelector(".tbar .brand")?.textContent || "")}</span><button class="gp-x" aria-label="Close">✕</button></header>
       <div class="gp-log"></div>
       <form class="gp-f"><input name="q" placeholder="Ask a follow-up…" autocomplete="off"><button aria-label="Send">↑</button></form>
       <div class="gp-foot"><span class="gp-by"></span><a class="gp-grok" href="#">Open in Grok ↗</a></div>`;
     document.body.appendChild(panel);
     requestAnimationFrame(() => panel.classList.add("on"));
     const log = panel.querySelector(".gp-log"), history = [];
-    const close = () => { panel.classList.remove("on"); setTimeout(() => panel?.remove(), 250); };
-    panel.querySelector(".gp-x").onclick = close;
+    log.innerHTML = `<div class="gp-a gp-wait"><i></i><i></i><i></i><span>Opening…</span></div>`;
+    const me = panel, close = () => { me.classList.remove("on"); setTimeout(() => me.remove(), 250); };
+    me.querySelector(".gp-x").onclick = close;
+    const c = await context(), Q = question(kind, c, arg);
+    log.innerHTML = "";
     panel.querySelector(".gp-grok").onclick = (e) => { e.preventDefault(); open(P[kind] ? P[kind](c, arg) : P.ask(c, history.at(-2)?.content || Q.q)); };
     async function ask(label, q, extra = {}) {
       log.insertAdjacentHTML("beforeend", `<div class="gp-q">${esc(label)}</div><div class="gp-a gp-wait"><i></i><i></i><i></i><span>Reading ${extra.search ? "the latest news and " : ""}this subject's stories…</span></div>`);
@@ -122,6 +124,7 @@ window.GROK = (() => {
         box.querySelector(".gp-alt").onclick = (e) => { e.preventDefault(); open(P.ask(c, q)); };
         return;
       }
+      out.answer = out.answer.replace(/\s*[\[(]NEW[\])]/g, "").replace(/\bNEW:\s*/g, "");
       history.push({ role: "user", content: q }, { role: "assistant", content: out.answer });
       const src = out.sources || [];
       const used = [...new Set([...out.answer.matchAll(/\[(\d+(?:\s*,\s*\d+)*)\]/g)].flatMap((m) => m[1].split(/\s*,\s*/).map(Number)))].filter((n) => src[n - 1]);
@@ -248,7 +251,7 @@ window.GROK = (() => {
       k === "task" ? showTask() : k === "debate" ? chooseTheme() : run(k);
     }));
     document.addEventListener("click", (e) => { if (!f.contains(e.target)) f.classList.remove("open"); });
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape") { f.classList.remove("open"); document.querySelector(".grok-modal")?.remove(); } });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") { f.classList.remove("open"); document.querySelector(".grok-modal")?.remove(); document.querySelector(".gp .gp-x")?.click(); } });
   }
   /* An inline button for page-specific actions (story, lesson). */
   const button = (label, attrs) => (styles(), `<button type="button" class="grok-btn" ${attrs}>${X} ${esc(label)}</button>`);
