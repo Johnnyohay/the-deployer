@@ -98,7 +98,7 @@ const SourcesDraft = z.object({
     homepage: z.string().describe("https URL of the site"),
     feed: z.string().optional().describe("RSS/Atom URL if you are confident of it"),
     tier: z.enum(["primary", "news", "research", "aggregator"]).describe("primary = official releases/filings/data; news = journalism and trade press; research = think tanks, analysts"),
-  })).min(10).max(28).describe("The best free, public sources for this subject: trade press, major outlets' section feeds, official bodies, research groups. Prefer ones known to publish RSS."),
+  })).min(8).max(16).describe("The best free, public sources for this subject: trade press, major outlets' section feeds, official bodies, research groups. Prefer ones known to publish RSS."),
   youtube: z.array(z.object({ handle: z.string().describe("@handle"), name: z.string(), theme: z.string().describe("theme name it mostly covers") })).max(8)
     .describe("YouTube channels that regularly post about this subject; empty if none are good"),
 });
@@ -256,19 +256,34 @@ if (phase === "draft" || phase === "all") {
   const givenName = opt("name") ?? (formAnswer(raw, /A name for/).split("\n")[0].trim() || undefined);
 
   console.log("1/5 Drafting what your subject is made of…");
-  const o: OntologyDraft = await askJson(OntologyDraft, {
+  // Three Grok calls at once (the frame, the themes, the sources), instead of one long call
+  // followed by another: the slowest of the three sets the time, not their sum.
+  const SYS = "You design the structure (ontology) of a personal daily news-briefing site for one person's interests. Be concrete and specific to the subject.";
+  const req = `The person's request, in their own words:\n"""\n${description.trim()}\n"""`;
+  const frameP = askJson(OntologyDraft.omit({ sectors: true }), {
     tier: "smart",
-    system:
-      "You design the structure (ontology) of a personal daily news-briefing site for one person's interests. You choose the themes the subject breaks into, the keywords that find stories about each theme in news headlines, the kinds of events and of tracked things, and the words the site uses. Be concrete and specific to the subject; prefer 8-12 themes that together cover everything the person asked for, without overlap.",
-    user: `The person's request, in their own words:\n"""\n${description.trim()}\n"""`,
+    system: `${SYS} Here you choose the site's name and words, the kinds of events and of tracked things, and the noise to drop.`,
+    user: req,
   });
+  const themesP = askJson(OntologyDraft.pick({ sectors: true }), {
+    tier: "smart",
+    system: `${SYS} Here you choose the themes the subject breaks into and the keywords that find stories about each theme in news headlines; prefer 8-12 themes that together cover everything the person asked for, without overlap.`,
+    user: req,
+  });
+  const sourcesP = askJson(SourcesDraft, {
+    tier: "smart",
+    system: "You know the best free, public news and data sources for any subject, and their RSS feeds. Name real publications only.",
+    user: `${req}\nIt may name sources and channels the person likes; include those.`,
+  }).catch((err) => (console.warn(`    sources drafted later: ${(err as Error).message.split("\n")[0]}`), null));
+  const [frame, themes, sourcesDraft] = await Promise.all([frameP, themesP, sourcesP]);
+  const o: OntologyDraft = { ...frame, sectors: themes.sectors } as OntologyDraft;
   const sectorIds = uniqueIds(o.sectors.map((x) => x.name));
   const sectors = o.sectors.map((x, i) => ({ id: sectorIds[i], name: x.name, keywords: clean(x.keywords), soWhat: x.soWhat }));
   const kinds = o.entityKinds.map((k, i) => ({ id: uniqueIds(o.entityKinds.map((x) => x.id))[i], label: k.label, plural: k.plural }));
   const name = givenName ?? o.name;
   console.log(`    ${name}: ${sectors.length} ${o.vocab.themes.toLowerCase()} (${sectors.map((x) => x.name).join(", ")})`);
 
-  await saveState({ phase: "draft", description, learnGoal, level, owner, name, o, sectors, kinds });
+  await saveState({ phase: "draft", description, learnGoal, level, owner, name, o, sectors, kinds, sourcesDraft });
   console.log(`Drafted ${name}. Next: deployer init --phase sources`);
 }
 
@@ -299,16 +314,16 @@ if (phase === "sources" || phase === "all") {
   }).catch(() => ({ series: [] as z.infer<typeof SeriesDraft>["series"] }));
   askP.catch(() => {}); // awaited below; this only keeps an early failure from crashing first
   const scopeP = draftScope(o.domain, sectors.map((x) => x.name)).catch(() => [] as string[]);
-  const s = await askJson(SourcesDraft, {
+  const s: z.infer<typeof SourcesDraft> = (st.sourcesDraft as z.infer<typeof SourcesDraft> | null) ?? await askJson(SourcesDraft, {
     tier: "smart",
     system: "You know the best free, public news and data sources for any subject, and their RSS feeds. Name real publications only.",
     user: `Subject: ${o.domain}. Audience: ${o.audience}. Language/region: ${o.language}. Themes: ${sectors.map((x) => x.name).join("; ")}.\nThe person's request (it may name sources and channels they like; include those):\n"""\n${description.trim()}\n"""`,
   });
   // The AI sometimes names a publication twice; check each one once.
   const publications = s.publications.filter((p, i, all) => all.findIndex((x) => x.name.toLowerCase() === p.name.toLowerCase()) === i);
-  // At most ~10 seconds per source: a site that slow wouldn't make a reliable daily feed anyway.
+  // At most ~6 seconds per source: a site that slow wouldn't make a reliable daily feed anyway.
   const within = <T,>(ms: number, p: Promise<T>) => Promise.race([p, new Promise<null>((ok) => setTimeout(() => ok(null), ms).unref())]);
-  const checked = await pool(publications, 16, async (p) => ({ p, feed: await within(10_000, discoverFeed(p)) }));
+  const checked = await pool(publications, 20, async (p) => ({ p, feed: await within(6_000, discoverFeed(p)) }));
   const feeds: Feed[] = [];
   for (const { p, feed } of checked) {
     if (feed && !feeds.some((f) => "url" in f && f.url === feed.url)) feeds.push({ name: p.name, url: feed.url, tier: p.tier });
@@ -360,11 +375,11 @@ if (phase === "sources" || phase === "all") {
   let cov = coverage(sectors, news.lists, noiseRe, scopeRe);
   const weak = sectors.filter((x) => cov.counts[x.id] < 3);
   if (weak.length && cov.unmatched.length) {
-    const fix = await askJson(KeywordFix, {
+    const fix = await within(8_000, askJson(KeywordFix, {
       tier: "fast",
       system: "You improve keyword rules that sort news headlines into themes. Keywords are whole-word, case-insensitive phrases.",
       user: `These themes caught almost no stories this week: ${weak.map((x) => `${x.name} (keywords: ${x.keywords.join(", ")})`).join("; ")}.\nHere are recent headlines no theme caught; some may belong to those themes:\n${cov.unmatched.slice(0, 60).map((t) => `- ${t}`).join("\n")}\nGive better keywords for each of those themes (keep the names exactly), that would catch stories like these and future ones without catching unrelated news.`,
-    }).catch(() => null);
+    }).catch(() => null));
     for (const f of fix?.sectors ?? []) {
       const t = sectors.find((x) => x.name.toLowerCase() === f.name.toLowerCase());
       if (t) t.keywords = clean([...f.keywords, ...t.keywords]).slice(0, 24);
