@@ -1,0 +1,48 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: Windpower Monthly
+    url: https://www.windpowermonthly.com/news/rss
+    tier: news
+  - name: Recharge News
+    googleNews: site:rechargenews.com ("offshore wind farm" OR Vestas OR "turbine cost" OR "installation vessel" OR "offshore wind port" OR "offshore grid")
+    tier: news
+    lang: en-US
+  - name: Offshore Wind Biz
+    googleNews: site:offshorewind.biz ("offshore wind farm" OR Vestas OR "turbine cost" OR "installation vessel" OR "offshore wind port" OR "offshore grid")
+    tier: news
+    lang: en-US
+  - name: Renewables Now
+    googleNews: site:renewablesnow.com ("offshore wind farm" OR Vestas OR "turbine cost" OR "installation vessel" OR "offshore wind port" OR "offshore grid")
+    tier: news
+    lang: en-US
+  - name: "Google News: Offshore wind farms"
+    googleNews: '"offshore wind farm" OR "offshore wind farms" OR "offshore wind project" OR "offshore wind projects" OR "offshore wind park"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Turbine makers"
+    googleNews: Vestas OR "Siemens Gamesa" OR "GE Vernova" OR MingYang OR "Hitachi Energy"
+    tier: news
+    lang: en-US
+  - name: "Google News: Turbine costs"
+    googleNews: '"turbine cost" OR "turbine costs" OR "levelized cost of energy" OR LCOE OR "capex per MW"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Installation vessels"
+    googleNews: '"installation vessel" OR "installation vessels" OR "jack-up vessel" OR "jack-up vessels" OR WTIV'
+    tier: news
+    lang: en-US
+  - name: "Google News: Ports & logistics"
+    googleNews: '"offshore wind port" OR "offshore wind ports" OR "marshalling port" OR "marshalling ports" OR "foundation staging"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Grid & transmission"
+    googleNews: '"offshore grid" OR "offshore transmission" OR "HVDC link" OR "HVDC links" OR "offshore substation"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Policy & auctions"
+    googleNews: '"offshore wind auction" OR "offshore wind auctions" OR "CfD round" OR "strike price" OR OREA'
+    tier: news
+    lang: en-US

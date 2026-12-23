@@ -1,0 +1,299 @@
+# What WindWire follows: offshore wind, turbine makers and costs
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: offshore wind, turbine makers and costs
+audience: an offshore wind professional who wants early signals on project pipelines, turbine costs and supply-chain moves
+vocab:
+  theme: Sector
+  themes: Sectors
+  entity: Player
+  entities: Players
+  state: Where it stands
+  money: Key numbers
+  watch: What to watch
+  ideas: Ideas to act on
+  ideasIntro: Concrete next steps suggested by today’s headlines.
+  updatesIntro: Every sourced story, newest first.
+  searchExample: offshore wind farm, turbine cost, installation vessel, CfD auction
+entityKinds:
+  - id: farm
+    label: Wind farm
+    plural: Wind farms
+  - id: maker
+    label: Turbine maker
+    plural: Turbine makers
+  - id: port
+    label: Port
+    plural: Ports
+  - id: vessel
+    label: Installation vessel
+    plural: Installation vessels
+scope:
+  keywords:
+    - offshore wind
+    - offshore wind farm
+    - offshore wind farms
+    - wind turbine
+    - wind turbines
+    - turbine maker
+    - turbine makers
+    - wind turbine manufacturer
+    - wind turbine manufacturers
+    - turbine cost
+    - turbine costs
+    - installation vessel
+    - installation vessels
+    - WTIV
+    - wind turbine installation vessel
+    - offshore wind policy
+    - offshore wind auction
+    - offshore wind auctions
+    - offshore wind subsidy
+    - offshore wind subsidies
+    - offshore wind tender
+    - offshore wind tenders
+sectors:
+  - id: offshorewindfarms
+    name: Offshore wind farms
+    keywords:
+      - offshore wind farm
+      - offshore wind farms
+      - offshore wind project
+      - offshore wind projects
+      - offshore wind park
+      - offshore wind parks
+    soWhat: New farm announcements and commissioning dates show where future demand for turbines and vessels will land.
+  - id: turbinemakers
+    name: Turbine makers
+    keywords:
+      - Vestas
+      - Siemens Gamesa
+      - GE Vernova
+      - MingYang
+      - Hitachi Energy
+      - turbine maker
+      - turbine makers
+      - wind turbine OEM
+      - wind turbine OEMs
+    soWhat: Order backlogs, factory expansions and warranty claims at the big OEMs determine who can deliver and at what price.
+  - id: turbinecosts
+    name: Turbine costs
+    keywords:
+      - turbine cost
+      - turbine costs
+      - levelized cost of energy
+      - LCOE
+      - capex per MW
+      - turbine price
+      - turbine prices
+      - cost per MW
+      - capex reduction
+      - turbine pricing
+      - turbine capex
+      - cost of energy
+      - turbine supply cost
+      - turbine supply costs
+      - wind turbine cost
+      - wind turbine costs
+      - turbine cost reduction
+      - turbine cost cuts
+      - turbine cost increase
+      - turbine cost inflation
+    soWhat: Cost trends directly affect bid prices, subsidy needs and project viability in upcoming auctions.
+  - id: installationvessels
+    name: Installation vessels
+    keywords:
+      - installation vessel
+      - installation vessels
+      - jack-up vessel
+      - jack-up vessels
+      - WTIV
+      - wind turbine installation vessel
+      - wind turbine installation vessels
+      - offshore installation vessel
+      - offshore installation vessels
+      - cable installation vessel
+      - cable installation vessels
+      - heavy lift vessel
+      - heavy lift vessels
+      - foundation installation vessel
+      - foundation installation vessels
+      - offshore construction vessel
+      - offshore construction vessels
+      - vessel charter
+      - vessel charters
+      - vessel day rate
+    soWhat: Vessel availability and day-rates set the schedule and budget for every offshore project.
+  - id: portslogistics
+    name: Ports & logistics
+    keywords:
+      - offshore wind port
+      - offshore wind ports
+      - marshalling port
+      - marshalling ports
+      - foundation staging
+      - cable landing
+      - port expansion
+    soWhat: Port upgrades and congestion determine how quickly turbines and foundations can be staged and loaded.
+  - id: gridtransmission
+    name: Grid & transmission
+    keywords:
+      - offshore grid
+      - offshore transmission
+      - HVDC link
+      - HVDC links
+      - offshore substation
+      - offshore substations
+      - grid connection
+    soWhat: Grid delays can push back revenue dates and raise curtailment risk for new farms.
+  - id: policyauctions
+    name: Policy & auctions
+    keywords:
+      - offshore wind auction
+      - offshore wind auctions
+      - CfD round
+      - strike price
+      - OREA
+      - offshore renewable energy credit
+      - wind auction
+      - wind auctions
+      - renewable auction
+      - renewable auctions
+      - capacity auction
+      - capacity auctions
+      - auction results
+      - auction round
+      - auction rounds
+      - feed-in tariff
+      - feed-in tariffs
+      - subsidy round
+      - subsidy rounds
+      - government tender
+    soWhat: Auction results set the revenue certainty and subsidy levels that drive final investment decisions.
+storyTypes:
+  - name: Auction
+    weight: 3
+    keywords:
+      - auction
+      - auctions
+      - CfD
+      - strike price
+      - OREA
+  - name: Order
+    weight: 3
+    keywords:
+      - order
+      - orders
+      - turbine supply agreement
+      - framework agreement
+  - name: Cost
+    weight: 2
+    keywords:
+      - cost
+      - costs
+      - price
+      - prices
+      - LCOE
+      - capex
+  - name: Vessel
+    weight: 2
+    keywords:
+      - vessel
+      - vessels
+      - WTIV
+      - jack-up
+  - name: Policy
+    weight: 2
+    keywords:
+      - policy
+      - subsidy
+      - target
+      - targets
+      - mandate
+  - name: Launch
+    weight: 1
+    keywords:
+      - launch
+      - commission
+      - inauguration
+      - first power
+  - name: News
+    weight: 1
+    keywords:
+      - news
+      - update
+      - report
+defaultType:
+  name: News
+  weight: 1
+noise:
+  keywords:
+    - personnel change
+    - new hire
+    - webinar
+    - podcast
+    - roundup
+    - sponsored
+    - interview
+    - opinion
+    - guest post
+collect:
+  lookbackDays: 3
+curate:
+  ideas: true
+brief:
+  title: Today in offshore wind farms, turbine makers and costs
+  stories: 5
+learn:
+  goal: ""
+  level: beginner
+  modules: 8
+ask:
+  intro: WindWire is a personal news desk for offshore wind professionals who need early signals on project pipelines, turbine costs, and supply-chain moves. It tracks wind farms, turbine makers, ports, and installation vessels so users can act before the market moves.
+  rules:
+    - Always cite sources in brackets like [Reuters] or [Supply Chain Dive].
+    - Focus on cost trends, turbine orders, port congestion, and policy changes that affect project timelines.
+    - Flag any new turbine model launches or installation vessel deliveries as supply-chain events.
+    - Keep answers short, plain, and actionable for busy professionals.
+  examples:
+    cite: "[Reuters] or [Supply Chain Dive]"
+    query: "'port congestion' or 'tariff'"
+    company: Ørsted
+    paper: "'levelized cost of energy 2025' or 'turbine blade recycling'"
+  modes:
+    - id: learn
+      label: Teach me
+      instruction: Explain the chosen offshore wind topic in plain language, focusing on cost, supply chain, or policy implications.
+      suggest:
+        - Explain how {scope} affects turbine costs
+        - Walk me through the {scope} supply chain
+        - What does {scope} mean for project timelines?
+    - id: news
+      label: Latest news
+      instruction: Summarize the most recent developments on {scope} from the last {when}.
+      suggest:
+        - Any new turbine orders in the last {when}?
+        - What changed in {scope} auctions this {when}?
+        - Any port or vessel updates affecting {scope}?
+    - id: advise
+      label: Advise me
+      instruction: Give practical next steps or red flags for a professional dealing with {scope} in the next {when}.
+      suggest:
+        - Should I lock in turbine supply now for {scope}?
+        - What risks should I watch for in {scope} this {when}?
+        - How can I reduce cost exposure on {scope} projects?
+    - id: company
+      label: Deep dive
+      instruction: Provide a focused briefing on {entity}, covering recent orders, cost position, and supply-chain moves.
+      suggest:
+        - Latest turbine orders and pricing from {entity}
+        - Any new factory or port investments by {entity}?
+        - How is {entity} positioned for upcoming auctions?
+    - id: compare
+      label: Compare
+      instruction: Compare two or more options within {scope} on cost, lead time, and risk.
+      suggest:
+        - Compare {entity} vs. competitors on 15 MW+ turbines
+        - Which installation vessels are cheapest for {scope} projects?
+        - Compare port logistics options for {scope} in Europe vs. US

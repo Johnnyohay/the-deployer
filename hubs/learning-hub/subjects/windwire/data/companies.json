@@ -1,0 +1,185 @@
+[
+  {
+    "id": "hornsea-two",
+    "name": "Hornsea Two",
+    "kind": "farm",
+    "type": "Wind farm",
+    "sectors": [
+      "offshorewindfarms"
+    ],
+    "about": "World’s largest operational offshore wind farm (1.4 GW) in UK waters, a benchmark for scale and cost reduction.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "rsted",
+    "name": "Ørsted",
+    "kind": "farm",
+    "type": "Wind farm",
+    "sectors": [
+      "offshorewindfarms",
+      "policyauctions"
+    ],
+    "about": "Leading global offshore wind developer whose FID pipeline and auction bids give early cost signals.",
+    "aliases": [
+      "DONG Energy"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "vineyard-wind-1",
+    "name": "Vineyard Wind 1",
+    "kind": "farm",
+    "type": "Wind farm",
+    "sectors": [
+      "offshorewindfarms",
+      "policyauctions"
+    ],
+    "about": "First large-scale US offshore wind farm (806 MW) under construction, key test of US supply-chain and offtake models.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "vestas",
+    "name": "Vestas",
+    "kind": "maker",
+    "type": "Turbine maker",
+    "sectors": [
+      "turbinemakers",
+      "turbinecosts"
+    ],
+    "about": "Danish turbine OEM whose 15 MW V236 platform is the reference machine for many upcoming European auctions.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "siemens-gamesa",
+    "name": "Siemens Gamesa",
+    "kind": "maker",
+    "type": "Turbine maker",
+    "sectors": [
+      "turbinemakers",
+      "turbinecosts"
+    ],
+    "about": "Major offshore turbine supplier whose cost trajectory and order backlog are watched for margin and pricing trends.",
+    "aliases": [
+      "SGRE"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "ge-vernova",
+    "name": "GE Vernova",
+    "kind": "maker",
+    "type": "Turbine maker",
+    "sectors": [
+      "turbinemakers",
+      "turbinecosts"
+    ],
+    "about": "US-headquartered OEM whose Haliade-X 14-16 MW turbine is central to US and European project cost forecasts.",
+    "aliases": [
+      "GE Haliade"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "jan-de-nul",
+    "name": "Jan De Nul",
+    "kind": "vessel",
+    "type": "Installation vessel",
+    "sectors": [
+      "installationvessels"
+    ],
+    "about": "Belgian contractor whose Voltaire and Les Alizés vessels set new benchmarks for turbine installation cycle times.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "fred-olsen-windcarrier",
+    "name": "Fred. Olsen Windcarrier",
+    "kind": "vessel",
+    "type": "Installation vessel",
+    "sectors": [
+      "installationvessels"
+    ],
+    "about": "Norwegian operator whose Brave-class jack-ups are the workhorses for European feed-in-tariff era farms.",
+    "aliases": [
+      "Windcarrier"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "port-of-esbjerg",
+    "name": "Port of Esbjerg",
+    "kind": "port",
+    "type": "Port",
+    "sectors": [
+      "portslogistics"
+    ],
+    "about": "Denmark’s primary marshalling hub for North Sea projects; berth and storage capacity expansions signal future installation rates.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "port-of-bremerhaven",
+    "name": "Port of Bremerhaven",
+    "kind": "port",
+    "type": "Port",
+    "sectors": [
+      "portslogistics"
+    ],
+    "about": "German heavy-load port hosting Siemens Gamesa nacelle and blade factories; logistics bottleneck for Baltic Sea projects.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "norfolk-vanguard",
+    "name": "Norfolk Vanguard",
+    "kind": "farm",
+    "type": "Wind farm",
+    "sectors": [
+      "offshorewindfarms",
+      "gridtransmission"
+    ],
+    "about": "1.8 GW UK project whose delayed CfD decision and HVAC/HVDC choice will affect 2025-26 turbine demand.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "rwe",
+    "name": "RWE",
+    "kind": "farm",
+    "type": "Wind farm",
+    "sectors": [
+      "offshorewindfarms",
+      "policyauctions"
+    ],
+    "about": "Major developer whose US and German auction bids provide early read-through on acceptable strike prices.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "deme-offshore",
+    "name": "DEME Offshore",
+    "kind": "vessel",
+    "type": "Installation vessel",
+    "sectors": [
+      "installationvessels"
+    ],
+    "about": "Belgian marine contractor whose Orion vessel is the first 3,000-tonne crane purpose-built for 15 MW+ turbines.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "portsmouth-marine-terminal",
+    "name": "Portsmouth Marine Terminal",
+    "kind": "port",
+    "type": "Port",
+    "sectors": [
+      "portslogistics"
+    ],
+    "about": "Virginia facility being upgraded to US Jones-Act-compliant staging port for Dominion Energy projects.",
+    "aliases": [],
+    "latest": ""
+  }
+]
