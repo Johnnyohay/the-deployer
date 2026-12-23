@@ -1,0 +1,101 @@
+{
+ "checkedAt": "2026-12-23T14:58:53.180Z",
+ "feeds": [
+  {
+   "name": "Farm Progress",
+   "url": "https://www.farmprogress.com/rss.xml",
+   "items": 50,
+   "recent": 50
+  },
+  {
+   "name": "AgFunderNews",
+   "url": "https://agfundernews.com/feed",
+   "items": 0,
+   "recent": 0
+  },
+  {
+   "name": "USDA Economic Research Service",
+   "url": "https://news.google.com/rss/search?q=site%3Aers.usda.gov%20(corn%20OR%20cattle%20OR%20drought%20OR%20export%20OR%20%22farm%20bill%22%20OR%20tractor)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 24,
+   "recent": 20
+  },
+  {
+   "name": "USDA Farm Service Agency",
+   "url": "https://news.google.com/rss/search?q=site%3Afsa.usda.gov%20(corn%20OR%20cattle%20OR%20drought%20OR%20export%20OR%20%22farm%20bill%22%20OR%20tractor)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 9,
+   "recent": 7
+  },
+  {
+   "name": "Successful Farming",
+   "url": "https://news.google.com/rss/search?q=site%3Aagriculture.com%20(corn%20OR%20cattle%20OR%20drought%20OR%20export%20OR%20%22farm%20bill%22%20OR%20tractor)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 53,
+   "recent": 51
+  },
+  {
+   "name": "AgWeb",
+   "url": "https://news.google.com/rss/search?q=site%3Aagweb.com%20(corn%20OR%20cattle%20OR%20drought%20OR%20export%20OR%20%22farm%20bill%22%20OR%20tractor)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 34,
+   "recent": 31
+  },
+  {
+   "name": "Agri-Pulse",
+   "url": "https://news.google.com/rss/search?q=site%3Aagri-pulse.com%20(corn%20OR%20cattle%20OR%20drought%20OR%20export%20OR%20%22farm%20bill%22%20OR%20tractor)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 46,
+   "recent": 32
+  },
+  {
+   "name": "Reuters Commodities",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(corn%20OR%20cattle%20OR%20drought%20OR%20export%20OR%20%22farm%20bill%22%20OR%20tractor)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Crops",
+   "url": "https://news.google.com/rss/search?q=corn%20OR%20wheat%20OR%20soybean%20OR%20rice%20OR%20cotton%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Livestock",
+   "url": "https://news.google.com/rss/search?q=cattle%20OR%20beef%20OR%20pork%20OR%20chicken%20OR%20turkey%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Weather & Climate",
+   "url": "https://news.google.com/rss/search?q=drought%20OR%20flood%20OR%20frost%20OR%20%22heat%20wave%22%20OR%20rainfall%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Trade & Exports",
+   "url": "https://news.google.com/rss/search?q=export%20OR%20import%20OR%20tariff%20OR%20%22trade%20deal%22%20OR%20%22China%20purchase%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Farm Policy & Subsidies",
+   "url": "https://news.google.com/rss/search?q=%22farm%20bill%22%20OR%20subsidy%20OR%20%22crop%20insurance%22%20OR%20%22USDA%20payment%22%20OR%20%22conservation%20program%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Machinery & Technology",
+   "url": "https://news.google.com/rss/search?q=tractor%20OR%20combine%20OR%20drone%20OR%20%22GPS%20planter%22%20OR%20%22autonomous%20sprayer%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Inputs & Fertilizer",
+   "url": "https://news.google.com/rss/search?q=fertilizer%20OR%20nitrogen%20OR%20phosphate%20OR%20potash%20OR%20pesticide%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Commodity Prices",
+   "url": "https://news.google.com/rss/search?q=%22futures%20price%22%20OR%20%22bushel%20price%22%20OR%20%22CBOT%20corn%22%20OR%20%22soybean%20meal%22%20OR%20%22live%20cattle%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 73,
+   "recent": 73
+  }
+ ]
+}

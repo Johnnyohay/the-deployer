@@ -1,0 +1,167 @@
+[
+  {
+    "id": "wheat",
+    "name": "Wheat",
+    "kind": "crop",
+    "type": "Crop",
+    "sectors": [
+      "crops",
+      "commodityprices"
+    ],
+    "about": "Wheat is a staple cereal grain grown worldwide and is a key indicator of global food security and trade.",
+    "aliases": [
+      "grain"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "corn",
+    "name": "Corn",
+    "kind": "crop",
+    "type": "Crop",
+    "sectors": [
+      "crops",
+      "commodityprices"
+    ],
+    "about": "Corn (maize) is the most produced cereal crop, used for food, feed, and ethanol, heavily influencing feed and energy markets.",
+    "aliases": [
+      "maize"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "soybean",
+    "name": "Soybean",
+    "kind": "crop",
+    "type": "Crop",
+    "sectors": [
+      "crops",
+      "tradeexports"
+    ],
+    "about": "Soybeans are the top protein crop for livestock feed and a major export commodity, especially from the U.S. and Brazil.",
+    "aliases": [
+      "soy"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "rice",
+    "name": "Rice",
+    "kind": "crop",
+    "type": "Crop",
+    "sectors": [
+      "crops",
+      "weatherclimate"
+    ],
+    "about": "Rice feeds over half the world’s population and is highly sensitive to monsoon patterns and water availability.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "cattle",
+    "name": "Cattle",
+    "kind": "livestock",
+    "type": "Livestock",
+    "sectors": [
+      "livestock",
+      "commodityprices"
+    ],
+    "about": "Cattle are the primary source of beef and dairy, with herd size and feed costs driving meat prices globally.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "poultry",
+    "name": "Poultry",
+    "kind": "livestock",
+    "type": "Livestock",
+    "sectors": [
+      "livestock",
+      "inputsfertilizer"
+    ],
+    "about": "Broiler chickens and laying hens supply affordable meat and eggs, relying on corn-soy feed and rapid production cycles.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "john-deere",
+    "name": "John Deere",
+    "kind": "farm",
+    "type": "Farm",
+    "sectors": [
+      "machinerytechnology"
+    ],
+    "about": "John Deere is the world’s largest agricultural machinery manufacturer, shaping farm mechanization and precision agriculture.",
+    "aliases": [
+      "DE"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "united-states",
+    "name": "United States",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "farmpolicysubsidies",
+      "tradeexports"
+    ],
+    "about": "The U.S. is the top exporter of corn, soy, and wheat, with federal crop insurance and subsidy programs shaping production.",
+    "aliases": [
+      "USA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "european-union-common-agricultural-policy",
+    "name": "European Union Common Agricultural Policy",
+    "kind": "policy",
+    "type": "Policy",
+    "sectors": [
+      "farmpolicysubsidies"
+    ],
+    "about": "The EU’s CAP provides direct payments and rural development funds, influencing farm incomes and environmental practices across member states.",
+    "aliases": [
+      "CAP"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "urea",
+    "name": "Urea",
+    "kind": "farm",
+    "type": "Farm",
+    "sectors": [
+      "inputsfertilizer"
+    ],
+    "about": "Urea is the most widely used nitrogen fertilizer, critical for cereal yields and sensitive to natural gas prices.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "el-ni-o",
+    "name": "El Niño",
+    "kind": "farm",
+    "type": "Farm",
+    "sectors": [
+      "weatherclimate"
+    ],
+    "about": "El Niño events disrupt rainfall patterns, causing droughts or floods that reduce crop yields in key growing regions.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "chicago-board-of-trade",
+    "name": "Chicago Board of Trade",
+    "kind": "farm",
+    "type": "Farm",
+    "sectors": [
+      "commodityprices"
+    ],
+    "about": "CBOT is the main global futures exchange for corn, wheat, and soy, setting benchmark prices for producers and traders.",
+    "aliases": [
+      "CBOT"
+    ],
+    "latest": ""
+  }
+]
