@@ -12,5 +12,43 @@
         "flag": "stale: newest item 2026-12-18 is more than 2 days old"
       }
     ]
-  }
+  },
+  "headline": "Congress passes and Trump prepares to sign the first U.S. farm bill since 2018, while Brazil heat and China trade tensions drive sharp swings in corn and soybean markets.",
+  "forces": [
+    {
+      "t": "Farm Bill Passage",
+      "b": "Congress passed the first farm bill since 2018, with Sen. Adam Schiff highlighting its bipartisan benefits and Trump set to sign it at Mar-a-Lago. The legislation directly affects Illinois farmers and sets policy direction for subsidies and risk management.",
+      "s": [
+        "farmpolicysubsidies"
+      ]
+    },
+    {
+      "t": "Brazil Heat & Soy Rally",
+      "b": "Extreme heat forecasts in Brazil lifted soybean futures to a two-week high and pulled corn and wheat higher, while Philippine soybean-meal purchases added support. The rally reversed when China trade tensions resurfaced, showing how weather and geopolitics quickly move prices.",
+      "s": [
+        "crops",
+        "commodityprices",
+        "weatherclimate"
+      ]
+    },
+    {
+      "t": "Cattle Market Strength",
+      "b": "Record-low feedlot placements and a bullish feedlot report pushed live-cattle futures higher, while U.S. beef exports to Korea climbed in October. Analysts cite tight supplies and steady demand as the main drivers.",
+      "s": [
+        "livestock",
+        "tradeexports"
+      ]
+    },
+    {
+      "t": "Fertilizer & Input Moves",
+      "b": "CME Group launched two new fertilizer futures for Asia-Pacific markets, while cheap natural gas aided fertilizer producers and CF Industries warned of a dimmer outlook after earlier Iran-related gains. Anhydrous-ammonia application concerns also surfaced for winter.",
+      "s": [
+        "inputsfertilizer",
+        "machinerytechnology"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-23T14:59:41.252Z",
+  "glossaryAt": "2026-12-23T15:00:05.794Z",
+  "curatedAt": "2026-12-23T15:00:23.052Z"
 }

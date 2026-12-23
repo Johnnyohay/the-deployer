@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "crops",
+    "heat": 5,
+    "state": "Soybean futures rebounded on Brazil heat concerns and Philippine soybean-meal purchases, pushing Chicago futures to a two-week high. Corn and soybean markets opened the 2026-27 marketing year with USDA reporting unknown-country soybean purchases. Illinois farmer Matt Bennett says demand will drive the 2027 bull story in both crops.",
+    "money": "Key numbers: soybean futures at a two-week high; a stronger U.S. dollar could cost corn farmers 40¢ per bushel; Todd Baer set a 257.7-bushel-per-acre sorghum yield record.",
+    "watch": "What to watch: basis levels in corn and soybeans, and any new export sales to China or the Philippines.",
+    "briefedAt": "2026-12-23T14:59:36.606Z"
+  },
+  {
+    "id": "livestock",
+    "heat": 5,
+    "state": "Live cattle futures rose on a bullish feedlot report and record-low placements. US beef exports to Korea climbed in October. A new US rule will change how beef is labeled at grocery stores. USDA is auditing JBS and National Beef amid record beef imports.",
+    "money": "Key numbers: record-low feedlot placements lifted futures. US beef exports to Korea rose in October. Costco used tariff refunds to lower ground beef prices.",
+    "watch": "What to watch: USDA audit results on JBS and National Beef and any changes in Korean demand for US beef.",
+    "briefedAt": "2026-12-23T14:59:36.313Z"
+  },
+  {
+    "id": "weatherclimate",
+    "heat": 5,
+    "state": "El Niño is driving severe drought across the Pacific islands, Central America, southern Africa, and parts of the U.S. South and West. Australia and New Zealand are sending aid to Pacific islands; Fiji has extended its state of disaster; Mozambique and Madagascar are assessing losses; North Carolina and Texas report historic drought conditions.",
+    "money": "Key numbers: Australia and NZ aid to Pacific islands; Madagascar launches DREF operation MDRMG028; U.S. study finds raising flood-insurance subsidies would save federal money.",
+    "watch": "Winter rainfall in the southern U.S. and continued El Niño strength will determine drought persistence into 2027.",
+    "briefedAt": "2026-12-23T14:59:38.447Z"
+  },
+  {
+    "id": "tradeexports",
+    "heat": 5
+  },
+  {
+    "id": "farmpolicysubsidies",
+    "heat": 5,
+    "state": "Congress passed the first farm bill since 2018 and sent it to President Trump for signing at Mar-a-Lago. The bill restores solar funding for farmers, adds year-round E15 sales, raises loan limits, and delays pesticide reviews. Alabama could save up to $174 million; the measure also averts an immediate hunger crisis for 16 million children.",
+    "money": "Key numbers: $755 million in improper crop-insurance payments occurred in 2025. Alabama stands to save up to $174 million under the new bill.",
+    "watch": "What to watch: USDA’s 2027 Crop Insurance Decision Tool release and how the new law’s changes to loans, biofuels, and solar funding roll out at the county level.",
+    "briefedAt": "2026-12-23T14:59:36.858Z"
+  },
+  {
+    "id": "machinerytechnology",
+    "heat": 4
+  },
+  {
+    "id": "inputsfertilizer",
+    "heat": 5,
+    "state": "CME Group launched two new fertilizer futures contracts for Asia Pacific markets on Dec 23. CF Industries faces a weaker outlook after its Iran war windfall. Three fertilizer stocks gained from low natural gas prices. Phosphate prices remain above $900 per ton in the Corn Belt, while sulfur prices have fallen. Missouri filed a price-fixing lawsuit against major fertilizer firms.",
+    "money": "Key numbers: phosphate fertilizer prices above $900 per ton; fertilizer costs up 40% year-over-year; sulfur prices declining; CF Industries outlook dimming post-Iran windfall.",
+    "watch": "What to watch: Senate vote on Sen. Schumer’s Strategic Fertilizer Reserve Act; 2027 phosphorus supply tightness; CME Asia-Pacific fertilizer futures trading volumes.",
+    "briefedAt": "2026-12-23T14:59:37.157Z"
+  },
+  {
+    "id": "commodityprices",
+    "heat": 5,
+    "state": "Grains fell as China trade tensions outweighed Brazil weather support. Live cattle futures rose after record-low feedlot placements and a bullish USDA Cattle on Feed report. Soybean meal futures hit a two-week high on Philippine purchases, while U.S. soybean meal exports reached new record volume.",
+    "money": "Soybean meal traded at 0.41 USD/kg. Live cattle futures moved in a 210-230 box. U.S. soybean meal exports set a new high.",
+    "watch": "Next USDA Cattle on Feed and export data releases will move live cattle and soybean meal prices.",
+    "briefedAt": "2026-12-23T14:59:38.259Z"
+  }
+]

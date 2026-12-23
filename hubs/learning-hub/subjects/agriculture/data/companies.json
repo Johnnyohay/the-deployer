@@ -12,7 +12,7 @@
     "aliases": [
       "grain"
     ],
-    "latest": ""
+    "latest": "2026-12-23: Watch basis and wait on the grain markets"
   },
   {
     "id": "corn",
@@ -27,7 +27,7 @@
     "aliases": [
       "maize"
     ],
-    "latest": ""
+    "latest": "2026-12-23: Bennett: Demand key to ’27 bull story in corn, soybeans"
   },
   {
     "id": "soybean",
@@ -42,7 +42,7 @@
     "aliases": [
       "soy"
     ],
-    "latest": ""
+    "latest": "2026-12-23: Bennett: Demand key to ’27 bull story in corn, soybeans"
   },
   {
     "id": "rice",
@@ -55,7 +55,7 @@
     ],
     "about": "Rice feeds over half the world’s population and is highly sensitive to monsoon patterns and water availability.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-18: India's ethanol makers urge duty-free corn imports and rice export curbs"
   },
   {
     "id": "cattle",
@@ -68,7 +68,7 @@
     ],
     "about": "Cattle are the primary source of beef and dairy, with herd size and feed costs driving meat prices globally.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-23: Grains Collapse as China Trade Tensions Trump Brazil Weather: Live Cattle Correct"
   },
   {
     "id": "poultry",
@@ -81,7 +81,7 @@
     ],
     "about": "Broiler chickens and laying hens supply affordable meat and eggs, relying on corn-soy feed and rapid production cycles.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-16: Livestock, Dairy, and Poultry Outlook: December 2026"
   },
   {
     "id": "john-deere",
@@ -148,7 +148,7 @@
     ],
     "about": "El Niño events disrupt rainfall patterns, causing droughts or floods that reduce crop yields in key growing regions.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-23: El Niño drought deepens in Pacific islands, prompting Australia, NZ to send aid"
   },
   {
     "id": "chicago-board-of-trade",
@@ -162,6 +162,48 @@
     "aliases": [
       "CBOT"
     ],
-    "latest": ""
+    "latest": "2026-12-23: Soybean futures rally on Brazil heat - CBOT"
+  },
+  {
+    "id": "usda",
+    "name": "USDA",
+    "kind": "policy",
+    "type": "Policy",
+    "sectors": [
+      "farmpolicysubsidies",
+      "tradeexports",
+      "commodityprices"
+    ],
+    "about": "United States Department of Agriculture, the federal agency overseeing farm programs, crop insurance, exports, and organic certification.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T14:59:40.596Z"
+  },
+  {
+    "id": "congress",
+    "name": "Congress",
+    "kind": "policy",
+    "type": "Policy",
+    "sectors": [
+      "farmpolicysubsidies",
+      "tradeexports"
+    ],
+    "about": "United States Congress, which passed the 2026 Farm Bill renewing subsidies, energy programs, and SNAP provisions.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T14:59:40.596Z"
+  },
+  {
+    "id": "senate",
+    "name": "Senate",
+    "kind": "policy",
+    "type": "Policy",
+    "sectors": [
+      "farmpolicysubsidies"
+    ],
+    "about": "United States Senate, which passed the 2026 Farm Bill with provisions on E15, SNAP, and tribal priorities.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T14:59:40.596Z"
   }
 ]
