@@ -1,0 +1,276 @@
+[
+  {
+    "id": "westinghouse-electric-company",
+    "name": "Westinghouse Electric Company",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "nuclearreactors",
+      "nuclearfuel"
+    ],
+    "about": "Designs and supplies pressurized-water reactors and fuel assemblies used in commercial nuclear power plants worldwide.",
+    "aliases": [
+      "Westinghouse"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "lectricit-de-france",
+    "name": "Électricité de France",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "nuclearreactors",
+      "nuclearfuel"
+    ],
+    "about": "Operates the world’s largest fleet of pressurized-water reactors and manages the full nuclear fuel cycle in France.",
+    "aliases": [
+      "EDF"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "idaho-national-laboratory",
+    "name": "Idaho National Laboratory",
+    "kind": "researchinstitution",
+    "type": "Research Institution",
+    "sectors": [
+      "nuclearreactors",
+      "nuclearfuel",
+      "radiationprotection"
+    ],
+    "about": "U.S. DOE lab that leads advanced reactor R&D, fuel-cycle studies, and radiation-safety research.",
+    "aliases": [
+      "INL"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "massachusetts-institute-of-technology",
+    "name": "Massachusetts Institute of Technology",
+    "kind": "researchinstitution",
+    "type": "Research Institution",
+    "sectors": [
+      "nuclearreactors",
+      "radiationprotection"
+    ],
+    "about": "MIT’s Nuclear Science and Engineering department conducts fundamental research on reactor physics and radiation shielding.",
+    "aliases": [
+      "MIT"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "u-s-nuclear-regulatory-commission",
+    "name": "U.S. Nuclear Regulatory Commission",
+    "kind": "governmentagency",
+    "type": "Government Agency",
+    "sectors": [
+      "nuclearreactors",
+      "radiationprotection",
+      "nuclearaccidents"
+    ],
+    "about": "Federal agency that licenses and oversees U.S. commercial reactors and enforces radiation-protection standards.",
+    "aliases": [
+      "NRC"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "international-atomic-energy-agency",
+    "name": "International Atomic Energy Agency",
+    "kind": "governmentagency",
+    "type": "Government Agency",
+    "sectors": [
+      "nuclearreactors",
+      "nuclearfuel",
+      "radiationprotection",
+      "nuclearaccidents"
+    ],
+    "about": "UN organization that sets global safety standards and assists countries with nuclear technology and emergency preparedness.",
+    "aliases": [
+      "IAEA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "chernobyl-nuclear-power-plant",
+    "name": "Chernobyl Nuclear Power Plant",
+    "kind": "powerplant",
+    "type": "Power Plant",
+    "sectors": [
+      "nuclearaccidents"
+    ],
+    "about": "Site of the 1986 reactor-4 explosion that remains the benchmark case study for severe nuclear accidents and radiological consequences.",
+    "aliases": [
+      "Chernobyl"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "fukushima-daiichi-nuclear-power-plant",
+    "name": "Fukushima Daiichi Nuclear Power Plant",
+    "kind": "powerplant",
+    "type": "Power Plant",
+    "sectors": [
+      "nuclearaccidents"
+    ],
+    "about": "Site of the 2011 earthquake-tsunami accident that led to core meltdowns and major reforms in reactor safety worldwide.",
+    "aliases": [
+      "Fukushima"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "pressurized-water-reactor",
+    "name": "Pressurized Water Reactor",
+    "kind": "reactordesign",
+    "type": "Reactor Design",
+    "sectors": [
+      "nuclearreactors"
+    ],
+    "about": "Most common commercial reactor design; high-pressure water serves as both coolant and moderator.",
+    "aliases": [
+      "PWR"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "boiling-water-reactor",
+    "name": "Boiling Water Reactor",
+    "kind": "reactordesign",
+    "type": "Reactor Design",
+    "sectors": [
+      "nuclearreactors"
+    ],
+    "about": "Light-water reactor that allows boiling in the core to produce steam directly for turbines.",
+    "aliases": [
+      "BWR"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "candu-reactor",
+    "name": "CANDU Reactor",
+    "kind": "reactordesign",
+    "type": "Reactor Design",
+    "sectors": [
+      "nuclearreactors",
+      "nuclearfuel"
+    ],
+    "about": "Canadian heavy-water moderated design that uses natural uranium and on-line refueling.",
+    "aliases": [
+      "CANDU"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "small-modular-reactor",
+    "name": "Small Modular Reactor",
+    "kind": "reactordesign",
+    "type": "Reactor Design",
+    "sectors": [
+      "nuclearreactors"
+    ],
+    "about": "Factory-built reactors under 300 MWe offering enhanced safety features and flexible deployment.",
+    "aliases": [
+      "SMR"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "nuscale-power",
+    "name": "NuScale Power",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "advancedreactors"
+    ],
+    "about": "U.S. firm whose small modular reactor design is the first SMR to receive NRC design approval.",
+    "aliases": [
+      "NuScale"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "terrapower",
+    "name": "TerraPower",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "advancedreactors"
+    ],
+    "about": "Company developing the Natrium sodium-cooled fast reactor with high fuel efficiency and waste reduction.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "onkalo-spent-fuel-repository",
+    "name": "Onkalo spent fuel repository",
+    "kind": "powerplant",
+    "type": "Power Plant",
+    "sectors": [
+      "nuclearwastestorage"
+    ],
+    "about": "Finland’s deep geological repository, the world’s first permanent disposal facility for used nuclear fuel.",
+    "aliases": [
+      "Onkalo"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "yucca-mountain-repository",
+    "name": "Yucca Mountain repository",
+    "kind": "powerplant",
+    "type": "Power Plant",
+    "sectors": [
+      "nuclearwastestorage"
+    ],
+    "about": "Proposed U.S. long-term storage site for spent nuclear fuel, central to U.S. waste policy debates.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "mit-reactor",
+    "name": "MIT Reactor",
+    "kind": "researchinstitution",
+    "type": "Research Institution",
+    "sectors": [
+      "advancedreactors",
+      "nuclearsecurity"
+    ],
+    "about": "MIT’s 6 MW research reactor used for materials testing, safety studies, and non-proliferation research.",
+    "aliases": [
+      "MITR"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "westinghouse-ap1000",
+    "name": "Westinghouse AP1000",
+    "kind": "reactordesign",
+    "type": "Reactor Design",
+    "sectors": [
+      "advancedreactors"
+    ],
+    "about": "Generation III+ pressurized-water reactor with passive safety systems now operating in China and the U.S.",
+    "aliases": [
+      "AP1000"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "ge-hitachi-bwrx-300",
+    "name": "GE Hitachi BWRX-300",
+    "kind": "reactordesign",
+    "type": "Reactor Design",
+    "sectors": [
+      "advancedreactors"
+    ],
+    "about": "300 MWe boiling-water small modular reactor leveraging existing BWR fuel and operating experience.",
+    "aliases": [
+      "BWRX-300"
+    ],
+    "latest": ""
+  }
+]

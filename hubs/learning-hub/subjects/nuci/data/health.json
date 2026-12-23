@@ -1,0 +1,71 @@
+{
+ "checkedAt": "2026-12-23T18:00:33.604Z",
+ "feeds": [
+  {
+   "name": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/rss",
+   "items": 52,
+   "recent": 31
+  },
+  {
+   "name": "International Atomic Energy Agency",
+   "url": "https://www.iaea.org/feeds/news/",
+   "items": 150,
+   "recent": 13
+  },
+  {
+   "name": "Power Magazine",
+   "url": "https://www.powermag.com/feed/",
+   "items": 10,
+   "recent": 10
+  },
+  {
+   "name": "Google News: Nuclear Reactors",
+   "url": "https://news.google.com/rss/search?q=%22nuclear%20reactor%22%20OR%20%22reactor%20design%22%20OR%20%22nuclear%20power%20plant%22%20OR%20%22pressurized%20water%20reactor%22%20OR%20%22boiling%20water%20reactor%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Nuclear Fuel",
+   "url": "https://news.google.com/rss/search?q=%22nuclear%20fuel%22%20OR%20%22uranium%20enrichment%22%20OR%20%22fuel%20cycle%22%20OR%20%22nuclear%20waste%20management%22%20OR%20%22radioactive%20waste%20disposal%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 90,
+   "recent": 90
+  },
+  {
+   "name": "Google News: Radiation Protection",
+   "url": "https://news.google.com/rss/search?q=%22radiation%20protection%22%20OR%20%22radiation%20safety%22%20OR%20%22nuclear%20radiation%22%20OR%20%22ionizing%20radiation%22%20OR%20%22radiation%20shielding%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 27,
+   "recent": 27
+  },
+  {
+   "name": "Google News: Nuclear Accidents",
+   "url": "https://news.google.com/rss/search?q=%22nuclear%20accident%22%20OR%20%22nuclear%20meltdown%22%20OR%20%22Fukushima%20disaster%22%20OR%20%22Chernobyl%20disaster%22%20OR%20%22nuclear%20safety%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 50,
+   "recent": 50
+  },
+  {
+   "name": "Google News: Nuclear Energy Policy",
+   "url": "https://news.google.com/rss/search?q=%22nuclear%20energy%20policy%22%20OR%20%22nuclear%20regulation%22%20OR%20%22nuclear%20law%22%20OR%20%22energy%20policy%22%20OR%20%22nuclear%20power%20politics%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 50,
+   "recent": 50
+  },
+  {
+   "name": "Google News: Advanced Reactors",
+   "url": "https://news.google.com/rss/search?q=%22advanced%20reactor%22%20OR%20%22small%20modular%20reactor%22%20OR%20%22generation%20IV%20reactor%22%20OR%20%22next-generation%20reactor%22%20OR%20%22nuclear%20innovation%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 51,
+   "recent": 51
+  },
+  {
+   "name": "Google News: Nuclear Waste Storage",
+   "url": "https://news.google.com/rss/search?q=%22nuclear%20waste%20storage%22%20OR%20%22radioactive%20waste%20storage%22%20OR%20%22nuclear%20repository%22%20OR%20%22geological%20storage%22%20OR%20%22waste%20disposal%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 59,
+   "recent": 59
+  },
+  {
+   "name": "Google News: Nuclear Security",
+   "url": "https://news.google.com/rss/search?q=%22nuclear%20security%22%20OR%20%22nuclear%20terrorism%22%20OR%20%22nuclear%20proliferation%22%20OR%20%22nuclear%20safeguards%22%20OR%20%22nuclear%20non-proliferation%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 48,
+   "recent": 48
+  }
+ ]
+}

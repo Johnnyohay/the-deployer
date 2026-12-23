@@ -1,0 +1,148 @@
+{
+  "updatedAt": "2026-12-23T18:00:33.604Z",
+  "feeds": {
+    "Power Magazine": {
+      "url": "https://www.powermag.com/feed/",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 2,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Radiation Protection": {
+      "url": "https://news.google.com/rss/search?q=%22radiation%20protection%22%20OR%20%22radiation%20safety%22%20OR%20%22nuclear%20radiation%22%20OR%20%22ionizing%20radiation%22%20OR%20%22radiation%20shielding%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 27,
+          "inWindow": 27,
+          "added": 8,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Nuclear Security": {
+      "url": "https://news.google.com/rss/search?q=%22nuclear%20security%22%20OR%20%22nuclear%20terrorism%22%20OR%20%22nuclear%20proliferation%22%20OR%20%22nuclear%20safeguards%22%20OR%20%22nuclear%20non-proliferation%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 48,
+          "inWindow": 48,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Advanced Reactors": {
+      "url": "https://news.google.com/rss/search?q=%22advanced%20reactor%22%20OR%20%22small%20modular%20reactor%22%20OR%20%22generation%20IV%20reactor%22%20OR%20%22next-generation%20reactor%22%20OR%20%22nuclear%20innovation%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 51,
+          "inWindow": 51,
+          "added": 2,
+          "duplicates": 3,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Nuclear Energy Policy": {
+      "url": "https://news.google.com/rss/search?q=%22nuclear%20energy%20policy%22%20OR%20%22nuclear%20regulation%22%20OR%20%22nuclear%20law%22%20OR%20%22energy%20policy%22%20OR%20%22nuclear%20power%20politics%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 50,
+          "inWindow": 50,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Nuclear Accidents": {
+      "url": "https://news.google.com/rss/search?q=%22nuclear%20accident%22%20OR%20%22nuclear%20meltdown%22%20OR%20%22Fukushima%20disaster%22%20OR%20%22Chernobyl%20disaster%22%20OR%20%22nuclear%20safety%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 50,
+          "inWindow": 50,
+          "added": 1,
+          "duplicates": 1,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Nuclear Waste Storage": {
+      "url": "https://news.google.com/rss/search?q=%22nuclear%20waste%20storage%22%20OR%20%22radioactive%20waste%20storage%22%20OR%20%22nuclear%20repository%22%20OR%20%22geological%20storage%22%20OR%20%22waste%20disposal%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 59,
+          "inWindow": 59,
+          "added": 1,
+          "duplicates": 1,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Nuclear Fuel": {
+      "url": "https://news.google.com/rss/search?q=%22nuclear%20fuel%22%20OR%20%22uranium%20enrichment%22%20OR%20%22fuel%20cycle%22%20OR%20%22nuclear%20waste%20management%22%20OR%20%22radioactive%20waste%20disposal%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 90,
+          "inWindow": 90,
+          "added": 45,
+          "duplicates": 10,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Nuclear Reactors": {
+      "url": "https://news.google.com/rss/search?q=%22nuclear%20reactor%22%20OR%20%22reactor%20design%22%20OR%20%22nuclear%20power%20plant%22%20OR%20%22pressurized%20water%20reactor%22%20OR%20%22boiling%20water%20reactor%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 69,
+          "duplicates": 3,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "International Atomic Energy Agency": {
+      "url": "https://www.iaea.org/feeds/news/",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 150,
+          "inWindow": 13,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "World Nuclear News": {
+      "url": "https://www.world-nuclear-news.org/rss",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 52,
+          "inWindow": 31,
+          "added": 14,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    }
+  }
+}
