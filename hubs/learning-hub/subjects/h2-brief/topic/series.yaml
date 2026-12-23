@@ -1,0 +1,23 @@
+# The numbers on the Data tab: public data series, refreshed daily
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+series:
+  - id: us-natural-gas-price-henry-hub
+    name: US natural gas price (Henry Hub)
+    unit: $/MMBtu
+    theme: electrolyzercosts
+    why: Sets the benchmark grey-hydrogen cost; falling gas prices pressure green H₂ margins.
+    better: down
+    source:
+      kind: fred
+      code: MHHNGSP
+  - id: us-producer-price-index-industrial-machi
+    name: US producer price index—industrial machinery
+    unit: index
+    theme: electrolyzermakers
+    why: Tracks cost trends for the equipment category that includes electrolyzers.
+    better: down
+    source:
+      kind: fred
+      code: WPU114

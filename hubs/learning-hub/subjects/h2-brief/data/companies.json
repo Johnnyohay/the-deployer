@@ -1,0 +1,210 @@
+[
+  {
+    "id": "neom-green-hydrogen-project",
+    "name": "NEOM Green Hydrogen Project",
+    "kind": "project",
+    "type": "Project",
+    "sectors": [
+      "greenhydrogenprojects",
+      "renewablepowersupply",
+      "hydrogenofftakeuse"
+    ],
+    "about": "World’s largest green-hydrogen plant under construction in Saudi Arabia, backed by Air Products, ACWA Power and NEOM.",
+    "aliases": [
+      "NEOM H2"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "hydeal-ambition",
+    "name": "HyDeal Ambition",
+    "kind": "project",
+    "type": "Project",
+    "sectors": [
+      "greenhydrogenprojects",
+      "hydrogenofftakeuse"
+    ],
+    "about": "European consortium aiming for 3.6 Mt/yr green hydrogen at €1.5/kg by 2030 across Spain, France and Germany.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "h2-green-steel",
+    "name": "H2 Green Steel",
+    "kind": "project",
+    "type": "Project",
+    "sectors": [
+      "greenhydrogenprojects",
+      "hydrogenofftakeuse"
+    ],
+    "about": "Swedish fossil-free steel plant in Boden that will consume ~800 kt/yr green hydrogen from dedicated electrolyzers.",
+    "aliases": [
+      "H2GS"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "itm-power",
+    "name": "ITM Power",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "electrolyzermakers"
+    ],
+    "about": "UK-based manufacturer of PEM electrolyzers supplying projects in Europe and Australia.",
+    "aliases": [
+      "ITM"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "nel-hydrogen",
+    "name": "Nel Hydrogen",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "electrolyzermakers"
+    ],
+    "about": "Norwegian company offering both alkaline and PEM stacks, active in large-scale EPC projects.",
+    "aliases": [
+      "Nel"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "plug-power",
+    "name": "Plug Power",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "electrolyzermakers",
+      "hydrogenofftakeuse"
+    ],
+    "about": "US firm supplying PEM electrolyzers and operating green-hydrogen fueling networks.",
+    "aliases": [
+      "PLUG"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "thyssenkrupp-nucera",
+    "name": "thyssenkrupp nucera",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "electrolyzermakers"
+    ],
+    "about": "German supplier of large-scale alkaline electrolyzers, formerly Uhde, now listed on Frankfurt exchange.",
+    "aliases": [
+      "Nucera"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "bloom-energy",
+    "name": "Bloom Energy",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "electrolyzermakers"
+    ],
+    "about": "US provider of solid-oxide electrolyzers targeting high-temperature, high-efficiency hydrogen production.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "china",
+    "name": "China",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "greenhydrogenprojects",
+      "electrolyzermakers",
+      "policysubsidies"
+    ],
+    "about": "World’s largest electrolyzer manufacturing base and fastest-growing project pipeline under 14th Five-Year Plan.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "germany",
+    "name": "Germany",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "greenhydrogenprojects",
+      "policysubsidies",
+      "hydrogentransportstorage"
+    ],
+    "about": "Leads EU hydrogen strategy with H2Global auctions and the €9 bn IPCEI program for domestic and imported hydrogen.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "european-union-hydrogen-bank",
+    "name": "European Union Hydrogen Bank",
+    "kind": "project",
+    "type": "Project",
+    "sectors": [
+      "policysubsidies",
+      "greenhydrogenprojects"
+    ],
+    "about": "European Commission facility providing fixed-premium auctions to bridge green-hydrogen cost gaps.",
+    "aliases": [
+      "EU H2 Bank"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "us-doe-hydrogen-shot",
+    "name": "US DOE Hydrogen Shot",
+    "kind": "project",
+    "type": "Project",
+    "sectors": [
+      "policysubsidies",
+      "electrolyzercosts"
+    ],
+    "about": "US target to cut clean-hydrogen cost to $1/kg within a decade, guiding DOE funding and tax credits.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "silyzer-300",
+    "name": "Silyzer 300",
+    "kind": "product",
+    "type": "Electrolyzer",
+    "sectors": [
+      "electrolyzermakers",
+      "electrolyzercosts"
+    ],
+    "about": "Siemens Energy’s flagship 17.5 MW PEM stack used in multi-hundred MW projects.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "awe-5000",
+    "name": "AWE 5000",
+    "kind": "product",
+    "type": "Electrolyzer",
+    "sectors": [
+      "electrolyzermakers",
+      "electrolyzercosts"
+    ],
+    "about": "thyssenkrupp nucera’s 5 MW alkaline single stack, basis for 100-plus MW deployments.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "mcphy-augmented",
+    "name": "McPhy Augmented",
+    "kind": "product",
+    "type": "Electrolyzer",
+    "sectors": [
+      "electrolyzermakers",
+      "electrolyzercosts"
+    ],
+    "about": "French company’s latest pressurized alkaline units targeting 20-100 MW projects.",
+    "aliases": [],
+    "latest": ""
+  }
+]

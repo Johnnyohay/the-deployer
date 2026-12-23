@@ -1,0 +1,53 @@
+{
+ "checkedAt": "2026-12-23T15:14:01.861Z",
+ "feeds": [
+  {
+   "name": "Hydrogen Insight",
+   "url": "https://news.google.com/rss/search?q=site%3Ahydrogeninsight.com%20(%22green%20hydrogen%20project%22%20OR%20%22electrolyzer%20manufacturer%22%20OR%20%22electrolyzer%20cost%22%20OR%20%22hydrogen%20subsidy%22%20OR%20%22renewable%20PPA%22%20OR%20%22hydrogen%20offtake%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 8,
+   "recent": 7
+  },
+  {
+   "name": "Google News: Green Hydrogen Projects",
+   "url": "https://news.google.com/rss/search?q=%22green%20hydrogen%20project%22%20OR%20%22green%20hydrogen%20plant%22%20OR%20%22green%20hydrogen%20facility%22%20OR%20%22green%20hydrogen%20hub%22%20OR%20%22green%20hydrogen%20valley%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 34,
+   "recent": 34
+  },
+  {
+   "name": "Google News: Electrolyzer Makers",
+   "url": "https://news.google.com/rss/search?q=%22electrolyzer%20manufacturer%22%20OR%20%22electrolyzer%20maker%22%20OR%20%22electrolyzer%20supplier%22%20OR%20%22electrolyzer%20OEM%22%20OR%20%22electrolyzer%20producer%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 1,
+   "recent": 1
+  },
+  {
+   "name": "Google News: Electrolyzer Costs",
+   "url": "https://news.google.com/rss/search?q=%22electrolyzer%20cost%22%20OR%20%22electrolyzer%20price%22%20OR%20%22electrolyzer%20capex%22%20OR%20%22electrolyzer%20stack%20cost%22%20OR%20%22electrolyzer%20system%20cost%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 0,
+   "recent": 0
+  },
+  {
+   "name": "Google News: Policy & Subsidies",
+   "url": "https://news.google.com/rss/search?q=%22hydrogen%20subsidy%22%20OR%20%22hydrogen%20incentive%22%20OR%20%22hydrogen%20tax%20credit%22%20OR%20%22hydrogen%20grant%22%20OR%20%22hydrogen%20funding%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 7,
+   "recent": 7
+  },
+  {
+   "name": "Google News: Renewable Power Supply",
+   "url": "https://news.google.com/rss/search?q=%22renewable%20PPA%22%20OR%20%22renewable%20power%20purchase%20agreement%22%20OR%20%22wind%20PPA%22%20OR%20%22solar%20PPA%22%20OR%20%22renewable%20electricity%20contract%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 14,
+   "recent": 14
+  },
+  {
+   "name": "Google News: Hydrogen Offtake & Use",
+   "url": "https://news.google.com/rss/search?q=%22hydrogen%20offtake%22%20OR%20%22hydrogen%20purchase%20agreement%22%20OR%20%22hydrogen%20buyer%22%20OR%20%22hydrogen%20customer%22%20OR%20%22hydrogen%20end-use%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 2,
+   "recent": 2
+  },
+  {
+   "name": "Google News: Hydrogen Transport & Storage",
+   "url": "https://news.google.com/rss/search?q=%22hydrogen%20pipeline%22%20OR%20%22hydrogen%20storage%22%20OR%20%22hydrogen%20transport%22%20OR%20%22hydrogen%20shipping%22%20OR%20%22hydrogen%20carrier%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 54,
+   "recent": 54
+  }
+ ]
+}

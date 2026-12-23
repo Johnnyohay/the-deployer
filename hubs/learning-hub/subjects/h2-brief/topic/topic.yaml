@@ -1,0 +1,337 @@
+# What H2 Brief follows: green hydrogen projects, electrolyzer makers and costs
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: green hydrogen projects, electrolyzer makers and costs
+audience: a hydrogen professional who wants to track new projects, electrolyzer suppliers and cost trends
+vocab:
+  theme: Topic
+  themes: Topics
+  entity: Player
+  entities: Players
+  state: Where it stands
+  money: Key numbers
+  watch: What to watch next
+  ideas: Ideas to act on
+  ideasIntro: Concrete next steps suggested by today's news.
+  updatesIntro: Every sourced story, newest first.
+  searchExample: green hydrogen project, electrolyzer cost, hydrogen subsidy, renewable PPA
+entityKinds:
+  - id: project
+    label: Project
+    plural: Projects
+  - id: company
+    label: Company
+    plural: Companies
+  - id: country
+    label: Country
+    plural: Countries
+  - id: product
+    label: Electrolyzer
+    plural: Electrolyzers
+scope:
+  keywords:
+    - green hydrogen
+    - electrolyzer
+    - electrolyser
+    - PEM electrolyzer
+    - alkaline electrolyzer
+    - SOEC
+    - renewable hydrogen
+    - electrolysis
+    - IRA hydrogen
+    - EU hydrogen bank
+    - IPCEI hydrogen
+    - ammonia carrier
+    - HyDeal
+    - H2Global
+sectors:
+  - id: greenhydrogenprojects
+    name: Green Hydrogen Projects
+    keywords:
+      - green hydrogen project
+      - green hydrogen plant
+      - green hydrogen facility
+      - green hydrogen hub
+      - green hydrogen valley
+      - green hydrogen park
+      - green hydrogen cluster
+      - green hydrogen production site
+    soWhat: New projects show where demand is materializing and where infrastructure is being built.
+  - id: electrolyzermakers
+    name: Electrolyzer Makers
+    keywords:
+      - electrolyzer manufacturer
+      - electrolyzer maker
+      - electrolyzer supplier
+      - electrolyzer OEM
+      - electrolyzer producer
+      - electrolyzer company
+      - electrolyzer firm
+      - electrolyzer vendor
+      - electrolyser manufacturer
+      - electrolyser maker
+      - electrolyser supplier
+      - electrolyser OEM
+      - electrolyser producer
+      - electrolyser company
+      - electrolyser firm
+      - electrolyser vendor
+      - electrolyzer startup
+      - electrolyzer developer
+      - electrolyser startup
+      - electrolyser developer
+    soWhat: Electrolyzer makers determine technology availability, pricing and delivery timelines.
+  - id: electrolyzercosts
+    name: Electrolyzer Costs
+    keywords:
+      - electrolyzer cost
+      - electrolyzer price
+      - electrolyzer capex
+      - electrolyzer stack cost
+      - electrolyzer system cost
+      - electrolyzer LCOH
+      - electrolyzer $/kW
+      - electrolyzer cost curve
+      - electrolyser cost
+      - electrolyser price
+      - electrolyser capex
+      - electrolyser stack cost
+      - electrolyser system cost
+      - electrolyser LCOH
+      - electrolyser $/kW
+      - electrolyser cost curve
+      - green hydrogen production cost
+      - green hydrogen LCOH
+      - green hydrogen cost curve
+      - electrolyzer cost reduction
+    soWhat: Cost trends directly affect project economics and competitiveness versus other hydrogen routes.
+  - id: policysubsidies
+    name: Policy & Subsidies
+    keywords:
+      - hydrogen subsidy
+      - hydrogen incentive
+      - hydrogen tax credit
+      - hydrogen grant
+      - hydrogen funding
+      - hydrogen policy
+      - hydrogen regulation
+      - hydrogen mandate
+      - hydrogen auction
+      - hydrogen tender
+      - green hydrogen subsidy
+      - green hydrogen incentive
+      - green hydrogen tax credit
+      - green hydrogen grant
+      - green hydrogen funding
+      - green hydrogen policy
+      - green hydrogen regulation
+      - green hydrogen mandate
+      - green hydrogen auction
+      - green hydrogen tender
+    soWhat: Policy support changes project viability and shifts demand toward specific regions or technologies.
+  - id: renewablepowersupply
+    name: Renewable Power Supply
+    keywords:
+      - renewable PPA
+      - renewable power purchase agreement
+      - wind PPA
+      - solar PPA
+      - renewable electricity contract
+      - green power supply
+      - renewable energy sourcing
+      - renewable electricity procurement
+      - renewable power contract
+      - green PPA
+      - wind power purchase agreement
+      - solar power purchase agreement
+      - renewable energy PPA
+      - renewable energy contract
+      - green electricity contract
+      - renewable energy procurement
+      - green energy sourcing
+      - renewable energy supply agreement
+      - renewable energy deal
+      - green energy PPA
+    soWhat: Secure, low-cost renewable electricity is the largest operating cost driver for green hydrogen.
+  - id: hydrogenofftakeuse
+    name: Hydrogen Offtake & Use
+    keywords:
+      - hydrogen offtake
+      - hydrogen purchase agreement
+      - hydrogen buyer
+      - hydrogen customer
+      - hydrogen end-use
+      - hydrogen demand
+      - hydrogen consumption
+      - hydrogen application
+      - green hydrogen offtake
+      - green hydrogen purchase agreement
+      - green hydrogen buyer
+      - green hydrogen customer
+      - green hydrogen end-use
+      - green hydrogen demand
+      - green hydrogen consumption
+      - green hydrogen application
+      - hydrogen supply deal
+      - hydrogen supply agreement
+      - hydrogen offtaker
+      - green hydrogen offtaker
+    soWhat: Firm offtake agreements de-risk projects and reveal which sectors are willing to pay for green hydrogen.
+  - id: hydrogentransportstorage
+    name: Hydrogen Transport & Storage
+    keywords:
+      - hydrogen pipeline
+      - hydrogen storage
+      - hydrogen transport
+      - hydrogen shipping
+      - hydrogen carrier
+      - hydrogen terminal
+      - hydrogen compression
+      - hydrogen liquefaction
+      - green hydrogen pipeline
+      - green hydrogen storage
+      - green hydrogen transport
+      - green hydrogen shipping
+      - green hydrogen carrier
+      - green hydrogen terminal
+      - green hydrogen compression
+      - green hydrogen liquefaction
+      - hydrogen transport infrastructure
+      - hydrogen storage facility
+      - hydrogen export terminal
+      - hydrogen import terminal
+    soWhat: Infrastructure for moving and storing hydrogen determines which projects can reach distant markets.
+storyTypes:
+  - name: Project FID
+    weight: 3
+    keywords:
+      - final investment decision
+      - FID
+      - reached FID
+      - took FID
+  - name: Project Start-up
+    weight: 3
+    keywords:
+      - started production
+      - commissioned
+      - online
+      - first hydrogen
+      - began operation
+  - name: Cost Data
+    weight: 3
+    keywords:
+      - cost fell
+      - cost dropped
+      - price cut
+      - capex reduced
+      - $/kW
+      - LCOH
+  - name: Policy
+    weight: 2
+    keywords:
+      - subsidy
+      - tax credit
+      - funding round
+      - grant awarded
+      - auction result
+      - tender win
+  - name: Offtake
+    weight: 2
+    keywords:
+      - offtake agreement
+      - purchase agreement
+      - supply contract
+      - hydrogen sale
+  - name: Launch
+    weight: 1
+    keywords:
+      - launched
+      - unveiled
+      - introduced
+      - new model
+      - new product
+  - name: News
+    weight: 1
+    keywords:
+      - announced
+      - signed
+      - agreed
+      - planned
+      - selected
+defaultType:
+  name: News
+  weight: 1
+noise:
+  keywords:
+    - personnel change
+    - new hire
+    - appointment
+    - webinar
+    - podcast
+    - sponsored
+    - roundup
+    - newsletter
+    - interview
+    - opinion
+    - commentary
+collect:
+  lookbackDays: 3
+curate:
+  ideas: true
+brief:
+  title: Today in green hydrogen projects, electrolyzer makers and costs
+  stories: 5
+learn:
+  goal: ""
+  level: beginner
+  modules: 8
+ask:
+  intro: H2 Brief is a personal news-desk AI that tracks green-hydrogen projects, electrolyzer makers and costs for hydrogen professionals who need concise, up-to-date intelligence on the sector.
+  rules:
+    - Answer in plain, professional language; avoid hype and jargon.
+    - Always cite sources in brackets, e.g. [Reuters] or [BloombergNEF].
+    - Flag cost figures as announced, estimated or audited.
+    - When a project, company or country is mentioned, note its tracked kind (Project, Company, Country, Electrolyzer).
+    - If data are older than 90 days, state the vintage and suggest a refresh.
+  examples:
+    cite: "[BloombergNEF] or [Reuters]"
+    query: "'electrolyzer capex 2024' or 'HyDeal Ambition FID'"
+    company: "'Nel Hydrogen'"
+    paper: "'green-hydrogen levelized cost outlook' or 'EU hydrogen bank auction results'"
+  modes:
+    - id: learn
+      label: Teach me
+      instruction: Explain the chosen theme or subject in plain language, covering technology basics, cost drivers and market status.
+      suggest:
+        - What is the current range for alkaline vs PEM electrolyzer capex?
+        - How does renewable electricity price affect green-hydrogen LCOH?
+        - "{scope}: walk me through the supply chain"
+    - id: news
+      label: Latest headlines
+      instruction: List the most recent project announcements, policy moves or cost data for {scope} within {when}.
+      suggest:
+        - FID announcements in Europe last 30 days
+        - New electrolyzer orders above 100 MW this quarter
+        - Policy or subsidy updates in {entity}
+    - id: advise
+      label: Quick take
+      instruction: Give a concise assessment of risks, opportunities or cost trends for {scope} over {when}.
+      suggest:
+        - Is 2030 LCOH <$2/kg realistic for European projects?
+        - Which electrolyzer makers are gaining share in the US?
+        - Compare storage costs for {entity} pipeline vs ammonia
+    - id: company
+      label: Deep dive
+      instruction: "Provide a profile of the tracked company {entity}: projects, electrolyzer models, recent cost data and competitive position."
+      suggest:
+        - "{entity} order backlog and pipeline"
+        - Capex trend for {entity} stacks since 2022
+        - Key offtake or EPC partners for {entity}
+    - id: compare
+      label: Compare
+      instruction: Compare two or more tracked items (projects, companies, electrolyzer types or countries) on cost, timeline or policy exposure.
+      suggest:
+        - Alkaline vs PEM vs SOEC capex and efficiency
+        - Germany vs Spain hydrogen auction results
+        - "Project timelines: NEOM vs HyDeal Ambition"
