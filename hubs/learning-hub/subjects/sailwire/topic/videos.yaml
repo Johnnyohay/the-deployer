@@ -1,0 +1,17 @@
+# YouTube channels for the Watch tab (topic = a theme id)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+keepDays: 60
+maxVideos: 400
+channels:
+  - name: Sailing La Vagabonde
+    id: UCZdQjaSoLjIzFnWsDQOv4ww
+    topic: racingteams
+  - name: SailGP
+    id: UC8Z3si9YuOzrJN-4dVpW5Jw
+    topic: racingteams
+  - name: World Sailing
+    id: UCihBCFVwHKZT_jHc3Y3j8YA
+    topic: racingteams
+match: {}

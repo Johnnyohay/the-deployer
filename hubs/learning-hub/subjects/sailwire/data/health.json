@@ -1,0 +1,89 @@
+{
+ "checkedAt": "2026-12-23T16:56:26.716Z",
+ "feeds": [
+  {
+   "name": "Yachting World",
+   "url": "https://www.yachtingworld.com/feed/",
+   "items": 30,
+   "recent": 5
+  },
+  {
+   "name": "Scuttlebutt Sailing News",
+   "url": "https://www.sailingscuttlebutt.com/feed/",
+   "items": 40,
+   "recent": 18
+  },
+  {
+   "name": "World Sailing",
+   "url": "https://news.google.com/rss/search?q=site%3Asailing.org%20(%22America's%20Cup%22%20OR%20%22Sydney%20Hobart%22%20OR%20foiling%20OR%203Di%20OR%20ORC%20OR%20GRIB)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 3,
+   "recent": 2
+  },
+  {
+   "name": "International Sailing Federation (World Sailing) Press Releases",
+   "url": "https://news.google.com/rss/search?q=site%3Asailing.org%20(%22America's%20Cup%22%20OR%20%22Sydney%20Hobart%22%20OR%20foiling%20OR%203Di%20OR%20ORC%20OR%20GRIB)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 3,
+   "recent": 2
+  },
+  {
+   "name": "Google News: Racing Teams",
+   "url": "https://news.google.com/rss/search?q=%22America's%20Cup%22%20OR%20SailGP%20OR%20%22Volvo%20Ocean%20Race%22%20OR%20%22Vend%C3%A9e%20Globe%22%20OR%20TP52%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 83,
+   "recent": 83
+  },
+  {
+   "name": "Google News: Regattas & Events",
+   "url": "https://news.google.com/rss/search?q=%22Sydney%20Hobart%22%20OR%20%22Fastnet%20Race%22%20OR%20%22Key%20West%20Race%20Week%22%20OR%20%22Rolex%20Cup%22%20OR%20%22Newport%20Bermuda%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 75,
+   "recent": 75
+  },
+  {
+   "name": "Google News: Boat Design & Engineering",
+   "url": "https://news.google.com/rss/search?q=foiling%20OR%20Daggerboard%20OR%20appendage%20OR%20%22hull%20VPP%22%20OR%20CFD%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Sailmaking & Rigging",
+   "url": "https://news.google.com/rss/search?q=3Di%20OR%20Membrane%20OR%20%22Carbon%20rig%22%20OR%20%22PBO%20rigging%22%20OR%20Spectra%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 68,
+   "recent": 68
+  },
+  {
+   "name": "Google News: Rules & Measurement",
+   "url": "https://news.google.com/rss/search?q=ORC%20OR%20IRC%20OR%20%22Box%20Rule%22%20OR%20%22class%20rule%22%20OR%20%22measurement%20certificate%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 56,
+   "recent": 56
+  },
+  {
+   "name": "Google News: Weather & Routing",
+   "url": "https://news.google.com/rss/search?q=GRIB%20OR%20router%20OR%20isochrone%20OR%20Polar%20OR%20predictwind%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Sailor Transfers & Contracts",
+   "url": "https://news.google.com/rss/search?q=%22signed%20for%22%20OR%20%22joins%20team%22%20OR%20%22contract%20extension%22%20OR%20%22athlete%20announcement%22%20OR%20%22skipper%20change%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Yacht Clubs & Circuits",
+   "url": "https://news.google.com/rss/search?q=%22Royal%20Yacht%20Squadron%22%20OR%20%22New%20York%20Yacht%20Club%22%20OR%20%22San%20Diego%20Yacht%20Club%22%20OR%20%22Royal%20Ocean%20Racing%20Club%22%20OR%20%22Copa%20del%20Rey%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Class Associations & One-Design",
+   "url": "https://news.google.com/rss/search?q=J%2F70%20OR%20%22Melges%2024%22%20OR%20RC44%20OR%20%22ClubSwan%2050%22%20OR%20SB20%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 10,
+   "recent": 10
+  },
+  {
+   "name": "Google News: Safety & Equipment Standards",
+   "url": "https://news.google.com/rss/search?q=%22ISAF%20OSR%22%20OR%20liferaft%20OR%20EPIRB%20OR%20%22AIS%20transponder%22%20OR%20PFD%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  }
+ ]
+}

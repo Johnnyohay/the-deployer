@@ -1,0 +1,32 @@
+# The numbers on the Data tab: public data series, refreshed daily
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+series:
+  - id: industrial-production-ship-boat-building
+    name: "Industrial production: ship & boat building"
+    unit: index
+    theme: boatdesignengineering
+    why: Measures output in the U.S. marine manufacturing sector, reflecting investment in new designs and production capacity.
+    better: up
+    source:
+      kind: fred
+      code: IPB52300S
+  - id: us-exports-of-sporting-athletic-goods
+    name: US exports of sporting & athletic goods
+    unit: $M
+    theme: sailmakingrigging
+    why: Captures the value of exported sails, spars and hardware, indicating global demand for U.S. sailmaking technology.
+    better: up
+    source:
+      kind: fred
+      code: IQ
+  - id: import-price-index-recreational-goods
+    name: "Import price index: recreational goods"
+    unit: index
+    theme: rulesmeasurement
+    why: Tracks changes in the landed cost of imported sailing equipment, relevant to measurement rules and class budgets.
+    better: down
+    source:
+      kind: fred
+      code: IR

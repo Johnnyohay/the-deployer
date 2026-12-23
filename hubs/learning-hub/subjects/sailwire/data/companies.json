@@ -1,0 +1,309 @@
+[
+  {
+    "id": "ineos-britannia",
+    "name": "INEOS Britannia",
+    "kind": "team",
+    "type": "Team",
+    "sectors": [
+      "racingteams"
+    ],
+    "about": "British America's Cup challenger team whose performance and design choices are closely watched by the sailing community.",
+    "aliases": [
+      "INEOS Team UK"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "new-york-yacht-club-american-magic",
+    "name": "New York Yacht Club American Magic",
+    "kind": "team",
+    "type": "Team",
+    "sectors": [
+      "racingteams"
+    ],
+    "about": "U.S. Challenger racing team whose technical program and on-water results are benchmarks for Cup-level performance.",
+    "aliases": [
+      "American Magic"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "emirates-team-new-zealand",
+    "name": "Emirates Team New Zealand",
+    "kind": "team",
+    "type": "Team",
+    "sectors": [
+      "racingteams"
+    ],
+    "about": "Defending America's Cup team and innovator in foiling and automation, setting standards other teams must match.",
+    "aliases": [
+      "ETNZ"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "36th-america-s-cup",
+    "name": "36th America's Cup",
+    "kind": "event",
+    "type": "Regatta",
+    "sectors": [
+      "regattasevents"
+    ],
+    "about": "Upcoming match-racing series that drives rule changes, boat design cycles and global media attention.",
+    "aliases": [
+      "AC36",
+      "America's Cup 2024"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "37th-america-s-cup",
+    "name": "37th America's Cup",
+    "kind": "event",
+    "type": "Regatta",
+    "sectors": [
+      "regattasevents"
+    ],
+    "about": "Next-cycle regatta whose Protocol and class rule updates will shape design directions for several years.",
+    "aliases": [
+      "AC37"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "sailgp-championship",
+    "name": "SailGP Championship",
+    "kind": "event",
+    "type": "Regatta",
+    "sectors": [
+      "regattasevents"
+    ],
+    "about": "Global one-design F50 catamaran series whose tight racing and rapid tech roll-outs are watched for performance trends.",
+    "aliases": [
+      "SailGP"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "ac40",
+    "name": "AC40",
+    "kind": "boat",
+    "type": "Boat",
+    "sectors": [
+      "boatdesignengineering"
+    ],
+    "about": "One-design foiling monohull used for Cup training and the Women's & Youth America's Cup, defining current measurement limits.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "ac75",
+    "name": "AC75",
+    "kind": "boat",
+    "type": "Boat",
+    "sectors": [
+      "boatdesignengineering"
+    ],
+    "about": "75-foot foiling monohull class whose development directly influences high-performance rig, foil and hull engineering.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "f50",
+    "name": "F50",
+    "kind": "boat",
+    "type": "Boat",
+    "sectors": [
+      "boatdesignengineering"
+    ],
+    "about": "One-design foiling catamaran whose wing-sail and flight-control systems are studied for cutting-edge rig and appendage tech.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "north-sails",
+    "name": "North Sails",
+    "kind": "team",
+    "type": "Team",
+    "sectors": [
+      "sailmakingrigging"
+    ],
+    "about": "Leading sailmaker whose 3DL and membrane technologies set performance benchmarks and are widely adopted across Cup and Grand Prix classes.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "southern-spars",
+    "name": "Southern Spars",
+    "kind": "team",
+    "type": "Team",
+    "sectors": [
+      "sailmakingrigging"
+    ],
+    "about": "Premier mast and rigging supplier whose carbon rigs define stiffness-to-weight targets for high-performance classes.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "world-sailing",
+    "name": "World Sailing",
+    "kind": "team",
+    "type": "Team",
+    "sectors": [
+      "rulesmeasurement"
+    ],
+    "about": "International governing body that publishes and updates the Racing Rules of Sailing and Equipment Rules of Sailing.",
+    "aliases": [
+      "ISAF"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "america-s-cup-measurement-committee",
+    "name": "America's Cup Measurement Committee",
+    "kind": "team",
+    "type": "Team",
+    "sectors": [
+      "rulesmeasurement"
+    ],
+    "about": "Panel that interprets and enforces the AC class rule, issuing measurement certificates and technical clarifications.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "sailgp",
+    "name": "SailGP",
+    "kind": "event",
+    "type": "Regatta",
+    "sectors": [
+      "yachtclubscircuits"
+    ],
+    "about": "Global professional sailing league whose annual championship is the main circuit for top-level foiling catamaran racing.",
+    "aliases": [
+      "SailGP Championship"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "america-s-cup",
+    "name": "America’s Cup",
+    "kind": "event",
+    "type": "Regatta",
+    "sectors": [
+      "yachtclubscircuits"
+    ],
+    "about": "Oldest international trophy in sport; its protocol and design rules drive major advances in high-performance yacht technology.",
+    "aliases": [
+      "AC",
+      "Auld Mug"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "orc",
+    "name": "ORC",
+    "kind": "class",
+    "type": "Class",
+    "sectors": [
+      "classassociationsonedesi",
+      "safetyequipmentstandards"
+    ],
+    "about": "Offshore Racing Congress maintains the ORC handicap system and publishes stability and safety regulations used worldwide.",
+    "aliases": [
+      "Offshore Racing Congress"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "new-york-yacht-club",
+    "name": "New York Yacht Club",
+    "kind": "team",
+    "type": "Team",
+    "sectors": [
+      "yachtclubscircuits"
+    ],
+    "about": "Historic American yacht club that currently holds the America’s Cup and runs major offshore and inshore regattas.",
+    "aliases": [
+      "NYYC"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "royal-new-zealand-yacht-squadron",
+    "name": "Royal New Zealand Yacht Squadron",
+    "kind": "team",
+    "type": "Team",
+    "sectors": [
+      "yachtclubscircuits"
+    ],
+    "about": "Auckland-based club that has won the last three America’s Cups and remains a dominant force in elite sailing.",
+    "aliases": [
+      "RNZYS"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "jimmy-spithill",
+    "name": "Jimmy Spithill",
+    "kind": "person",
+    "type": "Sailor",
+    "sectors": [
+      "sailortransferscontracts"
+    ],
+    "about": "Two-time America’s Cup-winning skipper whose contract announcements often signal upcoming team line-ups and design directions.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "49er",
+    "name": "49er",
+    "kind": "class",
+    "type": "Class",
+    "sectors": [
+      "classassociationsonedesi"
+    ],
+    "about": "Olympic high-performance skiff class whose equipment evolution and one-design rules are tracked for performance benchmarking.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "imoca-60",
+    "name": "IMOCA 60",
+    "kind": "boat",
+    "type": "Boat",
+    "sectors": [
+      "safetyequipmentstandards",
+      "weatherrouting"
+    ],
+    "about": "Open 60 monohull class whose safety rules and foil developments set standards followed in offshore solo and crewed racing.",
+    "aliases": [
+      "IMOCA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "vend-e-globe",
+    "name": "Vendée Globe",
+    "kind": "event",
+    "type": "Regatta",
+    "sectors": [
+      "weatherrouting",
+      "safetyequipmentstandards"
+    ],
+    "about": "Solo non-stop round-the-world race whose weather-routing decisions and safety-equipment mandates are industry benchmarks.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "predictwind",
+    "name": " PredictWind",
+    "kind": "team",
+    "type": "Team",
+    "sectors": [
+      "weatherrouting"
+    ],
+    "about": "Weather-routing service whose forecasts and routing algorithms are widely used by professional racing teams for strategic decisions.",
+    "aliases": [],
+    "latest": ""
+  }
+]
