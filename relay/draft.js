@@ -138,7 +138,7 @@ export async function makeDraft(env, fields) {
     if (seen.has(key)) continue;
     seen.add(key);
     const m = rules.findIndex((r) => r.test(`${s.title} ${s.summary}`));
-    const th = m >= 0 ? m : s.hint ?? -1;
+    const th = s.hint ?? m; // a Bing story belongs to the theme it was searched for
     stories.push({ ...s, theme: th });
   }
   const counts = themes.data.sectors.map((_, i) => stories.filter((s) => s.theme === i).length);
