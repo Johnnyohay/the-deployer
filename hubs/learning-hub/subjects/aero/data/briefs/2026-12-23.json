@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-23",
+  "title": "Today in aerospace engineering",
+  "big": "218 new stories. The new stories are led by rockets & launch; the top five are about human spaceflight, navigation & avionics, planetary exploration, rockets & launch, satellites & constellations.",
+  "stories": [
+    {
+      "tag": "Human Spaceflight",
+      "h": "Lake Orion vs Swartz Creek - Girls Varsity Lacrosse 04/30/2027 | Watch Live & On Demand",
+      "what": "Lake Orion vs Swartz Creek - Girls Varsity Lacrosse 04/30/2027 | Watch Live & On Demand.",
+      "you": "Human missions test life-support systems and long-duration flight, which are needed for future trips to the Moon and Mars.",
+      "ref": "u-20261222-lake-orion-vs-swartz-creek-girls-varsity-lacrosse-"
+    },
+    {
+      "tag": "Rockets & Launch",
+      "h": "MISSION SUCCESS: Rocket Lab Delivers LOXSAT Launch and Spacecraft Mission for Eta Space & NASA",
+      "what": "MISSION SUCCESS: Rocket Lab Delivers LOXSAT Launch and Spacecraft Mission for Eta Space & NASA.",
+      "you": "Launch vehicles are the first step to getting anything into space, so their progress affects every other aerospace project.",
+      "ref": "u-20261223-mission-success-rocket-lab-delivers-loxsat-launch-"
+    },
+    {
+      "tag": "Satellites & Constellations",
+      "h": "Starlink, Spectrum — and Kill Switches",
+      "what": "Starlink, Spectrum — and Kill Switches.",
+      "you": "Satellites power GPS, internet, weather forecasts and military systems, so their numbers and orbits matter to everyday life.",
+      "ref": "u-20261222-starlink-spectrum-and-kill-switches"
+    },
+    {
+      "tag": "Planetary Exploration",
+      "h": "Mars Perseverance Sol 2072: Left Mastcam-Z Camera",
+      "what": "Mars Perseverance Sol 2072: Left Mastcam-Z Camera.",
+      "you": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+      "ref": "u-20261222-mars-perseverance-sol-2072-left-mastcam-z-camera"
+    },
+    {
+      "tag": "Navigation & Avionics",
+      "h": "Lockheed Martin wins $276.3M F-35 modification, and $31.8M GPS IIIF antenna award",
+      "what": "Lockheed Martin wins $276.3M F-35 modification, and $31.8M GPS IIIF antenna award.",
+      "you": "Reliable guidance and control systems keep vehicles on course and prevent collisions.",
+      "ref": "u-20261221-lockheed-martin-wins-276-3m-f-35-modification-and-"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "",
+    "why": ""
+  },
+  "auto": true
+}

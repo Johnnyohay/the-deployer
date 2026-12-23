@@ -1,0 +1,59 @@
+# The numbers on the Data tab: public data series, refreshed daily
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+series:
+  - id: aerospace-products-parts-shipments
+    name: Aerospace products & parts shipments
+    unit: $M
+    theme: rocketslaunch
+    why: Tracks monthly dollar value of U.S. aerospace manufacturing output, a direct gauge of rocket and spacecraft production activity.
+    better: up
+    source:
+      kind: fred
+      code: A34SNO
+  - id: aerospace-employment
+    name: Aerospace employment
+    unit: thousands
+    theme: rocketslaunch
+    why: Shows how many workers are employed in aerospace manufacturing, reflecting industry expansion or contraction.
+    better: up
+    source:
+      kind: fred
+      code: CES3133600001
+  - id: defense-space-equipment-investment
+    name: Defense & space equipment investment
+    unit: bil. chained 2017 $
+    theme: satellitesconstellations
+    why: Quarterly real spending on satellites, GPS, and related space hardware indicates constellation build-out pace.
+    better: up
+    source:
+      kind: fred
+      code: Y695RX1Q020SBEA
+  - id: civilian-space-r-d-outlays
+    name: Civilian space R&D outlays
+    unit: bil. $
+    theme: humanspaceflight
+    why: Federal dollars devoted to NASA programs reveal funding trends for crewed missions and exploration.
+    better: up
+    source:
+      kind: fred
+      code: Y060RC1Q027SBEA
+  - id: turbine-engine-producer-prices
+    name: Turbine engine producer prices
+    unit: index
+    theme: enginespropulsion
+    why: Tracks price changes for aircraft engines, a proxy for propulsion technology cost trends.
+    better: neither
+    source:
+      kind: fred
+      code: WPU1421
+  - id: industrial-production-aerospace-miscella
+    name: "Industrial production: aerospace & miscellaneous transportation equipment"
+    unit: index
+    theme: materialsstructures
+    why: Monthly index of aerospace output volume reflects new airframe and structural component fabrication rates.
+    better: up
+    source:
+      kind: fred
+      code: IPB54100S

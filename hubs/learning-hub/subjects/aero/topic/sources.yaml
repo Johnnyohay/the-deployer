@@ -1,0 +1,69 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: NASA
+    url: https://www.nasa.gov/rss/dyn/breaking_news.rss
+    tier: primary
+  - name: ESA
+    url: https://www.esa.int/rss
+    tier: primary
+  - name: SpaceNews
+    url: https://spacenews.com/feed/
+    tier: news
+  - name: Ars Technica - Space
+    url: https://arstechnica.com/space/feed/
+    tier: news
+  - name: The Planetary Society
+    url: https://www.planetary.org/rss/articles
+    tier: research
+  - name: NASA Spaceflight
+    url: https://www.nasaspaceflight.com/feed/
+    tier: news
+  - name: Space.com
+    url: https://www.space.com/feeds/all
+    tier: news
+  - name: Aerospace America
+    url: https://aerospaceamerica.aiaa.org/feed/
+    tier: news
+  - name: Aviation Week & Space Technology
+    googleNews: site:aviationweek.com (rocket OR satellite OR ISS OR airliner OR turbofan OR composite)
+    tier: news
+    lang: en-US
+  - name: FlightGlobal
+    googleNews: site:flightglobal.com (rocket OR satellite OR ISS OR airliner OR turbofan OR composite)
+    tier: news
+    lang: en-US
+  - name: "Google News: Rockets & Launch"
+    googleNews: rocket OR "launch vehicle" OR booster OR "Falcon 9" OR Starship
+    tier: news
+    lang: en-US
+  - name: "Google News: Satellites & Constellations"
+    googleNews: satellite OR Starlink OR OneWeb OR Iridium OR CubeSat
+    tier: news
+    lang: en-US
+  - name: "Google News: Human Spaceflight"
+    googleNews: ISS OR astronaut OR "crew dragon" OR Artemis OR Orion
+    tier: news
+    lang: en-US
+  - name: "Google News: Airplanes & Drones"
+    googleNews: airliner OR supersonic OR eVTOL OR drone OR UAV
+    tier: news
+    lang: en-US
+  - name: "Google News: Engines & Propulsion"
+    googleNews: turbofan OR ramjet OR "ion thruster" OR Raptor OR BE-4
+    tier: news
+    lang: en-US
+  - name: "Google News: Materials & Structures"
+    googleNews: composite OR "carbon fiber" OR "heat shield" OR ablative OR "lightweight alloy"
+    tier: news
+    lang: en-US
+  - name: "Google News: Navigation & Avionics"
+    googleNews: GPS OR "inertial navigation" OR "star tracker" OR "flight computer" OR autopilot
+    tier: news
+    lang: en-US
+  - name: "Google News: Planetary Exploration"
+    googleNews: '"Mars rover" OR Perseverance OR "Europa Clipper" OR "sample return" OR lander'
+    tier: news
+    lang: en-US

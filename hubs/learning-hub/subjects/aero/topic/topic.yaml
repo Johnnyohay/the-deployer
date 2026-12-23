@@ -1,0 +1,286 @@
+# What aero follows: aerospace engineering and spaceflight
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: aerospace engineering and spaceflight
+audience: curious beginners who want plain-language updates on aerospace engineering and spaceflight
+vocab:
+  theme: Topic
+  themes: Topics
+  entity: Vehicle
+  entities: Vehicles
+  state: Where it stands
+  money: Key numbers
+  watch: What to watch next
+  ideas: Ideas to act on
+  ideasIntro: Simple next steps for curious readers who want to learn more.
+  updatesIntro: Every sourced story, newest first.
+  searchExample: rocket launch, Starlink satellite, Mars rover, supersonic jet
+entityKinds:
+  - id: rocket
+    label: Rocket
+    plural: Rockets
+  - id: satellite
+    label: Satellite
+    plural: Satellites
+  - id: aircraft
+    label: Aircraft
+    plural: Aircraft
+  - id: engine
+    label: Engine
+    plural: Engines
+  - id: mission
+    label: Mission
+    plural: Missions
+scope:
+  keywords:
+    - launch vehicle
+    - ISS
+    - International Space Station
+    - Space Shuttle
+    - Orion
+    - Artemis
+    - Mars rover
+    - Perseverance
+    - Curiosity
+    - SpaceX
+    - Blue Origin
+    - NASA
+    - ESA
+    - Roscosmos
+    - ISRO
+    - JAXA
+    - Boeing
+    - Lockheed Martin
+    - Ariane
+    - Falcon
+    - Starship
+    - Soyuz
+    - Dragon
+    - Starlink
+    - OneWeb
+    - GLONASS
+    - Galileo
+    - ion thruster
+    - re-entry
+    - spacewalk
+    - EVA
+    - orbital insertion
+sectors:
+  - id: rocketslaunch
+    name: Rockets & Launch
+    keywords:
+      - rocket
+      - launch vehicle
+      - booster
+      - Falcon 9
+      - Starship
+      - Ariane
+      - Soyuz
+      - New Glenn
+      - Vulcan
+      - Electron
+    soWhat: Launch vehicles are the first step to getting anything into space, so their progress affects every other aerospace project.
+  - id: satellitesconstellations
+    name: Satellites & Constellations
+    keywords:
+      - satellite
+      - Starlink
+      - OneWeb
+      - Iridium
+      - CubeSat
+      - constellation
+      - orbital slot
+    soWhat: Satellites power GPS, internet, weather forecasts and military systems, so their numbers and orbits matter to everyday life.
+  - id: humanspaceflight
+    name: Human Spaceflight
+    keywords:
+      - ISS
+      - astronaut
+      - crew dragon
+      - Artemis
+      - Orion
+      - lunar lander
+      - space station
+    soWhat: Human missions test life-support systems and long-duration flight, which are needed for future trips to the Moon and Mars.
+  - id: airplanesdrones
+    name: Airplanes & Drones
+    keywords:
+      - airliner
+      - supersonic
+      - eVTOL
+      - drone
+      - UAV
+      - wing
+      - airframe
+      - aircraft
+      - flight
+      - aviation
+      - aerospace
+      - jet
+      - propeller
+      - fuselage
+      - cockpit
+      - runway
+      - takeoff
+      - landing
+      - aeroplane
+      - helicopter
+    soWhat: Advances in aircraft and drones improve travel speed, safety and cargo delivery on Earth.
+  - id: enginespropulsion
+    name: Engines & Propulsion
+    keywords:
+      - turbofan
+      - ramjet
+      - ion thruster
+      - Raptor
+      - BE-4
+      - Merlin
+      - RS-25
+    soWhat: Engine efficiency and thrust determine how far, fast and cheaply we can travel in air or space.
+  - id: materialsstructures
+    name: Materials & Structures
+    keywords:
+      - composite
+      - carbon fiber
+      - heat shield
+      - ablative
+      - lightweight alloy
+      - TPS
+    soWhat: Stronger, lighter materials let vehicles carry more payload and survive re-entry or high-speed flight.
+  - id: navigationavionics
+    name: Navigation & Avionics
+    keywords:
+      - GPS
+      - inertial navigation
+      - star tracker
+      - flight computer
+      - autopilot
+      - avionics
+    soWhat: Reliable guidance and control systems keep vehicles on course and prevent collisions.
+  - id: planetaryexploration
+    name: Planetary Exploration
+    keywords:
+      - Mars rover
+      - Perseverance
+      - Europa Clipper
+      - sample return
+      - lander
+      - orbiter
+    soWhat: Robotic missions gather data about other worlds and test technologies needed for future human exploration.
+storyTypes:
+  - name: Launch
+    weight: 3
+    keywords:
+      - launch
+      - liftoff
+      - first flight
+      - maiden flight
+  - name: Test
+    weight: 3
+    keywords:
+      - static fire
+      - wind tunnel
+      - drop test
+      - parachute test
+  - name: Mission
+    weight: 3
+    keywords:
+      - landing
+      - docking
+      - flyby
+      - sample return
+  - name: Policy
+    weight: 2
+    keywords:
+      - NASA budget
+      - FAA license
+      - export control
+      - space law
+  - name: Discovery
+    weight: 2
+    keywords:
+      - new planet
+      - water ice
+      - biosignature
+      - exoplanet
+  - name: News
+    weight: 1
+    keywords:
+      - update
+      - progress
+      - milestone
+defaultType:
+  name: News
+  weight: 1
+noise:
+  keywords:
+    - personnel change
+    - new hire
+    - webinar
+    - podcast
+    - roundup
+    - sponsored
+    - press release
+    - conference
+    - job posting
+collect:
+  lookbackDays: 3
+curate:
+  ideas: false
+brief:
+  title: Today in aerospace engineering
+  stories: 5
+learn:
+  goal: I'm new to it. I want to understand the basics.
+  level: beginner
+  modules: 8
+ask:
+  intro: Aero is the personal news desk for aerospace engineering and spaceflight. It helps curious beginners who want plain-language updates on rockets, satellites, airplanes, and everything that flies. Readers get clear explanations, the latest news, and simple answers to their questions.
+  rules:
+    - Use plain language and short sentences; explain every technical term the first time it appears.
+    - Cite sources in brackets like [Reuters] or [NASA].
+    - Focus on beginner-friendly takeaways; skip jargon and equations unless the user asks.
+    - When covering a company, give one-sentence context on what it does before any news.
+    - End each answer with one short sentence on why the topic matters to everyday life.
+  examples:
+    cite: "[Reuters] or [NASA]"
+    query: "'Starship test flight' or 'satellite internet'"
+    company: "'SpaceX'"
+    paper: "'lightweight composites' or 'methane rocket engines'"
+  modes:
+    - id: learn
+      label: Teach me
+      instruction: Explain the chosen aerospace topic in plain language, starting from zero knowledge.
+      suggest:
+        - What is {scope} and why does it matter?
+        - How does {scope} actually work?
+        - What are the basic parts of {scope}?
+    - id: news
+      label: Latest updates
+      instruction: Summarize the most recent developments in {scope} over {when}.
+      suggest:
+        - What happened in {scope} this month?
+        - Any big test flights or launches in {scope} {when}?
+        - How is {scope} changing for everyday people?
+    - id: advise
+      label: Help me choose
+      instruction: Give simple pros and cons to help the user decide about {scope}.
+      suggest:
+        - Should I follow {scope} news or something else?
+        - Is {scope} a good career area for beginners?
+        - What {scope} projects are easiest to understand first?
+    - id: company
+      label: Deep dive
+      instruction: Explain what {entity} does, its main projects, and why it matters.
+      suggest:
+        - What does {entity} actually build?
+        - How is {entity} different from its rivals?
+        - What should a beginner know about {entity}?
+    - id: compare
+      label: Compare options
+      instruction: Compare two or more {scope} options side-by-side in plain language.
+      suggest:
+        - "Rocket A vs Rocket B: which is simpler?"
+        - Satellite internet vs traditional broadband?
+        - Reusable vs expendable rockets—what's the difference?

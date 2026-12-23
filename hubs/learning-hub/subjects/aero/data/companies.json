@@ -1,0 +1,216 @@
+[
+  {
+    "id": "spacex-falcon-9",
+    "name": "SpaceX Falcon 9",
+    "kind": "rocket",
+    "type": "Rocket",
+    "sectors": [
+      "rocketslaunch"
+    ],
+    "about": "Reusable orbital rocket that cut launch costs and now flies most commercial satellites.",
+    "aliases": [
+      "F9"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "starlink",
+    "name": "Starlink",
+    "kind": "satellite",
+    "type": "Satellite",
+    "sectors": [
+      "satellitesconstellations"
+    ],
+    "about": "SpaceX mega-constellation providing global broadband and driving satellite internet competition.",
+    "aliases": [
+      "Starlink V2 Mini"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "artemis-program",
+    "name": "Artemis program",
+    "kind": "mission",
+    "type": "Mission",
+    "sectors": [
+      "humanspaceflight",
+      "planetaryexploration"
+    ],
+    "about": "NASA-led return-to-Moon program that will land astronauts near the lunar south pole.",
+    "aliases": [
+      "Artemis I",
+      "Artemis II"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "sls",
+    "name": "SLS",
+    "kind": "rocket",
+    "type": "Rocket",
+    "sectors": [
+      "rocketslaunch"
+    ],
+    "about": "NASA’s heavy-lift rocket designed to launch Orion and large payloads beyond low-Earth orbit.",
+    "aliases": [
+      "Space Launch System"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "orion-spacecraft",
+    "name": "Orion spacecraft",
+    "kind": "satellite",
+    "type": "Satellite",
+    "sectors": [
+      "humanspaceflight"
+    ],
+    "about": "NASA capsule that will carry astronauts to lunar orbit and serve as command module for Artemis landings.",
+    "aliases": [
+      "Orion MPCV"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "boeing-737-max",
+    "name": "Boeing 737 MAX",
+    "kind": "aircraft",
+    "type": "Aircraft",
+    "sectors": [
+      "airplanesdrones"
+    ],
+    "about": "Best-selling narrow-body airliner whose 2019 grounding and fixes reshaped global aviation safety oversight.",
+    "aliases": [
+      "737 MAX 8",
+      "737 MAX 10"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "raptor-engine",
+    "name": "Raptor engine",
+    "kind": "engine",
+    "type": "Engine",
+    "sectors": [
+      "enginespropulsion"
+    ],
+    "about": "SpaceX full-flow staged-combustion methalox engine powering Starship and driving reusable super-heavy lift.",
+    "aliases": [
+      "Raptor 2",
+      "Raptor 3"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "jwst",
+    "name": "JWST",
+    "kind": "satellite",
+    "type": "Satellite",
+    "sectors": [
+      "satellitesconstellations"
+    ],
+    "about": "NASA/ESA/CSA infrared space telescope whose 6.5 m mirror is delivering unprecedented deep-space imagery.",
+    "aliases": [
+      "James Webb Space Telescope"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "perseverance-rover",
+    "name": "Perseverance rover",
+    "kind": "mission",
+    "type": "Mission",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "about": "NASA Mars rover collecting rock samples and testing oxygen production for future human missions.",
+    "aliases": [
+      "Mars 2020"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "blue-origin-new-shepard",
+    "name": "Blue Origin New Shepard",
+    "kind": "rocket",
+    "type": "Rocket",
+    "sectors": [
+      "rocketslaunch",
+      "humanspaceflight"
+    ],
+    "about": "Reusable suborbital rocket offering brief spaceflights and testing technologies for orbital vehicles.",
+    "aliases": [
+      "NS"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "ingenuity-helicopter",
+    "name": "Ingenuity helicopter",
+    "kind": "aircraft",
+    "type": "Aircraft",
+    "sectors": [
+      "airplanesdrones",
+      "planetaryexploration"
+    ],
+    "about": "First powered aircraft to fly on another planet, proving rotorcraft flight in Mars’ thin atmosphere.",
+    "aliases": [
+      "Mars Helicopter"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "ariane-6",
+    "name": "Ariane 6",
+    "kind": "rocket",
+    "type": "Rocket",
+    "sectors": [
+      "rocketslaunch"
+    ],
+    "about": "ESA’s upcoming modular launcher meant to secure independent European access to space after Ariane 5.",
+    "aliases": [
+      "A6"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "iss",
+    "name": "ISS",
+    "kind": "satellite",
+    "type": "Satellite",
+    "sectors": [
+      "humanspaceflight"
+    ],
+    "about": "Sixteen-nation orbital laboratory continuously occupied since 2000 and serving as micro-gravity research hub.",
+    "aliases": [
+      "International Space Station"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "ula-vulcan-centaur",
+    "name": "ULA Vulcan Centaur",
+    "kind": "rocket",
+    "type": "Rocket",
+    "sectors": [
+      "rocketslaunch"
+    ],
+    "about": "Next-generation U.S. launcher replacing Atlas V and providing national-security launch capability.",
+    "aliases": [
+      "Vulcan"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "europa-clipper",
+    "name": "Europa Clipper",
+    "kind": "mission",
+    "type": "Mission",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "about": "NASA mission launching 2024 to perform multiple flybys and assess habitability of Jupiter’s moon Europa.",
+    "aliases": [],
+    "latest": ""
+  }
+]
