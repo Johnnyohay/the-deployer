@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "i-20261223-battery-storage-finance-heats-up",
+    "t": "Battery storage finance heats up",
+    "what": "Citi’s $400 million commitment to India’s NaBFID and Apex’s $692 million raise show big money flowing into solar-plus-storage projects. Watch how these funds are used to back new battery tenders and whether they lower project costs.",
+    "why": "Citi’s India loan and Apex’s close both landed on the same day, signaling that lenders now see storage as a bankable add-on to solar.",
+    "sectors": [
+      "batterystorage",
+      "policysubsidies"
+    ],
+    "at": "2026-12-23"
+  },
+  {
+    "id": "i-20261223-green-hydrogen-project-setbacks",
+    "t": "Green-hydrogen project setbacks",
+    "what": "ACME just scrapped its giant Thoothukudi plant, while Plug Power and De Nora still push smaller UK and EU hydrogen schemes. Ask why some giga-projects stall and what that means for 2027 hydrogen targets.",
+    "why": "ACME’s withdrawal and the simultaneous 15 MW Trafford deal highlight how policy, land, and offtake risks can kill or keep hydrogen alive.",
+    "sectors": [
+      "greenhydrogen",
+      "policysubsidies"
+    ],
+    "at": "2026-12-23"
+  },
+  {
+    "id": "i-20261223-next-gen-ev-batteries-move-closer",
+    "t": "Next-gen EV batteries move closer",
+    "what": "Toyota claims its 621-mile solid-state pack is on track for 2027, and CATL-NIO are deepening swap-battery ties. Students can track how these chemistries might cut weight, cost, and charging time.",
+    "why": "Toyota’s timeline and the NIO-CATL announcement both surfaced today, linking lab progress to real-world vehicle programs.",
+    "sectors": [
+      "batterystorage",
+      "evcharging"
+    ],
+    "at": "2026-12-23"
+  }
+]

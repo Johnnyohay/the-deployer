@@ -9,7 +9,7 @@
     ],
     "about": "U.S. thin-film solar panel maker whose modules are used in large utility projects worldwide.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-18: New tariffs won’t hit First Solar, but it’s raising panel prices anyway"
   },
   {
     "id": "nextera-energy",
@@ -24,7 +24,7 @@
     "aliases": [
       "NEE"
     ],
-    "latest": ""
+    "latest": "2026-12-16: NextEra Energy Resources pitches battery storage project at Astra Enterprise Park"
   },
   {
     "id": "rsted",
@@ -36,7 +36,7 @@
     ],
     "about": "Danish firm that transformed from oil-and-gas to the world’s biggest offshore-wind developer.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-17: Ørsted to Develop 1.5 GW Morgan Offshore Wind Project"
   },
   {
     "id": "tesla-energy",
@@ -147,6 +147,32 @@
     ],
     "about": "U.S. firm building electrolyzers and hydrogen fuel-cell systems for industry and transport.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-23: Plug Power Secures 15 MW Trafford Deal, Boosting UK Green Hydrogen Push"
+  },
+  {
+    "id": "lhyfe",
+    "name": "Lhyfe",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "greenhydrogen"
+    ],
+    "about": "French green hydrogen producer developing 100 MW projects and raising funding for European expansion",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T14:14:57.591Z"
+  },
+  {
+    "id": "toyota",
+    "name": "Toyota",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "batterystorage"
+    ],
+    "about": "Automaker advancing all-solid-state EV batteries targeting 2027-2028 production",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T14:14:57.592Z"
   }
 ]

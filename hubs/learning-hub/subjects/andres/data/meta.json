@@ -7,5 +7,44 @@
   "feedHealth": {
     "checkedAt": "2026-12-23T14:14:12.244Z",
     "flags": []
-  }
+  },
+  "headline": "Financing and policy moves are accelerating solar, wind and battery storage projects worldwide while green-hydrogen plans face setbacks.",
+  "forces": [
+    {
+      "t": "Big-ticket solar and storage funding",
+      "b": "Citi pledged $400 million to India’s NaBFID for solar and battery storage, Apex closed $692 million for solar-plus-storage, and Earthrise secured debt and equity for its 360 MW Shelby Solar project in Illinois.",
+      "s": [
+        "solar",
+        "batterystorage",
+        "policysubsidies"
+      ]
+    },
+    {
+      "t": "Wind farms reach commercial operation",
+      "b": "Scout Clean Energy commissioned the 144 MW Gonzaga Ridge wind farm in California, while the world’s largest offshore wind farm began powering one million UK homes.",
+      "s": [
+        "wind"
+      ]
+    },
+    {
+      "t": "Green-hydrogen projects stall or shrink",
+      "b": "ACME Green Hydrogen withdrew its ₹52,474-crore Thoothukudi project and returned 220 acres to the port authority, even as Plug Power and De Nora advanced smaller UK and 150 MW renewable-hydrogen deals.",
+      "s": [
+        "greenhydrogen"
+      ]
+    },
+    {
+      "t": "Battery-storage policy and tech push",
+      "b": "Germany awarded 2.23 GW of utility-scale solar in an oversubscribed tender, Italy cleared 5 GW of solar-plus-wind in its FerX auction, and NIO-CATL deepened battery-swapping cooperation while Toyota readied 621-mile solid-state EV batteries for 2027.",
+      "s": [
+        "batterystorage",
+        "solar",
+        "policysubsidies"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-23T14:14:59.501Z",
+  "ideasAt": "2026-12-23T14:15:02.022Z",
+  "glossaryAt": "2026-12-23T14:15:16.022Z",
+  "curatedAt": "2026-12-23T14:15:37.251Z"
 }
