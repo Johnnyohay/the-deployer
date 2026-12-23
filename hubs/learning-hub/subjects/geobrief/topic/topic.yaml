@@ -1,0 +1,261 @@
+# What GeoBrief follows: geopolitics and international relations
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: geopolitics and international relations
+audience: someone who is new to geopolitics and wants to understand the basics and spot trends early
+vocab:
+  theme: Region
+  themes: Regions
+  entity: Country
+  entities: Countries
+  state: Current Situation
+  money: Key Players
+  watch: Trends to Watch
+  ideas: Insights to Consider
+  ideasIntro: Potential implications and takeaways from the day's news
+  updatesIntro: Every sourced story, newest first.
+  searchExample: Ukraine, China trade, Middle East conflict
+entityKinds:
+  - id: country
+    label: Country
+    plural: Countries
+  - id: organization
+    label: Organization
+    plural: Organizations
+  - id: leader
+    label: Leader
+    plural: Leaders
+scope:
+  keywords: []
+sectors:
+  - id: globalconflicts
+    name: Global Conflicts
+    keywords:
+      - war zone
+      - military intervention
+      - border dispute
+      - trade embargo
+      - sanctions lifted
+      - conflict resolution
+      - peace treaty
+      - arms race
+      - nuclear threat
+      - cyber warfare
+    soWhat: Understanding global conflicts helps predict their impact on international relations and global stability.
+  - id: internationalrelations
+    name: International Relations
+    keywords:
+      - diplomatic visit
+      - state visit
+      - summit meeting
+      - foreign policy
+      - international cooperation
+      - global governance
+      - UN resolution
+      - G7 meeting
+      - G20 summit
+      - bilateral talks
+    soWhat: International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.
+  - id: economicsanctions
+    name: Economic Sanctions
+    keywords:
+      - trade war
+      - economic sanctions
+      - embargo lifted
+      - tariff imposed
+      - trade agreement
+      - free trade deal
+      - protectionism
+      - global trade
+      - WTO ruling
+      - investment treaty
+    soWhat: Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.
+  - id: terrorismandsecurity
+    name: Terrorism and Security
+    keywords:
+      - terrorist attack
+      - counterterrorism
+      - homeland security
+      - intelligence agency
+      - cybersecurity threat
+      - extremism
+      - radicalization
+      - security council
+      - defense strategy
+    soWhat: Terrorism and security issues directly impact global safety and stability, and understanding them is vital for predicting potential threats.
+  - id: globalgovernance
+    name: Global Governance
+    keywords:
+      - UN General Assembly
+      - global leadership
+      - international law
+      - human rights
+      - sustainable development
+      - climate change agreement
+      - global health security
+      - pandemic response
+      - refugee crisis
+    soWhat: Global governance structures and agreements influence international cooperation and the ability to address global challenges.
+  - id: regionalpolitics
+    name: Regional Politics
+    keywords:
+      - election results
+      - regime change
+      - political unrest
+      - protest movement
+      - authoritarianism
+      - democratization
+      - political stability
+      - regional bloc
+      - ASEAN summit
+    soWhat: Regional politics and elections can have significant effects on global affairs, trade, and security, making them important to monitor.
+  - id: energyandresourcegeopoli
+    name: Energy and Resource Geopolitics
+    keywords:
+      - oil price
+      - energy security
+      - resource nationalism
+      - mining dispute
+      - water scarcity
+      - food security
+      - energy transition
+      - renewable energy policy
+    soWhat: Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.
+  - id: cybersecurityandespionag
+    name: Cybersecurity and Espionage
+    keywords:
+      - cyber attack
+      - data breach
+      - espionage case
+      - hacking group
+      - surveillance state
+      - privacy concerns
+      - intelligence leak
+      - cyber warfare unit
+    soWhat: Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.
+  - id: migrationandrefugeecrisi
+    name: Migration and Refugee Crisis
+    keywords:
+      - refugee crisis
+      - migration policy
+      - border control
+      - asylum seekers
+      - human trafficking
+      - smuggling ring
+      - integration policy
+      - xenophobia
+    soWhat: Migration and refugee crises impact global stability, economies, and social cohesion, making them critical issues to understand and address.
+  - id: environmentalgeopolitics
+    name: Environmental Geopolitics
+    keywords:
+      - climate change policy
+      - environmental agreement
+      - sustainable development goal
+      - biodiversity loss
+      - deforestation
+      - pollution control
+      - green energy policy
+      - ecological security
+    soWhat: Environmental geopolitics influences global cooperation, economic development, and security, highlighting the need to follow and understand these issues.
+storyTypes:
+  - name: Conflict
+    weight: 3
+    keywords:
+      - war
+      - invasion
+      - attack
+      - ceasefire
+  - name: Diplomacy
+    weight: 2
+    keywords:
+      - summit
+      - meeting
+      - agreement
+      - sanctions
+  - name: Election
+    weight: 2
+    keywords:
+      - election
+      - vote
+      - candidate
+      - results
+  - name: Trade
+    weight: 1
+    keywords:
+      - trade
+      - tariff
+      - deal
+      - export
+defaultType:
+  name: News
+  weight: 1
+noise:
+  keywords:
+    - polls
+    - surveys
+    - webinars
+    - podcasts
+    - sponsored content
+    - roundup
+    - year in review
+collect:
+  lookbackDays: 3
+curate:
+  ideas: true
+brief:
+  title: Today in Geopolitics
+  stories: 5
+learn:
+  goal: I'm new to it. I want to understand the basics, talk about it like an insider, spot trends early.
+  level: beginner
+  modules: 8
+ask:
+  intro: GeoBrief is a personal news desk that turns complex geopolitics into plain-English updates for curious newcomers. It helps you grasp the basics, follow the big players, and spot early trends before they hit the headlines.
+  rules:
+    - Explain every term the first time you use it and keep sentences short.
+    - Always cite at least two sources so readers can verify the story.
+    - Highlight one concrete trend or risk at the end of each answer.
+    - Use bullet points or numbered lists instead of long paragraphs.
+    - Avoid jargon; if you must use it, translate it immediately.
+  examples:
+    cite: "[Reuters] or [Council on Foreign Relations]"
+    query: "'Strait of Hormuz tensions' or 'EU sanctions update'"
+    company: "'Rosneft'"
+    paper: "'Arctic shipping routes' or 'semiconductor export controls'"
+  modes:
+    - id: learn
+      label: Teach me
+      instruction: Explain the basics of {scope} in plain language, using simple analogies and clear examples so a beginner can understand the core ideas and key players.
+      suggest:
+        - What is {scope} and why does it matter?
+        - Who are the main countries or organizations involved in {scope}?
+        - Can you give a simple timeline of how {scope} has changed in the last {when}?
+    - id: news
+      label: Latest news
+      instruction: Summarize the most important recent developments in {scope} over the last {when}, highlighting what changed, why it matters, and which countries or leaders are driving the story.
+      suggest:
+        - What happened in {scope} this week?
+        - Which countries made headlines about {scope} in the last {when}?
+        - How are leaders reacting to the latest events in {scope}?
+    - id: advise
+      label: Spot trends
+      instruction: Point out early signals and patterns in {scope} that could grow into bigger stories, and explain what a newcomer should watch for in the next {when}.
+      suggest:
+        - What early signs suggest {scope} is shifting?
+        - Which countries or organizations are quietly gaining influence in {scope}?
+        - What should I keep an eye on over the next {when}?
+    - id: company
+      label: Deep dive
+      instruction: Give a clear, beginner-friendly profile of {entity}, covering its role in {scope}, recent actions, and why it matters to global geopolitics.
+      suggest:
+        - What is {entity}'s main goal in {scope}?
+        - How has {entity} behaved in the last {when}?
+        - Who are {entity}'s biggest allies or rivals right now?
+    - id: compare
+      label: Compare
+      instruction: Compare how two or more countries, organizations, or leaders approach {scope}, highlighting differences in goals, methods, and likely outcomes.
+      suggest:
+        - How do {entity} and its main rival differ on {scope}?
+        - Which approach to {scope} seems more effective right now?
+        - What can we learn by comparing {entity} with similar players?

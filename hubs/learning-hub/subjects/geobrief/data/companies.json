@@ -1,0 +1,277 @@
+[
+  {
+    "id": "united-states",
+    "name": "United States",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "globalconflicts",
+      "internationalrelations",
+      "economicsanctions",
+      "terrorismandsecurity",
+      "globalgovernance"
+    ],
+    "about": "The United States is the world’s largest economy and most powerful military, shaping alliances, sanctions regimes, and global security policy.",
+    "aliases": [
+      "US",
+      "USA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "china",
+    "name": "China",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "globalconflicts",
+      "internationalrelations",
+      "economicsanctions",
+      "globalgovernance"
+    ],
+    "about": "China is the second-largest economy and a rising superpower whose Belt and Road, South China Sea claims, and U.S. rivalry define 21st-century geopolitics.",
+    "aliases": [
+      "PRC"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "russia",
+    "name": "Russia",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "globalconflicts",
+      "internationalrelations",
+      "economicsanctions",
+      "terrorismandsecurity",
+      "globalgovernance"
+    ],
+    "about": "Russia is a nuclear-armed energy exporter whose actions in Ukraine and hybrid warfare tactics drive Western sanctions and NATO posture.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "european-union",
+    "name": "European Union",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "internationalrelations",
+      "economicsanctions",
+      "globalgovernance"
+    ],
+    "about": "The EU is a 27-nation bloc whose single market, common foreign policy, and sanctions coordination make it a major regulatory and diplomatic power.",
+    "aliases": [
+      "EU"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "united-nations",
+    "name": "United Nations",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "globalconflicts",
+      "internationalrelations",
+      "globalgovernance"
+    ],
+    "about": "The UN is the primary global forum for conflict mediation, peacekeeping mandates, and international law, giving smaller states a diplomatic voice.",
+    "aliases": [
+      "UN"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "nato",
+    "name": "NATO",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "globalconflicts",
+      "internationalrelations",
+      "terrorismandsecurity"
+    ],
+    "about": "NATO is the 32-member transatlantic military alliance whose collective-defense clause anchors European security and U.S. global engagement.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "joe-biden",
+    "name": "Joe Biden",
+    "kind": "leader",
+    "type": "Leader",
+    "sectors": [
+      "globalconflicts",
+      "internationalrelations",
+      "economicsanctions",
+      "terrorismandsecurity",
+      "globalgovernance"
+    ],
+    "about": "As U.S. President, Biden coordinates Western sanctions on Russia, manages U.S.-China competition, and leads NATO’s eastern flank strategy.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "vladimir-putin",
+    "name": "Vladimir Putin",
+    "kind": "leader",
+    "type": "Leader",
+    "sectors": [
+      "globalconflicts",
+      "internationalrelations",
+      "economicsanctions",
+      "terrorismandsecurity",
+      "globalgovernance"
+    ],
+    "about": "Putin’s long rule in Russia has reshaped European security through the Ukraine war and recalibrated global energy and sanctions politics.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "xi-jinping",
+    "name": "Xi Jinping",
+    "kind": "leader",
+    "type": "Leader",
+    "sectors": [
+      "globalconflicts",
+      "internationalrelations",
+      "economicsanctions",
+      "globalgovernance"
+    ],
+    "about": "Xi’s consolidation of power in China steers its assertive foreign policy, tech self-reliance drive, and challenge to U.S.-led global governance.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "ant-nio-guterres",
+    "name": "António Guterres",
+    "kind": "leader",
+    "type": "Leader",
+    "sectors": [
+      "globalconflicts",
+      "internationalrelations",
+      "globalgovernance"
+    ],
+    "about": "As UN Secretary-General, Guterres brokers cease-fires, coordinates humanitarian relief, and advocates for Security Council reform.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "iran",
+    "name": "Iran",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "globalconflicts",
+      "internationalrelations",
+      "economicsanctions",
+      "terrorismandsecurity"
+    ],
+    "about": "Iran is a regional power whose nuclear program, proxy networks, and oil exports keep it at the center of Middle East sanctions and security debates.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "north-korea",
+    "name": "North Korea",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "globalconflicts",
+      "internationalrelations",
+      "economicsanctions",
+      "terrorismandsecurity"
+    ],
+    "about": "North Korea’s nuclear and missile tests trigger successive UN sanctions rounds and complicate East Asian security calculations.",
+    "aliases": [
+      "DPRK"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "world-trade-organization",
+    "name": "World Trade Organization",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "internationalrelations",
+      "economicsanctions",
+      "globalgovernance"
+    ],
+    "about": "The WTO sets trade rules and adjudicates disputes, making it a key arena for U.S.-China tariff wars and sanctions compliance debates.",
+    "aliases": [
+      "WTO"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "emmanuel-macron",
+    "name": "Emmanuel Macron",
+    "kind": "leader",
+    "type": "Leader",
+    "sectors": [
+      "internationalrelations",
+      "globalgovernance"
+    ],
+    "about": "Macron’s France pushes European strategic autonomy and diplomatic initiatives on Ukraine and Iran, influencing EU foreign policy debates.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "opec",
+    "name": "OPEC",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "energyandresourcegeopoli"
+    ],
+    "about": "Cartel of oil-producing states whose output quotas directly influence global energy prices and politics.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "united-nations-high-commissioner-for-refugees",
+    "name": "United Nations High Commissioner for Refugees",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "migrationandrefugeecrisi"
+    ],
+    "about": "UN agency that coordinates global refugee protection and resettlement, spotlighting displacement trends.",
+    "aliases": [
+      "UNHCR"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "international-energy-agency",
+    "name": "International Energy Agency",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "energyandresourcegeopoli",
+      "environmentalgeopolitics"
+    ],
+    "about": "Paris-based watchdog whose oil-market reports and net-zero scenarios guide energy-security debates.",
+    "aliases": [
+      "IEA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "green-climate-fund",
+    "name": "Green Climate Fund",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "environmentalgeopolitics"
+    ],
+    "about": "UN-backed fund that channels money from rich to poor nations for climate adaptation and mitigation projects.",
+    "aliases": [
+      "GCF"
+    ],
+    "latest": ""
+  }
+]

@@ -1,0 +1,62 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: Foreign Policy
+    url: https://foreignpolicy.com/feed/
+    tier: news
+  - name: Council on Foreign Relations
+    url: https://www.cfr.org/feed/
+    tier: research
+  - name: The Diplomat
+    url: https://thediplomat.com/feed/
+    tier: news
+  - name: The Economist
+    googleNews: site:economist.com ("war zone" OR "diplomatic visit" OR "trade war" OR "terrorist attack" OR "UN General Assembly" OR "election results")
+    tier: news
+    lang: en-US
+  - name: Reuters - World News
+    googleNews: site:reuters.com ("war zone" OR "diplomatic visit" OR "trade war" OR "terrorist attack" OR "UN General Assembly" OR "election results")
+    tier: news
+    lang: en-US
+  - name: "Google News: Global Conflicts"
+    googleNews: '"war zone" OR "military intervention" OR "border dispute" OR "trade embargo" OR "sanctions lifted"'
+    tier: news
+    lang: en-US
+  - name: "Google News: International Relations"
+    googleNews: '"diplomatic visit" OR "state visit" OR "summit meeting" OR "foreign policy" OR "international cooperation"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Economic Sanctions"
+    googleNews: '"trade war" OR "economic sanctions" OR "embargo lifted" OR "tariff imposed" OR "trade agreement"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Terrorism and Security"
+    googleNews: '"terrorist attack" OR counterterrorism OR "homeland security" OR "intelligence agency" OR "cybersecurity threat"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Global Governance"
+    googleNews: '"UN General Assembly" OR "global leadership" OR "international law" OR "human rights" OR "sustainable development"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Regional Politics"
+    googleNews: '"election results" OR "regime change" OR "political unrest" OR "protest movement" OR authoritarianism'
+    tier: news
+    lang: en-US
+  - name: "Google News: Energy and Resource Geopolitics"
+    googleNews: '"oil price" OR "energy security" OR "resource nationalism" OR "mining dispute" OR "water scarcity"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Cybersecurity and Espionage"
+    googleNews: '"cyber attack" OR "data breach" OR "espionage case" OR "hacking group" OR "surveillance state"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Migration and Refugee Crisis"
+    googleNews: '"refugee crisis" OR "migration policy" OR "border control" OR "asylum seekers" OR "human trafficking"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Environmental Geopolitics"
+    googleNews: '"climate change policy" OR "environmental agreement" OR "sustainable development goal" OR "biodiversity loss" OR deforestation'
+    tier: news
+    lang: en-US

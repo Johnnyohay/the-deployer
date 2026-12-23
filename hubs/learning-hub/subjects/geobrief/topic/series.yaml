@@ -1,0 +1,41 @@
+# The numbers on the Data tab: public data series, refreshed daily
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+series:
+  - id: us-crude-oil-imports
+    name: US crude oil imports
+    unit: thousand barrels per day
+    theme: energyandresourcegeopoli
+    why: Tracks U.S. dependence on foreign oil and shifts in global energy flows.
+    better: neither
+    source:
+      kind: fred
+      code: IR10000
+  - id: u-s-exports-to-china
+    name: U.S. exports to China
+    unit: $M
+    theme: internationalrelations
+    why: Shows the scale of bilateral trade and any disruptions from tariffs or sanctions.
+    better: neither
+    source:
+      kind: fred
+      code: EXPCH
+  - id: global-price-of-brent-crude
+    name: Global price of Brent crude
+    unit: $ per barrel
+    theme: energyandresourcegeopoli
+    why: Captures supply shocks from conflicts or OPEC decisions.
+    better: neither
+    source:
+      kind: fred
+      code: POILBREUSDM
+  - id: u-s-defense-outlays
+    name: U.S. defense outlays
+    unit: $B
+    theme: globalconflicts
+    why: Shows the fiscal priority given to military power and security.
+    better: neither
+    source:
+      kind: fred
+      code: FDEFX

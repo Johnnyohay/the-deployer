@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-23",
+  "title": "Today in Geopolitics",
+  "big": "565 new stories. The new stories are led by cybersecurity and espionage; the top five are about economic sanctions, global conflicts, international relations, regional politics, terrorism and security.",
+  "stories": [
+    {
+      "tag": "Global Conflicts",
+      "h": "Russia strengthens protection shields and expands spare parts depot near the war zone of Ukraine",
+      "what": "Russia strengthens protection shields and expands spare parts depot near the war zone of Ukraine.",
+      "you": "Understanding global conflicts helps predict their impact on international relations and global stability.",
+      "ref": "u-20261223-russia-strengthens-protection-shields-and-expands-"
+    },
+    {
+      "tag": "Economic Sanctions",
+      "h": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down",
+      "what": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down.",
+      "you": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+      "ref": "u-20261223-exclusive-trump-says-bill-restricting-chip-exports"
+    },
+    {
+      "tag": "Regional Politics",
+      "h": "Eisenkot: Iran is a ‘wounded animal’, but regime change is the wrong war aim",
+      "what": "Eisenkot: Iran is a 'wounded animal', but regime change is the wrong war aim.",
+      "you": "Regional politics and elections can have significant effects on global affairs, trade, and security, making them important to monitor.",
+      "ref": "u-20261223-eisenkot-iran-is-a-wounded-animal-but-regime-chang"
+    },
+    {
+      "tag": "Terrorism and Security",
+      "h": "Iran Vows Revenge After ‘Terrorist Attack by American Criminals’ Kills 4 in Iraq",
+      "what": "Iran Vows Revenge After 'Terrorist Attack by American Criminals' Kills 4 in Iraq.",
+      "you": "Terrorism and security issues directly impact global safety and stability, and understanding them is vital for predicting potential threats.",
+      "ref": "u-20261222-iran-vows-revenge-after-terrorist-attack-by-americ"
+    },
+    {
+      "tag": "International Relations",
+      "h": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+      "what": "Trump's Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs.",
+      "you": "International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.",
+      "ref": "u-20261221-trump-s-year-end-foreign-policy-iran-stalemate-unh"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "",
+    "why": ""
+  },
+  "auto": true
+}

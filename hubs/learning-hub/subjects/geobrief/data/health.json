@@ -1,0 +1,95 @@
+{
+ "checkedAt": "2026-12-23T18:21:43.390Z",
+ "feeds": [
+  {
+   "name": "Foreign Policy",
+   "url": "https://foreignpolicy.com/feed/",
+   "items": 25,
+   "recent": 25
+  },
+  {
+   "name": "Council on Foreign Relations",
+   "url": "https://www.cfr.org/feed/",
+   "items": 24,
+   "recent": 24
+  },
+  {
+   "name": "The Diplomat",
+   "url": "https://thediplomat.com/feed/",
+   "items": 96,
+   "recent": 61
+  },
+  {
+   "name": "The Economist",
+   "url": "https://news.google.com/rss/search?q=site%3Aeconomist.com%20(%22war%20zone%22%20OR%20%22diplomatic%20visit%22%20OR%20%22trade%20war%22%20OR%20%22terrorist%20attack%22%20OR%20%22UN%20General%20Assembly%22%20OR%20%22election%20results%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 11,
+   "recent": 5
+  },
+  {
+   "name": "Reuters - World News",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(%22war%20zone%22%20OR%20%22diplomatic%20visit%22%20OR%20%22trade%20war%22%20OR%20%22terrorist%20attack%22%20OR%20%22UN%20General%20Assembly%22%20OR%20%22election%20results%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 22,
+   "recent": 17
+  },
+  {
+   "name": "Google News: Global Conflicts",
+   "url": "https://news.google.com/rss/search?q=%22war%20zone%22%20OR%20%22military%20intervention%22%20OR%20%22border%20dispute%22%20OR%20%22trade%20embargo%22%20OR%20%22sanctions%20lifted%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: International Relations",
+   "url": "https://news.google.com/rss/search?q=%22diplomatic%20visit%22%20OR%20%22state%20visit%22%20OR%20%22summit%20meeting%22%20OR%20%22foreign%20policy%22%20OR%20%22international%20cooperation%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Economic Sanctions",
+   "url": "https://news.google.com/rss/search?q=%22trade%20war%22%20OR%20%22economic%20sanctions%22%20OR%20%22embargo%20lifted%22%20OR%20%22tariff%20imposed%22%20OR%20%22trade%20agreement%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Terrorism and Security",
+   "url": "https://news.google.com/rss/search?q=%22terrorist%20attack%22%20OR%20counterterrorism%20OR%20%22homeland%20security%22%20OR%20%22intelligence%20agency%22%20OR%20%22cybersecurity%20threat%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Global Governance",
+   "url": "https://news.google.com/rss/search?q=%22UN%20General%20Assembly%22%20OR%20%22global%20leadership%22%20OR%20%22international%20law%22%20OR%20%22human%20rights%22%20OR%20%22sustainable%20development%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Regional Politics",
+   "url": "https://news.google.com/rss/search?q=%22election%20results%22%20OR%20%22regime%20change%22%20OR%20%22political%20unrest%22%20OR%20%22protest%20movement%22%20OR%20authoritarianism%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Energy and Resource Geopolitics",
+   "url": "https://news.google.com/rss/search?q=%22oil%20price%22%20OR%20%22energy%20security%22%20OR%20%22resource%20nationalism%22%20OR%20%22mining%20dispute%22%20OR%20%22water%20scarcity%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Cybersecurity and Espionage",
+   "url": "https://news.google.com/rss/search?q=%22cyber%20attack%22%20OR%20%22data%20breach%22%20OR%20%22espionage%20case%22%20OR%20%22hacking%20group%22%20OR%20%22surveillance%20state%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Migration and Refugee Crisis",
+   "url": "https://news.google.com/rss/search?q=%22refugee%20crisis%22%20OR%20%22migration%20policy%22%20OR%20%22border%20control%22%20OR%20%22asylum%20seekers%22%20OR%20%22human%20trafficking%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Environmental Geopolitics",
+   "url": "https://news.google.com/rss/search?q=%22climate%20change%20policy%22%20OR%20%22environmental%20agreement%22%20OR%20%22sustainable%20development%20goal%22%20OR%20%22biodiversity%20loss%22%20OR%20deforestation%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 81,
+   "recent": 81
+  }
+ ]
+}
