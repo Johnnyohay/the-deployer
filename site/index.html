@@ -384,7 +384,7 @@ const COLORS = {
 // Areas without a fixed color (other sites' themes) take one from this palette, in theme order.
 const PALETTE = [["#1F3A5F","#F3F6FA"],["#9A3B26","#FDF2EE"],["#2F4A3A","#EFF5F0"],["#C99332","#1E1608",1],["#3E3A6B","#F1F0FA"],["#1E5560","#EAF6F7"],["#6E2A2A","#FBEFEF"],["#4A5A2E","#F3F7EA"],["#4B2E5A","#F6EFFA"],["#8A5A1E","#FBF3E6"],["#28435A","#ECF3F9"],["#2E6A55","#EAF7F1"]];
 const colorOf = id => COLORS[id] || (S && S.sectors.findIndex(x => x.id === id) >= 0 ? PALETTE[S.sectors.findIndex(x => x.id === id) % PALETTE.length] : ["#3B3F46", "#F0F1F3"]);
-const TOPIC_DOTS = ["#2563EB", "#0B0F17", "#64748B", "#93C5FD", "#1E3A8A"];
+const TOPIC_DOTS = window.LOOK ? LOOK.palette().slice(0, 5) : ["#2563EB", "#0B0F17", "#64748B", "#93C5FD", "#1E3A8A"];
 // Words that are never a company name on their own (the tagger sometimes reads "Space Radar" as one).
 const GENERIC = new Set("space radar radars drone drones missile missiles defense defence air ground sea naval navy army force forces cyber laser lasers satellite satellites system systems production loan contract program office new the and of for to a us u.s. military".split(" "));
 const isName = n => n && n.split(/\s+/).some(w => !GENERIC.has(w.toLowerCase()));
@@ -440,6 +440,7 @@ const termsHTML = list => list.length ? `<div class="terms teach"><p class="lbl"
 /* A small generated illustration per theme (same theme, same picture): layered arcs and dots in
    the site's blues and greys, so every story card has a picture without needing one. */
 function art(seed, big) {
+  if (window.LOOK) return LOOK.art(seed, big);
   let h = 2166136261; for (const ch of String(seed)) h = Math.imul(h ^ ch.charCodeAt(0), 16777619);
   const r = () => ((h = Math.imul(h ^ (h >>> 15), 2246822507) ^ Math.imul(h ^ (h >>> 13), 3266489909)) >>> 0) / 4294967296;
   const C = ["#2563EB", "#1E3A8A", "#93C5FD", "#0B0F17", "#CBD5E1"], W = 600, H = big ? 120 : 84;
@@ -450,7 +451,7 @@ function art(seed, big) {
   return `<svg class="art" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}</svg>`;
 }
 
-/* Two charts under the numbers: stories per day (14 days, this week in blue) and where the week's news was. */
+/* Two charts under the numbers: stories per day (14 days, this week highlighted) and where the week's news was. */
 function chartsHTML(nameOf) {
   const ups = S.updates || [], DAYMS = 864e5, end = new Date(); end.setHours(0, 0, 0, 0);
   const days = Array.from({ length: 14 }, (_, i) => new Date(end - (13 - i) * DAYMS));
@@ -461,9 +462,9 @@ function chartsHTML(nameOf) {
   const wk = ups.filter((u) => new Date(u.d) >= days[7]);
   const by = new Map(); wk.forEach((u) => { const a = (u.sectors || [])[0]; if (a) by.set(a, (by.get(a) || 0) + 1); });
   const rows = [...by.entries()].sort((a, b) => b[1] - a[1]), top = rows.slice(0, 5), rest = rows.slice(5).reduce((t, x) => t + x[1], 0), tot = rows.reduce((t, x) => t + x[1], 0) || 1;
-  const PAL = ["#2563EB", "#0B0F17", "#64748B", "#93C5FD", "#1E3A8A", "#CBD5E1"];
+  const PAL = window.LOOK ? LOOK.palette() : ["#2563EB", "#0B0F17", "#64748B", "#93C5FD", "#1E3A8A", "#CBD5E1"];
   const parts = [...top.map(([a, n], i) => [nameOf(a), n, PAL[i]]), ...(rest ? [["Other", rest, PAL[5]]] : [])];
-  return `<div class="charts2"><div class="chart"><h3>Stories per day</h3><p class="sub2">Last 14 days; this week in blue. Point at a bar for its count.</p><div class="cols">${cols}</div><div class="cols-l"><span>${fmt(days[0])}</span><span>${fmt(days[13])}</span></div></div>
+  return `<div class="charts2"><div class="chart"><h3>Stories per day</h3><p class="sub2">Last 14 days; this week highlighted. Point at a bar for its count.</p><div class="cols">${cols}</div><div class="cols-l"><span>${fmt(days[0])}</span><span>${fmt(days[13])}</span></div></div>
     <div class="chart"><h3>Where this week's news was</h3><p class="sub2">${tot} stories, by their main area.</p><div class="share">${parts.map(([, n, c], i) => `<i style="width:${(n / tot * 100).toFixed(1)}%;background:${c};animation-delay:${i * 80}ms" title="${n}"></i>`).join("")}</div>
     <div class="legend">${parts.map(([nm, n, c]) => `<span><i style="background:${c}"></i>${esc(nm)} · ${Math.round(n / tot * 100)}%</span>`).join("")}</div></div></div>`;
 }

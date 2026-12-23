@@ -424,7 +424,7 @@ function renderSectors(){
   const field=(k,label)=>s[k]?`<div><div class="lbl">${esc(label)}</div><p>${esc(s[k])}</p></div>`:"";
   $("#sec-detail").innerHTML=`<div class="head-row"><h2>${esc(s.name)}</h2><span class="pips">${[1,2,3,4,5].map(i=>`<span class="pip ${i<=s.heat?"on":""}"></span>`).join("")}</span></div>
     ${(()=>{const D=864e5,e=new Date();e.setHours(0,0,0,0);const days=Array.from({length:21},(_,i)=>new Date(e-(20-i)*D));const per=days.map(d=>ups.filter(u=>{const t=new Date(u.d);return t>=d&&t<new Date(+d+D);}).length);const mx=Math.max(1,...per);
-      return per.some(Boolean)?`<div class="chart"><h3>Stories per day</h3><p class="sub2">Last 3 weeks; this week in blue.</p><div class="cols" style="height:110px">${per.map((n,i)=>`<i class="${i>=14?"wk":""}" style="height:${Math.max(3,n/mx*100)}%;animation-delay:${i*25}ms" data-t="${days[i].toLocaleDateString("en-US",{month:"short",day:"numeric"})}: ${n}"></i>`).join("")}</div></div>`:"";})()}
+      return per.some(Boolean)?`<div class="chart"><h3>Stories per day</h3><p class="sub2">Last 3 weeks; this week highlighted.</p><div class="cols" style="height:110px">${per.map((n,i)=>`<i class="${i>=14?"wk":""}" style="height:${Math.max(3,n/mx*100)}%;animation-delay:${i*25}ms" data-t="${days[i].toLocaleDateString("en-US",{month:"short",day:"numeric"})}: ${n}"></i>`).join("")}</div></div>`:"";})()}
     ${field("state",V.state)}${field("money",V.money)}${field("watch",V.watch)}
     ${!s.state?`<p class="status">The brief for this one is written once enough stories have come in.</p>`:""}
     ${ents.length?`<div><div class="lbl">${esc(V.entities)}</div><div class="chips">${ents.map(c=>entChip(c.name)).join("")}</div></div>`:""}

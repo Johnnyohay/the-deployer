@@ -1,3 +1,4 @@
+import { pickLook } from "./looks.ts";
 import { cp, mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
@@ -25,7 +26,10 @@ async function buildPages(words: Record<string, string>) {
     const html = await readFile(path.join("public", file), "utf8");
     // A version tag on the shared files, so a new design shows at once instead of after the browser cache expires.
     const filled = html.replace(/\{\{(\w+)\}\}/g, (m, key: string) => (key in words ? escHtml(words[key]) : m))
-      .replace(/(src|href)="(desk\.js|desk\.css|theme\.css|grok\.js)"/g, `$1="$2?v=${ASSET_V}"`);
+      .replace(/(src|href)="(desk\.js|desk\.css|theme\.css|grok\.js)"/g, `$1="$2?v=${ASSET_V}"`)
+      // The subject's look: set on <html> before anything draws, so there's no flash of the default.
+      .replace(/<html([^>]*)>/, (m, attrs: string) => (words.look && !/data-look=/.test(attrs) ? `<html${attrs} data-look="${escHtml(words.look)}">` : m))
+      .replace(/(<link rel="stylesheet" href="theme\.css\?v=[^"]+">)/, `$1\n<link rel="stylesheet" href="looks.css?v=${ASSET_V}">\n<script src="looks.js?v=${ASSET_V}"></script>`);
     if (filled !== html) await writeFile(path.join("public", file), filled);
   }
 }
@@ -103,7 +107,8 @@ export async function buildApi(desk: Desk): Promise<void> {
   const site = await loadSiteConfig();
   const video = existsSync("topic/videos.yaml") ? await loadVideoConfig() : { channels: [], match: {}, keepDays: 0 };
   const feeds = (await loadSources()).feeds;
-  await buildPages({ name: site.site.name, tagline: site.site.tagline, domain: topic.domain });
+  const look = pickLook({ name: site.site.name, domain: topic.domain, themes: topic.sectors.map((x) => x.name) }, (site.site as { look?: string }).look);
+  await buildPages({ name: site.site.name, tagline: site.site.tagline, domain: topic.domain, look });
   // The brief links to the full story list and the themes (desk.html), and a pack with series gets
   // a Data tab, even when its site.yaml predates them.
   const desks = [...site.desks];
@@ -134,6 +139,7 @@ export async function buildApi(desk: Desk): Promise<void> {
     health: existsSync("data/health.json") ? JSON.parse(await readFile("data/health.json", "utf8")) : null,
     // Set when this subject is one of a hub's (deployer hub site): its name, repo and this subject's id.
     hub: process.env.DEPLOYER_HUB ? JSON.parse(process.env.DEPLOYER_HUB) : null,
+    look,
   });
 }
 

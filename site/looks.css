@@ -1,0 +1,87 @@
+/* Each subject's look (chosen at build time, set as <html data-look="…">). Loaded after theme.css:
+   the looks change its tokens (colours, fonts, corners) and add a few touches of their own.
+   looks.js draws the header pattern and the story illustrations in the same palette. */
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Young+Serif&family=Sora:wght@500;600;700&family=IBM+Plex+Sans:wght@500;600;700&family=IBM+Plex+Mono:wght@500&family=Manrope:wght@600;700;800&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:wght@600;700&family=Barlow+Condensed:wght@600;700&family=Lora:wght@600;700&display=swap");
+
+:root[data-look]{ --lk-display:var(--font); --c1:var(--blue); --c2:var(--blue-deep); --c3:var(--g6); --c4:var(--blue-soft); --c5:var(--k); --c6:var(--g4); }
+
+/* ---- Orbit: space and flight. Violet and cyan on a pale night sky; a geometric grotesk. ---- */
+:root[data-look="orbit"]{ --blue:#6D4AFF; --blue-soft:#ECE7FF; --blue-deep:#23185C; --k:#0E0B1F;
+  --g0:#FFFFFF; --g1:#F4F3FA; --g2:#ECEAF5; --g3:#E1DEEE; --g4:#C4BFD9; --g6:#6B6788; --g8:#3A3557;
+  --lk-display:"Space Grotesk",var(--font); --r:14px; --c1:#6D4AFF; --c2:#00B8D9; --c3:#23185C; --c4:#B9A8FF; --c5:#FF6B9A; --c6:#D7D3E8; }
+/* ---- Atlas: geopolitics and world affairs. Parchment, oxblood and navy; an editorial serif. ---- */
+:root[data-look="atlas"]{ --blue:#A4262C; --blue-soft:#F6E3DF; --blue-deep:#1F3A5F; --k:#1E1B16;
+  --g0:#FFFDF8; --g1:#F4EFE6; --g2:#ECE5D8; --g3:#E0D7C6; --g4:#C7BBA4; --g6:#6E6556; --g8:#3D372D;
+  --lk-display:"Fraunces",Georgia,serif; --r:4px; --c1:#A4262C; --c2:#1F3A5F; --c3:#B08D57; --c4:#5E7A8C; --c5:#1E1B16; --c6:#D8CCB6; }
+/* ---- Field: farming and food. Cream, olive and harvest amber; a warm serif. ---- */
+:root[data-look="field"]{ --blue:#4D7C0F; --blue-soft:#ECF3D9; --blue-deep:#365314; --k:#1F2A14;
+  --g0:#FFFDF6; --g1:#F5F1E6; --g2:#EDE7D6; --g3:#E2DAC4; --g4:#CABF9F; --g6:#6D6650; --g8:#3E3A2B;
+  --lk-display:"Young Serif",Georgia,serif; --r:16px; --c1:#4D7C0F; --c2:#D97706; --c3:#365314; --c4:#A3C45A; --c5:#8C5A2B; --c6:#E5DBBE; }
+/* ---- Current: energy and climate. Mint, teal and lime; a rounded technical sans. ---- */
+:root[data-look="current"]{ --blue:#0F766E; --blue-soft:#DDF3EE; --blue-deep:#134E4A; --k:#062925;
+  --g0:#FFFFFF; --g1:#EFF6F4; --g2:#E3EFEC; --g3:#D5E6E1; --g4:#AFCBC4; --g6:#58716C; --g8:#2B4440;
+  --lk-display:"Sora",var(--font); --r:12px; --c1:#0F766E; --c2:#84CC16; --c3:#134E4A; --c4:#5EEAD4; --c5:#F59E0B; --c6:#CFE3DE; }
+/* ---- Ledger: markets and money. Paper white, emerald and crimson; Plex, with mono figures. ---- */
+:root[data-look="ledger"]{ --blue:#047857; --blue-soft:#DCF2E9; --blue-deep:#0B3B2E; --k:#111111;
+  --g0:#FFFFFF; --g1:#F6F6F3; --g2:#EDEDE8; --g3:#E2E2DB; --g4:#C5C5BC; --g6:#66665E; --g8:#33332E;
+  --lk-display:"IBM Plex Sans",var(--font); --r:6px; --c1:#047857; --c2:#B91C1C; --c3:#0B3B2E; --c4:#6EE7B7; --c5:#111111; --c6:#D9D9D0; }
+/* ---- Pulse: health and medicine. Blush, magenta and violet; a soft modern sans. ---- */
+:root[data-look="pulse"]{ --blue:#D1367A; --blue-soft:#FCE4EF; --blue-deep:#6B1240; --k:#2A0F22;
+  --g0:#FFFFFF; --g1:#FAF5F8; --g2:#F3EAF0; --g3:#EADCE5; --g4:#D3BCCB; --g6:#7A6372; --g8:#4A3443;
+  --lk-display:"Manrope",var(--font); --r:18px; --c1:#D1367A; --c2:#7C3AED; --c3:#6B1240; --c4:#F9A8D4; --c5:#0EA5E9; --c6:#EED9E5; }
+/* ---- Circuit: AI and technology. Graphite, signal green and cyan; monospace headings. ---- */
+:root[data-look="circuit"]{ --blue:#16A34A; --blue-soft:#DCFCE7; --blue-deep:#052E16; --k:#0A0F0D;
+  --g0:#FFFFFF; --g1:#F1F4F2; --g2:#E6EBE8; --g3:#D9E0DC; --g4:#B5C0BA; --g6:#5C6862; --g8:#2D3631;
+  --lk-display:"JetBrains Mono",ui-monospace,monospace; --r:8px; --c1:#16A34A; --c2:#0EA5E9; --c3:#052E16; --c4:#86EFAC; --c5:#0A0F0D; --c6:#D2DBD6; }
+/* ---- Canvas: arts, culture and history. Off-white, vermilion, mustard and indigo; a display serif. ---- */
+:root[data-look="canvas"]{ --blue:#E4572E; --blue-soft:#FDE7DF; --blue-deep:#2E294E; --k:#1A1A1A;
+  --g0:#FFFFFF; --g1:#FBF7F0; --g2:#F3EDE2; --g3:#E8E0D2; --g4:#CFC4B1; --g6:#6F675B; --g8:#3A352E;
+  --lk-display:"Playfair Display",Georgia,serif; --r:2px; --c1:#E4572E; --c2:#F3A712; --c3:#2E294E; --c4:#29335C; --c5:#1A1A1A; --c6:#E9DFCC; }
+/* ---- Arena: sports. Concrete grey, flame orange and black; a bold condensed face, in capitals. ---- */
+:root[data-look="arena"]{ --blue:#F45D01; --blue-soft:#FFE8D9; --blue-deep:#111827; --k:#0A0A0A;
+  --g0:#FFFFFF; --g1:#F3F4F6; --g2:#E9EAED; --g3:#DCDEE2; --g4:#BCC0C7; --g6:#5F646C; --g8:#2E3238;
+  --lk-display:"Barlow Condensed","Arial Narrow",sans-serif; --r:6px; --c1:#F45D01; --c2:#111827; --c3:#2563EB; --c4:#FDBA74; --c5:#6B7280; --c6:#DCDEE2; }
+/* ---- Terra: nature, environment and travel. Sage, forest and lake blue; a literary serif. ---- */
+:root[data-look="terra"]{ --blue:#2F6B3F; --blue-soft:#DDEBDF; --blue-deep:#1B3B2A; --k:#13261A;
+  --g0:#FCFDFB; --g1:#EEF3EE; --g2:#E3EBE3; --g3:#D6E1D6; --g4:#B3C4B4; --g6:#5B6E5F; --g8:#2D3E31;
+  --lk-display:"Lora",Georgia,serif; --r:14px; --c1:#2F6B3F; --c2:#0E7490; --c3:#1B3B2A; --c4:#9CC5A1; --c5:#B45309; --c6:#D3E0D4; }
+
+/* ---- What every look changes: display font, corners, surfaces ---- */
+:root[data-look] h1,:root[data-look] h2,:root[data-look] h3,:root[data-look] .band h1,:root[data-look] .sec-head h2,:root[data-look] .face h3,:root[data-look] .tbar .brand{font-family:var(--lk-display)!important}
+:root[data-look] .card,:root[data-look] .chart,:root[data-look] .sec-detail,:root[data-look] .sec-nav,:root[data-look] .stat,:root[data-look] .lesson,:root[data-look] .module,:root[data-look] .vc{border-radius:var(--r)!important}
+:root[data-look] .card,:root[data-look] .chart{background:var(--g0)!important}
+:root[data-look] .tbar{background:color-mix(in srgb,var(--g0) 82%,transparent)!important}
+:root[data-look] .tbar .brand i{background:var(--blue)!important;color:#fff!important}
+:root[data-look] .art{background:var(--g2)}
+
+/* The header pattern (looks.js): behind the top of every page, fading into the page. */
+body{position:relative;isolation:isolate}
+.lk-hero{position:absolute;left:0;right:0;top:0;height:380px;z-index:-1;pointer-events:none;overflow:hidden;
+  -webkit-mask-image:linear-gradient(to bottom,#000 35%,transparent);mask-image:linear-gradient(to bottom,#000 35%,transparent);
+  opacity:0;animation:lkIn 1.2s var(--ease) .1s forwards}
+.lk-hero svg{width:100%;height:100%;display:block}
+@keyframes lkIn{to{opacity:.85}}
+.lk-hero .drift{animation:lkDrift 40s linear infinite;transform-origin:center;transform-box:fill-box}
+@keyframes lkDrift{to{transform:rotate(360deg)}}
+.lk-hero .flow{stroke-dasharray:6 10;animation:lkFlow 6s linear infinite}
+@keyframes lkFlow{to{stroke-dashoffset:-160}}
+@media (prefers-reduced-motion:reduce){.lk-hero,.lk-hero *{animation:none!important}.lk-hero{opacity:.85}}
+
+/* ---- Each look's own touches ---- */
+:root[data-look="atlas"] h1{font-weight:650!important;letter-spacing:-.02em!important}
+:root[data-look="atlas"] .card,:root[data-look="atlas"] .chart{box-shadow:none!important;border:1px solid var(--g3)!important}
+:root[data-look="atlas"] .tag,:root[data-look="atlas"] .kicker{font-variant:small-caps;letter-spacing:.06em}
+:root[data-look="canvas"] h1{font-weight:700!important;font-style:italic}
+:root[data-look="canvas"] .card{border:1.5px solid var(--k)!important;box-shadow:4px 4px 0 var(--k)!important}
+:root[data-look="arena"] h1,:root[data-look="arena"] h2,:root[data-look="arena"] .face h3{text-transform:uppercase!important;letter-spacing:.01em!important;font-weight:700!important}
+:root[data-look="arena"] h1{font-size:clamp(38px,5vw,56px)!important}
+:root[data-look="arena"] .card{border-top:4px solid var(--blue)!important}
+:root[data-look="circuit"] h1{letter-spacing:-.04em!important;font-weight:700!important}
+:root[data-look="circuit"] h2,:root[data-look="circuit"] h3{letter-spacing:-.02em!important}
+:root[data-look="circuit"] .card{border:1px solid var(--g3)!important;box-shadow:0 0 0 0 transparent!important}
+:root[data-look="circuit"] .card:hover{box-shadow:0 0 0 3px var(--blue-soft)!important}
+:root[data-look="ledger"] .num,:root[data-look="ledger"] .stat b,:root[data-look="ledger"] .big{font-family:"IBM Plex Mono",var(--mono-f)!important;font-variant-numeric:tabular-nums}
+:root[data-look="ledger"] .card{box-shadow:none!important;border:1px solid var(--g3)!important}
+:root[data-look="orbit"] .card:hover{box-shadow:0 14px 40px -12px color-mix(in srgb,var(--blue) 45%,transparent)!important}
+:root[data-look="pulse"] .card{box-shadow:0 10px 30px -18px color-mix(in srgb,var(--blue) 60%,transparent)!important}
+:root[data-look="field"] h1,:root[data-look="terra"] h1{font-weight:600!important}
