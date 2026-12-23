@@ -294,8 +294,8 @@ document.addEventListener("click",async e=>{
   let d=$("#srcdlg"); if(!d){d=document.createElement("dialog");d.id="srcdlg";d.className="srcdlg";document.body.appendChild(d);}
   d.innerHTML=`<div class="hd"><b>Sources for ${esc(b.closest(".card")?.querySelector("h4")?.textContent||r.subject)}</b><button class="btn ghost" data-x>Close</button></div><p class="status"><span class="spin"></span>Loading…</p>`;
   d.querySelector("[data-x]").onclick=()=>d.close(); d.showModal();
-  const st=await gh(`${HUB.repo}/contents/${HUB.dir?HUB.dir+"/":""}requests/${r.rid}.json?ref=main`,"application/vnd.github.raw+json").catch(()=>null);
-  d.querySelector(".status").outerHTML=st?.proposal?pickForm(r.rid,st.proposal):`<p class="status">Couldn't load its sources. Try again in a minute.</p>`;
+  const md=await fetch(`sources/${r.rid}.md?t=${Date.now()}`,{cache:"no-store"}).then(x=>x.ok?x.text():"").catch(()=>"");
+  d.querySelector(".status").outerHTML=md?pickForm(r.rid,md):`<p class="status">Couldn't load its sources. Try again in a minute.</p>`;
 });
 function card(s,i){
   const L=s.lessons||{}, fresh=s.updatedAt&&Date.now()-Date.parse(s.updatedAt)<26*36e5, owner=me().owner&&!s.web;
@@ -363,25 +363,26 @@ async function gh(path,accept="application/vnd.github+json"){
 const WEB_AT={draft:1,choose:1,build:2,live:3,failed:-1};
 let web=[],issues=[],timer=null,limited=false,lastIssues=0;
 
-/* Requests from this browser, through the hub's relay. */
+/* Requests from this browser, through the hub's relay. Their progress comes from this site's own
+   hub.json (each run updates it when it ends, live or failed): no GitHub API, so no hourly limit. */
+let HUBREQ={},hubSeen="";
 async function pollWeb(){
   const m=me(); let changed=false;
-  web=await Promise.all(m.requests.filter(r=>!r.done||(r.failed&&Date.now()-r.done<15*6e4)).map(async r=>{
-    // The API is current (raw files are cached for minutes); unchanged answers (304) don't count
-    // toward its 60 an hour, and a request changes only 4 times.
-    const st=await gh(`${HUB.repo}/contents/${HUB.dir?HUB.dir+"/":""}requests/${r.rid}.json?ref=main`,"application/vnd.github.raw+json").catch(e=>{if(e.message==="limit")limited=true;return undefined;});
-    // Changing sources: live again only after the job has said "build".
-    if(st&&r.changing){if(st.stage==="build")r.sawBuild=true;if(st.stage==="live"&&!r.sawBuild){st.stage="build";}else if(st.stage==="live"){r.changing=false;r.sawBuild=false;changed=true;}}
-    // Built is not yet published: wait until the subject's page answers before calling it live.
-    if(st&&st.stage==="live"&&st.subject&&!r.published){
-      const up=await fetch(`${st.subject}/api/v1/all.json?t=${Date.now()}`,{method:"HEAD",cache:"no-store"}).then(x=>x.ok).catch(()=>false);
-      if(up){r.published=true;changed=true;}else st.stage="build",st.publishing=true;
-    }
+  const live=m.requests.filter(r=>!r.done||(r.failed&&Date.now()-r.done<15*6e4));
+  if(!live.length){web=[];return;}
+  try{const b=await (await fetch(`hub.json?t=${Date.now()}`,{cache:"no-store"})).json();HUBREQ=b.requests||{};
+    if(b.generatedAt!==hubSeen){hubSeen=b.generatedAt;HUB=b.hub||HUB;SUBJECTS=b.subjects||SUBJECTS;renderSubjects();}}catch{}
+  web=live.map(r=>{
+    let st=HUBREQ[r.rid]?{...HUBREQ[r.rid]}:undefined;
+    // Changing sources: done when the site shows a change made after this click.
+    if(r.changing){ if(st&&st.changed&&Date.parse(st.changed)>r.at-5e3){r.changing=false;changed=true;} else st={stage:"build",subject:r.subject}; }
+    // Guardrail: no answer in 6 minutes means the run broke; say so instead of spinning.
+    if(!st&&Date.now()-r.at>6*6e4)st={stage:"failed"};
     if(st&&st.subject&&r.subject!==st.subject){r.subject=st.subject;changed=true;}
     if(st&&st.subject&&!m.subjects.includes(st.subject)&&st.stage==="live"){m.subjects.push(st.subject);changed=true;}
-    if(st&&(st.stage==="live"||st.stage==="failed")&&!r.done){r.done=Date.now();r.failed=st.stage==="failed";changed=true;}
+    if(st&&(st.stage==="live"||st.stage==="failed")&&!r.done&&!r.changing){r.done=Date.now();r.failed=st.stage==="failed";changed=true;}
     return{r,st};
-  }));
+  });
   if(changed){saveMe(m);refreshHub();}
 }
 /* The owner's requests made on GitHub (issues), shown only in the owner's browser. */
@@ -400,9 +401,9 @@ async function pollIssues(){
   if(issues.some(t=>t.at===4))refreshHub();
 }
 async function poll(){
-  if(!HUB.repo||document.hidden)return;
+  if(!HUB.repo)return;
   limited=false;
-  try{ await pollWeb(); if(me().owner&&Date.now()-lastIssues>6e4){lastIssues=Date.now();await pollIssues();} }catch(e){limited=e.message==="limit";}
+  try{ await pollWeb(); }catch{}
   renderProgress();
 }
 
@@ -458,7 +459,7 @@ const STATUS=["Sending your request…","Drafting your subject, checking its sou
 function renderProgress(){
   const items=[];
   for(const {r,st} of web){
-    const at=st?WEB_AT[st.stage]??1:Date.now()-r.at<15e3?0:1;
+    const at=st?WEB_AT[st.stage]??1:Date.now()-r.at<5e3?0:1;
     // Finished: it's in "Your subjects" now (kept here only to offer the morning-refresh sign-in).
     if(at===LAST&&!(HUB.googleClientId&&!r.daily&&!st?.daily))continue;
     items.push({title:r.title,since:new Date(r.at).toISOString(),at:at<0?1:at,fail:at<0,r,st});
@@ -468,7 +469,8 @@ function renderProgress(){
   $("#progress").innerHTML=items.map((t,n)=>{
     const action=t.url?(t.at===2?`<a class="btn primary" href="${esc(t.url)}" target="_blank" rel="noopener">Choose sources →</a>`:`<a class="btn ghost" href="${esc(t.url)}" target="_blank" rel="noopener">Open on GitHub</a>`)
       :t.at===LAST&&t.st?.subject?`<a class="btn primary" href="${esc(t.st.subject)}/">Open it →</a>`:t.r?`<button class="btn ghost" data-forget="${esc(t.r.rid)}">Hide</button>`:"";
-    const msg=t.fail?"Something went wrong on this one. Try again, maybe described a little differently.":t.st?.publishing?"Built, with this week's news. Putting it on the hub… under a minute":STATUS[t.at];
+    const slow=t.r&&!t.fail&&t.at<LAST&&Date.now()-t.r.at>3*6e4;
+    const msg=t.fail?"This one didn't finish. Try again; describing it a little differently can help.":slow?"Taking longer than usual. It will finish or say it failed within a few minutes.":STATUS[t.at];
     const extra=t.r&&t.at===LAST&&!t.r.daily&&!t.st?.daily?`<div class="daily"><p><b>Refresh it every morning?</b> Sign in with Google to turn on its daily run. Until then it keeps this week's news.</p><div data-g="${n}"></div></div>`
       :t.r&&t.at===LAST?`<div class="daily"><p>✓ Refreshed every morning.</p></div>`:"";
     return `<div class="flow"><div class="hd"><b>${esc(t.title)}</b><span class="when">started ${esc(ago(t.since))}</span>${action}</div>${pipeline(t.at,{fail:t.fail})}
@@ -478,7 +480,7 @@ function renderProgress(){
   $$("[data-forget]").forEach(b=>b.onclick=()=>{const m=me();m.requests=m.requests.filter(x=>x.rid!==b.dataset.forget);saveMe(m);web=web.filter(w=>w.r.rid!==b.dataset.forget);renderProgress();});
   $("#how-sec").hidden=items.length>0;
   clearTimeout(timer);
-  if(items.some(t=>t.at<LAST&&!t.fail))timer=setTimeout(poll,5000);
+  if(items.some(t=>t.at<LAST&&!t.fail))timer=setTimeout(poll,3000);
 }
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)poll();});
 

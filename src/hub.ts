@@ -231,7 +231,17 @@ async function site() {
     const f = path.join(SUBJECTS, d, "topic", "pending.json");
     if (!d.startsWith(".") && existsSync(f) && existsSync(path.join(SUBJECTS, d, "topic", "setup.json"))) pending.push({ id: d, ...JSON.parse(await readFile(f, "utf8")) });
   }
-  await writeFile(path.join("public", "hub.json"), JSON.stringify({ generatedAt: new Date().toISOString(), hub, subjects, pending }) + "\n");
+  // Where each web request stands, so the hub page follows it from this file (no GitHub API, no
+  // hourly limit): its stage, its subject, and when its sources last changed. Never the key hash.
+  const requests: Record<string, { stage: string; subject?: string; changed?: string }> = {};
+  for (const f of existsSync("requests") ? await readdir("requests") : []) {
+    if (!/^[a-f0-9]{16}\.json$/.test(f)) continue;
+    const r = JSON.parse(await readFile(path.join("requests", f), "utf8").catch(() => "{}"));
+    // Its sources checklist, for the Sources button (no GitHub API from the page).
+    if (r.proposal) { await mkdir(path.join("public", "sources"), { recursive: true }); await writeFile(path.join("public", "sources", `${f.slice(0, 16)}.md`), String(r.proposal)); }
+    requests[f.slice(0, 16)] = { stage: String(r.stage ?? ""), ...(r.subject ? { subject: String(r.subject) } : {}), ...(r.changed ? { changed: String(r.changed) } : {}) };
+  }
+  await writeFile(path.join("public", "hub.json"), JSON.stringify({ generatedAt: new Date().toISOString(), hub, subjects, pending, requests }) + "\n");
   const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
   const page = (await readFile(path.join(CORE, "site", "hub.html"), "utf8")).replace(/\{\{(name|tagline)\}\}/g, (_, k: "name" | "tagline") => esc(hub[k]));
   await writeFile(path.join("public", "index.html"), page);

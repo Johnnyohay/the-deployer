@@ -170,7 +170,8 @@ jobs:
         working-directory: hubs/${{ github.event.client_payload.hub }}
     if: github.event_name == 'repository_dispatch' && github.event.action == 'web-learn'
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    # Hard limits: a request is answered (live or failed) within minutes, never left hanging.
+    timeout-minutes: 12
     # It deploys the site itself: no second job to start and wait for.
     permissions:
       contents: write
@@ -208,12 +209,14 @@ jobs:
           xai-key: ${{ secrets.XAI_API_KEY }}
       - name: "Phases 1-2: draft the subject, find and check its sources"
         id: propose
+        timeout-minutes: 4
         run: deployer hub propose --from-file "$RUNNER_TEMP/request.md" --issue "web-$RID" --owner "${{ github.repository_owner }}"
       # No choosing step: it's built at once with the sources the draft recommends (those that
       # caught news this week). The owner can change them on the hub page afterwards.
       - name: "Phase 3: build it, with this week's news"
         id: build
         if: steps.propose.outcome == 'success'
+        timeout-minutes: 3
         run: |
           ID=$(cat subject-id.txt); echo "id=$ID" >> "$GITHUB_OUTPUT"
           deployer hub build-subject "$ID"
@@ -248,18 +251,21 @@ jobs:
           if [ "${{ steps.build.outcome }}" = success ]; then
             gh workflow run daily.yml --repo "${{ github.repository }}" -f hub="$(basename "$PWD")" -f subject="$(cat subject-id.txt)" -f phase=write
           fi
+      # Live or failed, the site is updated: the hub page reads the outcome from its hub.json.
       - name: Build the site
-        if: steps.save.outputs.live == 'true'
+        if: always() && steps.save.outcome == 'success'
+        timeout-minutes: 2
         run: bash "$GITHUB_WORKSPACE/.github/build-site.sh"
-      - if: steps.save.outputs.live == 'true'
+      - if: always() && steps.save.outcome == 'success'
         uses: actions/configure-pages@v5
-      - if: steps.save.outputs.live == 'true'
+      - if: always() && steps.save.outcome == 'success'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
       # GitHub's artifact list can lag a few seconds behind the upload: retry in seconds.
       - id: d1
-        if: steps.save.outputs.live == 'true'
+        if: always() && steps.save.outcome == 'success'
+        timeout-minutes: 2
         continue-on-error: true
         uses: actions/deploy-pages@v4
       - if: steps.d1.outcome == 'failure'
@@ -281,7 +287,7 @@ jobs:
         working-directory: hubs/${{ github.event.client_payload.hub }}
     if: github.event_name == 'repository_dispatch' && github.event.action == 'web-build'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 10
     outputs:
       live: ${{ steps.save.outputs.live }}
     env:
@@ -305,6 +311,7 @@ jobs:
           ai: "false"
       - name: New sources, and this week's news from them
         id: build
+        timeout-minutes: 3
         env:
           ID: ${{ steps.which.outputs.id }}
         run: |
@@ -316,7 +323,7 @@ jobs:
           pids=()
           [ -f "subjects/$ID/topic/videos.yaml" ] && { deployer videos --pack "subjects/$ID" > /dev/null 2>&1 || echo "::warning::Videos failed"; } & pids+=($!)
           [ -f "subjects/$ID/topic/series.yaml" ] && { deployer series --pack "subjects/$ID" > /dev/null 2>&1 || echo "::warning::Numbers failed"; } & pids+=($!)
-          LOOKBACK_DAYS=7 deployer collect --pack "subjects/$ID"
+          FAST_FIRST_BUILD=1 LOOKBACK_DAYS=7 deployer collect --pack "subjects/$ID"
           wait "${pids[@]}" || true
       - name: Save the subject
         id: save
@@ -326,10 +333,10 @@ jobs:
         run: |
           git checkout -- "requests/$RID.json" 2>/dev/null || true
           if [ "${{ steps.build.outcome }}" = success ]; then
-            jq --rawfile p "$RUNNER_TEMP/choices.md" '.stage = "live" | .proposal = $p' "requests/$RID.json" > "$RUNNER_TEMP/s.json"
+            jq --rawfile p "$RUNNER_TEMP/choices.md" '.stage = "live" | .proposal = $p | .changed = (now | todate) | del(.sourcesFailed)' "requests/$RID.json" > "$RUNNER_TEMP/s.json"
             echo "live=true" >> "$GITHUB_OUTPUT"
           else
-            jq '.stage = "live" | .sourcesFailed = true' "requests/$RID.json" > "$RUNNER_TEMP/s.json"
+            jq '.stage = "live" | .sourcesFailed = true | .changed = (now | todate)' "requests/$RID.json" > "$RUNNER_TEMP/s.json"
             git checkout -- "subjects/$ID" 2>/dev/null || true
           fi
           mv "$RUNNER_TEMP/s.json" "requests/$RID.json"
@@ -341,7 +348,7 @@ jobs:
   # Straight after the build, in the same run: no second run to start and wait for.
   web-publish:
     needs: web-build
-    if: needs.web-build.outputs.live == 'true'
+    if: always() && needs.web-build.result != 'skipped'
     permissions:
       contents: read
       pages: write
