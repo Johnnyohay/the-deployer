@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "i-20261223-lock-2027-crop-insurance-revenue-protection-now",
+    "t": "Lock 2027 crop-insurance revenue protection now",
+    "what": "Use the newly released 2027 Crop Insurance Decision Tool to lock in Revenue Protection at 80–85 % of expected county yield before the March 15 sales closing date. Pair it with a 5 % increase in the harvest-price option to capture any late-season rally driven by Brazil heat stress.",
+    "why": "The tool’s release coincides with extreme-heat forecasts for Brazil’s soy belt and a surge in corn export sales above 2 MMT; both factors tighten the 2027 supply outlook and raise the odds of a higher harvest-price discovery.",
+    "sectors": [
+      "grainssoilseeds",
+      "financeinsurance"
+    ],
+    "at": "2026-12-23"
+  },
+  {
+    "id": "i-20261223-forward-sell-25-of-2027-soybean-production-on-any-",
+    "t": "Forward-sell 25 % of 2027 soybean production on any rally above $11.60",
+    "what": "Place limit sell orders for March and May 2027 futures at $11.60–$11.80; simultaneously buy an out-of-the-money December 2027 put to protect against a China-trade breakdown. Keep the remaining 75 % unpriced until after the March 31 USDA Prospective Plantings report.",
+    "why": "Soybeans have already rallied on Brazil heat yet face renewed China-trade tension headlines; locking in a portion of production now hedges the risk that tariffs or retaliatory duties cap any further upside.",
+    "sectors": [
+      "grainssoilseeds",
+      "tradetariffs"
+    ],
+    "at": "2026-12-23"
+  },
+  {
+    "id": "i-20261223-pre-pay-30-of-spring-nitrogen-needs-before-year-en",
+    "t": "Pre-pay 30 % of spring nitrogen needs before year-end",
+    "what": "Lock anhydrous-ammonia and urea tonnage for March–April delivery at current low natural-gas-linked prices; store product on-farm or at the co-op under a prepaid contract to avoid any late-winter price spike.",
+    "why": "Fertilizer makers such as CF Industries are guiding to softer 2027 margins after the Iran-related windfall fades, and three major producers are already cutting output—signaling that cheap natural-gas prices may not last once winter demand peaks.",
+    "sectors": [
+      "inputsmachinery",
+      "grainssoilseeds"
+    ],
+    "at": "2026-12-23"
+  }
+]

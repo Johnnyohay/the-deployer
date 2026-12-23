@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "c-20270115-release-of-2027-crop-insurance-decision-tool",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Release of 2027 Crop Insurance Decision Tool",
+    "why": "Farmers will use the new tool to evaluate coverage options and revenue-risk trade-offs for the 2027 crop year.",
+    "sectors": [
+      "financeinsurance"
+    ],
+    "ref": "u-20261223-release-of-2027-crop-insurance-decision-tool"
+  }
+]

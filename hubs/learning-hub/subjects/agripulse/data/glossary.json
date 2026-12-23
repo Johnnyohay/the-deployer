@@ -1,0 +1,112 @@
+[
+  {
+    "term": "Basis",
+    "aliases": [],
+    "topic": "main",
+    "short": "The difference between a local cash price and the futures price for the same commodity.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Carryover Stocks",
+    "aliases": [
+      "Ending Stocks"
+    ],
+    "topic": "main",
+    "short": "The amount of a crop left in storage at the end of a marketing year.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Futures Contract",
+    "aliases": [],
+    "topic": "main",
+    "short": "A standardized agreement to buy or sell a commodity at a set price on a future date.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Hedge",
+    "aliases": [],
+    "topic": "main",
+    "short": "A trade that reduces price risk by taking an opposite position in the futures market.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Tariff-Rate Quota",
+    "aliases": [
+      "TRQ"
+    ],
+    "topic": "main",
+    "short": "A two-tier import system that allows a set volume at a low tariff and charges a higher tariff above that volume.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Yield",
+    "aliases": [],
+    "topic": "main",
+    "short": "The amount of crop produced per unit of land, usually measured in bushels, tonnes or kilograms per hectare.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Export Subsidy",
+    "aliases": [],
+    "topic": "main",
+    "short": "Government payments that lower the price of domestically produced goods sold abroad.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Feedstock",
+    "aliases": [],
+    "topic": "main",
+    "short": "Raw agricultural material such as corn or soybeans used to produce fuel, oil or industrial products.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Marketing Year",
+    "aliases": [
+      "MY"
+    ],
+    "topic": "main",
+    "short": "The twelve-month period used by governments and trade groups to track supply and demand for a crop.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Parity Price",
+    "aliases": [],
+    "topic": "main",
+    "short": "A calculated price meant to give farmers the same purchasing power they had in a chosen base period.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Vessel Loading",
+    "aliases": [],
+    "topic": "main",
+    "short": "The physical placement of grain or oilseed aboard a ship, a key step tracked in export sales reporting.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Buffer Strip",
+    "aliases": [],
+    "topic": "main",
+    "short": "A narrow band of permanent vegetation between fields and waterways that reduces runoff and erosion.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Class I Price",
+    "aliases": [],
+    "topic": "main",
+    "short": "The minimum monthly price set for fluid milk used for beverage products under U.S. federal milk marketing orders.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  }
+]

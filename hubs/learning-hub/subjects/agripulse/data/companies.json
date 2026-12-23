@@ -11,7 +11,7 @@
     "aliases": [
       "Maize"
     ],
-    "latest": ""
+    "latest": "2026-12-23: USDA Exports: Unknown buys soybeans"
   },
   {
     "id": "soybeans",
@@ -25,7 +25,7 @@
     "aliases": [
       "Beans"
     ],
-    "latest": ""
+    "latest": "2026-12-23: USDA Exports: Unknown buys soybeans"
   },
   {
     "id": "wheat",
@@ -40,7 +40,7 @@
       "SRW",
       "HRW"
     ],
-    "latest": ""
+    "latest": "2026-12-23: Wheat Showing Steady Wednesday Morning Trade"
   },
   {
     "id": "cattle",
@@ -55,7 +55,7 @@
       "Live Cattle",
       "Feeder Cattle"
     ],
-    "latest": ""
+    "latest": "2026-12-23: Grains Collapse as China Trade Tensions Trump Brazil Weather: Live Cattle Correct"
   },
   {
     "id": "hogs",
@@ -70,7 +70,7 @@
       "Lean Hogs",
       "Pork"
     ],
-    "latest": ""
+    "latest": "2026-12-22: Hogs lower ahead of Quarterly Hogs and Pigs report"
   },
   {
     "id": "dairy",
@@ -85,7 +85,7 @@
       "Milk",
       "Class III"
     ],
-    "latest": ""
+    "latest": "2026-12-23: How the Dairy Checkoff Helped Philadelphia Launch Lactose-Free Cream Cheese"
   },
   {
     "id": "fertilizer",
@@ -101,7 +101,7 @@
       "DAP",
       "MOP"
     ],
-    "latest": ""
+    "latest": "2026-12-23: Fertilizer maker CF faces dimmer outlook after Iran war windfall"
   },
   {
     "id": "farm-machinery",
@@ -130,7 +130,7 @@
     "aliases": [
       "Corn Belt"
     ],
-    "latest": ""
+    "latest": "2026-12-23: A high-impact storm sweeping the Heartland; heavy snow, high wind t-storms"
   },
   {
     "id": "black-sea",
@@ -144,7 +144,7 @@
     "aliases": [
       "Black Sea Ports"
     ],
-    "latest": ""
+    "latest": "2026-12-21: COMMODITIES 2027: Global wheat trade braces for more Black Sea disruption"
   },
   {
     "id": "farm-bill",
@@ -159,7 +159,7 @@
     "aliases": [
       "2018 Farm Bill"
     ],
-    "latest": ""
+    "latest": "2026-12-23: Morning Grain Brief: Soybeans Stabilize as Trump Prepares to Sign Farm Bill"
   },
   {
     "id": "epa",
@@ -173,7 +173,7 @@
     "aliases": [
       "Environmental Protection Agency"
     ],
-    "latest": ""
+    "latest": "2026-12-22: NOPA’s Mogler: EPA Must Finish SRE Reallocation to Keep Soybean Demand Whole"
   },
   {
     "id": "china-tariffs",
@@ -202,6 +202,83 @@
       "RMA",
       "FCIC"
     ],
-    "latest": ""
+    "latest": "2026-12-23: Release of 2027 Crop Insurance Decision Tool"
+  },
+  {
+    "id": "usda",
+    "name": "USDA",
+    "kind": "policy",
+    "type": "Policy",
+    "sectors": [
+      "grainsoilseeds",
+      "livestockdairy",
+      "regulationenvironment",
+      "financeinsurance"
+    ],
+    "about": "U.S. Department of Agriculture – sets farm policy, runs crop-insurance, export reporting, dairy surveys and livestock audits",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T15:03:43.743Z"
+  },
+  {
+    "id": "senate",
+    "name": "Senate",
+    "kind": "policy",
+    "type": "Policy",
+    "sectors": [
+      "grainsoilseeds",
+      "livestockdairy",
+      "tradetariffs",
+      "regulationenvironment"
+    ],
+    "about": "U.S. Senate – passed the 2026 Farm Bill with E15, beef labeling and trade provisions",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T15:03:43.743Z"
+  },
+  {
+    "id": "congress",
+    "name": "Congress",
+    "kind": "policy",
+    "type": "Policy",
+    "sectors": [
+      "grainsoilseeds",
+      "livestockdairy",
+      "tradetariffs",
+      "regulationenvironment"
+    ],
+    "about": "U.S. Congress – enacted the 2026 Farm Bill covering biofuels, dairy, beef and crop-insurance rules",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T15:03:43.743Z"
+  },
+  {
+    "id": "wto",
+    "name": "WTO",
+    "kind": "policy",
+    "type": "Policy",
+    "sectors": [
+      "livestockdairy",
+      "tradetariffs",
+      "regulationenvironment"
+    ],
+    "about": "World Trade Organization – handles disputes on dairy duties and beef labeling compliance",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T15:03:43.743Z"
+  },
+  {
+    "id": "cme",
+    "name": "CME",
+    "kind": "input",
+    "type": "Input",
+    "sectors": [
+      "livestockdairy",
+      "financeinsurance"
+    ],
+    "about": "CME Group – cash and futures markets for lean hogs, cheese blocks and dry whey",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T15:03:43.743Z"
   }
 ]

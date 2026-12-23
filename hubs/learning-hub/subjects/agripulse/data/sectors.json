@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "grainsoilseeds",
+    "heat": 5,
+    "state": "Soybean futures rebounded overnight on Brazil heat concerns, with March contracts closing at $12.66 after a 27.75-cent drop on Tuesday. Corn export sales surged above 2 MMT while soybeans hit a marketing-year low. Unknown buyers purchased soybeans for the 2026-27 marketing year that began Sept. 1.",
+    "money": "Key numbers: March corn closed at $4.42¾, down 6 cents; January soybeans closed at $12.67½, down 27.75 cents; January soybean meal closed at $338.90, down $7.90; January soybean oil closed at 57.85 cents.",
+    "watch": "Watch Brazil weather developments and the signing of the Trump Farm Bill for price movement; monitor basis levels and demand signals for 2027 marketing.",
+    "briefedAt": "2026-12-23T15:03:38.349Z"
+  },
+  {
+    "id": "livestockdairy",
+    "heat": 5,
+    "state": "Cattle futures rose while live cattle were mixed and feeder cattle gained. USDA is auditing JBS and National Beef over record beef imports. NPPC secured changes to USDA hog and pork market reporting.",
+    "money": "Beef prices are expected to stay strong in 2027 due to tight supplies. Cattle placements in feedlots hit the lowest November level since 1996. Mexican cattle imports recovered but remain historically low.",
+    "watch": "Next USDA Cattle on Feed report and the Quarterly Hogs and Pigs report will set near-term price direction.",
+    "briefedAt": "2026-12-23T15:03:37.648Z"
+  },
+  {
+    "id": "specialtycrops",
+    "heat": 1
+  },
+  {
+    "id": "inputsmachinery",
+    "heat": 5,
+    "state": "Phosphate fertilizer prices remain above $900 per ton in the Corn Belt as 2027 approaches, with supply constraints tightening availability. CF Industries faces a dimmer outlook after Iran war windfall gains, while three fertilizer stocks benefit from cheap natural gas. Missouri has sued top fertilizer companies alleging price fixing, and Sen. Chuck Schumer proposes a fertilizer reserve as costs have jumped 40%.",
+    "money": "Phosphate prices stay above $900/ton. Fertilizer costs have risen 40%. Sulfur prices are falling while phosphate supplies remain tight ahead of 2027.",
+    "watch": "Next moves include Schumer's fertilizer reserve bill, Missouri price-fixing litigation, and potential Trump administration investigation into fertilizer prices and corporate profits.",
+    "briefedAt": "2026-12-23T15:03:40.103Z"
+  },
+  {
+    "id": "weatherclimate",
+    "heat": 5,
+    "state": "El Niño-linked drought is cutting Mozambican farm incomes and deepening water shortages across Pacific islands, prompting aid shipments from Australia and New Zealand. In the U.S., the Colorado Supreme Court will hear a challenge to Boulder’s $76.5 million CU South flood project funding, while Denver Water’s drought declaration differs from the federal drought monitor map. Multiple flood watches and coastal advisories are active from Maine to North Carolina through Christmas.",
+    "money": "Boulder faces a $76.5 million bill for the CU South flood project. Houston could owe $21 million for blocking flood-prone apartments from rebuilding. Federal legislation would speed a Maui County flood and ecosystem restoration study.",
+    "watch": "Next: Colorado Supreme Court ruling on Boulder’s funding method; Christmas-week storm totals and any new flood or coastal advisories; Pacific aid deliveries and Mozambican harvest reports.",
+    "briefedAt": "2026-12-23T15:03:38.808Z"
+  },
+  {
+    "id": "tradetariffs",
+    "heat": 5
+  },
+  {
+    "id": "regulationenvironment",
+    "heat": 5,
+    "state": "Congress passed the 2026 Farm Bill, adding year-round E15 sales, revised mandatory country-of-origin labeling for beef, bigger farm loans, and delays in pesticide reviews. The EPA rescinded the 2009 endangerment finding on greenhouse gases and is rolling back climate protections. NOPA says the EPA must finish the SRE reallocation to protect soybean demand.",
+    "money": "Key numbers: the 2026 Farm Bill includes bigger farm loans; NOPA warns that unfinished SRE reallocation threatens soybean demand.",
+    "watch": "What to watch: EPA action on SRE reallocation and pesticide-review timelines, plus any new WTO-compliant beef-labeling rules.",
+    "briefedAt": "2026-12-23T15:03:40.641Z"
+  },
+  {
+    "id": "financeinsurance",
+    "heat": 5,
+    "state": "Congress passed the 2026 farm bill and sent it to President Trump for signature; the bill includes year-round E15 sales, beef labeling, bigger farm loans and pesticide review delays. Soybean futures rebounded on Brazil heat and dry weather, with Jan soybeans at $12.67½, down 27¾ cents on the day, while Mar corn closed at $4.42¾, down 6 cents. A 2027 crop-insurance decision tool was released to help farmers balance coverage costs and revenue risks.",
+    "money": "Key numbers: $755 million in improper crop-insurance payments in 2025; Jan soybean meal $338.90, down $7.90; Jan soybean oil 57.85 cents per pound.",
+    "watch": "What to watch: Senate hurdles to higher-ethanol gasoline sales and any new fertilizer-reporting rules in the farm bill.",
+    "briefedAt": "2026-12-23T15:03:38.277Z"
+  }
+]
