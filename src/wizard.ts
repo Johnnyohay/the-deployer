@@ -477,6 +477,9 @@ if (phase === "build" || phase === "all") {
       series: series.map((x) => ({ id: slug(x.name).slice(0, 40) || x.code.toLowerCase(), name: x.name, unit: x.unit, ...(x.theme ? { theme: x.theme } : {}), why: x.why, better: x.better, source: { kind: "fred", code: x.code } })),
     }, { lineWidth: 0 }));
   await writeFile("data/companies.json", JSON.stringify(st.entities ?? [], null, 2) + "\n");
+  // Every source the draft checked, so the subject's sources can be changed after it's built
+  // (deployer hub sources <id> --keep f0,y1,d2).
+  await writeFile("topic/candidates.json", JSON.stringify(cand) + "\n");
   // Check what was written against the pack schema before anything runs on it.
   await loadTopic();
   await loadSources();

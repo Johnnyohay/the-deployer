@@ -169,6 +169,7 @@ footer.site{margin:64px 0 40px;color:var(--muted);font-size:13px;display:flex;ga
 .opts button.on::before{content:"✓ "}
 .more-text{margin:4px 0 12px;border-top:1px solid var(--line);padding-top:10px}
 .more-text summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:14px;margin-bottom:8px}
+.srcdlg{border:0;border-radius:14px;padding:20px;max-width:640px;width:calc(100% - 32px);max-height:85vh;overflow:auto}.srcdlg::backdrop{background:rgba(0,0,0,.35)}.srcdlg .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}button.lnk{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:none}button.lnk:hover{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -246,7 +247,7 @@ footer.site{margin:64px 0 40px;color:var(--muted);font-size:13px;display:flex;ga
       </div>
       <div class="pane" data-pane="2">
         <h5>What should it read?</h5>
-        <p class="hint">Tap the kinds of sources you like. You'll still see and choose every source before it's built.</p>
+        <p class="hint">Tap the kinds of sources you like. It's built straight away with the sources that carry the most news; you can change them after.</p>
         <div class="q"><b>Kinds of sources</b><div class="opts" data-group="kinds">
           <button type="button" class="on">News sites</button><button type="button" class="on">Expert analysis and newsletters</button><button type="button">Research and reports</button><button type="button" class="on">YouTube explainers</button><button type="button">Official and government data</button><button type="button">Company announcements</button></div></div>
         <div class="q"><b>Tone</b><div class="opts one" data-group="tone">
@@ -285,6 +286,17 @@ if(location.hash==="#owner"){const m=me();m.owner=true;saveMe(m);history.replace
 const isMine=s=>{const m=me();return m.subjects.includes(s.id)||(m.owner&&!s.web);};
 
 /* ---------- Subjects ---------- */
+// The request (from this browser) a subject was built from: its key lets this browser change it.
+const reqOf=id=>me().requests.find(r=>r.subject===id&&r.key);
+document.addEventListener("click",async e=>{
+  const b=e.target.closest("[data-src]"); if(!b)return;
+  const r=reqOf(b.dataset.src); if(!r)return;
+  let d=$("#srcdlg"); if(!d){d=document.createElement("dialog");d.id="srcdlg";d.className="srcdlg";document.body.appendChild(d);}
+  d.innerHTML=`<div class="hd"><b>Sources for ${esc(b.closest(".card")?.querySelector("h4")?.textContent||r.subject)}</b><button class="btn ghost" data-x>Close</button></div><p class="status"><span class="spin"></span>Loading…</p>`;
+  d.querySelector("[data-x]").onclick=()=>d.close(); d.showModal();
+  const st=await gh(`${HUB.repo}/contents/${HUB.dir?HUB.dir+"/":""}requests/${r.rid}.json?ref=main`,"application/vnd.github.raw+json").catch(()=>null);
+  d.querySelector(".status").outerHTML=st?.proposal?pickForm(r.rid,st.proposal):`<p class="status">Couldn't load its sources. Try again in a minute.</p>`;
+});
 function card(s,i){
   const L=s.lessons||{}, fresh=s.updatedAt&&Date.now()-Date.parse(s.updatedAt)<26*36e5, owner=me().owner&&!s.web;
   return `<article class="card" style="--c:${colorOf(i)};--i:${i}">
@@ -294,7 +306,7 @@ function card(s,i){
     <div class="chips"><span class="chip">${s.stories} stories</span><span class="chip">${s.themes} themes</span>${L.total?`<span class="chip">${L.written}/${L.total} lessons</span>`:""}${s.documents?`<span class="chip">${s.documents} document${s.documents===1?"":"s"}</span>`:""}</div>
     <div class="foot">
       <span class="fresh"><span class="dot ${fresh&&s.daily!==false?"live":""}"></span>${s.daily===false?"Not refreshed daily yet":s.updatedAt?`Updated ${esc(ago(s.updatedAt))}`:"First refresh running"}</span>
-      <span class="acts"><a href="${esc(s.id)}/learn.html">Learn</a><a href="${esc(s.id)}/app/">Ask</a>
+      <span class="acts">${reqOf(s.id)?`<button class="lnk" data-src="${esc(s.id)}">Sources</button>`:""}<a href="${esc(s.id)}/learn.html">Learn</a><a href="${esc(s.id)}/app/">Ask</a>
         ${owner&&HUB.repo?`<details class="more"><summary aria-label="More">•••</summary><div>
           <a href="${esc(issueUrl("2-change.yml",`Change: ${s.name}`,{subject:s.id}))}" target="_blank" rel="noopener">Change it</a>
           <a class="del" href="${esc(issueUrl("4-remove.yml",`Remove: ${s.name}`,{subject:s.id}))}" target="_blank" rel="noopener">Remove</a></div></details>`:""}</span>
@@ -314,15 +326,15 @@ document.addEventListener("click",e=>{$$("details.more[open]").forEach(d=>{if(!d
 /* ---------- The pipeline ---------- */
 const STEPS=[
   {lbl:"Request",sub:"You describe what to learn"},
-  {lbl:"Draft",sub:"Themes and sources, checked against this week's news · ~1 min"},
-  {lbl:"Your turn",sub:"Keep the sources you want, then Build",you:true},
-  {lbl:"Build",sub:"Written from your choices · ~1 min"},
-  {lbl:"Live",sub:"On the hub; sign in to refresh it every morning"},
+  {lbl:"Draft",sub:"Themes and sources, checked against this week's news"},
+  {lbl:"Build",sub:"Built with the best sources and this week's news"},
+  {lbl:"Live",sub:"On the hub; change its sources any time"},
 ];
+const LAST=STEPS.length-1;
 function pipeline(at,{fail=false}={}){
-  const pct=Math.min(at,4)/4*100;
+  const pct=Math.min(at,LAST)/LAST*100;
   return `<div class="steps"><div class="track"><i style="--p:${pct}%"></i></div>${STEPS.map((s,i)=>{
-    const cls=i<at||at>=4?"done":i===at?(fail?"fail":"now"):"";
+    const cls=i<at||at>=LAST?"done":i===at?(fail?"fail":"now"):"";
     return `<div class="step ${cls} ${s.you?"you":""}"><div class="node">${cls==="done"?"✓":fail&&i===at?"!":i+1}</div><div class="lbl">${s.lbl}</div><div class="sub">${s.sub}</div></div>`;
   }).join("")}</div>`;
 }
@@ -330,9 +342,9 @@ function pipeline(at,{fail=false}={}){
 /* Looping demo of the process */
 let demoAt=0;
 function demo(){
-  const notes=["You describe what you want to learn. No account needed.","The Deployer drafts the subject and checks every source it finds.","You see its sources here: keep the ones you want, press Build.","The subject is written from your choices.","It's live. Sign in with Google once to have it refreshed every morning."];
+  const notes=["You describe what you want to learn. No account needed.","The Deployer drafts the subject and checks every source it finds.","It's built at once with the sources that carry the most news.","It's live. Change its sources any time from its card."];
   $("#demo").innerHTML=`<div class="hd"><b>${notes[demoAt]}</b></div>${pipeline(demoAt)}`;
-  demoAt=(demoAt+1)%5;
+  demoAt=(demoAt+1)%STEPS.length;
 }
 
 /* ---------- Live progress ---------- */
@@ -348,7 +360,7 @@ async function gh(path,accept="application/vnd.github+json"){
   const body=accept.includes("raw")?JSON.parse(await r.text()):await r.json();
   etags[path]=r.headers.get("etag"); cache[path]=body; return body;
 }
-const WEB_AT={draft:1,choose:2,build:3,live:4,failed:-1};
+const WEB_AT={draft:1,choose:1,build:2,live:3,failed:-1};
 let web=[],issues=[],timer=null,limited=false,lastIssues=0;
 
 /* Requests from this browser, through the hub's relay. */
@@ -358,6 +370,8 @@ async function pollWeb(){
     // The API is current (raw files are cached for minutes); unchanged answers (304) don't count
     // toward its 60 an hour, and a request changes only 4 times.
     const st=await gh(`${HUB.repo}/contents/${HUB.dir?HUB.dir+"/":""}requests/${r.rid}.json?ref=main`,"application/vnd.github.raw+json").catch(e=>{if(e.message==="limit")limited=true;return undefined;});
+    // Changing sources: live again only after the job has said "build".
+    if(st&&r.changing){if(st.stage==="build")r.sawBuild=true;if(st.stage==="live"&&!r.sawBuild){st.stage="build";}else if(st.stage==="live"){r.changing=false;r.sawBuild=false;changed=true;}}
     // Built is not yet published: wait until the subject's page answers before calling it live.
     if(st&&st.stage==="live"&&st.subject&&!r.published){
       const up=await fetch(`${st.subject}/api/v1/all.json?t=${Date.now()}`,{method:"HEAD",cache:"no-store"}).then(x=>x.ok).catch(()=>false);
@@ -407,7 +421,7 @@ function pickForm(rid,md){
   const groups=checklist(md);
   if(!groups.length)return`<p class="status">No sources were found for this one. Try describing it differently.</p>`;
   return`<form class="pick" data-rid="${esc(rid)}">${groups.map(g=>`<div><h6>${esc(g.name)}</h6>${g.items.map(i=>`<label><input type="checkbox" value="${esc(i.key)}" ${i.on?"checked":""}><span>${esc(i.name)}${i.detail?`<small>${esc(i.detail)}</small>`:""}</span></label>`).join("")}</div>`).join("")}
-    <div class="pick-foot"><button class="btn primary" type="submit">Build it →</button><span class="meta">About a minute. You can leave this page; it keeps going.</span></div></form>`;
+    <div class="pick-foot"><button class="btn primary" type="submit">Save sources →</button><span class="meta">About a minute, with this week's news from them.</span></div></form>`;
 }
 async function relay(path,body){
   const r=await fetch(HUB.relay.replace(/\/$/,"")+path,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)});
@@ -420,11 +434,10 @@ document.addEventListener("submit",async e=>{
   const r=me().requests.find(x=>x.rid===f.dataset.rid); if(!r)return;
   const keep=[...f.querySelectorAll("input:checked")].map(i=>i.value);
   if(!keep.length){alert("Keep at least one source.");return;}
-  const btn=f.querySelector("button"); btn.disabled=true; btn.textContent="Starting…";
-  try{ await relay("/build",{rid:r.rid,key:r.key,keep}); const m=me(); m.requests.find(x=>x.rid===r.rid).building=Date.now(); saveMe(m);
-    // Show it at once: the list on screen is redrawn from `web`, so mark it there too.
-    web.forEach(w=>{if(w.r.rid===r.rid)w.r.building=Date.now();}); renderProgress(); setTimeout(poll,8000); }
-  catch(err){ btn.disabled=false; btn.textContent="Build it →"; alert(err.message); }
+  const btn=f.querySelector("button"); btn.disabled=true; btn.textContent="Saving…";
+  try{ await relay("/build",{rid:r.rid,key:r.key,keep}); const m=me(); Object.assign(m.requests.find(x=>x.rid===r.rid),{changing:true,sawBuild:false,done:null,failed:false,at:Date.now(),title:`New sources: ${r.title.replace(/^New sources: /,"")}`}); saveMe(m);
+    $("#srcdlg")?.close(); poll(); }
+  catch(err){ btn.disabled=false; btn.textContent="Save sources →"; alert(err.message); }
 });
 
 /* Google sign-in turns on the morning refresh of a subject added from this browser. */
@@ -441,32 +454,29 @@ async function googleButton(el,r){
   google.accounts.id.renderButton(el,{theme:"outline",size:"large",text:"continue_with",shape:"pill"});
 }
 
-const STATUS=["Sending your request…","Drafting the subject and checking sources… about a minute","Your turn: keep the sources you want, then press Build.","Building your subject… about a minute","Done: it's on the hub."];
+const STATUS=["Sending your request…","Drafting your subject, checking its sources and building it with this week's news… about 2 minutes","Updating its sources and this week's news… about a minute","Done: it's on the hub."];
 function renderProgress(){
   const items=[];
   for(const {r,st} of web){
-    const building=r.building&&(!st||st.stage==="choose"||st.stage==="build");
-    const at=building?3:st?WEB_AT[st.stage]??1:Date.now()-r.at<5*6e4?0:1;
-    items.push({title:r.title,since:new Date(r.at).toISOString(),at:at<0?(st.subject?3:1):at,fail:at<0,r,st});
+    const at=st?WEB_AT[st.stage]??1:Date.now()-r.at<15e3?0:1;
+    items.push({title:r.title,since:new Date(r.at).toISOString(),at:at<0?1:at,fail:at<0,r,st});
   }
   for(const t of issues)if(t.at>=0)items.push({title:t.issue.title.replace(/^Learn:\s*/i,""),at:t.at,fail:t.fail,since:t.issue.created_at,url:t.issue.html_url});
   $("#progress-sec").hidden=!items.length;
   $("#progress").innerHTML=items.map((t,n)=>{
     const action=t.url?(t.at===2?`<a class="btn primary" href="${esc(t.url)}" target="_blank" rel="noopener">Choose sources →</a>`:`<a class="btn ghost" href="${esc(t.url)}" target="_blank" rel="noopener">Open on GitHub</a>`)
-      :t.at===4&&t.st?.subject?`<a class="btn primary" href="${esc(t.st.subject)}/">Open it →</a>`:t.r&&t.at!==2?`<button class="btn ghost" data-forget="${esc(t.r.rid)}">Hide</button>`:"";
+      :t.at===LAST&&t.st?.subject?`<a class="btn primary" href="${esc(t.st.subject)}/">Open it →</a>`:t.r?`<button class="btn ghost" data-forget="${esc(t.r.rid)}">Hide</button>`:"";
     const msg=t.fail?"Something went wrong on this one. Try again, maybe described a little differently.":t.st?.publishing?"Built, with this week's news. Putting it on the hub… under a minute":STATUS[t.at];
-    const extra=t.r&&t.at===2&&t.st?.proposal?pickForm(t.r.rid,t.st.proposal)
-      :t.r&&t.at===4&&!t.r.daily&&!t.st?.daily?`<div class="daily"><p><b>Refresh it every morning?</b> Sign in with Google to turn on its daily run. Until then it keeps this week's news.</p><div data-g="${n}"></div></div>`
-      :t.r&&t.at===4?`<div class="daily"><p>✓ Refreshed every morning.</p></div>`:"";
+    const extra=t.r&&t.at===LAST&&!t.r.daily&&!t.st?.daily?`<div class="daily"><p><b>Refresh it every morning?</b> Sign in with Google to turn on its daily run. Until then it keeps this week's news.</p><div data-g="${n}"></div></div>`
+      :t.r&&t.at===LAST?`<div class="daily"><p>✓ Refreshed every morning.</p></div>`:"";
     return `<div class="flow"><div class="hd"><b>${esc(t.title)}</b><span class="when">started ${esc(ago(t.since))}</span>${action}</div>${pipeline(t.at,{fail:t.fail})}
-      <p class="status">${t.at===1||t.at===3||t.at===0?'<span class="spin"></span>':""}${esc(msg)}${limited?" (Live status paused for a moment: GitHub's hourly limit. It resumes on its own.)":""}</p>${extra}</div>`;
+      <p class="status">${t.at<LAST&&!t.fail?'<span class="spin"></span>':""}${esc(msg)}${limited?" (Live status paused for a moment: GitHub's hourly limit. It resumes on its own.)":""}</p>${extra}</div>`;
   }).join("");
   items.forEach((t,n)=>{const el=$(`[data-g="${n}"]`);if(el)googleButton(el,t.r).catch(()=>{el.textContent="Couldn't load Google sign-in.";});});
   $$("[data-forget]").forEach(b=>b.onclick=()=>{const m=me();m.requests=m.requests.filter(x=>x.rid!==b.dataset.forget);saveMe(m);web=web.filter(w=>w.r.rid!==b.dataset.forget);renderProgress();});
   $("#how-sec").hidden=items.length>0;
   clearTimeout(timer);
-  if(items.some(t=>(t.at<4&&t.at!==2&&!t.fail)))timer=setTimeout(poll,web.some(w=>!w.st)?12000:5000);
-  else if(items.some(t=>t.at===2&&t.url))timer=setTimeout(poll,20000);
+  if(items.some(t=>t.at<LAST&&!t.fail))timer=setTimeout(poll,5000);
 }
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)poll();});
 

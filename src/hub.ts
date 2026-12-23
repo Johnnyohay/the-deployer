@@ -135,6 +135,44 @@ async function choose() {
   await writeFile(opt("out") ?? "choices.md", out);
 }
 
+/**
+ * Changes a built subject's sources: keeps only the checked sources in --keep (f0,y1,d2: their
+ * checklist ids) and rewrites sources.yaml, videos.yaml and series.yaml from topic/candidates.json.
+ */
+async function sources() {
+  const id = args.find((a) => !a.startsWith("--") && a !== opt("keep")) ?? fail("Which subject? deployer hub sources <id> --keep f0,y1,d2");
+  const dir = path.join(SUBJECTS, slug(id!));
+  const file = path.join(dir, "topic", "candidates.json");
+  if (!existsSync(file)) fail(`${id} has no list of checked sources (topic/candidates.json): it was built before sources could be changed.`);
+  const keep = new Set((opt("keep") ?? "").split(",").map((k) => k.trim()).filter(Boolean));
+  const cand = JSON.parse(await readFile(file, "utf8")) as { feeds: { feed: unknown; kind: string }[]; channels: { name: string; id: string; topic: string }[]; series: { name: string; code: string; unit: string; theme?: string; why: string; better: string }[] };
+  let feeds = cand.feeds.filter((_, i) => keep.has(`f${i}`)).map((c) => c.feed);
+  if (!feeds.length) feeds = cand.feeds.filter((c) => c.kind === "theme search").map((c) => c.feed);
+  const channels = cand.channels.filter((_, i) => keep.has(`y${i}`));
+  const series = cand.series.filter((_, i) => keep.has(`d${i}`));
+  const header = (what: string) => `# ${what}\n# Chosen on the hub page; change them there.\n\n`;
+  const topic = path.join(dir, "topic");
+  await writeFile(path.join(topic, "sources.yaml"), header("Where the news comes from (RSS/Atom feeds and Google News searches)") + stringify({ feeds }, { lineWidth: 0 }));
+  const vfile = path.join(topic, "videos.yaml");
+  if (channels.length) {
+    const old = existsSync(vfile) ? parse(await readFile(vfile, "utf8")) ?? {} : {};
+    await writeFile(vfile, header("YouTube channels for the Watch tab (topic = a theme id)") + stringify({ keepDays: 60, maxVideos: 400, match: {}, ...old, channels }, { lineWidth: 0 }));
+  } else await rm(vfile, { force: true });
+  const sfile = path.join(topic, "series.yaml");
+  if (series.length)
+    await writeFile(sfile, header("The numbers on the Data tab: public data series, refreshed daily") + stringify({
+      series: series.map((x) => ({ id: slug(x.name).slice(0, 40) || x.code.toLowerCase(), name: x.name, unit: x.unit, ...(x.theme ? { theme: x.theme } : {}), why: x.why, better: x.better, source: { kind: "fred", code: x.code } })),
+    }, { lineWidth: 0 }));
+  else await rm(sfile, { force: true });
+  // The Watch tab follows whether there are channels.
+  const sitef = path.join(topic, "site.yaml");
+  const site = parse(await readFile(sitef, "utf8")) ?? {};
+  const desks = ((site.desks ?? []) as { id: string }[]).filter((d) => d.id !== "videos");
+  if (channels.length) desks.splice(1, 0, { id: "videos", label: "Watch", page: "videos.html", enabled: true } as never);
+  await writeFile(sitef, stringify({ ...site, desks }, { lineWidth: 0 }));
+  console.log(`${id}: ${feeds.length} news sources, ${channels.length} YouTube channels, ${series.length} data series.`);
+}
+
 async function remove() {
   const id = args.find((a) => !a.startsWith("--")) ?? fail("Which subject? deployer hub remove <id>");
   const dir = path.join(SUBJECTS, slug(id!));
@@ -242,6 +280,9 @@ switch (command) {
   case "choose":
     await choose();
     break;
+  case "sources":
+    await sources();
+    break;
   case "remove":
     await remove();
     break;
@@ -252,6 +293,6 @@ switch (command) {
     await init();
     break;
   default:
-    console.log("Usage: deployer hub list | init | propose --from-file <request> | build-subject <id> [--choose <checklist>] | remove <id> | site");
+    console.log("Usage: deployer hub list | init | propose --from-file <request> | build-subject <id> [--choose <checklist>] | sources <id> --keep f0,y1 | remove <id> | site");
     process.exit(command ? 1 : 0);
 }

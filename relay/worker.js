@@ -98,7 +98,9 @@ export default {
     if (pathname === "/build") {
       const status = await ownRequest(env, body.rid, body.key);
       if (!status) return reply(headers, 403, { error: "This request isn't yours, or it doesn't exist." });
-      if (status.built) return reply(headers, 200, { ok: true, already: true }); // a second click: already building
+      // A subject is built straight after its draft; this changes its sources afterwards.
+      // One change at a time: a second click within a minute is the same change.
+      if (status.built && Date.now() - status.built < 60000) return reply(headers, 200, { ok: true, already: true });
       await setReq(env, body.rid, { built: Date.now() });
       const keep = (Array.isArray(body.keep) ? body.keep : []).filter((k) => /^[a-z]\d{1,3}$/.test(k)).slice(0, 200);
       const res = await enqueue(env, "web-build", { rid: body.rid, hub: status.hub, keep: keep.join(",") });
@@ -108,7 +110,7 @@ export default {
     if (pathname === "/daily") {
       if (!env.GOOGLE_CLIENT_ID) return reply(headers, 503, { error: "Google sign-in isn't set up on this hub yet." });
       const status = await ownRequest(env, body.rid, body.key);
-      if (!status || !status.built || !/^[a-z0-9-]{1,60}$/.test(body.subject || "")) return reply(headers, 403, { error: "This subject isn't yours, or it isn't built yet." });
+      if (!status || !/^[a-z0-9-]{1,60}$/.test(body.subject || "")) return reply(headers, 403, { error: "This subject isn't yours, or it isn't built yet." });
       // Google checks the sign-in token; we only accept tokens issued for this hub.
       const res = await fetch(`https://oauth2.googleapis.com/tokeninfo?id_token=${encodeURIComponent(body.credential || "")}`);
       const info = res.ok ? await res.json() : null;

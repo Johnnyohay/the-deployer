@@ -201,21 +201,59 @@ jobs:
       - name: "Phases 1-2: draft the subject, find and check its sources"
         id: propose
         run: deployer hub propose --from-file "$RUNNER_TEMP/request.md" --issue "web-$RID" --owner "${{ github.repository_owner }}"
-      - name: Save the proposal
+      # No choosing step: it's built at once with the sources the draft recommends (those that
+      # caught news this week). The owner can change them on the hub page afterwards.
+      - name: "Phase 3: build it, with this week's news"
+        id: build
+        if: steps.propose.outcome == 'success'
+        run: |
+          ID=$(cat subject-id.txt); echo "id=$ID" >> "$GITHUB_OUTPUT"
+          deployer hub build-subject "$ID"
+          rm -f setup-report.md
+          echo '{"web": true, "daily": false}' > "subjects/$ID/topic/owner.json"
+          # News, videos and numbers at the same time.
+          pids=()
+          [ -f "subjects/$ID/topic/videos.yaml" ] && { deployer videos --pack "subjects/$ID" > "$RUNNER_TEMP/videos.log" 2>&1 || echo "::warning::Videos failed"; } & pids+=($!)
+          [ -f "subjects/$ID/topic/series.yaml" ] && { deployer series --pack "subjects/$ID" > "$RUNNER_TEMP/series.log" 2>&1 || echo "::warning::Numbers failed"; } & pids+=($!)
+          LOOKBACK_DAYS=7 deployer collect --pack "subjects/$ID"
+          wait "${pids[@]}" || true
+          deployer library --pack "subjects/$ID" --from-file "$RUNNER_TEMP/request.md" > /dev/null 2>&1 || true
+          rm -f "subjects/$ID/library-report.md"
+      - name: Save the subject
+        id: save
         if: always()
         run: |
-          if [ "${{ steps.propose.outcome }}" = success ] && [ -f subject-id.txt ]; then
-            jq --arg id "$(cat subject-id.txt)" --rawfile p proposal.md '.stage = "choose" | .subject = $id | .proposal = $p' "requests/$RID.json" > "$RUNNER_TEMP/s.json"
+          if [ "${{ steps.build.outcome }}" = success ]; then
+            jq --arg id "$(cat subject-id.txt)" --rawfile p proposal.md '.stage = "live" | .subject = $id | .proposal = $p' "requests/$RID.json" > "$RUNNER_TEMP/s.json"
+            echo "live=true" >> "$GITHUB_OUTPUT"
           else
             jq '.stage = "failed"' "requests/$RID.json" > "$RUNNER_TEMP/s.json"
             rm -rf subjects/.new-*   # a draft that didn't finish
+            [ -f subject-id.txt ] && rm -rf "subjects/$(cat subject-id.txt)"
           fi
           mv "$RUNNER_TEMP/s.json" "requests/$RID.json"
           git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
           git add -A subjects requests
-          git diff --cached --quiet || git commit -q -m "Proposal for web request $RID"
+          git diff --cached --quiet || git commit -q -m "Build web request $RID"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
+          # The AI's writing (theme briefs, lessons) follows in its own run.
+          if [ "${{ steps.build.outcome }}" = success ]; then
+            gh workflow run daily.yml --repo "${{ github.repository }}" -f hub="$(basename "$PWD")" -f subject="$(cat subject-id.txt)" -f phase=write
+          fi
+    outputs:
+      live: ${{ steps.save.outputs.live }}
 
+  # Straight after the build, in the same run.
+  web-learn-publish:
+    needs: web-learn
+    if: always() && needs.web-learn.outputs.live == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/publish.yml
+
+  # Changing a built subject's sources from the hub page.
   web-build:
     defaults:
       run:
@@ -230,65 +268,54 @@ jobs:
       KEEP: ${{ github.event.client_payload.keep }}
     steps:
       - uses: actions/checkout@v4
-      - name: Which subject, and is it still waiting?
+      - name: Which subject?
         id: which
         run: |
           [[ "$RID" =~ ^[a-f0-9]{16}$ ]] && [[ "$KEEP" =~ ^[a-z0-9,]*$ ]] || { echo "::error::Bad request"; exit 1; }
           id=$(jq -r '.subject // empty' "requests/$RID.json")
-          stage=$(jq -r '.stage' "requests/$RID.json")
+          [ -n "$id" ] && [ -f "subjects/$id/topic/candidates.json" ] || { echo "::error::No built subject with changeable sources for $RID"; exit 1; }
           echo "id=$id" >> "$GITHUB_OUTPUT"
-          if [ "$stage" = choose ] && [ -n "$id" ] && [ -f "subjects/$id/topic/setup.json" ]; then echo "waiting=true" >> "$GITHUB_OUTPUT"; else echo "waiting=false" >> "$GITHUB_OUTPUT"; fi
-      - name: Say it's building
-        if: steps.which.outputs.waiting == 'true'
-        run: |
           jq '.stage = "build"' "requests/$RID.json" > "$RUNNER_TEMP/s.json" && mv "$RUNNER_TEMP/s.json" "requests/$RID.json"
           git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
-          git add requests && git commit -q -m "Building web request $RID"
+          git add requests && git commit -q -m "Changing the sources of $id"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
-      - if: steps.which.outputs.waiting == 'true'
-        uses: ./.github/actions/setup
+      - uses: ./.github/actions/setup
         with:
           ai: "false"
-      - name: "Phase 3: build the subject from the chosen sources"
+      - name: New sources, and this week's news from them
         id: build
-        if: steps.which.outputs.waiting == 'true'
         env:
           ID: ${{ steps.which.outputs.id }}
         run: |
-          # The checklist the draft proposed is kept with the request (the subject's copy isn't saved).
-          [ -f "subjects/$ID/proposal.md" ] || jq -r .proposal "requests/$RID.json" > "subjects/$ID/proposal.md"
+          deployer hub sources "$ID" --keep "$KEEP"
+          # The checklist on the hub page shows what's ticked now.
+          jq -r .proposal "requests/$RID.json" > "subjects/$ID/proposal.md"
           deployer hub choose "$ID" --keep "$KEEP" --out "$RUNNER_TEMP/choices.md"
-          deployer hub build-subject "$ID" --choose "$RUNNER_TEMP/choices.md"
-          deployer library --pack "subjects/$ID" --from-file "requests/$RID.md" || echo "::warning::Couldn't add the documents"
-          rm -f setup-report.md "subjects/$ID/library-report.md"
-          # Added from the web: its morning refresh starts once its owner signs in with Google.
-          echo '{"web": true, "daily": false}' > "subjects/$ID/topic/owner.json"
-          # This week's news, videos and numbers now, in this job (no separate run to wait for).
+          rm -f "subjects/$ID/proposal.md"
+          pids=()
+          [ -f "subjects/$ID/topic/videos.yaml" ] && { deployer videos --pack "subjects/$ID" > /dev/null 2>&1 || echo "::warning::Videos failed"; } & pids+=($!)
+          [ -f "subjects/$ID/topic/series.yaml" ] && { deployer series --pack "subjects/$ID" > /dev/null 2>&1 || echo "::warning::Numbers failed"; } & pids+=($!)
           LOOKBACK_DAYS=7 deployer collect --pack "subjects/$ID"
-          [ -f "subjects/$ID/topic/videos.yaml" ] && { deployer videos --pack "subjects/$ID" || echo "::warning::Videos failed"; }
-          [ -f "subjects/$ID/topic/series.yaml" ] && { deployer series --pack "subjects/$ID" || echo "::warning::Numbers failed"; }
-          true
+          wait "${pids[@]}" || true
       - name: Save the subject
         id: save
-        if: steps.which.outputs.waiting == 'true' && always()
+        if: always()
         env:
           ID: ${{ steps.which.outputs.id }}
         run: |
-          stage=$([ "${{ steps.build.outcome }}" = success ] && echo live || echo failed)
-          # A second Build click can start a second run; it must not mark a finished subject failed.
-          git fetch -q origin main
-          if [ "$stage" = failed ] && [ "$(git show origin/main:"requests/$RID.json" | jq -r .stage)" = live ]; then echo "Already built by another run."; exit 0; fi
           git checkout -- "requests/$RID.json" 2>/dev/null || true
-          jq --arg s "$stage" '.stage = $s' "requests/$RID.json" > "$RUNNER_TEMP/s.json" && mv "$RUNNER_TEMP/s.json" "requests/$RID.json"
+          if [ "${{ steps.build.outcome }}" = success ]; then
+            jq --rawfile p "$RUNNER_TEMP/choices.md" '.stage = "live" | .proposal = $p' "requests/$RID.json" > "$RUNNER_TEMP/s.json"
+            echo "live=true" >> "$GITHUB_OUTPUT"
+          else
+            jq '.stage = "live" | .sourcesFailed = true' "requests/$RID.json" > "$RUNNER_TEMP/s.json"
+            git checkout -- "subjects/$ID" 2>/dev/null || true
+          fi
+          mv "$RUNNER_TEMP/s.json" "requests/$RID.json"
           git config user.name "deployer bot"; git config user.email "actions@users.noreply.github.com"
           git add -A subjects requests
-          git diff --cached --quiet || git commit -q -m "Build $ID (web request $RID)"
+          git diff --cached --quiet || git commit -q -m "New sources for $ID (web request $RID)"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
-          # The news is in already: the next job publishes it; the AI's writing (lessons, theme briefs) follows.
-          if [ "$stage" = live ]; then
-            echo "live=true" >> "$GITHUB_OUTPUT"
-            gh workflow run daily.yml --repo "${{ github.repository }}" -f hub="$(basename "$PWD")" -f subject="$ID" -f phase=write
-          fi
 
   # Straight after the build, in the same run: no second run to start and wait for.
   web-publish:
