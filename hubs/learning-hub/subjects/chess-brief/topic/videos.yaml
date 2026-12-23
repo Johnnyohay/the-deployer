@@ -1,0 +1,23 @@
+# YouTube channels for the Watch tab (topic = a theme id)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+keepDays: 60
+maxVideos: 400
+channels:
+  - name: Chess.com
+    id: UCXuU9AyEyTVQbckeEJox-6A
+    topic: topplayers
+  - name: GothamChess
+    id: UCQHX6ViZmPsWiYSFAyS0a3Q
+    topic: topplayers
+  - name: Hanging Pawns
+    id: UCkJdvwRC-oGPhRHW_XPNokg
+    topic: openingtheory
+  - name: ChessNetwork
+    id: UCCDOQrpqLqKVcTCKzqarxLg
+    topic: topplayers
+  - name: GM Hikaru Nakamura
+    id: UC57kv9u2zRWk6n8sTrhgIUg
+    topic: topplayers
+match: {}

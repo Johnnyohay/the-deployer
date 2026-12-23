@@ -1,0 +1,55 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: FIDE Official
+    url: https://www.fide.com/rss
+    tier: primary
+  - name: ChessBase News
+    url: https://en.chessbase.com/feed/
+    tier: news
+  - name: Chess.com News
+    googleNews: site:chess.com ("Magnus Carlsen" OR "Candidates Tournament" OR "Ruy Lopez" OR "Ju Wenjun" OR "World Junior Championship" OR Stockfish)
+    tier: news
+    lang: en-US
+  - name: Chess.com Opening Explorer
+    googleNews: site:chess.com ("Magnus Carlsen" OR "Candidates Tournament" OR "Ruy Lopez" OR "Ju Wenjun" OR "World Junior Championship" OR Stockfish)
+    tier: research
+    lang: en-US
+  - name: Chess.com Blog
+    googleNews: site:chess.com ("Magnus Carlsen" OR "Candidates Tournament" OR "Ruy Lopez" OR "Ju Wenjun" OR "World Junior Championship" OR Stockfish)
+    tier: news
+    lang: en-US
+  - name: "Google News: Top Players"
+    googleNews: '"Magnus Carlsen" OR "Hikaru Nakamura" OR "Ding Liren" OR "Alireza Firouzja" OR "Fabiano Caruana"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Major Tournaments"
+    googleNews: '"Candidates Tournament" OR "World Chess Championship" OR "Tata Steel Masters" OR "Norway Chess" OR "Sinquefield Cup"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Opening Theory"
+    googleNews: '"Ruy Lopez" OR "Sicilian Najdorf" OR Caro-Kann OR "King’s Indian Defense" OR "Grünfeld Defense"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Women’s Chess"
+    googleNews: "\"Ju Wenjun\" OR \"Hou Yifan\" OR \"Aleksandra Goryachkina\" OR \"Koneru Humpy\" OR \"Women's World Championship\""
+    tier: news
+    lang: en-US
+  - name: "Google News: Junior & Youth"
+    googleNews: '"World Junior Championship" OR "FIDE World Youth" OR "Gukesh Dommaraju" OR "Nodirbek Abdusattorov" OR "Praggnanandhaa Rameshbabu"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Engine & Computer News"
+    googleNews: Stockfish OR "Leela Chess Zero" OR AlphaZero OR "Komodo Dragon" OR Houdini
+    tier: news
+    lang: en-US
+  - name: "Google News: Chess Tech & Online Platforms"
+    googleNews: Chess.com OR Lichess OR Chessable OR "Play Magnus" OR "Tactical Trainer"
+    tier: news
+    lang: en-US
+  - name: "Google News: Rules, Fair Play & Cheating"
+    googleNews: '"fair play investigation" OR "chess.com ban" OR "over-the-board cheating" OR "FIDE anti-cheating" OR "Hans Niemann"'
+    tier: news
+    lang: en-US

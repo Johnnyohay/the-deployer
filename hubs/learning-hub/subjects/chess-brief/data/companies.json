@@ -1,0 +1,299 @@
+[
+  {
+    "id": "magnus-carlsen",
+    "name": "Magnus Carlsen",
+    "kind": "player",
+    "type": "Player",
+    "sectors": [
+      "topplayers"
+    ],
+    "about": "World number-one and five-time classical champion whose games set the standard for elite play.",
+    "aliases": [
+      "Carlsen"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "hikaru-nakamura",
+    "name": "Hikaru Nakamura",
+    "kind": "player",
+    "type": "Player",
+    "sectors": [
+      "topplayers"
+    ],
+    "about": "Highest-rated online and blitz player whose streams and rapid games are widely followed.",
+    "aliases": [
+      "Naka"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "ding-liren",
+    "name": "Ding Liren",
+    "kind": "player",
+    "type": "Player",
+    "sectors": [
+      "topplayers"
+    ],
+    "about": "Current World Champion whose title win and opening choices are closely tracked by theory hunters.",
+    "aliases": [
+      "Ding"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "alireza-firouzja",
+    "name": "Alireza Firouzja",
+    "kind": "player",
+    "type": "Player",
+    "sectors": [
+      "topplayers"
+    ],
+    "about": "Young super-GM whose rapid rating rise and creative repertoire keep him in every elite preview.",
+    "aliases": [
+      "Firouzja"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "fide-world-championship",
+    "name": "FIDE World Championship",
+    "kind": "tournament",
+    "type": "Tournament",
+    "sectors": [
+      "majortournaments"
+    ],
+    "about": "The biennial match that crowns the undisputed classical world champion and generates the most theory.",
+    "aliases": [
+      "World Championship"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "candidates-tournament",
+    "name": "Candidates Tournament",
+    "kind": "tournament",
+    "type": "Tournament",
+    "sectors": [
+      "majortournaments"
+    ],
+    "about": "Eight-player double round-robin that decides the next world-title challenger and showcases cutting-edge prep.",
+    "aliases": [
+      "Candidates"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "norway-chess",
+    "name": "Norway Chess",
+    "kind": "tournament",
+    "type": "Tournament",
+    "sectors": [
+      "majortournaments"
+    ],
+    "about": "Annual elite invitational mixing classical and Armageddon that attracts the world’s top ten.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "tata-steel-masters",
+    "name": "Tata Steel Masters",
+    "kind": "tournament",
+    "type": "Tournament",
+    "sectors": [
+      "majortournaments"
+    ],
+    "about": "Wijk aan Zee super-tournament whose early-year games heavily influence opening fashion for the season.",
+    "aliases": [
+      "Wijk aan Zee"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "ruy-l-pez",
+    "name": "Ruy López",
+    "kind": "opening",
+    "type": "Opening",
+    "sectors": [
+      "openingtheory"
+    ],
+    "about": "Timeless 1 e4 e5 2 Nf3 Nc6 3 Bb5 complex whose main lines and Marshall Attack remain theoretical battlegrounds.",
+    "aliases": [
+      "Spanish"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "sicilian-najdorf",
+    "name": "Sicilian Najdorf",
+    "kind": "opening",
+    "type": "Opening",
+    "sectors": [
+      "openingtheory"
+    ],
+    "about": "1 e4 c5 2 Nf3 d6 3 d4 cxd4 4 Nxd4 Nf6 5 Nc3 a6, the most analyzed and played response to 1 e4 at elite level.",
+    "aliases": [
+      "Najdorf"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "berlin-defence",
+    "name": "Berlin Defence",
+    "kind": "opening",
+    "type": "Opening",
+    "sectors": [
+      "openingtheory"
+    ],
+    "about": "Ruy López line 3…Nf6 4 0-0 Nxe4 whose endgame structure has shaped world-championship strategy since 2000.",
+    "aliases": [
+      "Berlin Wall"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "ju-wenjun",
+    "name": "Ju Wenjun",
+    "kind": "player",
+    "type": "Player",
+    "sectors": [
+      "womenschess"
+    ],
+    "about": "Four-time Women’s World Champion whose title matches and Chinese-team games are benchmarks for women’s elite chess.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "hou-yifan",
+    "name": "Hou Yifan",
+    "kind": "player",
+    "type": "Player",
+    "sectors": [
+      "womenschess"
+    ],
+    "about": "Former Women’s World Champion and highest-rated woman, whose infrequent appearances still shape women’s opening trends.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "women-s-candidates",
+    "name": "Women’s Candidates",
+    "kind": "tournament",
+    "type": "Tournament",
+    "sectors": [
+      "womenschess",
+      "majortournaments"
+    ],
+    "about": "Qualifier that determines the Women’s World Championship challenger and highlights rising female talent.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "fide-world-junior-championship",
+    "name": "FIDE World Junior Championship",
+    "kind": "tournament",
+    "type": "Tournament",
+    "sectors": [
+      "junioryouth"
+    ],
+    "about": "Official annual FIDE title event for players under 20 that crowns the world junior champion.",
+    "aliases": [
+      "World Junior"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "fide-world-youth-championships",
+    "name": "FIDE World Youth Championships",
+    "kind": "tournament",
+    "type": "Tournament",
+    "sectors": [
+      "junioryouth"
+    ],
+    "about": "Annual FIDE events for U-18, U-16, U-14, U-12 and U-10 boys and girls sections.",
+    "aliases": [
+      "World Youth"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "stockfish",
+    "name": "Stockfish",
+    "kind": "player",
+    "type": "Player",
+    "sectors": [
+      "enginecomputernews"
+    ],
+    "about": "Leading open-source chess engine whose continual updates set the benchmark for top-level analysis.",
+    "aliases": [
+      "SF"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "alphazero",
+    "name": "AlphaZero",
+    "kind": "player",
+    "type": "Player",
+    "sectors": [
+      "enginecomputernews"
+    ],
+    "about": "DeepMind’s neural-network engine whose 2017 self-play games reshaped modern opening theory.",
+    "aliases": [
+      "AZ"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "chess-com",
+    "name": "Chess.com",
+    "kind": "tournament",
+    "type": "Tournament",
+    "sectors": [
+      "chesstechonlineplatforms"
+    ],
+    "about": "Largest online platform hosting Titled Tuesday, Speed Chess Championship and Club features.",
+    "aliases": [
+      "chesscom"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "lichess",
+    "name": "Lichess",
+    "kind": "tournament",
+    "type": "Tournament",
+    "sectors": [
+      "chesstechonlineplatforms"
+    ],
+    "about": "Open-source platform running elite titled arenas and broadcasting major over-the-board events.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "fide-fair-play-commission",
+    "name": "FIDE Fair Play Commission",
+    "kind": "tournament",
+    "type": "Tournament",
+    "sectors": [
+      "rulesfairplaycheating"
+    ],
+    "about": "FIDE body that investigates cheating allegations and enforces anti-cheating regulations.",
+    "aliases": [
+      "FPL"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "anti-cheating-regulations",
+    "name": "Anti-Cheating Regulations",
+    "kind": "opening",
+    "type": "Opening",
+    "sectors": [
+      "rulesfairplaycheating"
+    ],
+    "about": "FIDE rulebook section that defines screening procedures, penalties and appeals for fair-play violations.",
+    "aliases": [],
+    "latest": ""
+  }
+]
