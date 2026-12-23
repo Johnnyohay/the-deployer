@@ -92,7 +92,7 @@ window.GROK = (() => {
     panel = document.createElement("aside");
     panel.className = "gp";
     panel.setAttribute("aria-label", "Answers");
-    panel.innerHTML = `<header><b>${X} Ask</b><span>${esc(document.querySelector(".tbar .brand")?.textContent || "")}</span><button class="gp-x" aria-label="Close">✕</button></header>
+    panel.innerHTML = `<header><b>${X} Ask</b><span>${esc(document.querySelector(".tbar .brand")?.lastChild?.textContent || "")}</span><button class="gp-x" aria-label="Close">✕</button></header>
       <div class="gp-log"></div>
       <form class="gp-f"><input name="q" placeholder="Ask a follow-up…" autocomplete="off"><button aria-label="Send">↑</button></form>
       <div class="gp-foot"><span class="gp-by"></span><a class="gp-grok" href="#">Open in Grok ↗</a></div>`;
