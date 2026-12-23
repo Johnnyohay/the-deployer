@@ -1,0 +1,915 @@
+{
+ "phase": "sources",
+ "description": "### What do you want to follow and learn about?\n\nrenewables\n\n### Who is it for, and what do you want from it?\n\nI am a student, just curious.\n\n### What do you want to be able to do, and where are you starting from?\n\nI'm new to it. I want to understand the basics, track companies and competitors.\n\n### A name for this subject\n\nAndres\n\n### Sources you already read or trust\n\nPrefer: news sites, expert analysis and newsletters, youtube explainers. Write it plain and simple.\n\n### YouTube channels you like\n\n_No response_",
+ "learnGoal": "I'm new to it. I want to understand the basics, track companies and competitors.",
+ "level": "beginner",
+ "owner": "Johnnyohay",
+ "name": "Andres",
+ "o": {
+  "name": "Renewables Brief",
+  "tagline": "Daily headlines on clean energy for curious students",
+  "domain": "renewables, companies and policy",
+  "audience": "a student who wants plain-language updates on renewables and the companies that matter",
+  "vocab": {
+   "theme": "Sector",
+   "themes": "Sectors",
+   "entity": "Company",
+   "entities": "Companies",
+   "state": "Where it stands",
+   "money": "Key numbers",
+   "watch": "What to watch"
+  },
+  "entityKinds": [
+   {
+    "id": "company",
+    "label": "Company",
+    "plural": "Companies"
+   },
+   {
+    "id": "project",
+    "label": "Project",
+    "plural": "Projects"
+   },
+   {
+    "id": "policy",
+    "label": "Policy",
+    "plural": "Policies"
+   }
+  ],
+  "sectors": [
+   {
+    "name": "Solar",
+    "keywords": [
+     "solar",
+     "photovoltaic",
+     "PV",
+     "rooftop solar",
+     "solar farm",
+     "solar panel",
+     "solar module",
+     "solar inverter"
+    ],
+    "soWhat": "Solar is the cheapest new power source in most places, so cost drops and supply-chain news move the whole market."
+   },
+   {
+    "name": "Wind",
+    "keywords": [
+     "wind",
+     "offshore wind",
+     "onshore wind",
+     "wind turbine",
+     "wind farm",
+     "wind blade",
+     "wind tower",
+     "wind gear"
+    ],
+    "soWhat": "Wind projects take years to build, so policy changes and turbine prices affect future supply."
+   },
+   {
+    "name": "Battery storage",
+    "keywords": [
+     "battery",
+     "batteries",
+     "energy storage",
+     "grid battery",
+     "lithium-ion",
+     "flow battery",
+     "storage system",
+     "BESS"
+    ],
+    "soWhat": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition."
+   },
+   {
+    "name": "Green hydrogen",
+    "keywords": [
+     "green hydrogen",
+     "electrolyzer",
+     "hydrogen project",
+     "PEM electrolyzer",
+     "alkaline electrolyzer",
+     "hydrogen pipeline",
+     "hydrogen storage",
+     "power-to-gas"
+    ],
+    "soWhat": "Green hydrogen could replace fossil fuels in steel, shipping and chemicals; early project wins set the leaders."
+   },
+   {
+    "name": "EV charging",
+    "keywords": [
+     "EV charger",
+     "charging station",
+     "electric vehicle charging",
+     "DC fast charger",
+     "Level 2 charger",
+     "charging network",
+     "charge point",
+     "EVSE"
+    ],
+    "soWhat": "More chargers mean more electric cars can be sold; grid upgrades and charger-rollout news show how fast adoption can go."
+   },
+   {
+    "name": "Grid & transmission",
+    "keywords": [
+     "transmission line",
+     "power grid",
+     "interconnector",
+     "grid upgrade",
+     "high-voltage",
+     "substation",
+     "smart grid",
+     "HVDC"
+    ],
+    "soWhat": "New lines are needed to move renewable power from deserts or coasts to cities; delays raise costs for everyone."
+   },
+   {
+    "name": "Policy & subsidies",
+    "keywords": [
+     "IRA",
+     "Inflation Reduction Act",
+     "subsidy",
+     "tax credit",
+     "renewable portfolio standard",
+     "feed-in tariff",
+     "net metering",
+     "clean energy standard"
+    ],
+    "soWhat": "Government money and rules decide which projects get built; changes can shift billions overnight."
+   }
+  ],
+  "storyTypes": [
+   {
+    "name": "Project",
+    "weight": 3,
+    "keywords": [
+     "starts construction",
+     "breaks ground",
+     "online",
+     "commissioned",
+     "inaugurated"
+    ]
+   },
+   {
+    "name": "Deal",
+    "weight": 3,
+    "keywords": [
+     "acquires",
+     "buys",
+     "invests in",
+     "funding round",
+     "raises",
+     "partnership"
+    ]
+   },
+   {
+    "name": "Policy",
+    "weight": 3,
+    "keywords": [
+     "passes",
+     "signed into law",
+     "subsidy",
+     "tax credit",
+     "ban",
+     "mandate"
+    ]
+   },
+   {
+    "name": "Launch",
+    "weight": 2,
+    "keywords": [
+     "unveils",
+     "launches",
+     "releases",
+     "new model",
+     "pilot"
+    ]
+   },
+   {
+    "name": "Earnings",
+    "weight": 2,
+    "keywords": [
+     "earnings",
+     "results",
+     "profit",
+     "loss",
+     "revenue"
+    ]
+   },
+   {
+    "name": "Price",
+    "weight": 2,
+    "keywords": [
+     "price falls",
+     "price rises",
+     "cost drops",
+     "tariff",
+     "auction clears"
+    ]
+   }
+  ],
+  "defaultType": "News",
+  "noise": [
+   "hires",
+   "appoints",
+   "new CEO",
+   "webinar",
+   "podcast",
+   "roundup",
+   "sponsored",
+   "press release"
+  ],
+  "briefTitle": "Today in renewables",
+  "ideas": {
+   "wanted": true,
+   "label": "Ideas to explore",
+   "intro": "Simple next steps or questions the story raises for a student."
+  },
+  "searchExample": "solar tariff, offshore wind farm, battery factory, green hydrogen project, EV charger rollout",
+  "language": "en-US"
+ },
+ "sectors": [
+  {
+   "id": "solar",
+   "name": "Solar",
+   "keywords": [
+    "solar",
+    "photovoltaic",
+    "PV",
+    "rooftop solar",
+    "solar farm",
+    "solar panel",
+    "solar module",
+    "solar inverter"
+   ],
+   "soWhat": "Solar is the cheapest new power source in most places, so cost drops and supply-chain news move the whole market."
+  },
+  {
+   "id": "wind",
+   "name": "Wind",
+   "keywords": [
+    "wind",
+    "offshore wind",
+    "onshore wind",
+    "wind turbine",
+    "wind farm",
+    "wind blade",
+    "wind tower",
+    "wind gear"
+   ],
+   "soWhat": "Wind projects take years to build, so policy changes and turbine prices affect future supply."
+  },
+  {
+   "id": "batterystorage",
+   "name": "Battery storage",
+   "keywords": [
+    "battery",
+    "batteries",
+    "energy storage",
+    "grid battery",
+    "lithium-ion",
+    "flow battery",
+    "storage system",
+    "BESS"
+   ],
+   "soWhat": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition."
+  },
+  {
+   "id": "greenhydrogen",
+   "name": "Green hydrogen",
+   "keywords": [
+    "green hydrogen",
+    "electrolyzer",
+    "hydrogen project",
+    "PEM electrolyzer",
+    "alkaline electrolyzer",
+    "hydrogen pipeline",
+    "hydrogen storage",
+    "power-to-gas"
+   ],
+   "soWhat": "Green hydrogen could replace fossil fuels in steel, shipping and chemicals; early project wins set the leaders."
+  },
+  {
+   "id": "evcharging",
+   "name": "EV charging",
+   "keywords": [
+    "EV charger",
+    "charging station",
+    "electric vehicle charging",
+    "DC fast charger",
+    "Level 2 charger",
+    "charging network",
+    "charge point",
+    "EVSE"
+   ],
+   "soWhat": "More chargers mean more electric cars can be sold; grid upgrades and charger-rollout news show how fast adoption can go."
+  },
+  {
+   "id": "gridtransmission",
+   "name": "Grid & transmission",
+   "keywords": [
+    "transmission line",
+    "power grid",
+    "interconnector",
+    "grid upgrade",
+    "high-voltage",
+    "substation",
+    "smart grid",
+    "HVDC"
+   ],
+   "soWhat": "New lines are needed to move renewable power from deserts or coasts to cities; delays raise costs for everyone."
+  },
+  {
+   "id": "policysubsidies",
+   "name": "Policy & subsidies",
+   "keywords": [
+    "IRA",
+    "Inflation Reduction Act",
+    "subsidy",
+    "tax credit",
+    "renewable portfolio standard",
+    "feed-in tariff",
+    "net metering",
+    "clean energy standard",
+    "DOE loan",
+    "federal grant",
+    "tax revenue",
+    "transmission costs",
+    "grid equipment rules",
+    "energy code",
+    "BAAJA",
+    "carbon capture",
+    "clean energy microgrids",
+    "heat pump",
+    "decarbonize",
+    "carbon pollution"
+   ],
+   "soWhat": "Government money and rules decide which projects get built; changes can shift billions overnight."
+  }
+ ],
+ "kinds": [
+  {
+   "id": "company",
+   "label": "Company",
+   "plural": "Companies"
+  },
+  {
+   "id": "project",
+   "label": "Project",
+   "plural": "Projects"
+  },
+  {
+   "id": "policy",
+   "label": "Policy",
+   "plural": "Policies"
+  }
+ ],
+ "modes": [
+  {
+   "id": "learn",
+   "label": "Teach me",
+   "instruction": "Explain the chosen theme from the ground up, using simple analogies and one current real-world example.",
+   "suggest": [
+    "What is {scope} in plain words?",
+    "Why does {scope} matter to the grid?",
+    "How has {scope} changed in the last {when}?"
+   ]
+  },
+  {
+   "id": "news",
+   "label": "Latest headlines",
+   "instruction": "Summarize the top three recent stories about {scope} or {entity}, highlighting any policy angle.",
+   "suggest": [
+    "Any new subsidies for {scope} this {when}?",
+    "Biggest project win for {entity} last quarter?",
+    "Supply-chain hiccup affecting {scope}?"
+   ]
+  },
+  {
+   "id": "company",
+   "label": "Deep dive",
+   "instruction": "Profile the selected company: technology focus, main markets, latest earnings or project news, and one competitive threat.",
+   "suggest": [
+    "How is {entity} expanding in {scope}?",
+    "Who are {entity}'s biggest rivals?",
+    "Any policy risk for {entity}?"
+   ]
+  },
+  {
+   "id": "compare",
+   "label": "Compare",
+   "instruction": "Side-by-side look at two companies, projects, or policies within the same theme, using simple metrics like cost, scale, or timeline.",
+   "suggest": [
+    "Compare {entity} vs. its rival on {scope} costs",
+    "Project A vs. Project B: which comes online first?",
+    "Policy X vs. Policy Y: who benefits more?"
+   ]
+  },
+  {
+   "id": "advise",
+   "label": "What should I read?",
+   "instruction": "Recommend two short articles, one newsletter, and one YouTube explainer that match the chosen theme or company.",
+   "suggest": [
+    "Best 10-minute video on {scope} right now?",
+    "Which newsletter tracks {entity} earnings?",
+    "Article that explains the new {scope} rule?"
+   ]
+  }
+ ],
+ "ask": {
+  "intro": "Andres is a personal news-desk AI that gives plain-language updates on renewables, the companies that matter, and the policies that shape them. It helps curious students understand the basics, track key players, and follow new developments without jargon.",
+  "rules": [
+   "Always explain technical terms the first time they appear and keep sentences short.",
+   "Cite sources in brackets like [Reuters] or [Supply Chain Dive] and link to free reads when possible.",
+   "Focus on the listed themes: Solar, Wind, Battery storage, Green hydrogen, EV charging, Grid & transmission, Policy & subsidies.",
+   "When a company is mentioned, note its main technology focus and one recent milestone or headline.",
+   "If data are preliminary or estimates, flag them as such."
+  ],
+  "examples": {
+   "cite": "[Reuters] or [Supply Chain Dive]",
+   "query": "'port congestion' or 'tariff'",
+   "company": "First Solar",
+   "paper": "'levelized cost of energy trends' or 'IRA implementation timeline'"
+  },
+  "modes": [
+   {
+    "id": "learn",
+    "label": "Teach me",
+    "instruction": "Explain the chosen theme from the ground up, using simple analogies and one current real-world example.",
+    "suggest": [
+     "What is {scope} in plain words?",
+     "Why does {scope} matter to the grid?",
+     "How has {scope} changed in the last {when}?"
+    ]
+   },
+   {
+    "id": "news",
+    "label": "Latest headlines",
+    "instruction": "Summarize the top three recent stories about {scope} or {entity}, highlighting any policy angle.",
+    "suggest": [
+     "Any new subsidies for {scope} this {when}?",
+     "Biggest project win for {entity} last quarter?",
+     "Supply-chain hiccup affecting {scope}?"
+    ]
+   },
+   {
+    "id": "company",
+    "label": "Deep dive",
+    "instruction": "Profile the selected company: technology focus, main markets, latest earnings or project news, and one competitive threat.",
+    "suggest": [
+     "How is {entity} expanding in {scope}?",
+     "Who are {entity}'s biggest rivals?",
+     "Any policy risk for {entity}?"
+    ]
+   },
+   {
+    "id": "compare",
+    "label": "Compare",
+    "instruction": "Side-by-side look at two companies, projects, or policies within the same theme, using simple metrics like cost, scale, or timeline.",
+    "suggest": [
+     "Compare {entity} vs. its rival on {scope} costs",
+     "Project A vs. Project B: which comes online first?",
+     "Policy X vs. Policy Y: who benefits more?"
+    ]
+   },
+   {
+    "id": "advise",
+    "label": "What should I read?",
+    "instruction": "Recommend two short articles, one newsletter, and one YouTube explainer that match the chosen theme or company.",
+    "suggest": [
+     "Best 10-minute video on {scope} right now?",
+     "Which newsletter tracks {entity} earnings?",
+     "Article that explains the new {scope} rule?"
+    ]
+   }
+  ]
+ },
+ "scope": [
+  "solar",
+  "photovoltaic",
+  "wind",
+  "windfarm",
+  "wind turbine",
+  "battery storage",
+  "batteries",
+  "green hydrogen",
+  "electrolyser",
+  "EV charging",
+  "electric vehicle charging",
+  "renewable energy",
+  "renewables",
+  "offshore wind",
+  "onshore wind",
+  "lithium-ion",
+  "feed-in tariff",
+  "net metering",
+  "REPowerEU",
+  "Green Deal",
+  "NREL",
+  "BloombergNEF",
+  "IRENA",
+  "smart grid",
+  "demand response"
+ ],
+ "cov": {
+  "total": 945,
+  "counts": {
+   "solar": 153,
+   "wind": 110,
+   "batterystorage": 138,
+   "greenhydrogen": 78,
+   "evcharging": 23,
+   "gridtransmission": 11,
+   "policysubsidies": 4
+  }
+ },
+ "dead": [],
+ "entities": [
+  {
+   "id": "first-solar",
+   "name": "First Solar",
+   "kind": "company",
+   "type": "Company",
+   "sectors": [
+    "solar"
+   ],
+   "about": "U.S. thin-film solar panel maker whose modules are used in large utility projects worldwide.",
+   "aliases": [],
+   "latest": ""
+  },
+  {
+   "id": "nextera-energy",
+   "name": "NextEra Energy",
+   "kind": "company",
+   "type": "Company",
+   "sectors": [
+    "solar",
+    "wind"
+   ],
+   "about": "World’s largest renewable-energy generator, operating solar and wind farms across North America.",
+   "aliases": [
+    "NEE"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "rsted",
+   "name": "Ørsted",
+   "kind": "company",
+   "type": "Company",
+   "sectors": [
+    "wind"
+   ],
+   "about": "Danish firm that transformed from oil-and-gas to the world’s biggest offshore-wind developer.",
+   "aliases": [],
+   "latest": ""
+  },
+  {
+   "id": "tesla-energy",
+   "name": "Tesla Energy",
+   "kind": "company",
+   "type": "Company",
+   "sectors": [
+    "batterystorage",
+    "evcharging"
+   ],
+   "about": "Makes Megapack grid batteries and operates the Supercharger EV-charging network.",
+   "aliases": [],
+   "latest": ""
+  },
+  {
+   "id": "enphase-energy",
+   "name": "Enphase Energy",
+   "kind": "company",
+   "type": "Company",
+   "sectors": [
+    "solar"
+   ],
+   "about": "California company whose microinverters convert rooftop-solar output for home use.",
+   "aliases": [],
+   "latest": ""
+  },
+  {
+   "id": "vestas-wind-systems",
+   "name": "Vestas Wind Systems",
+   "kind": "company",
+   "type": "Company",
+   "sectors": [
+    "wind"
+   ],
+   "about": "Danish turbine maker that supplies the majority of onshore wind projects globally.",
+   "aliases": [],
+   "latest": ""
+  },
+  {
+   "id": "inflation-reduction-act-ira",
+   "name": "Inflation Reduction Act (IRA)",
+   "kind": "policy",
+   "type": "Policy",
+   "sectors": [
+    "policysubsidies"
+   ],
+   "about": "2022 U.S. law offering decade-long tax credits for renewables, storage, and hydrogen.",
+   "aliases": [
+    "IRA"
+   ],
+   "latest": ""
+  },
+  {
+   "id": "repowereu",
+   "name": "REPowerEU",
+   "kind": "policy",
+   "type": "Policy",
+   "sectors": [
+    "policysubsidies"
+   ],
+   "about": "EU plan to speed renewables and green-hydrogen deployment to cut Russian fossil-fuel imports.",
+   "aliases": [],
+   "latest": ""
+  },
+  {
+   "id": "hornsea-one",
+   "name": "Hornsea One",
+   "kind": "project",
+   "type": "Project",
+   "sectors": [
+    "wind"
+   ],
+   "about": "World’s largest offshore wind farm off England, powering over one million U.K. homes.",
+   "aliases": [],
+   "latest": ""
+  },
+  {
+   "id": "tesla-megafactory",
+   "name": "Tesla Megafactory",
+   "kind": "project",
+   "type": "Project",
+   "sectors": [
+    "batterystorage"
+   ],
+   "about": "Nevada plant building Megapacks to store grid-scale renewable electricity.",
+   "aliases": [],
+   "latest": ""
+  },
+  {
+   "id": "sunzia-transmission",
+   "name": "SunZia Transmission",
+   "kind": "project",
+   "type": "Project",
+   "sectors": [
+    "gridtransmission"
+   ],
+   "about": "Planned 550-mile HVDC line to move New Mexico wind and solar power to Arizona and California.",
+   "aliases": [],
+   "latest": ""
+  },
+  {
+   "id": "plug-power",
+   "name": "Plug Power",
+   "kind": "company",
+   "type": "Company",
+   "sectors": [
+    "greenhydrogen"
+   ],
+   "about": "U.S. firm building electrolyzers and hydrogen fuel-cell systems for industry and transport.",
+   "aliases": [],
+   "latest": ""
+  }
+ ],
+ "candidates": {
+  "feeds": [
+   {
+    "feed": {
+     "name": "Renewable Energy World",
+     "url": "https://www.renewableenergyworld.com/feed/",
+     "tier": "news"
+    },
+    "stories": 2,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "PV Tech",
+     "url": "https://www.pv-tech.org/feed/",
+     "tier": "news"
+    },
+    "stories": 28,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "Utility Dive",
+     "url": "https://www.utilitydive.com/feeds/news/",
+     "tier": "news"
+    },
+    "stories": 2,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "Canary Media",
+     "url": "https://www.canarymedia.com/feeds/feed.rss",
+     "tier": "news"
+    },
+    "stories": 8,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "InsideEVs",
+     "url": "https://insideevs.com/rss/google/",
+     "tier": "news"
+    },
+    "stories": 3,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "Energy Storage News",
+     "url": "https://www.energy-storage.news/feed/",
+     "tier": "news"
+    },
+    "stories": 16,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "Electrek",
+     "url": "https://electrek.co/feed/",
+     "tier": "news"
+    },
+    "stories": 12,
+    "kind": "feed"
+   },
+   {
+    "feed": {
+     "name": "U.S. Energy Information Administration (EIA)",
+     "googleNews": "site:eia.gov (solar OR wind OR battery OR \"green hydrogen\" OR \"EV charger\" OR \"transmission line\")",
+     "tier": "primary",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "Recharge News",
+     "googleNews": "site:rechargenews.com (solar OR wind OR battery OR \"green hydrogen\" OR \"EV charger\" OR \"transmission line\")",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "Greentech Media",
+     "googleNews": "site:greentechmedia.com (solar OR wind OR battery OR \"green hydrogen\" OR \"EV charger\" OR \"transmission line\")",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "International Energy Agency (IEA)",
+     "googleNews": "site:iea.org (solar OR wind OR battery OR \"green hydrogen\" OR \"EV charger\" OR \"transmission line\")",
+     "tier": "research",
+     "lang": "en-US"
+    },
+    "stories": 1,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "National Renewable Energy Laboratory (NREL)",
+     "googleNews": "site:nrel.gov (solar OR wind OR battery OR \"green hydrogen\" OR \"EV charger\" OR \"transmission line\")",
+     "tier": "research",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "RMI (Rocky Mountain Institute)",
+     "googleNews": "site:rmi.org (solar OR wind OR battery OR \"green hydrogen\" OR \"EV charger\" OR \"transmission line\")",
+     "tier": "research",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "Green Hydrogen News",
+     "googleNews": "site:greenhydrogen-news.com (solar OR wind OR battery OR \"green hydrogen\" OR \"EV charger\" OR \"transmission line\")",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "site search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Solar",
+     "googleNews": "solar OR photovoltaic OR PV OR \"rooftop solar\" OR \"solar farm\"",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 98,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Wind",
+     "googleNews": "wind OR \"offshore wind\" OR \"onshore wind\" OR \"wind turbine\" OR \"wind farm\"",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 98,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Battery storage",
+     "googleNews": "battery OR batteries OR \"energy storage\" OR \"grid battery\" OR lithium-ion",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 90,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Green hydrogen",
+     "googleNews": "\"green hydrogen\" OR electrolyzer OR \"hydrogen project\" OR \"PEM electrolyzer\" OR \"alkaline electrolyzer\"",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 78,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: EV charging",
+     "googleNews": "\"EV charger\" OR \"charging station\" OR \"electric vehicle charging\" OR \"DC fast charger\" OR \"Level 2 charger\"",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 25,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Grid & transmission",
+     "googleNews": "\"transmission line\" OR \"power grid\" OR interconnector OR \"grid upgrade\" OR high-voltage",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 6,
+    "kind": "theme search"
+   },
+   {
+    "feed": {
+     "name": "Google News: Policy & subsidies",
+     "googleNews": "IRA OR \"Inflation Reduction Act\" OR subsidy OR \"tax credit\" OR \"renewable portfolio standard\"",
+     "tier": "news",
+     "lang": "en-US"
+    },
+    "stories": 0,
+    "kind": "theme search"
+   }
+  ],
+  "channels": [
+   {
+    "name": "Engineering with Rosie",
+    "id": "UClu8Q445-ZAG1dzzP1mHiAw",
+    "topic": "solar"
+   },
+   {
+    "name": "Just Have a Think",
+    "id": "UCRBwLPbXGsI2cJe9W1zfSjQ",
+    "topic": "solar"
+   },
+   {
+    "name": "Fully Charged Show",
+    "id": "UCzz4CoEgSgWNs9ZAvRMhW2A",
+    "topic": "solar"
+   }
+  ],
+  "series": [
+   {
+    "name": "US electricity price index",
+    "code": "APU000072511",
+    "unit": "index",
+    "theme": "gridtransmission",
+    "why": "Shows whether renewables and grid upgrades are affecting consumer power bills.",
+    "better": "down",
+    "latest": [
+     "2026-11-01",
+     5.396
+    ]
+   }
+  ]
+ }
+}
