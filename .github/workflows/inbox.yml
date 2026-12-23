@@ -2,7 +2,7 @@ name: Inbox
 
 # Collects the requests visitors send from the hub's page (they wait at the hub's relay, see
 # relay/ in The Deployer) and starts each one here: web-learn, web-build or web-daily in
-# subjects.yml. Each run listens for about 50 minutes, checking every 5 seconds, then starts
+# subjects.yml. Each run listens for about 50 minutes, checking every 2 seconds, then starts
 # the next run itself; the schedule restarts it if the chain ever breaks. Free on a public
 # repository. One relay serves every hub in hubs/ (each request names its hub).
 # Needs `relay:` in a hub.yaml; without it this does nothing.
@@ -55,7 +55,7 @@ jobs:
                   && cursor=$at && echo "$cursor" > .inbox-cursor
               done < <(jq -c --argjson c "$cursor" '[.[] | select(.at > $c)] | sort_by(.at) | .[]' <<< "$q")
             fi
-            sleep 5
+            sleep 2
           done
       - name: Start the next run
         if: success() && steps.relay.outputs.url != ''

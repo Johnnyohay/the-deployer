@@ -171,6 +171,14 @@ jobs:
     if: github.event_name == 'repository_dispatch' && github.event.action == 'web-learn'
     runs-on: ubuntu-latest
     timeout-minutes: 75
+    # It deploys the site itself: no second job to start and wait for.
+    permissions:
+      contents: write
+      actions: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
     env:
       RID: ${{ github.event.client_payload.rid }}
     steps:
@@ -240,18 +248,31 @@ jobs:
           if [ "${{ steps.build.outcome }}" = success ]; then
             gh workflow run daily.yml --repo "${{ github.repository }}" -f hub="$(basename "$PWD")" -f subject="$(cat subject-id.txt)" -f phase=write
           fi
-    outputs:
-      live: ${{ steps.save.outputs.live }}
-
-  # Straight after the build, in the same run.
-  web-learn-publish:
-    needs: web-learn
-    if: always() && needs.web-learn.outputs.live == 'true'
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-    uses: ./.github/workflows/publish.yml
+      - name: Build the site
+        if: steps.save.outputs.live == 'true'
+        run: bash "$GITHUB_WORKSPACE/.github/build-site.sh"
+      - if: steps.save.outputs.live == 'true'
+        uses: actions/configure-pages@v5
+      - if: steps.save.outputs.live == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      # GitHub's artifact list can lag a few seconds behind the upload: retry in seconds.
+      - id: d1
+        if: steps.save.outputs.live == 'true'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - if: steps.d1.outcome == 'failure'
+        run: sleep 8
+      - id: d2
+        if: steps.d1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - if: steps.d2.outcome == 'failure'
+        run: sleep 20
+      - id: d3
+        if: steps.d2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
 
   # Changing a built subject's sources from the hub page.
   web-build:

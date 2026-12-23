@@ -103,7 +103,7 @@ export const grokTokensUsed = () => grokUsed;
 
 export async function chat(
   p: Provider,
-  body: { messages: ChatMsg[]; tools?: ToolDef[]; json?: boolean; temperature?: number; reasoningEffort?: "low" | "medium" | "high" },
+  body: { messages: ChatMsg[]; tools?: ToolDef[]; json?: boolean; schema?: unknown; temperature?: number; reasoningEffort?: "low" | "medium" | "high" },
   opts: { signal?: AbortSignal; onWait?: (seconds: number) => void; maxWait?: number } = {},
 ): Promise<{ content: string; toolCalls: ToolCall[]; finishReason: string }> {
   if (p.id === "xai" && grokUsed >= grokCap()) throw new LlmError(`${p.label}: this run's Grok token cap (${grokCap()}) is used up`, 429);
@@ -116,7 +116,8 @@ export async function chat(
         model: p.model,
         messages: body.messages,
         ...(body.tools?.length ? { tools: body.tools, tool_choice: "auto" } : {}),
-        ...(body.json ? { response_format: { type: "json_object" } } : {}),
+        // With a schema, the model is held to it (structured outputs): no reply that has to be sent back.
+        ...(body.json ? { response_format: body.schema ? { type: "json_schema", json_schema: { name: "answer", schema: body.schema } } : { type: "json_object" } } : {}),
         ...(body.reasoningEffort && p.id === "groq" && p.model.startsWith("openai/gpt-oss") ? { reasoning_effort: body.reasoningEffort } : {}),
         temperature: body.temperature ?? 0.2,
       }),

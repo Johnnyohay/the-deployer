@@ -14,7 +14,7 @@
  * the output format, so even a small model can only answer in the right shape.
  */
 import { z } from "zod/v4";
-import { chat, PROVIDERS, slowFetch, type Provider } from "./llm.ts";
+import { chat, LlmError, PROVIDERS, slowFetch, type Provider } from "./llm.ts";
 
 export type Tier = "smart" | "fast";
 const env = (k: string) => process.env[k] || undefined;
@@ -67,6 +67,15 @@ export async function aiAvailable(): Promise<string | null> {
 
 /** One JSON request. Ollama gets the schema as its output format (constrained decoding). */
 async function complete(p: Provider, messages: { role: "system" | "user" | "assistant"; content: string }[], schema: unknown, temperature: number, maxWait?: number): Promise<string> {
+  if (p.id === "xai") {
+    // Grok takes the schema itself, so its first answer fits; if it refuses the schema, plain JSON mode.
+    try {
+      return (await chat(p, { messages: messages as never, json: true, schema: grokSchema(schema), temperature }, { signal: AbortSignal.timeout(180000), maxWait })).content;
+    } catch (err) {
+      if (!(err instanceof LlmError) || err.status !== 400) throw err;
+      console.warn(`    Grok refused the schema (${err.message.slice(0, 120)}); plain JSON instead`);
+    }
+  }
   if (p.id !== "ollama") return (await chat(p, { messages: messages as never, json: true, temperature }, { signal: AbortSignal.timeout(180000), maxWait })).content;
   // Some models can't take a schema as the format; plain JSON mode still works, and the
   // reply is validated (and sent back to fix) the same way.
@@ -83,6 +92,13 @@ async function complete(p: Provider, messages: { role: "system" | "user" | "assi
     return ((await res.json()) as { message: { content: string } }).message.content;
   }
   throw new Error(`${p.label}: no answer`);
+}
+
+/** zod's JSON Schema without the keys schema-following APIs reject ($schema, and so on). */
+function grokSchema(schema: unknown): unknown {
+  const strip = (v: unknown): unknown =>
+    Array.isArray(v) ? v.map(strip) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).filter(([k]) => k !== "$schema" && k !== "$id").map(([k, x]) => [k, strip(x)])) : v;
+  return strip(schema);
 }
 
 export class AiUnavailable extends Error {}
@@ -125,6 +141,7 @@ export async function askJson<S extends z.ZodType>(
       const problems = result.error.issues.slice(0, 12).map((i) => `- ${i.path.join(".") || "(top)"}: ${i.message}`).join("\n");
       messages.push({ role: "assistant", content }, { role: "user", content: `Fix these problems and reply with the whole corrected JSON object:\n${problems}` });
       errors.push(`${p.label}: reply didn't fit the schema`);
+      console.warn(`    ${p.label}: reply didn't fit the format, asking again (${result.error.issues.length} problems)`);
     }
   }
   throw new Error(`The AI couldn't produce a valid answer.\n${errors.slice(-6).join("\n")}`);
