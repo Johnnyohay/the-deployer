@@ -262,6 +262,8 @@ body.expert .teach{display:none!important}
 .kpi svg path.l{fill:none;stroke:var(--fg);stroke-width:1.6;vector-effect:non-scaling-stroke}
 .kpi svg path.a{fill:var(--track);stroke:none}
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 <header class="band gut">
@@ -376,7 +378,7 @@ const COLORS = {
 // Areas without a fixed color (other sites' themes) take one from this palette, in theme order.
 const PALETTE = [["#1F3A5F","#F3F6FA"],["#9A3B26","#FDF2EE"],["#2F4A3A","#EFF5F0"],["#C99332","#1E1608",1],["#3E3A6B","#F1F0FA"],["#1E5560","#EAF6F7"],["#6E2A2A","#FBEFEF"],["#4A5A2E","#F3F7EA"],["#4B2E5A","#F6EFFA"],["#8A5A1E","#FBF3E6"],["#28435A","#ECF3F9"],["#2E6A55","#EAF7F1"]];
 const colorOf = id => COLORS[id] || (S && S.sectors.findIndex(x => x.id === id) >= 0 ? PALETTE[S.sectors.findIndex(x => x.id === id) % PALETTE.length] : ["#3B3F46", "#F0F1F3"]);
-const TOPIC_DOTS = ["#E2722F", "#14B8A6", "#8B5CF6", "#EAB308", "#3B82F6"];
+const TOPIC_DOTS = ["#2563EB", "#0B0F17", "#64748B", "#93C5FD", "#1E3A8A"];
 // Words that are never a company name on their own (the tagger sometimes reads "Space Radar" as one).
 const GENERIC = new Set("space radar radars drone drones missile missiles defense defence air ground sea naval navy army force forces cyber laser lasers satellite satellites system systems production loan contract program office new the and of for to a us u.s. military".split(" "));
 const isName = n => n && n.split(/\s+/).some(w => !GENERIC.has(w.toLowerCase()));

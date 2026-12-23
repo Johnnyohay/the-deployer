@@ -26,15 +26,56 @@ window.DESK = window.ANU = (() => {
         .map((d) => `<a href="${esc(d.page)}"${d.id === current ? ' aria-current="page"' : ""}>${esc(d.label)}</a>`)
         .join("") + `<a class="ask" href="app/">Ask ${esc(cfg.site?.name || "")} →</a>`;
   }
-  // In a hub, every page of a subject gets a thin bar back to the hub's home page.
-  config().then((cfg) => {
-    if (!cfg.hub || document.querySelector(".hubbar")) return;
-    const bar = document.createElement("div");
-    bar.className = "hubbar";
-    bar.innerHTML = `<a href="../">← ${esc(cfg.hub.name || "All subjects")}</a><span>${esc(cfg.site?.name || "")}</span>`;
-    bar.style.cssText = "display:flex;justify-content:space-between;gap:12px;padding:6px 16px;font:500 12.5px/1.4 'IBM Plex Mono',ui-monospace,monospace;background:#111;color:#eee";
-    bar.querySelector("a").style.cssText = "color:#fff;text-decoration:none";
+  // One top bar on every page: back to the hub, the subject, marked tabs (extra ones in a
+  // "More" dropdown), and Ask. The pages' own older navs are hidden by theme.css.
+  function topBar(cfg) {
+    if (document.querySelector(".tbar")) return;
+    const file = location.pathname.split("/").pop() || "./";
+    const desks = (cfg.desks || FALLBACK.desks).filter((d) => d.enabled !== false);
+    const base = (pg) => (pg || "").split("#")[0] || "./";
+    const home = (f) => f === "./" || f === "index.html";
+    const same = (d) => base(d.page) === file || home(file) && home(base(d.page));
+    // Two tabs can open the same page (e.g. desk.html and desk.html#sectors): the hash picks one.
+    const curDesk = desks.find((d) => same(d) && location.hash && d.page.endsWith(location.hash)) || desks.find((d) => same(d) && !d.page.includes("#")) || desks.find(same);
+    const isCur = (d) => d === curDesk;
+    const SHOW = 4, main = desks.slice(0, SHOW), rest = desks.slice(SHOW);
+    const a = (d) => `<a href="${esc(d.page)}"${isCur(d) ? ' aria-current="page"' : ""}>${esc(d.label)}</a>`;
+    const name = cfg.site?.name || "";
+    const bar = document.createElement("header");
+    bar.className = "tbar";
+    bar.innerHTML = `<div class="in">${cfg.hub ? `<a class="back" href="../">← ${esc(cfg.hub.name || "All subjects")}</a>` : ""}
+      <a class="brand" href="./"><i>${esc(name.slice(0, 1).toUpperCase())}</i>${esc(name)}</a>
+      <nav class="tabs-r" aria-label="Pages"><span class="tmark" aria-hidden="true"></span>${main.map(a).join("")}${rest.length ? `<div class="tmore${rest.some(isCur) ? " cur" : ""}"><button type="button" aria-haspopup="true" aria-expanded="false">More</button><div class="menu" role="menu">${rest.map(a).join("")}</div></div>` : ""}</nav>
+      <a class="askb" href="app/">Ask</a></div><div class="tprog"></div>`;
     document.body.prepend(bar);
-  });
+    const ban = document.querySelector(".banner");
+    if (ban) ban.innerHTML = ban.innerHTML.replace(/\s*\/\/\s*/g, " · ");
+    const nav = bar.querySelector(".tabs-r"), pill = bar.querySelector(".tmark");
+    const place = (el) => { if (!el) { pill.style.width = "0"; return; } pill.style.left = el.offsetLeft + "px"; pill.style.width = el.offsetWidth + "px"; };
+    const cur = nav.querySelector(':scope>a[aria-current="page"]');
+    pill.style.transition = "none"; place(cur); requestAnimationFrame(() => (pill.style.transition = ""));
+    // The marker follows the pointer, and slides back to the current tab.
+    nav.querySelectorAll(":scope>a").forEach((el) => el.addEventListener("mouseenter", () => place(el)));
+    nav.addEventListener("mouseleave", () => place(cur));
+    addEventListener("resize", () => place(cur));
+    document.fonts?.ready.then(() => place(cur));
+    const more = bar.querySelector(".tmore");
+    if (more) {
+      const btn = more.querySelector("button");
+      const set = (o) => { more.classList.toggle("open", o); btn.setAttribute("aria-expanded", String(o)); };
+      btn.addEventListener("click", (e) => { e.stopPropagation(); set(!more.classList.contains("open")); });
+      document.addEventListener("click", () => set(false));
+      document.addEventListener("keydown", (e) => e.key === "Escape" && set(false));
+    }
+    // A thin progress line while the page loads its data.
+    const pr = bar.querySelector(".tprog");
+    requestAnimationFrame(() => (pr.style.width = "70%"));
+    const done = () => { pr.style.width = "100%"; setTimeout(() => (pr.style.opacity = "0"), 450); };
+    document.readyState === "complete" ? setTimeout(done, 250) : addEventListener("load", done);
+  }
+  // Draw an empty bar at once (no jump when the settings arrive), then fill it.
+  const shell = () => { if (document.querySelector(".tbar,.tbar-shell")) return; const sh = document.createElement("div"); sh.className = "tbar tbar-shell"; sh.innerHTML = '<div class="in" style="height:57px"></div><div class="tprog" style="width:40%"></div>'; document.body.prepend(sh); };
+  document.body ? shell() : document.addEventListener("DOMContentLoaded", shell);
+  config().then((cfg) => { document.querySelector(".tbar-shell")?.remove(); topBar(cfg); });
   return { config, flag, renderDesks, esc };
 })();
