@@ -1,0 +1,211 @@
+[
+  {
+    "id": "international-coffee-organization",
+    "name": "International Coffee Organization",
+    "kind": "trader",
+    "type": "Trader",
+    "sectors": [
+      "coffeeprices"
+    ],
+    "about": "Intergovernmental body that publishes the ICO composite indicator price used as the global benchmark for green-coffee contracts.",
+    "aliases": [
+      "ICO"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "arabica-futures-kc",
+    "name": "Arabica futures (KC)",
+    "kind": "trader",
+    "type": "Trader",
+    "sectors": [
+      "coffeeprices"
+    ],
+    "about": "ICE-traded contract that sets the daily reference price for washed arabica and drives farm-gate prices worldwide.",
+    "aliases": [
+      "KC",
+      "Arabica C"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "robusta-futures-rc",
+    "name": "Robusta futures (RC)",
+    "kind": "trader",
+    "type": "Trader",
+    "sectors": [
+      "coffeeprices"
+    ],
+    "about": "London-traded contract that benchmarks robusta prices and heavily influences Vietnamese and Indonesian grower returns.",
+    "aliases": [
+      "RC"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "national-federation-of-coffee-growers-of-colombia",
+    "name": "National Federation of Coffee Growers of Colombia",
+    "kind": "cooperative",
+    "type": "Cooperative",
+    "sectors": [
+      "coffeegrowers"
+    ],
+    "about": "Federation that represents 500 000 Colombian coffee families and markets the Juan Valdez brand globally.",
+    "aliases": [
+      "FNC",
+      "Fedecafé"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "cooxup",
+    "name": "Cooxupé",
+    "kind": "cooperative",
+    "type": "Cooperative",
+    "sectors": [
+      "coffeegrowers"
+    ],
+    "about": "Brazil’s largest coffee cooperative, handling over 3 million bags annually and shaping Brazilian supply trends.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "starbucks",
+    "name": "Starbucks",
+    "kind": "cafechain",
+    "type": "Cafe chain",
+    "sectors": [
+      "cafechains",
+      "specialtycoffee"
+    ],
+    "about": "World’s largest coffeehouse chain whose sourcing policies and seasonal drinks move both commodity and specialty markets.",
+    "aliases": [
+      "SBUX"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "costa-coffee",
+    "name": "Costa Coffee",
+    "kind": "cafechain",
+    "type": "Cafe chain",
+    "sectors": [
+      "cafechains"
+    ],
+    "about": "UK-headquartered chain with 4 000+ stores whose expansion and pricing moves affect European retail coffee demand.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "specialty-coffee-association",
+    "name": "Specialty Coffee Association",
+    "kind": "roaster",
+    "type": "Roaster",
+    "sectors": [
+      "specialtycoffee"
+    ],
+    "about": "Global non-profit that defines specialty-grade standards and hosts events that set trends for the high-value segment.",
+    "aliases": [
+      "SCA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "counter-culture-coffee",
+    "name": "Counter Culture Coffee",
+    "kind": "roaster",
+    "type": "Roaster",
+    "sectors": [
+      "specialtycoffee"
+    ],
+    "about": "Durham-based specialty roaster known for direct-trade programs and transparent pricing that influence U.S. specialty sourcing.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "world-coffee-research",
+    "name": "World Coffee Research",
+    "kind": "grower",
+    "type": "Grower",
+    "sectors": [
+      "coffeeandhealth",
+      "sustainablecoffee",
+      "coffeetechnology"
+    ],
+    "about": "Non-profit that funds and coordinates global coffee research on varieties, climate resilience, and health-related traits.",
+    "aliases": [
+      "WCR"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "illycaff",
+    "name": "Illycaffè",
+    "kind": "roaster",
+    "type": "Roaster",
+    "sectors": [
+      "coffeeculture",
+      "sustainablecoffee",
+      "coffeeandhealth"
+    ],
+    "about": "Italian roaster known for single-origin blends, university-backed health research, and direct-trade sustainability programs.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "sucafina",
+    "name": "Sucafina",
+    "kind": "trader",
+    "type": "Trader",
+    "sectors": [
+      "sustainablecoffee",
+      "coffeetechnology"
+    ],
+    "about": "Global green-coffee trader that runs sustainability programs and digital traceability platforms for origin-to-roaster supply chains.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "blue-bottle-coffee",
+    "name": "Blue Bottle Coffee",
+    "kind": "cafechain",
+    "type": "Cafe chain",
+    "sectors": [
+      "coffeeculture",
+      "sustainablecoffee"
+    ],
+    "about": "Third-wave U.S. chain whose café design, barista training, and direct-trade sourcing influence premium-coffee culture.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "jde-peet-s",
+    "name": "JDE Peet’s",
+    "kind": "roaster",
+    "type": "Roaster",
+    "sectors": [
+      "coffeeculture",
+      "coffeetechnology"
+    ],
+    "about": "Major European roaster whose mass-market brands and single-serve tech dominate global retail coffee shelves.",
+    "aliases": [
+      "JDEP"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "olam-food-ingredients",
+    "name": "Olam Food Ingredients",
+    "kind": "trader",
+    "type": "Trader",
+    "sectors": [
+      "sustainablecoffee",
+      "coffeetechnology"
+    ],
+    "about": "Major agricultural trader that operates coffee supply-chain services, sustainability verification, and digital farm-data tools.",
+    "aliases": [
+      "OFI"
+    ],
+    "latest": ""
+  }
+]

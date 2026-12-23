@@ -1,0 +1,111 @@
+{
+  "updatedAt": "2026-12-23T17:31:10.547Z",
+  "feeds": {
+    "Google News: Coffee and Health": {
+      "url": "https://news.google.com/rss/search?q=%22coffee%20health%20benefits%22%20OR%20%22coffee%20and%20heart%20health%22%20OR%20%22coffee%20and%20cancer%22%20OR%20%22coffee%20and%20diabetes%22%20OR%20%22coffee%20addiction%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 1,
+          "inWindow": 1,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-18"
+        }
+      ],
+      "stale": true,
+      "flag": "stale: newest item 2026-12-18 is more than 2 days old"
+    },
+    "Google News: Sustainable Coffee": {
+      "url": "https://news.google.com/rss/search?q=%22sustainable%20coffee%22%20OR%20%22coffee%20and%20environment%22%20OR%20%22coffee%20and%20climate%20change%22%20OR%20%22coffee%20waste%20reduction%22%20OR%20%22coffee%20recycling%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 5,
+          "inWindow": 5,
+          "added": 2,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Coffee Prices": {
+      "url": "https://news.google.com/rss/search?q=%22coffee%20price%22%20OR%20%22coffee%20cost%22%20OR%20%22arabica%20price%22%20OR%20%22robusta%20price%22%20OR%20%22coffee%20commodity%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 13,
+          "inWindow": 13,
+          "added": 4,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Coffee Culture": {
+      "url": "https://news.google.com/rss/search?q=%22coffee%20culture%22%20OR%20%22coffee%20tradition%22%20OR%20%22coffee%20history%22%20OR%20%22coffee%20and%20society%22%20OR%20%22coffee%20and%20community%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 25,
+          "inWindow": 25,
+          "added": 9,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Cafe Chains": {
+      "url": "https://news.google.com/rss/search?q=%22Starbucks%20news%22%20OR%20%22Costa%20Coffee%22%20OR%20%22Dunkin'%20Donuts%22%20OR%20%22coffee%20shop%20chain%22%20OR%20%22cafe%20industry%20trend%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 40,
+          "inWindow": 40,
+          "added": 18,
+          "duplicates": 1,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Coffee Growers": {
+      "url": "https://news.google.com/rss/search?q=%22coffee%20farmer%22%20OR%20%22coffee%20grower%22%20OR%20%22coffee%20plantation%22%20OR%20%22coffee%20harvest%22%20OR%20%22coffee%20yield%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 29,
+          "inWindow": 29,
+          "added": 10,
+          "duplicates": 1,
+          "newest": "2026-12-21"
+        }
+      ]
+    },
+    "Google News: Coffee Technology": {
+      "url": "https://news.google.com/rss/search?q=%22coffee%20technology%22%20OR%20%22coffee%20innovation%22%20OR%20%22coffee%20machine%22%20OR%20%22coffee%20grinder%22%20OR%20%22coffee%20brewing%20method%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0,
+          "error": "HTTP 429"
+        }
+      ]
+    },
+    "Google News: Specialty Coffee": {
+      "url": "https://news.google.com/rss/search?q=%22specialty%20coffee%22%20OR%20%22third%20wave%20coffee%22%20OR%20%22coffee%20roaster%22%20OR%20%22coffee%20brewer%22%20OR%20%22coffee%20equipment%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 36,
+          "inWindow": 36,
+          "added": 21,
+          "duplicates": 2,
+          "newest": "2026-12-23"
+        }
+      ]
+    }
+  }
+}

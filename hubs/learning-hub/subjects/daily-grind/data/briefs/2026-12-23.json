@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-23",
+  "title": "Today in coffee",
+  "big": "63 new stories. The new stories are led by specialty coffee; the top five are about cafe chains, coffee culture, coffee prices, specialty coffee, sustainable coffee.",
+  "stories": [
+    {
+      "tag": "Coffee Culture",
+      "h": "China's budding coffee culture propels Starbucks, attracts rivals",
+      "what": "China's budding coffee culture propels Starbucks, attracts rivals.",
+      "you": "A story in this theme matters because it delves into the social and cultural aspects of coffee that shape our experiences and interactions.",
+      "ref": "u-20261221-china-s-budding-coffee-culture-propels-starbucks-a"
+    },
+    {
+      "tag": "Coffee Prices",
+      "h": "Coffee Price in Kenya 2026: Weekly Prices",
+      "what": "Coffee Price in Kenya 2026: Weekly Prices.",
+      "you": "A story in this theme matters because it affects the cost of coffee for consumers and the profitability of coffee businesses.",
+      "ref": "u-20261219-coffee-price-in-kenya-2026-weekly-prices"
+    },
+    {
+      "tag": "Cafe Chains",
+      "h": "Blackpool’s new Costa Coffee Drive Thru opens its doors at Whitehills Business Park off M55",
+      "what": "Blackpool's new Costa Coffee Drive Thru opens its doors at Whitehills Business Park off M55.",
+      "you": "A story in this theme matters because it influences the competitive landscape of the coffee shop industry and the consumer experience.",
+      "ref": "u-20261217-blackpool-s-new-costa-coffee-drive-thru-opens-its-"
+    },
+    {
+      "tag": "Specialty Coffee",
+      "h": "Wildkaffee chooses a 60 kg IMF roaster to expand specialty coffee production in the Bavarian Alps",
+      "what": "Wildkaffee chooses a 60 kg IMF roaster to expand specialty coffee production in the Bavarian Alps.",
+      "you": "A story in this theme matters because it showcases the artisanal and high-quality aspects of coffee that enthusiasts care about.",
+      "ref": "u-20261221-wildkaffee-chooses-a-60-kg-imf-roaster-to-expand-s"
+    },
+    {
+      "tag": "Sustainable Coffee",
+      "h": "Here’s how to scale sustainable coffee value chains",
+      "what": "Here's how to scale sustainable coffee value chains.",
+      "you": "A story in this theme matters because it highlights the environmental implications of coffee production and consumption.",
+      "ref": "u-20261223-here-s-how-to-scale-sustainable-coffee-value-chain"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "",
+    "why": ""
+  },
+  "auto": true
+}
