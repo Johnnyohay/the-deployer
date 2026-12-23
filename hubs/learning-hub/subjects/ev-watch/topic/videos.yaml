@@ -1,0 +1,17 @@
+# YouTube channels for the Watch tab (topic = a theme id)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+keepDays: 60
+maxVideos: 400
+channels:
+  - name: Fully Charged
+    id: UCzz4CoEgSgWNs9ZAvRMhW2A
+    topic: electriccars
+  - name: Transport Evolved
+    id: UCXQSHyC8muqdwKOWGiHuy4g
+    topic: electriccars
+  - name: The King of Random
+    id: UC1zZE_kJ8rQHgLTVfobLi_g
+    topic: electriccars
+match: {}

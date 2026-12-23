@@ -1,0 +1,169 @@
+[
+  {
+    "id": "tesla",
+    "name": "Tesla",
+    "kind": "evmaker",
+    "type": "EV Maker",
+    "sectors": [
+      "electriccars",
+      "evmanufacturers"
+    ],
+    "about": "Tesla is the leading EV maker whose Model Y and 4680 cell production drive industry pricing and technology benchmarks.",
+    "aliases": [
+      "TSLA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "byd",
+    "name": "BYD",
+    "kind": "evmaker",
+    "type": "EV Maker",
+    "sectors": [
+      "electriccars",
+      "evmanufacturers"
+    ],
+    "about": "BYD is the world’s top-selling EV maker and in-house battery producer, setting volume and vertical-integration benchmarks.",
+    "aliases": [
+      "BYDDF"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "volkswagen-group",
+    "name": "Volkswagen Group",
+    "kind": "evmaker",
+    "type": "EV Maker",
+    "sectors": [
+      "electriccars",
+      "evmanufacturers"
+    ],
+    "about": "Volkswagen Group is scaling its MEB platform across multiple brands to mass-produce affordable long-range EVs globally.",
+    "aliases": [
+      "VWAGY"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "hyundai-motor-group",
+    "name": "Hyundai Motor Group",
+    "kind": "evmaker",
+    "type": "EV Maker",
+    "sectors": [
+      "electriccars",
+      "evmanufacturers"
+    ],
+    "about": "Hyundai-Kia leads in E-GMP-based EVs and 800-volt charging, pushing premium and mass-market segments simultaneously.",
+    "aliases": [
+      "HYMTF"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "catl",
+    "name": "CATL",
+    "kind": "batterymaker",
+    "type": "Battery Maker",
+    "sectors": [
+      "evbatteries"
+    ],
+    "about": "CATL is the largest EV battery supplier by volume, shaping cell chemistry road-maps and global pack pricing.",
+    "aliases": [
+      "300750.SZ"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "lg-energy-solution",
+    "name": "LG Energy Solution",
+    "kind": "batterymaker",
+    "type": "Battery Maker",
+    "sectors": [
+      "evbatteries"
+    ],
+    "about": "LGES supplies high-nickel pouch and prismatic cells to GM, Hyundai and Stellantis, influencing pack energy density.",
+    "aliases": [
+      "LGES"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "panasonic",
+    "name": "Panasonic",
+    "kind": "batterymaker",
+    "type": "Battery Maker",
+    "sectors": [
+      "evbatteries"
+    ],
+    "about": "Panasonic supplies 2170 and 4680 cylindrical cells to Tesla, setting cylindrical-pack standards and supply-chain pace.",
+    "aliases": [
+      "PCRFY"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "sk-on",
+    "name": "SK On",
+    "kind": "batterymaker",
+    "type": "Battery Maker",
+    "sectors": [
+      "evbatteries"
+    ],
+    "about": "SK On is rapidly expanding NCMA cell plants in the US and Europe to meet US-IRA-driven demand.",
+    "aliases": [
+      "096770.KS"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "chargepoint",
+    "name": "ChargePoint",
+    "kind": "chargingnetwork",
+    "type": "Charging Network",
+    "sectors": [
+      "charginginfrastructure"
+    ],
+    "about": "ChargePoint operates the largest open EV charging network in North America and provides fleet-management software.",
+    "aliases": [
+      "CHPT"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "ionity",
+    "name": "Ionity",
+    "kind": "chargingnetwork",
+    "type": "Charging Network",
+    "sectors": [
+      "charginginfrastructure"
+    ],
+    "about": "Ionity is the European high-power charging joint venture of BMW, Mercedes, VW Group and Hyundai-Kia.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "electrify-america",
+    "name": "Electrify America",
+    "kind": "chargingnetwork",
+    "type": "Charging Network",
+    "sectors": [
+      "charginginfrastructure"
+    ],
+    "about": "Electrify America runs the largest CCS fast-charging network in the US, funded by Volkswagen diesel settlement.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "nio",
+    "name": "NIO",
+    "kind": "evmaker",
+    "type": "EV Maker",
+    "sectors": [
+      "electriccars",
+      "evmanufacturers"
+    ],
+    "about": "NIO pioneers battery-swap and premium smart-EV services in China, influencing charging-infrastructure alternatives.",
+    "aliases": [],
+    "latest": ""
+  }
+]

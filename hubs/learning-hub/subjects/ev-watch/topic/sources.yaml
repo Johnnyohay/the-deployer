@@ -1,0 +1,40 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: Electrek
+    url: https://electrek.co/feed/
+    tier: news
+  - name: "Google News: Electric Cars"
+    googleNews: '"Tesla Model" OR "EV sales" OR "electric vehicle" OR "Nissan Leaf" OR "EV charging"'
+    tier: news
+    lang: en-US
+  - name: "Google News: EV Batteries"
+    googleNews: '"lithium ion battery" OR "solid state battery" OR "battery technology" OR "EV battery life" OR "battery recycling"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Charging Infrastructure"
+    googleNews: '"charging station" OR "EV charging network" OR "fast charging" OR "wireless charging" OR "charging speed"'
+    tier: news
+    lang: en-US
+  - name: "Google News: EV Manufacturers"
+    googleNews: '"Tesla Inc" OR "General Motors EV" OR "Volkswagen ID" OR "Nissan EV" OR "BMW Electric"'
+    tier: news
+    lang: en-US
+  - name: "Google News: EV Policy and Regulation"
+    googleNews: '"EV tax credit" OR "electric car subsidy" OR "emission standards" OR "EV mandate" OR "low emission zone"'
+    tier: news
+    lang: en-US
+  - name: "Google News: EV Technology Advancements"
+    googleNews: '"electric car innovation" OR "EV tech breakthrough" OR "autonomous EV" OR "EV connectivity" OR "vehicle to grid"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Sustainable Energy and EVs"
+    googleNews: '"renewable energy" OR "solar powered EV" OR "wind powered EV" OR "green energy" OR "carbon neutral EV"'
+    tier: news
+    lang: en-US
+  - name: "Google News: EV Market Trends"
+    googleNews: '"EV sales forecast" OR "electric car market share" OR "EV adoption rate" OR "EV consumer survey" OR "electric car pricing"'
+    tier: news
+    lang: en-US

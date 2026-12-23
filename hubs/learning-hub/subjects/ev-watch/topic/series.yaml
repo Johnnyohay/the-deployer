@@ -1,0 +1,23 @@
+# The numbers on the Data tab: public data series, refreshed daily
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+series:
+  - id: us-ev-sales
+    name: US EV sales
+    unit: units
+    theme: evmarkettrends
+    why: Tracks monthly light-vehicle sales, revealing the pace of EV adoption.
+    better: up
+    source:
+      kind: fred
+      code: TOTALNSA
+  - id: us-ev-battery-production
+    name: US EV battery production
+    unit: index
+    theme: evbatteries
+    why: Monitors domestic battery output, critical for supply-chain security.
+    better: up
+    source:
+      kind: fred
+      code: IPB53300S
