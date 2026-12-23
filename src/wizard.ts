@@ -110,7 +110,7 @@ const EntitiesDraft = z.object({
     themes: z.array(z.string()).describe("theme names it belongs to"),
     about: z.string().describe("One factual line on who or what it is and why it matters here"),
     aliases: z.array(z.string()).max(4).describe("Other names or tickers used in headlines"),
-  })).min(10).max(30),
+  })).min(4).max(14),
 });
 
 const SeriesDraft = z.object({
@@ -297,16 +297,22 @@ if (phase === "sources" || phase === "all") {
 
   // Everything below needs only phase 1's draft, so the AI writes it all at once.
   console.log("2/5 Drafting sources, Ask, who to track and the numbers, all at once…");
-  const askP = askJson(AskDraft, {
-    tier: "smart",
-    system: `You write the instructions for "${name}", an AI assistant that answers questions from a personal news desk on ${o.domain}, written for ${o.audience}.`,
-    user: `Themes: ${sectors.map((x) => x.name).join("; ")}. Tracked kinds: ${kinds.map((k) => k.plural).join(", ")}. The person's request:\n"""\n${description.trim()}\n"""`,
-  });
-  const entitiesP = askJson(EntitiesDraft, {
+  // Long answers are split into halves asked at once: Grok's time grows with the answer's length.
+  const askSys = `You write the instructions for "${name}", an AI assistant that answers questions from a personal news desk on ${o.domain}, written for ${o.audience}.`;
+  const askUser = `Themes: ${sectors.map((x) => x.name).join("; ")}. Tracked kinds: ${kinds.map((k) => k.plural).join(", ")}. The person's request:\n"""\n${description.trim()}\n"""`;
+  const askP = Promise.all([
+    askJson(AskDraft.omit({ modes: true }), { tier: "smart", system: askSys, user: askUser }),
+    askJson(AskDraft.pick({ modes: true }), { tier: "smart", system: askSys, user: askUser }),
+  ]).then(([core, m]) => ({ ...core, modes: m.modes }) as z.infer<typeof AskDraft>);
+  const half = Math.ceil(sectors.length / 2);
+  const entitiesFor = (list: typeof sectors) => askJson(EntitiesDraft, {
     tier: "smart",
     system: "You list the key players and things a person following a subject should track. Only real, well-known ones; one factual line each.",
-    user: `Subject: ${o.domain}, for ${o.audience}. Kinds (use these ids): ${kinds.map((k) => `${k.id} (${k.plural})`).join(", ")}. Themes: ${sectors.map((x) => x.name).join("; ")}.`,
-  }).catch((err) => (console.warn(`    names skipped: ${(err as Error).message.split("\n")[0]}`), { entities: [] as z.infer<typeof EntitiesDraft>["entities"] }));
+    user: `Subject: ${o.domain}, for ${o.audience}. Kinds (use these ids): ${kinds.map((k) => `${k.id} (${k.plural})`).join(", ")}. List the ones for these themes only: ${list.map((x) => x.name).join("; ")}.`,
+  }).catch((err) => (console.warn(`    some names skipped: ${(err as Error).message.split("\n")[0]}`), { entities: [] as z.infer<typeof EntitiesDraft>["entities"] }));
+  const entitiesP = Promise.all([entitiesFor(sectors.slice(0, half)), entitiesFor(sectors.slice(half))]).then(([x, y]) => ({
+    entities: [...x.entities, ...y.entities].filter((e, i, all) => all.findIndex((f) => f.name.toLowerCase() === e.name.toLowerCase()) === i),
+  }));
   const seriesDraftP = askJson(SeriesDraft, {
     tier: "smart",
     system: "You know the public economic and industry data series on FRED (fred.stlouisfed.org) and their exact series codes. Suggest only series that really exist and are still updated.",
