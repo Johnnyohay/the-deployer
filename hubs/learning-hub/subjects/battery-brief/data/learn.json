@@ -1,0 +1,415 @@
+{
+ "builtAt": "2026-12-23T14:21:32.955Z",
+ "basis": "eab527d07fac",
+ "goal": "",
+ "level": "beginner",
+ "intro": "This eight-module path teaches analysts how EV battery cost, capacity and material flows are determined, starting from first principles and ending with the latest market signals. Modules progress from vocabulary to mechanisms to debates and finally to current events.",
+ "modules": [
+  {
+   "id": "battery-chemistry-basics",
+   "title": "Battery Chemistry Basics",
+   "level": "basics",
+   "goal": "Name the main cell chemistries and explain how cathode and anode active materials determine energy density and cost.",
+   "themes": [
+    "batterychemistry"
+   ],
+   "terms": [
+    "Battery chemistry",
+    "Cathode materials",
+    "Anode materials"
+   ],
+   "searches": [
+    "EV battery chemistry overview",
+    "NMC vs LFP cost comparison",
+    "lithium-ion active materials"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Toyota Says Its 621-Mile Solid-State EV Battery Is On Track For 2027 Production",
+     "date": "2026-12-23",
+     "source": "InsideEVs",
+     "url": "https://insideevs.com/news/819839/toyota-solid-state-ev-battery-2027-production/"
+    },
+    {
+     "kind": "story",
+     "title": "South Korea's UNIST Develops Silicon Anode That Cuts All-Solid-State Battery Pressure Burden to One-Fifth",
+     "date": "2026-12-21",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jZGJ4Qy1TdGhBTlBtSFI4eUFRa0Nxa1pEX0lhaUhUZTNLaFo2RmhRRHdYN21VbjByWWc5QWJTYlVPZTVZU3V4bklYQmpUV1J2aVFQQmotSXpnZjJYcWhDMGNPS0szWmpzUlJaU1E0Qkh3TGNIdXc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible",
+     "date": "2026-12-23",
+     "source": "InsideEVs",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SVHZzQWdYUkJvbE5ZdGpmX2REM2ZVVjZYX2NxNDBycFBZRzZMNHctUDczYWhDZnRaWmM3VVhwYlNGWWpMZVdwY1Y4SWdqOHdLcnB0cTBPM0hHcEtOb1FqWVhOM29PNGxEMGU5R1pfNGszby04UjJr?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Solidion completes acquisition of Expion's LFP battery business",
+     "date": "2026-12-23",
+     "source": "grafa.com",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLTlJcE5nODAtSzFCMGlyMWZveERqWGhjXzh4c1BidkhlNXhSZldOWUJEcHhPZVZpUFRIbHpBdjFWemZPenF6Q0Itb2VUR1g4RU9vU0xzMy1tVEdJWjBNUE9OQUFvN3BTeUZ2emdreDZoYkQ4Zkl1YXRTVFhhcEw2blFXVTJtOFJPOG42RjB2aG5udm5fbmhGQzFINFptTmZJWkE?oc=5"
+    }
+   ],
+   "lesson": "Battery chemistry is the mix of active materials that sets voltage, energy, cost and safety.\n\nCathode materials are powders on the positive electrode. They hold and release lithium ions during charge and discharge. Different powders give different voltage and cost.\n\nAnode materials sit on the negative electrode. Graphite is the main anode today. It stores lithium ions when the battery is charged.\n\nLFP chemistry uses an iron-phosphate cathode. It costs less and lasts longer, but stores less energy per kilogram. The new Ford Fathom uses this chemistry in a structural pack to reach a $30,000 price [InsideEVs].\n\nNickel-rich cathodes raise energy density and price. They are common in long-range cars.\n\nSilicon anodes can store more lithium than graphite. UNIST’s new silicon anode lowers the pressure needed in solid-state cells by four-fifths [BigGo Finance].\n\nToyota’s solid-state cell, due in 2027, pairs a high-nickel cathode with a lithium-metal anode to target 621 miles of range [InsideEVs].\n\nSolidion’s purchase of Expion’s LFP business shows continued demand for low-cost LFP cells [grafa.com].",
+   "check": [
+    {
+     "q": "What is battery chemistry?",
+     "a": "The mix of active materials that decides voltage, energy, cost and safety."
+    },
+    {
+     "q": "Name two cathode materials mentioned and one difference between them.",
+     "a": "LFP (iron-phosphate) is low-cost and long-life; nickel-rich cathodes give higher energy density."
+    },
+    {
+     "q": "How does a silicon anode improve on graphite?",
+     "a": "It stores more lithium, raising energy density, and UNIST’s version cuts stack pressure by four-fifths."
+    }
+   ],
+   "ask": [
+    "Which cathode chemistry is now cheapest per kWh?",
+    "What limits silicon-anode cycle life today?",
+    "How does a structural LFP pack cut vehicle cost?"
+   ],
+   "writtenAt": "2026-12-23T14:21:38.390Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "cathode-anode-material-supply-chains",
+   "title": "Cathode & Anode Material Supply Chains",
+   "level": "core",
+   "goal": "Map the processing steps from mined concentrates to precursor and anode powders and identify the main capacity bottlenecks.",
+   "themes": [
+    "cathodematerials",
+    "anodematerials"
+   ],
+   "terms": [
+    "Cathode materials",
+    "Anode materials",
+    "Lithium supply"
+   ],
+   "searches": [
+    "cathode precursor supply 2024",
+    "graphite anode capacity additions",
+    "EV battery supply chain map"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Nickel-Cobalt-Aluminum Precursor Powder Market Outlook to 2035",
+     "date": "2026-12-23",
+     "source": "IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUG40X01XQnVsUU4yM3lhcks4N25XbG5yTjdBdkhOT0JibHg4bDJ4M0dQTGhmM1J2SDI4YjhDN0JGUnlLQWFySThPWkU5eUJLa0ZfM2V3WkJnN1VDNi02X21tbE5fd3A5MGwyVER6Ymk3M3NXa0JSN3RqbFlId2gyazdWZFpLQnpwY2hSQVNhemNwbXBzNkRj?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Electra Battery Materials Corporation (TSXV:ELBM) Says Ontario Cobalt Sulfate Refinery Remains on Budget, Targets Mechanical Completion in Q2 2027 and Production in Second Half of 2027",
+     "date": "2026-12-21",
+     "source": "kalkine.ca",
+     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPUFU1QVZkUEk0Y1B5Y2ltMzNYLTA3dVI3ZnVlbUpOXzd2R3h3S2lTdWRnSWFTdmlNa3hjWDhQalJlRXFuLW5yQ1pENFBNS0VYTUwzc1JZMVVnUGdxejNTdXV1NGtfcnluUXNpMTBSM1Q5LXRGVEZwVTZaN1dWemp0S1FZOFQ1MnRMSUdUMG1iVXZCQm5RenhySzB0TXNhNWhkN2t3VWhXREF4OGdZVjREemg4MnJENng1dkdWSDFwRS1sODB2ZkpPc0RURGpmQmRPSGY4Y1Y4RWVISVhSbklzek9iN05QeTdrVS0weWtkaEVybkZTdkZzVUx1TDFOdVR6VVU1ZVRTb3FOMVJmOUFZQXV0LXlIV2Y0RWFuVXJlRzVjMWF2U0trZ3phZXV1Sm94VUhsaWp3?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Posco Future M signs graphite contract worth around €295 million Euros",
+     "date": "2026-12-21",
+     "source": "Electrive",
+     "url": "https://www.electrive.com/2026/12/21/posco-future-m-signs-graphite-contract-worth-around-e295-million-euros/"
+    },
+    {
+     "kind": "story",
+     "title": "First Canadian Graphite Inc. (FCI.V) Stock Price, News, Quote & History",
+     "date": "2026-12-23",
+     "source": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zTEJMY2x5bUFhbm5iWHVqQVZ1SnJZcHQxYUVaamxUUzZ0T0dPMVBKX2xDN2pVaktpbHB6eFNJcHhCc1JTeW15S2t3UHhySTB3QlE0?oc=5"
+    }
+   ],
+   "lesson": "Cathode materials are powders coated on the positive electrode. They store and release lithium ions during charge and discharge.\n\nAnode materials, mainly graphite today, store lithium ions when the battery is charged.\n\nLithium supply is the yearly volume of lithium compounds that can be mined, refined, and delivered to battery plants.\n\nThe supply chain starts with mined concentrates. Nickel, cobalt and lithium ores are dug from the ground. These ores are concentrated at the mine site.\n\nConcentrates travel to refineries. Refineries turn nickel and cobalt into sulfate salts. The salts are mixed to make cathode precursor powder. Precursor is then reacted with lithium to form cathode active material.\n\nGraphite concentrate follows a similar path. It is purified, shaped and coated to become anode powder.\n\nBottlenecks appear at three points. Refinery capacity for nickel and cobalt is tight. Precursor plants need steady sulfate supply. Graphite purification lines are also limited.\n\nRecent projects aim to ease these limits. Electra plans a cobalt sulfate refinery in Ontario for late 2027. Posco Future M signed a €295 million graphite supply contract. First Canadian Graphite is advancing a new mine.\n\nNickel-Cobalt-Aluminum precursor demand is forecast to rise sharply through 2035.",
+   "check": [
+    {
+     "q": "What are the three main steps that turn mined nickel or cobalt ore into cathode precursor powder?",
+     "a": "Mining and concentration, refining to sulfate salts, and mixing the salts into precursor powder."
+    },
+    {
+     "q": "Name two current capacity bottlenecks in the anode and cathode material supply chains.",
+     "a": "Limited refinery capacity for nickel and cobalt, and limited graphite purification lines."
+    },
+    {
+     "q": "Which upcoming project is expected to add North American cobalt sulfate capacity in 2027?",
+     "a": "Electra Battery Materials’ Ontario refinery, targeting mechanical completion in Q2 2027."
+    }
+   ],
+   "ask": [
+    "Which step in the precursor process is most exposed to price swings in nickel and cobalt?",
+    "How might the Posco graphite contract affect European anode supply security?",
+    "What signals should analysts watch to judge if refinery projects are on schedule?"
+   ],
+   "writtenAt": "2026-12-23T14:21:38.634Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "lithium-supply-dynamics",
+   "title": "Lithium Supply Dynamics",
+   "level": "core",
+   "goal": "Explain how spodumene, brine and emerging sources set lithium carbonate prices and why price volatility feeds into pack ASPs.",
+   "themes": [
+    "lithiumsupply"
+   ],
+   "terms": [
+    "Lithium supply",
+    "Battery cost"
+   ],
+   "searches": [
+    "lithium carbonate price forecast",
+    "spodumene vs brine cost curve",
+    "EV lithium demand 2030"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "SunSirs: Long-Term Supply-Demand Mismatch Persists; Exercise Caution Regarding the Extent of Any Rebound in Lithium Carbonate Prices",
+     "date": "2026-12-23",
+     "source": "Sunsirs",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11LXRtYlBnVlNjak52ZlFoaGtsTVRjNEVKTFpCZWx3WmJDNmdpR0ZpTVdPNnNhRGNXUlg2NkpHRmh4Z0FGaENXanptVDRqMjVGbnRmaFBWNG9tY3ZNMmc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Alzamend Neuro reports AL001 matches lithium carbonate in blood levels",
+     "date": "2026-12-21",
+     "source": "StreetInsider",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSV9ISGtkaXdqUU85N3JhdHZEb2xuekE2RVMzX241WDBPMEM3ZWpxR255aTYyaGJySHJLeWpmSWhZcnl5SDF4YkxsWmhTUGU4YTZkb0FiMmdmWkVPejZMaGdTSzhDQjRyZmZxX2xnejBtRG9TTkxGSElNN1YzSFZ1bkM3RTlCM1B3dmREazZPbDc1eXFDZGhuMDlXR3RIWkZnZ2ZHZ1FKVzBLM3VzM3RPdm4wV2Yzb0lqOHNwcTFfakpvbWRCMkJWMw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Alzamend Neuro Announces Full Data from Massachusetts General Hospital Brain Imaging Study: AL001 Bioequivalent to Lithium Carbonate in the Blood, with Favorable Trends in Brain Lithium Delivery",
+     "date": "2026-12-21",
+     "source": "Investing News Network",
+     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOUmVmTWxhb3kwODU4OGlWWWFwVG5kcjZuWmpnUG91c3ZJRW5HLUxoajlnaHRCN3dlVmp0WDVUck01b19GdC0tWWNyQ3JjaHhQdU9LZi1fYUF6RDFocEJiQ0NvQ3laVHJ3elo2cDJnQ3lNcWxxZGU4UGVWc1dBbV9uVVRhYnJTTlYxU1ZYOENFYlZod0pfMUtfZnpQWGJuUEdUMUNwckM2Z3lqYjVhOWpOUUJpbUVPVVVwNlBzVWJSWjFkSWFSbllsWTFNNEFmRnlTSW5hVU1QNXVmRnNQTW5hSE9lZlk3WE1mRmdCT1M4NGs4QWMyVVNNWm1BdXA1YWRCNFBDMlQ2M2t3U2tGWU5aY3JCdDhVRVE5V1pHQlpkZG9CRjBHTW1GOE9jRjNEYzAwWDBidktzZFhjbTF2aFRRLQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Why lithium hydroxide futures held $11.22/kg as China's carbonate jumped 5.8% on supply cuts",
+     "date": "2026-12-18",
+     "source": "kalkine.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRXRqTVI1S0wwUnU0WWxGSmp0SzdIRTJoM0NKa3lPc21xbWpYSWZnYTU2anJUaEFHZExfNnJxZy1NUlh3M2JOTDJ0ODBYb2lJSDBvMTU0T0dydzN0OTVRTzlWM3Fua3c5M3djbzVHc3B1RkdjUWFLU3owMmowSVFEVWZpT3kzNlJMX1BMLVpqNnAxV2RQSEtNUzBWdjJHV2RESHczYUxzVnNTUmo1TkU0QmZubmVJRXA5NVUwNDNiZUpxaDZI?oc=5"
+    }
+   ],
+   "lesson": "Lithium supply is the volume of lithium compounds that can be mined, refined, and delivered to battery plants each year.\n\nSpodumene is a hard-rock mineral mined mainly in Australia. The ore is concentrated, then converted to lithium hydroxide or lithium carbonate. Brine is lithium-rich saltwater pumped from salt flats in Chile and Argentina and evaporated in ponds. Emerging sources include direct lithium extraction from geothermal brines and clay deposits.\n\nEach source has different costs and lead times. Spodumene projects can ramp in two to three years but need high prices to cover energy costs. Brine projects take five to seven years yet run at lower cash cost once built. When prices rise, new spodumene mines start first, adding supply faster than brine projects.\n\nBattery cost is the all-in price per kilowatt-hour to produce a finished battery pack. Lithium carbonate is the largest variable cost inside the cathode. When carbonate prices spike, cell makers pass the increase into pack prices, raising battery cost.\n\nRecent futures data show lithium hydroxide holding near $11.22 per kilogram while carbonate jumped 5.8 percent on announced supply cuts [kalkine.co.uk]. Long-term forecasts still expect a supply-demand gap after 2027, so price swings are likely to continue feeding into pack ASPs [Sunsirs].",
+   "check": [
+    {
+     "q": "Which lithium source can add new supply fastest when prices rise?",
+     "a": "Spodumene mines, because they reach production in two to three years versus five to seven for brine projects."
+    },
+    {
+     "q": "How does a jump in lithium carbonate price affect battery cost?",
+     "a": "It raises the variable cost of the cathode, which cell makers pass through, increasing the all-in pack price per kWh."
+    }
+   ],
+   "ask": [
+    "What share of 2025 lithium supply is expected from each source?",
+    "How do long-term offtake contracts change the price signal that reaches cell makers?",
+    "Which cost curve position will new direct-lithium-extraction plants occupy?"
+   ],
+   "writtenAt": "2026-12-23T14:21:38.623Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "cell-manufacturing-economics",
+   "title": "Cell Manufacturing Economics",
+   "level": "core",
+   "goal": "Calculate how throughput, yield and capex per GWh affect cash cost per kWh and how utilization drives pricing power.",
+   "themes": [
+    "cellmanufacturing"
+   ],
+   "terms": [
+    "Cell manufacturing",
+    "Battery cost"
+   ],
+   "searches": [
+    "gigafactory utilization rate 2024",
+    "battery cell cash cost breakdown",
+    "China cell overcapacity"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
+     "date": "2026-12-22",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVpLUkJRVS0xS2MyVm0tcU1pR2N2NUx4TTNfek1WZkRHZ0R2emVIbUdta2tJcHBkR1NTVDRTYjd6NmIxSl8xMmVicTZSTE51U0dvNENRWEdYZzVmM3J1YVdGWmhESld4U1FjOVV4d1NyTzRhRmpvTkpZSWI0eVhsU2hIekh4Z090TEJJNnhfTjgwcjRwSXozUnRiOFFlOWR5X3kzSlc5MXR3cThpeEw4V1U1N2ZjbDB0YmtjQkZIT1YtV2c?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Tesla adds two Powerwall production lines at Gigafactory Nevada",
+     "date": "2026-12-22",
+     "source": "R&D World",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORzBUUTUxVVlocmp2ZUQ2dFJhOVJpMHZzLW9jQlhId2EwS0xGZUJfT0ZyN2E0VWZKVTQydzFzMy1IVWNCZnhsRTE3NGxGNVp6RlJoT0M5Z2NwNk5UcjM1MG05WF95TXh6MlM0VFJRa2cyaDRUbDFXS29xd1hlVHNBMVdTdmM5V2RQWGJ4UmI4Qm9PZ0hpMHc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "German company wants to build an AI “gigafactory” on the site of a former American military base",
+     "date": "2026-12-21",
+     "source": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSTczMWhKVHhqd3oxQ0Q0Skw2RnRYa0hLNlRvYmdROG5zZFVLWmwwcFoxc2l3azJOelhER21mR2syMTlfU2s0R3Z6dWlSTmFEckRmZF9POVVEOTNSZ2pGVXM0S1E1NXRoLW80aUt0bEdzT3F2TTVYbEQtUjFFR1M5Rk1MVnN2TEJscUp0RF95YzNYTHFqNGZKSzJLNjhPVloxVjRQeXRXWHpKUXgzc2lNWkVVSdIBsgFBVV95cUxNbGVkdU8tbHhsLWVqdG1FRy1sbmJGYm5aanhiTVJaZG9aR1FmeXR2VWpqdXRTOFdZUk53VHdhS0cwT1ktMnFaVTE1OVI3OFhHek5aMnRpT0gzaEFKY1F3c1hHVDR3c1cxT2VYRFdzdHZFWlpScTVINDk0QTBvbjZvbWEtZ2lPa3V5a0k1a3YxNldUOXVWS3UxT2Q0akM2VHVmbVJNTHByX1dfZGs2eUZ4OXZ3?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "CATL ships first sodium-ion grid battery at twice LFP price with winter as the payback test",
+     "date": "2026-12-21",
+     "source": "Notebookcheck",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb042S1ljcV9TOVF2U1dveHpLNkgwZE1fdU03X3NxX08ycE8wZ2NuSmM1WVBSTllnVDUzMlExNkt1Rm5DZzFMUkNmX3Iyb3N3dTVza0ZiTUVMRWRHcGEwYVdHZ1FZcWlObWdQWHBZWk9KMUlhc3duVmxrT2VpODFtS3FDcVBHa2FsMmQyYUpNT0Y0RWYzcmxuWTBWODZLOXV3b05DYXlnSmx3d1ZQWHJVWFp0YTRRR2RqczhoQWpVZGZWSlFCYXVEek5GTWRDYjBBX1E?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "battery-pack-cost-modelling",
+   "title": "Battery Pack Cost Modelling",
+   "level": "deeper",
+   "goal": "Build a simple pack cost model that links chemistry shares, material prices and manufacturing overhead to pack ASP trajectories.",
+   "themes": [
+    "batterycost"
+   ],
+   "terms": [
+    "Battery cost",
+    "Cell manufacturing"
+   ],
+   "searches": [
+    "EV battery pack cost model 2024",
+    "cell-to-pack cost reduction roadmap",
+    "LFP price curve 2025"
+   ],
+   "readings": []
+  },
+  {
+   "id": "ev-demand-scenarios-capacity-planning",
+   "title": "EV Demand Scenarios & Capacity Planning",
+   "level": "deeper",
+   "goal": "Translate vehicle sales forecasts into annual GWh demand and judge whether announced cell expansions are over- or under-supplied.",
+   "themes": [
+    "evdemand"
+   ],
+   "terms": [
+    "EV demand",
+    "Cell manufacturing"
+   ],
+   "searches": [
+    "global EV sales forecast 2030",
+    "cell demand vs capacity 2025",
+    "regional EV penetration rates"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Tesla adds two Powerwall production lines at Gigafactory Nevada",
+     "date": "2026-12-22",
+     "source": "R&D World",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORzBUUTUxVVlocmp2ZUQ2dFJhOVJpMHZzLW9jQlhId2EwS0xGZUJfT0ZyN2E0VWZKVTQydzFzMy1IVWNCZnhsRTE3NGxGNVp6RlJoT0M5Z2NwNk5UcjM1MG05WF95TXh6MlM0VFJRa2cyaDRUbDFXS29xd1hlVHNBMVdTdmM5V2RQWGJ4UmI4Qm9PZ0hpMHc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Texas gives Tesla $40M to expand Austin Gigafactory",
+     "date": "2026-12-19",
+     "source": "KVUE",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOWpJOVFxMmNoVDhQbGMxN2xqSUdab0tLX3dUQlBnaFRhQVp4NnlGNDJmOWI0S1dEV2poS2NGOGRHWF9DNXdXcENGYlgxTDJVR2VHMkJpY0hjS2FOd1NsZzlSb0FTVHNzc0lRTnBaRFRrSnRSaFdYRXVXQXE1dXJlQ0stZDktOUE0amFsd09US2FBYURmT1ZEOTlTMnlUbXVjbWM2RFpjU01rc1ROdkVPRjZzLWxIWjlNU09PVWhBdw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Tesla gets $40M grant from Texas to build semiconductor facility at Gigafactory",
+     "date": "2026-12-19",
+     "source": "FOX 7 Austin",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN0ZxeERwUm9ReXF3MUtsR3hPeWNpNXZfUGRfQk5xaU40Qm5ZWUpVRERzRkVnUmtyeEY1enFxcEVpVXdTRy02RUh0alRKTFBtXzZVbjhpek8yZXVPZlBSMy1UYUQyMy1FVzdPdUZBNllDdVBkc2tLX091MHEza2FQem1SUnB2UnVIcHRXVmdfbVPSAZYBQVVfeXFMTXdTWW92alNOTHFXa1oyWjN0OEo4TGFPdWdpU19wSGVIdGdjQUxBSGdkX3llbjVFTVgtMDNReXpUb1Jmckhtc0o3am1mZjlKNFd0dGFqN2pBSERqQndrbkhZOVc3b0hLMzM1U0NGN05VOVNhV09KVmRncUlwTUpKbTgySjFGcHdrSTdiSDF2OW1zQk5tSzdR?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "policy-trade-content-rules",
+   "title": "Policy, Trade & Content Rules",
+   "level": "deeper",
+   "goal": "Assess how local-content mandates, tariffs and tax credits shift investment, material flows and effective cell costs across regions.",
+   "themes": [
+    "policytrade"
+   ],
+   "terms": [
+    "Policy & trade",
+    "Battery cost"
+   ],
+   "searches": [
+    "IRA battery content requirements",
+    "EU battery passport timeline",
+    "China graphite export controls"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "M2i Global merger expands battery recycling and critical minerals capabilities – ICYMI",
+     "date": "2026-12-20",
+     "source": "Proactive financial news",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQWhjNVVoTGJZNnU2eDJmMEpHMnNsYmFMWk02Qkk5N3A5ZDdfeTJwNW1jZ3duSG5GWkVmaExJR2dCdXVmYlJ1WjZqSU5DbG5HMHhRTWZpX2wxa2J1Z2l4NkE0OURDMEVSS21aa3k5N1BYWFZ6TTVkcF9XRkJnMzVKYUtMZDBNaTVtTTN0dEJkVkQwOFZTdGZPYjFNbVRBeVVTUGY0Yml5bXBucTh2NldjUmNWVnBia251SHhhWGtXZ0dMNVZnTWNDcXZzSGFCRFBXcFQxRFFJUGNnZWRaWnRIX3dIc1VRNG5VXzRz?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "COMMENTARY: Critical minerals are still China's trump card with Trump",
+     "date": "2026-12-21",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTS1ENWRpWm1fUHlfQkZNaHV5UHZZWkxEdnJHY1pieTJOZko4dWRkQVJFVVNZZTlYX0wwSUpVRk1ZSlV4b3lIWHV3TTY1aFMyUkxaQl9vSEVkRkRGZFZqSkl1X3l2WUl1T2tfZUJNb2JhSFRNR21xNXhZZlY5TFo2dHlFaE5aemE1WlhRQkxDclNTXzhPNVExS0JRNk9VWmVwclU1OXc5NTVtbjRTX2hQOGNzN1lyQmlVQy05ckt3VUlhMlE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Energy Department Awards $70 Million to Rebuild America’s Critical Minerals Workforce",
+     "date": "2026-12-17",
+     "source": "U.S. Department of Energy",
+     "url": "https://www.energy.gov/articles/energy-department-awards-70-million-rebuild-americas-critical-minerals-workforce"
+    }
+   ]
+  },
+  {
+   "id": "recycling-second-life-material-loops",
+   "title": "Recycling, Second-Life & Material Loops",
+   "level": "now",
+   "goal": "Estimate how much recycled lithium, nickel and cobalt will be available by 2030 and evaluate their impact on virgin-material demand and price ceilings.",
+   "themes": [
+    "recyclingsecondlife"
+   ],
+   "terms": [
+    "Recycling & second life",
+    "Lithium supply"
+   ],
+   "searches": [
+    "EV battery recycling capacity 2025",
+    "second-life battery market forecast",
+    "closed-loop cathode supply"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Anode Active Material Scrap Market Advances Toward 2035 as Battery Recycling and Manufacturing Expand",
+     "date": "2026-12-23",
+     "source": "IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ1VQUkhuVEdhcGtiUlFZWWpMMk5XR2Y0T05LRWIwRXJUSl9RQ190UW9BZVoySmZLbHpoVjltVW1xa1dnVTd4U2xTU21mVURidjV2allScFRuTFhGYTRReGVzN25SNU1oR0cyVDdnSVpzWUNjMGdLZVExZi1ORW8xY2xLUXBXQTlyYzN2ZnpjbjM2S0U3Njd0T3c0WHRJcmx3MDFydUNENkpBV2xnYUZxOHFpU0YzOUZWWndsczlrTHg3UmFKcWVnc1NwTQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Canada’s EV battery recycling gap is a sovereignty problem",
+     "date": "2026-12-17",
+     "source": "Electric Autonomy Canada",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbHlvVENiM00tQy1pRWRSQzBNbGZGQWxwYmVmMDB5MXpYdlczS3BTWmN1bnRzT1FYc0NENWFiVkRISnN2aUNGLUd3TE5hcGxqZklQaV91Tk9MLVR3dGhSU01QRi1rV3habFVWbWhUOVdySy11NzZJX21zREY0RnBSLVJmLU9uNlBfbk90cDVPdEF4bzNBTmJEVXBZbnBaNmYwdzN2QUxoelFvcHU3TzBF?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Years of pollution violations revealed at Eagan battery recycling plant",
+     "date": "2026-12-17",
+     "source": "Star Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUGE0NjRoUGRXRU1lQzJ0YlNCaDlSRWFPdHlmdVpCWmZTT1hUNFljaWpuMW81dXZuMFVodTJscC11bVhuR1F2TjU5dnN3bDRFZVMyOG56d0pnOW4wcXdTRWZPS1l5cGRyUDdUel9GdFhHblhUZWVkUV9iZmxrN1ZZS1hkQzZmdjRYcUQ3OHZuV0FNano2cUhvWFpfbnJXYzBYZlc1MFlnSjlkSGpIUDZqT3c4NVkzbi1Ob0hz?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Bridge Green Upcycle Acquires Ampersand Power Systems To Expand Second-Life Battery Storage",
+     "date": "2026-12-22",
+     "source": "Pulse 2.0",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRXZWWU9CeF9tckdjVmdBYk5KLTRielRiQm9IcnhiYkZmTkVRQXdIcGxna0xhRDNBOEVQZk5UODhya29HZHJ1S2VZOUh2VVZxd255NFVESld1UC1md21FTVFUT0VuMnhWRHdZa1oyaUdiZ0lpOUtxTjRvWFhseFhUc012UVVBSlpuUGFkTEtJTWhmdlgzSlMybWdSeXJnWmYwbVJYY1lheUNlUzNpY1dsMg?oc=5"
+    }
+   ]
+  }
+ ]
+}

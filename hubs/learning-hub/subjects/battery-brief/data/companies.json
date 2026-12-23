@@ -13,7 +13,7 @@
     "aliases": [
       "Contemporary Amperex Technology"
     ],
-    "latest": ""
+    "latest": "2026-12-23: Nio to use 46-millimetre CATL cells from 2028 onwards"
   },
   {
     "id": "byd",
@@ -26,7 +26,7 @@
     ],
     "about": "Vertically integrated EV and battery producer whose in-house LFP cells influence pack prices.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-17: Kim Long, BYD open $130 million EV battery plant in Vietnam"
   },
   {
     "id": "lg-energy-solution",
@@ -66,7 +66,7 @@
     ],
     "about": "Korean cell maker rapidly expanding US footprint; its gigafactory timelines affect regional capacity forecasts.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-22: NeoVolta Signs 9 GWh Battery Pack Deal With SK On"
   },
   {
     "id": "albemarle",
@@ -198,7 +198,7 @@
     ],
     "about": "Controls ~70 % of cell production and most refining; its export quotas and subsidies drive global price signals.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-22: China's Tianyuan Shares Forms Joint Venture with Yanjiang Construction Investment to Build 10,000-Ton Sodium-Ion Battery Cathode Materials Project"
   },
   {
     "id": "united-states",
@@ -226,7 +226,7 @@
     ],
     "about": "World’s largest nickel producer; its export bans and HPAL incentives determine battery-grade nickel flows.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-20: Can China’s CATL power Indonesia’s EV battery ambitions?"
   },
   {
     "id": "australia",
@@ -239,5 +239,76 @@
     "about": "Top spodumene exporter; mine approvals and rail/port bottlenecks give early lithium supply warnings.",
     "aliases": [],
     "latest": ""
+  },
+  {
+    "id": "posco-future-m",
+    "name": "POSCO Future M",
+    "kind": "maker",
+    "type": "Maker",
+    "sectors": [
+      "cathodematerials",
+      "cellmanufacturing"
+    ],
+    "about": "Korean cathode materials producer shipping first mass-produced LFP cathode from Pohang plant, targeting ESS market.",
+    "aliases": [],
+    "latest": "2026-12-22: POSCO Future M Begins LFP Cathode Shipments",
+    "addedAt": "2026-12-23T14:20:50.727Z"
+  },
+  {
+    "id": "tesla",
+    "name": "Tesla",
+    "kind": "oem",
+    "type": "OEM",
+    "sectors": [
+      "cellmanufacturing",
+      "evdemand",
+      "batterycost"
+    ],
+    "about": "EV and energy storage OEM expanding Powerwall lines at Gigafactory Nevada and Austin Gigafactory.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T14:20:50.727Z"
+  },
+  {
+    "id": "first-canadian-graphite-inc",
+    "name": "First Canadian Graphite Inc",
+    "kind": "mine",
+    "type": "Mine",
+    "sectors": [
+      "anodematerials",
+      "lithiumsupply"
+    ],
+    "about": "Canadian graphite developer raising flow-through financing for anode materials supply.",
+    "aliases": [],
+    "latest": "2026-12-23: First Canadian Graphite Inc. (FCI.V) Stock Price, News, Quote & History",
+    "addedAt": "2026-12-23T14:20:50.727Z"
+  },
+  {
+    "id": "graphite-one-inc",
+    "name": "Graphite One Inc",
+    "kind": "mine",
+    "type": "Mine",
+    "sectors": [
+      "anodematerials",
+      "lithiumsupply"
+    ],
+    "about": "US graphite project developer advancing domestic anode supply chain.",
+    "aliases": [],
+    "latest": "2026-12-22: Graphite One Inc. Market Cap – FWB:2JCA",
+    "addedAt": "2026-12-23T14:20:50.727Z"
+  },
+  {
+    "id": "northern-graphite-corp",
+    "name": "Northern Graphite Corp",
+    "kind": "mine",
+    "type": "Mine",
+    "sectors": [
+      "anodematerials",
+      "lithiumsupply"
+    ],
+    "about": "Canadian graphite producer with multiple projects supplying anode materials.",
+    "aliases": [],
+    "latest": "2026-12-22: Northern Graphite Corp (0NG.HM) analyst ratings, estimates and forecasts",
+    "addedAt": "2026-12-23T14:20:50.727Z"
   }
 ]

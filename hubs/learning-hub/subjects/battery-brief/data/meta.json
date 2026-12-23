@@ -7,5 +7,45 @@
   "feedHealth": {
     "checkedAt": "2026-12-23T14:21:04.237Z",
     "flags": []
-  }
+  },
+  "headline": "LFP cathode and graphite anode supply chains accelerate as POSCO Future M ships first mass-produced LFP cathode material and multiple graphite projects advance.",
+  "forces": [
+    {
+      "t": "LFP cathode scale-up",
+      "b": "POSCO Future M shipped Korea’s first mass-produced LFP cathode material from its Pohang plant, targeting North American ESS markets. The move marks the first domestic LFP cathode supply chain step in Korea and intensifies competition with Chinese and U.S. producers.",
+      "s": [
+        "cathodematerials",
+        "cellmanufacturing",
+        "batterycost"
+      ]
+    },
+    {
+      "t": "Graphite anode capacity build",
+      "b": "Terra Innovatum’s graphite machining equipment arrived at Mersen Italy to advance its SOLO anode production, while First Canadian Graphite and IG6 Advanced Materials secured binding graphite sales agreements. These moves signal expanding Western anode supply options.",
+      "s": [
+        "anodematerials",
+        "cellmanufacturing"
+      ]
+    },
+    {
+      "t": "Sodium-ion cathode pilot",
+      "b": "China’s Tianyuan Shares formed a JV to build a 10,000-ton sodium-ion battery cathode materials plant, indicating early commercial steps for non-lithium cathode chemistries aimed at stationary storage.",
+      "s": [
+        "cathodematerials",
+        "batterychemistry"
+      ]
+    },
+    {
+      "t": "Recycling bottlenecks",
+      "b": "Reports from India highlight toxic leaks and community protests at battery recycling sites in Andhra Pradesh, underscoring environmental and regulatory risks that could slow scrap supply for anode and cathode materials.",
+      "s": [
+        "recyclingsecondlife",
+        "policytrade"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-23T14:20:50.954Z",
+  "ideasAt": "2026-12-23T14:20:54.456Z",
+  "glossaryAt": "2026-12-23T14:21:16.213Z",
+  "curatedAt": "2026-12-23T14:21:38.634Z"
 }
