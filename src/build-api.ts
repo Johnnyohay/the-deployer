@@ -19,7 +19,7 @@ const ASSET_V = Date.now().toString(36);
 /** Copies the pages and fills in {{name}}, {{tagline}} and {{domain}} from the pack. */
 async function buildPages(words: Record<string, string>) {
   // hub.html is the hub's home page (deployer hub site), not a subject's page.
-  await cp(SITE_DIR, "public", { recursive: true, filter: (src) => path.basename(src) !== "hub.html" });
+  await cp(SITE_DIR, "public", { recursive: true, filter: (src) => !["hub.html", "preview.html"].includes(path.basename(src)) });
   if (existsSync("site")) await cp("site", "public", { recursive: true });
   for (const file of (await readdir("public")).filter((f) => f.endsWith(".html"))) {
     const html = await readFile(path.join("public", file), "utf8");

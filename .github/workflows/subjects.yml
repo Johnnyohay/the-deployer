@@ -207,10 +207,23 @@ jobs:
         with:
           groq-key: ${{ secrets.GROQ_API_KEY }}
           xai-key: ${{ secrets.XAI_API_KEY }}
+      # The hub's relay drafts the subject with Grok the moment it is asked (the first page shows
+      # from it): build from that same draft. No draft (relay off, failed, or none in 40 s): draft here.
+      - name: Take the relay's draft
+        timeout-minutes: 1
+        run: |
+          RELAY="$(sed -n 's/^relay: *//p' hub.yaml | tr -d '"' | sed 's:/*$::')"
+          [ -n "$RELAY" ] || exit 0
+          for i in $(seq 1 40); do
+            curl -sf "$RELAY/draft?rid=$RID" -o "$RUNNER_TEMP/d.json" || break
+            if jq -e '.frame' "$RUNNER_TEMP/d.json" >/dev/null; then cp "$RUNNER_TEMP/d.json" "$RUNNER_TEMP/draft.json"; echo "Using the relay's draft (made in $(jq '.draftMs/1000|floor' "$RUNNER_TEMP/d.json") s)"; break; fi
+            jq -e '.pending' "$RUNNER_TEMP/d.json" >/dev/null || { echo "No relay draft: $(head -c 200 "$RUNNER_TEMP/d.json")"; break; }
+            sleep 1
+          done
       - name: "Phases 1-2: draft the subject, find and check its sources"
         id: propose
         timeout-minutes: 4
-        run: deployer hub propose --from-file "$RUNNER_TEMP/request.md" --issue "web-$RID" --owner "${{ github.repository_owner }}"
+        run: deployer hub propose --from-file "$RUNNER_TEMP/request.md" --issue "web-$RID" --draft-file "$RUNNER_TEMP/draft.json" --owner "${{ github.repository_owner }}"
       # No choosing step: it's built at once with the sources the draft recommends (those that
       # caught news this week). The owner can change them on the hub page afterwards.
       - name: "Phase 3: build it, with this week's news"

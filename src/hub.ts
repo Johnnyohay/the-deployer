@@ -91,7 +91,8 @@ async function propose() {
   await mkdir(work, { recursive: true });
   const owner = opt("owner") ? ["--owner", opt("owner")!] : [];
   const abs = path.resolve(from!);
-  if (!deployer("init", work, ["--phase", "draft", "--from-file", abs, ...owner])) fail("Drafting the subject failed.");
+  const ready = opt("draft-file") && existsSync(opt("draft-file")!) ? ["--draft-file", path.resolve(opt("draft-file")!)] : [];
+  if (!deployer("init", work, ["--phase", "draft", "--from-file", abs, ...owner, ...ready])) fail("Drafting the subject failed.");
   // The subject's folder is named after it ("Grid Notes" → grid-notes), unique in this hub.
   const state = JSON.parse(await readFile(path.join(work, "topic", "setup.json"), "utf8"));
   const base = slug(String(state.name)).slice(0, 40) || "subject";
@@ -246,6 +247,7 @@ async function site() {
   const page = (await readFile(path.join(CORE, "site", "hub.html"), "utf8")).replace(/\{\{(name|tagline)\}\}/g, (_, k: "name" | "tagline") => esc(hub[k]));
   await writeFile(path.join("public", "index.html"), page);
   await cp(path.join(CORE, "site", "desk.css"), path.join("public", "desk.css"));
+  await cp(path.join(CORE, "site", "preview.html"), path.join("public", "preview.html"));
   await cp(path.join(CORE, "site", "grok.js"), path.join("public", "grok.js"));
   console.log(`Hub site: ${subjects.length} subject${subjects.length === 1 ? "" : "s"} in public/${failed.length ? `; couldn't build ${failed.join(", ")}` : ""}.`);
   if (failed.length && !subjects.length) process.exit(1);

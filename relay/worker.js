@@ -9,6 +9,8 @@
  *   POST /daily  {rid, key, credential}  (a Google sign-in ID token)      → {ok}
  *
  *   GET  /queue  the waiting requests, for the hub's inbox workflow
+ *   POST /draft  {rid, key}  Grok drafts the subject here at once: the first page's data
+ *   GET  /draft?rid=…        that draft ({pending} while it is made), for the page and for GitHub
  *
  * Each request gets a random key that only the requester's browser keeps; the repository stores
  * only its hash (requests/<rid>.json), and /build and /daily check it here.
@@ -29,6 +31,8 @@ const reply = (headers, status, body) => new Response(JSON.stringify(body), { st
 
 // The queue lives in one Durable Object: every read sees every write at once (KV took
 // minutes to show a new request to GitHub's servers). Items expire after an hour.
+import { makeDraft } from "./draft.js";
+
 export class Inbox {
   constructor(state) { this.state = state; }
   async fetch(request) {
@@ -39,6 +43,17 @@ export class Inbox {
       const rid = url.searchParams.get("rid");
       if (request.method === "POST") await store.put(`r:${rid}`, { ...((await store.get(`r:${rid}`)) || {}), ...(await request.json()) });
       return new Response(JSON.stringify((await store.get(`r:${rid}`)) || null));
+    }
+    if (url.pathname === "/draft") {
+      const rid = url.searchParams.get("rid");
+      if (request.method === "POST") { await store.put(`d:${rid}`, await request.json()); return new Response("{}"); }
+      return new Response(JSON.stringify((await store.get(`d:${rid}`)) || null));
+    }
+    if (url.pathname === "/count") {
+      // Drafts made today: a cap on the Grok spend, whoever calls.
+      const k = `n:${new Date().toISOString().slice(0, 10)}`, n = ((await store.get(k)) || 0) + 1;
+      await store.put(k, n);
+      return new Response(JSON.stringify(n));
     }
     let q = ((await store.get("queue")) || []).filter((x) => now - x.at < 36e5);
     if (request.method === "POST") {
@@ -51,6 +66,9 @@ export class Inbox {
 }
 const inbox = (env) => env.INBOX.get(env.INBOX.idFromName("queue"));
 const getReq = async (env, rid) => (await inbox(env).fetch(`https://inbox/request?rid=${rid}`)).json();
+const getDraft = async (env, rid) => (await inbox(env).fetch(`https://inbox/draft?rid=${rid}`)).json();
+const setDraft = (env, rid, data) => inbox(env).fetch(`https://inbox/draft?rid=${rid}`, { method: "POST", body: JSON.stringify(data) });
+const DAILY_DRAFTS = 80;
 const setReq = (env, rid, data) => inbox(env).fetch(`https://inbox/request?rid=${rid}`, { method: "POST", body: JSON.stringify(data) });
 async function enqueue(env, event_type, client_payload) {
   await inbox(env).fetch("https://inbox/", { method: "POST", body: JSON.stringify({ event_type, client_payload }) });
@@ -65,13 +83,18 @@ async function ownRequest(env, rid, key) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const headers = cors(env, request.headers.get("origin") || "");
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers });
     const { pathname } = new URL(request.url);
     if (request.method === "GET" && pathname === "/") return reply(headers, 200, { ok: true, repo: env.REPO });
     if (request.method === "GET" && pathname === "/queue") {
       return reply(headers, 200, await (await inbox(env).fetch("https://inbox/")).json());
+    }
+    if (request.method === "GET" && pathname === "/draft") {
+      const rid = new URL(request.url).searchParams.get("rid") || "";
+      if (!/^[a-f0-9]{16}$/.test(rid)) return reply(headers, 400, { error: "Which request?" });
+      return reply(headers, 200, (await getDraft(env, rid)) || { none: true });
     }
     if (request.method !== "POST") return reply(headers, 405, { error: "POST only" });
 
@@ -90,9 +113,25 @@ export default {
       const hub = String(body.hub || "");
       if (!/^[a-z0-9][a-z0-9-]{0,59}$/.test(hub)) return reply(headers, 400, { error: "Which hub? (the page sends it)" });
       const rid = random(8), key = random(24), keyHash = await sha256(key);
-      await setReq(env, rid, { keyHash, hub, at: Date.now() });
+      await setReq(env, rid, { keyHash, hub, at: Date.now(), fields });
       const res = await enqueue(env, "web-learn", { rid, hub, keyHash, fields });
       return reply(headers, 200, { rid, key });
+    }
+
+    if (pathname === "/draft") {
+      if (!env.XAI_API_KEY) return reply(headers, 200, { off: true }); // GitHub drafts it, as before
+      const status = await ownRequest(env, body.rid, body.key);
+      if (!status || !status.fields) return reply(headers, 403, { error: "This request isn't yours, or it doesn't exist." });
+      const have = await getDraft(env, body.rid);
+      if (have && (have.frame || have.failed || Date.now() - (have.pending || 0) < 90000)) return reply(headers, 200, have);
+      if (Number(await (await inbox(env).fetch("https://inbox/count")).json()) > DAILY_DRAFTS) return reply(headers, 200, { off: true, reason: "daily cap" });
+      await setDraft(env, body.rid, { pending: Date.now() });
+      // Kept running if the page closes; GitHub reads the result (or drafts itself if it failed).
+      const work = makeDraft(env, status.fields)
+        .then(async (d) => (await setDraft(env, body.rid, d), d))
+        .catch(async (err) => { const f = { failed: String(err.message || err).slice(0, 200) }; await setDraft(env, body.rid, f); return f; });
+      ctx.waitUntil(work);
+      return reply(headers, 200, await work);
     }
 
     if (pathname === "/build") {

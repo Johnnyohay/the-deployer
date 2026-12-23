@@ -455,7 +455,7 @@ async function googleButton(el,r){
   google.accounts.id.renderButton(el,{theme:"outline",size:"large",text:"continue_with",shape:"pill"});
 }
 
-const STATUS=["Sending your request…","Drafting your subject, checking its sources and building it with this week's news… about a minute","Updating its sources and this week's news… about a minute","Done: it's on the hub."];
+const STATUS=["Sending your request…","Drafting your subject, checking its sources and building it with this week's news… first page in about 15 seconds","Updating its sources and this week's news… about a minute","Done: it's on the hub."];
 function renderProgress(){
   const items=[];
   for(const {r,st} of web){
@@ -468,9 +468,9 @@ function renderProgress(){
   $("#progress-sec").hidden=!items.length;
   $("#progress").innerHTML=items.map((t,n)=>{
     const action=t.url?(t.at===2?`<a class="btn primary" href="${esc(t.url)}" target="_blank" rel="noopener">Choose sources →</a>`:`<a class="btn ghost" href="${esc(t.url)}" target="_blank" rel="noopener">Open on GitHub</a>`)
-      :t.at===LAST&&t.st?.subject?`<a class="btn primary" href="${esc(t.st.subject)}/">Open it →</a>`:t.r?`<button class="btn ghost" data-forget="${esc(t.r.rid)}">Hide</button>`:"";
+      :t.at===LAST&&t.st?.subject?`<a class="btn primary" href="${esc(t.st.subject)}/">Open it →</a>`:t.r?.preview&&!t.fail?`<a class="btn primary" href="preview.html#${esc(t.r.rid)}">Open its first page →</a>`:t.r?`<button class="btn ghost" data-forget="${esc(t.r.rid)}">Hide</button>`:"";
     const slow=t.r&&!t.fail&&t.at<LAST&&Date.now()-t.r.at>3*6e4;
-    const msg=t.fail?"This one didn't finish. Try again; describing it a little differently can help.":slow?"Taking longer than usual. It will finish or say it failed within a few minutes.":STATUS[t.at];
+    const msg=t.fail?"This one didn't finish. Try again; describing it a little differently can help.":slow?"Taking longer than usual. It will finish or say it failed within a few minutes.":t.r?.preview&&t.at<LAST?"Its first page is ready. Adding all of this week's news, lessons and data… about a minute":STATUS[t.at];
     const extra=t.r&&t.at===LAST&&!t.r.daily&&!t.st?.daily?`<div class="daily"><p><b>Refresh it every morning?</b> Sign in with Google to turn on its daily run. Until then it keeps this week's news.</p><div data-g="${n}"></div></div>`
       :t.r&&t.at===LAST?`<div class="daily"><p>✓ Refreshed every morning.</p></div>`:"";
     return `<div class="flow"><div class="hd"><b>${esc(t.title)}</b><span class="when">started ${esc(ago(t.since))}</span>${action}</div>${pipeline(t.at,{fail:t.fail})}
@@ -525,13 +525,23 @@ $("#next").onclick=async()=>{
     window.open(issueUrl("1-learn.yml",`Learn: ${what.slice(0,90)}`,fields),"_blank","noopener");
   }else{
     const btn=$("#next"); btn.disabled=true; btn.textContent="Sending…";
-    try{ const {rid,key}=await relay("/learn",{...fields,hub:HUB.id}); const m=me(); m.requests.unshift({rid,key,title:(v("#sname")||what).slice(0,90),at:Date.now()}); saveMe(m); }
+    try{ const {rid,key}=await relay("/learn",{...fields,hub:HUB.id}); const m=me(); m.requests.unshift({rid,key,title:(v("#sname")||what).slice(0,90),at:Date.now()}); saveMe(m); firstPage(rid,key); }
     catch(err){ btn.disabled=false; show(2); alertNote(err.message); return; }
     btn.disabled=false;
   }
   closeDrawer(); $("#form").reset(); resetOpts();
   await poll(); $("#progress-sec").scrollIntoView({behavior:"smooth",block:"start"});
 };
+/* The relay drafts the subject with Grok at once; its first page opens as soon as it is ready
+   (about 15 s), and switches to the full page by itself when GitHub has built it. */
+function firstPage(rid,key){
+  relay("/draft",{rid,key}).then(d=>{
+    if(!d||!d.preview)return;
+    const m=me(),r=m.requests.find(x=>x.rid===rid); if(!r)return;
+    r.preview=true; if(d.preview.name)r.title=d.preview.name; saveMe(m); renderProgress();
+    if(!document.hidden&&!$("#drawer").classList.contains("open"))location.href=`preview.html#${rid}`;
+  }).catch(()=>{});
+}
 function alertNote(t){$("#err0").textContent=t;$("#err0").hidden=false;show(0);}
 
 /* ---------- Load ---------- */

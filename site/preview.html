@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your new subject</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&display=swap">
+<style>
+/* A new subject's first page: drafted by Grok on the hub's relay in seconds, from the
+   publications' own feeds. The full page (Google News, lessons, data) replaces it on its own. */
+:root{--blue:#2563EB;--blue-soft:#EAF1FE;--g0:#fff;--g1:#F6F7F9;--g2:#EEF0F3;--g3:#E3E6EB;--g6:#6B7280;--g8:#374151;--k:#0B0F17;--ease:cubic-bezier(.2,.7,.2,1);color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--g1);color:var(--k);font:15px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+[hidden]{display:none!important}
+.tbar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--g3)}
+.tbar .in{max-width:1160px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px}
+.back{font-size:13px;color:var(--g6);text-decoration:none;padding:6px 8px;border-radius:8px}.back:hover{background:var(--g2);color:var(--k)}
+.brand{font-weight:700;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.brand i{width:22px;height:22px;border-radius:7px;background:var(--k);color:#fff;font-style:normal;font-size:12px;display:grid;place-items:center}
+.state{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--g8);background:var(--g1);border:1px solid var(--g3);border-radius:999px;padding:6px 12px}
+.state.done{background:var(--blue);border-color:var(--blue);color:#fff}
+.spin{width:12px;height:12px;border:2px solid var(--g3);border-top-color:var(--blue);border-radius:50%;animation:spin .8s linear infinite}
+.bar{height:2px;background:var(--g3);position:relative;overflow:hidden}.bar i{position:absolute;inset:0 auto 0 0;width:30%;background:var(--blue);animation:slide 1.6s var(--ease) infinite}
+main{max-width:1160px;margin:0 auto;padding:28px 20px 64px;display:grid;gap:28px}
+h1{font-size:clamp(30px,4vw,42px);line-height:1.08;letter-spacing:-.03em;margin:0}
+.lede{font-size:16.5px;color:var(--g8);max-width:70ch;margin:8px 0 0}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.fact{background:#fff;border:1px solid var(--g3);border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:center}
+.fact b{font-size:28px;letter-spacing:-.03em;line-height:1}.fact span{font-size:13.5px;color:var(--g6)}.fact.soon b{color:var(--blue)}
+h2{font-size:19px;letter-spacing:-.02em;margin:0 0 12px}
+.themes{display:flex;flex-wrap:wrap;gap:8px}
+.themes button{all:unset;cursor:pointer;font-size:13.5px;font-weight:500;background:#fff;border:1px solid var(--g3);border-radius:999px;padding:7px 13px;color:var(--g8);transition:all .2s}
+.themes button span{color:var(--g6);margin-left:6px}
+.themes button[aria-pressed=true]{background:var(--k);color:#fff;border-color:var(--k)}.themes button[aria-pressed=true] span{color:#cbd2dc}
+.why{font-size:14px;color:var(--g6);margin:10px 0 0;min-height:1.5em}
+.list{display:grid;gap:10px}
+.story{background:#fff;border:1px solid var(--g3);border-radius:14px;padding:14px 18px;display:grid;gap:4px;transition:transform .25s var(--ease),box-shadow .25s;animation:rise .45s var(--ease) both}
+.story:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(11,15,23,.08)}
+.story .k{display:flex;gap:10px;flex-wrap:wrap;font-size:12.5px;color:var(--g6)}
+.story .k b{color:var(--blue);font-weight:600;background:var(--blue-soft);border-radius:999px;padding:0 8px}
+.story h3{margin:0;font-size:16px;font-weight:600;line-height:1.35}.story h3 a{text-decoration:none}.story h3 a:hover{text-decoration:underline}
+.story p{margin:0;color:var(--g6);font-size:14px}
+.note{background:#fff;border:1px dashed var(--g3);border-radius:14px;padding:16px;color:var(--g8)}
+.err{color:#B91C1C}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes slide{from{transform:translateX(-100%)}to{transform:translateX(400%)}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (max-width:760px){.facts{grid-template-columns:1fr}.tbar .in{flex-wrap:wrap}.state{margin-left:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<body>
+<header class="tbar"><div class="in"><a class="back" href="./">← All subjects</a><span class="brand"><i id="ini">·</i><span id="nm">Your new subject</span></span>
+  <span class="state" id="state"><span class="spin"></span><span id="statetx">Drafting your first page…</span></span></div><div class="bar" id="bar"><i></i></div></header>
+<main>
+  <section><h1 id="title">Drafting your first page…</h1><p class="lede" id="lede">Grok is drafting this subject's themes and finding its sources. This takes about 15 seconds.</p></section>
+  <section class="facts" id="facts" hidden></section>
+  <section id="themes-sec" hidden><h2>Themes</h2><div class="themes" id="themes" role="group" aria-label="Filter by theme"></div><p class="why" id="why"></p></section>
+  <section id="stories-sec" hidden><h2 id="stories-h">This week's stories</h2><div class="list" id="list"></div></section>
+  <p class="note" id="note" hidden></p>
+</main>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const rid=location.hash.slice(1);
+let P=null,on=-1,relayUrl="";
+const ago=t=>{if(!t)return"";const h=Math.round((Date.now()-t)/36e5);return h<1?"just now":h<24?`${h} h ago`:`${Math.round(h/24)} d ago`;};
+function render(){
+  const p=P; document.title=p.name; $("#nm").textContent=p.name; $("#ini").textContent=(p.name[0]||"·").toUpperCase();
+  $("#title").textContent=p.name; $("#lede").textContent=p.tagline;
+  const top=p.themes.map((t,i)=>({...t,i})).sort((a,b)=>b.count-a.count)[0];
+  $("#facts").hidden=false;
+  $("#facts").innerHTML=`<div class="fact"><b>${p.storiesWeek}</b><span>stories this week from ${p.feedsAnswered} of the publications' own feeds</span></div>
+    <div class="fact"><b>${p.themes.length}</b><span>themes${top&&top.count?`, busiest: ${esc(top.name)}`:""}</span></div>
+    <div class="fact soon"><b>~1</b><span>minute until the full page, with Google News, lessons and data</span></div>`;
+  $("#themes-sec").hidden=false;
+  $("#themes").innerHTML=`<button aria-pressed="${on<0}" data-t="-1">All</button>`+p.themes.map((t,i)=>`<button aria-pressed="${on===i}" data-t="${i}">${esc(t.name)}<span>${t.count}</span></button>`).join("");
+  $("#why").textContent=on>=0?p.themes[on].soWhat:"";
+  const list=p.stories.filter(s=>on<0||s.theme===on);
+  $("#stories-sec").hidden=false;
+  $("#stories-h").textContent=on<0?"This week's stories":`This week in ${p.themes[on].name}`;
+  $("#list").innerHTML=list.length?list.map((s,n)=>`<article class="story" style="animation-delay:${Math.min(n,10)*40}ms"><div class="k">${s.theme>=0?`<b>${esc(p.themes[s.theme].name)}</b>`:""}<span>${esc(s.source)}</span><span>${esc(ago(s.date))}</span></div>
+    <h3><a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.title)}</a></h3>${s.summary?`<p>${esc(s.summary.slice(0,220))}</p>`:""}</article>`).join("")
+    :`<p class="note">No stories here from the publications' own feeds yet. The full page adds Google News searches for every theme in about a minute.</p>`;
+}
+$("#themes").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;on=Number(b.dataset.t);render();});
+async function loadDraft(){
+  try{const d=await (await fetch(`${relayUrl}/draft?rid=${rid}`,{cache:"no-store"})).json();
+    if(d.preview){P=d.preview;render();$("#statetx").textContent="First page ready · adding all this week's news…";return true;}
+    if(d.failed||d.off||d.none){$("#title").textContent="Building your subject…";$("#lede").textContent="The quick first page isn't available for this one, so it comes straight as the full page, in about a minute.";return true;}
+  }catch{}
+  return false;
+}
+// The full page replaces this one as soon as it is live.
+async function watch(){
+  try{const b=await (await fetch(`hub.json?t=${Date.now()}`,{cache:"no-store"})).json(); const st=(b.requests||{})[rid];
+    if(st&&st.stage==="live"&&st.subject){$("#state").classList.add("done");$("#state").innerHTML="Full page ready, opening…";$("#bar").hidden=true;setTimeout(()=>location.href=`${st.subject}/`,900);return;}
+    if(st&&st.stage==="failed"){$("#state").innerHTML="Didn't finish";$("#bar").hidden=true;$("#note").hidden=false;$("#note").innerHTML=`<span class="err">The full page didn't build.</span> Go back and try again; describing it a little differently can help.`;return;}
+  }catch{}
+  setTimeout(watch,3000);
+}
+(async()=>{
+  if(!/^[a-f0-9]{16}$/.test(rid)){$("#title").textContent="No subject here";$("#lede").textContent="Open this page from your hub.";$("#state").hidden=true;$("#bar").hidden=true;return;}
+  try{relayUrl=((await (await fetch("hub.json",{cache:"no-cache"})).json()).hub.relay||"").replace(/\/$/,"");}catch{}
+  watch();
+  for(let i=0;i<45&&!(await loadDraft());i++)await new Promise(r=>setTimeout(r,1500));
+})();
+}
+</script>
