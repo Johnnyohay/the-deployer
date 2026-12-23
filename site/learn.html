@@ -110,7 +110,7 @@ function module(m,i){
       ${m.readings?.length?`<div><h4>Readings</h4><ul class="reads">${m.readings.map(reading).join("")}</ul></div>`:""}
       ${m.check?.length?`<div class="check"><h4>Check yourself</h4>${m.check.map(c=>`<details><summary>${esc(c.q)}</summary><p>${esc(c.a)}</p></details>`).join("")}</div>`:""}
       ${m.ask?.length?`<div><h4>Ask about it</h4><div class="asks">${m.ask.map(q=>`<a href="app/?q=${encodeURIComponent(q)}">${esc(q)}</a>`).join("")}</div></div>`:""}
-      ${window.GROK?`<div><h4>Practice with Grok</h4>${GROK.button("Quiz me",`data-grok="quiz" data-m="${esc(m.id)}"`)}${GROK.button("Explain it simply",`data-grok="explain" data-m="${esc(m.id)}"`)}</div>`:""}
+      ${window.GROK?`<div><h4>Practice</h4>${GROK.button("Quiz me",`data-grok="quiz" data-m="${esc(m.id)}"`)}${GROK.button("Explain it simply",`data-grok="explain" data-m="${esc(m.id)}"`)}</div>`:""}
       <button class="mark" data-id="${esc(m.id)}">${isDone?"Mark as not done":"Mark as done"}</button>
       ${m.writtenAt?`<span class="cite">Written ${esc(short(m.writtenAt.slice(0,10)))}${m.by?` by ${esc(m.by)}`:""}</span>`:""}
     </div>

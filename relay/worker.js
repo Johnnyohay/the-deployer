@@ -32,6 +32,7 @@ const reply = (headers, status, body) => new Response(JSON.stringify(body), { st
 // The queue lives in one Durable Object: every read sees every write at once (KV took
 // minutes to show a new request to GitHub's servers). Items expire after an hour.
 import { makeDraft } from "./draft.js";
+import { answer } from "./ask.js";
 
 export class Inbox {
   constructor(state) { this.state = state; }
@@ -51,7 +52,7 @@ export class Inbox {
     }
     if (url.pathname === "/count") {
       // Drafts made today: a cap on the Grok spend, whoever calls.
-      const k = `n:${new Date().toISOString().slice(0, 10)}`, n = ((await store.get(k)) || 0) + 1;
+      const k = `${url.searchParams.get("k") || "n"}:${new Date().toISOString().slice(0, 10)}`, n = ((await store.get(k)) || 0) + 1;
       await store.put(k, n);
       return new Response(JSON.stringify(n));
     }
@@ -69,6 +70,7 @@ const getReq = async (env, rid) => (await inbox(env).fetch(`https://inbox/reques
 const getDraft = async (env, rid) => (await inbox(env).fetch(`https://inbox/draft?rid=${rid}`)).json();
 const setDraft = (env, rid, data) => inbox(env).fetch(`https://inbox/draft?rid=${rid}`, { method: "POST", body: JSON.stringify(data) });
 const DAILY_DRAFTS = 80;
+const DAILY_ASKS = 300; // answers a day on the page (the free AI allowance runs out before this anyway)
 const setReq = (env, rid, data) => inbox(env).fetch(`https://inbox/request?rid=${rid}`, { method: "POST", body: JSON.stringify(data) });
 async function enqueue(env, event_type, client_payload) {
   await inbox(env).fetch("https://inbox/", { method: "POST", body: JSON.stringify({ event_type, client_payload }) });
@@ -105,6 +107,14 @@ export default {
     }
     let body;
     try { body = await request.json(); } catch { return reply(headers, 400, { error: "Send JSON." }); }
+
+    // A subject page's question, answered on the page (relay/ask.js).
+    if (pathname === "/ask") {
+      if (!env.XAI_API_KEY && !env.AI) return reply(headers, 200, { off: true });
+      if (Number(await (await inbox(env).fetch("https://inbox/count?k=a")).json()) > DAILY_ASKS) return reply(headers, 200, { off: true, reason: "The free answers for today are used up. Try again tomorrow, or open it in Grok." });
+      try { return reply(headers, 200, await answer(env, body)); }
+      catch (err) { return reply(headers, 200, { failed: String(err.message || err).slice(0, 200) }); }
+    }
 
     if (pathname === "/learn") {
       const fields = {};

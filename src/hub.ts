@@ -221,7 +221,7 @@ async function site() {
   const failed: string[] = [];
   for (const id of ids) {
     const dir = path.join(SUBJECTS, id);
-    const ok = deployer("build-api", dir, [], { DEPLOYER_HUB: JSON.stringify({ name: hub.name, repo: hub.repo, id: hub.id, subject: id }) });
+    const ok = deployer("build-api", dir, [], { DEPLOYER_HUB: JSON.stringify({ name: hub.name, repo: hub.repo, id: hub.id, subject: id, relay: hub.relay }) });
     if (!ok) { failed.push(id); continue; }
     await cp(path.join(dir, "public"), path.join("public", id), { recursive: true });
     if (built) await cp(app, path.join("public", id, "app"), { recursive: true });

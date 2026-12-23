@@ -813,7 +813,7 @@ function openDetail(n) {
       ${d.names.length ? `<div class="blk"><h4>Who and what it mentions</h4><div class="chips">${d.names.map(nm => `<span>${esc(nm)}</span>`).join("")}</div></div>` : ""}
       ${d.ctx.length ? `<div class="blk"><h4>The bigger picture in ${esc(d.area)}</h4><dl class="ctx">${d.ctx.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl></div>` : ""}
       ${d.rel.length ? `<div class="blk"><h4>More from ${esc(d.area)} this week</h4><ul class="rel">${d.rel.map(v => `<li>${link(v)}<b>${esc(v.title)}</b><span>${esc(v.src?.t || "")} · ${esc(fmtDay(v.d, { month: "short", day: "numeric" }))} ↗</span></a></li>`).join("")}</ul></div>` : ""}
-      ${window.GROK ? `<div class="blk"><h4>Live reactions</h4>${GROK.button("What's X saying about this?", `data-grok-story="${n}"`)}</div>` : ""}
+      ${window.GROK ? `<div class="blk"><h4>Go deeper</h4>${GROK.button("Context and other coverage", `data-grok-story="${n}"`)}</div>` : ""}
       <div class="blk"><h4>Ask ${esc(CFG.site?.name || "")}</h4><div class="qs">${d.qs.map(q => `<a href="${esc(askUrl(q))}">${esc(q)} →</a>`).join("")}</div></div>
     </div>
   </aside>`;

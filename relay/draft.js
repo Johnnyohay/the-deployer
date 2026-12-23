@@ -75,7 +75,7 @@ async function cfAi(env, task) {
 }
 
 const clean = (s) => String(s || "").replace(/<!\[CDATA\[|\]\]>/g, "").replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#0?39;|&apos;|&#8217;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#\d+;/g, " ").replace(/\s+/g, " ").trim();
-function parseFeed(xml) {
+export function parseFeed(xml) {
   const out = [];
   for (const m of xml.matchAll(/<(item|entry)\b[\s\S]*?<\/\1>/g)) {
     const x = m[0];
