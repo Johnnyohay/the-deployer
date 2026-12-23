@@ -1,0 +1,114 @@
+[
+  {
+    "term": "Regatta",
+    "aliases": [],
+    "topic": "main",
+    "short": "A regatta is a race or series of races between sailing boats.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "One-design",
+    "aliases": [],
+    "topic": "main",
+    "short": "One-design boats are identical models that race against each other with no design differences allowed.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Rating rule",
+    "aliases": [],
+    "topic": "main",
+    "short": "A rating rule is a formula that assigns boats a number so different designs can race fairly together.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Mast",
+    "aliases": [],
+    "topic": "main",
+    "short": "A mast is the tall vertical pole that holds up the sails on a boat.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Genoa",
+    "aliases": [],
+    "topic": "main",
+    "short": "A genoa is a large front sail that overlaps the mast and helps pull the boat forward.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Foils",
+    "aliases": [],
+    "topic": "main",
+    "short": "Foils are underwater fins or wings that lift the boat or reduce sideways sliding.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Class association",
+    "aliases": [
+      "class"
+    ],
+    "topic": "main",
+    "short": "A class association is the group that owns and manages the rules for one specific boat type.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Measurement certificate",
+    "aliases": [],
+    "topic": "main",
+    "short": "A measurement certificate is an official paper that proves a boat meets its class rules.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Crew transfer",
+    "aliases": [],
+    "topic": "main",
+    "short": "A crew transfer is when a sailor changes teams or boats between seasons or events.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Weather routing",
+    "aliases": [
+      "routing"
+    ],
+    "topic": "main",
+    "short": "Weather routing is the use of forecasts to pick the fastest or safest course across open water.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Safety equipment",
+    "aliases": [
+      "safety gear"
+    ],
+    "topic": "main",
+    "short": "Safety equipment includes life jackets, harnesses and radios required for racing.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Yacht club",
+    "aliases": [
+      "club"
+    ],
+    "topic": "main",
+    "short": "A yacht club is an organization that hosts races and provides facilities for sailors.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Sailmaker",
+    "aliases": [],
+    "topic": "main",
+    "short": "A sailmaker designs and builds sails to match a boat’s rig and expected wind range.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  }
+]

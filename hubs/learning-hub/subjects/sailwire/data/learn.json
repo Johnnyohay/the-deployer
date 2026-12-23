@@ -1,0 +1,460 @@
+{
+ "builtAt": "2026-12-23T16:57:26.776Z",
+ "basis": "fc8ce0f1d85e",
+ "goal": "",
+ "level": "beginner",
+ "intro": "This eight-module path takes a beginner from the fundamentals of sailing and racing to the latest developments in boat design, rules, and team performance. Each module builds directly on the previous ones, so you can track results, crew moves, and new technology with confidence.",
+ "modules": [
+  {
+   "id": "sailing-fundamentals-vocabulary",
+   "title": "Sailing Fundamentals & Vocabulary",
+   "level": "basics",
+   "goal": "Name the main parts of a boat, explain basic wind and sail interaction, and describe how a race is started and finished.",
+   "themes": [
+    "boatdesignengineering",
+    "sailmakingrigging"
+   ],
+   "terms": [
+    "Mast",
+    "Genoa",
+    "Regatta"
+   ],
+   "searches": [
+    "sailing basics points of sail",
+    "how sails work simple explanation"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Sustainable spectrophotometric resolution of overlapped amlodipine–metoprolol spectra using mathematical signal processing: analytical performance and comprehensive sustainability assessment",
+     "date": "2026-12-23",
+     "source": "Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fOGpmWDdKcXVLSXBLbS03TmI0SzNadjM5RkpBbUQya1Z2QWVyemlsQ0RzTXNMX21FYkVXS1N5WDRjRG1xc28wbTBBMXY5STJWNUZWSEtXcC1oN0FBM1pn?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Heat treatment alleviates chilling injury in cucumber by stabilizing membrane lipids, enhancing antioxidant capacity, and improving energy supply",
+     "date": "2026-12-23",
+     "source": "Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNQS1XWERSekJiMTRkdXNoZzJLWEpyQ202LXdxZ05nc3Z1TnVxcXNCczFXQzVGVVp2T0FMbDRfcGQ0Wnl1ZGx5NVU1Zzkwd0hKYnhXeTExcGVXZEtjc1I4?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Spectra Systems Corporation: Can Its Income Story Deliver Through the Next Market Cycle?",
+     "date": "2026-12-23",
+     "source": "kalkine.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcE5vZkhpMmQwMXZWRm1PQ0VqdHlUdTc0MHFzNV9rd0J0N1pKX0VBLVN0SnFTN2dEZFY2UnpiaDA4ek5iWjRucWtLbnpyeEh0Ui1lTXROdWF0MVdaaC1jOHBjOUNzbXpGY2lrUE9fN0d3ME5CSWEyZ3VfVGVZRElvLUhaQVY2V1NGUW9qejdfSlhraEZkbzFSWjlSbGhscklubW1Qbi1YbzJWb0F1VERhSkhFdm1iMWd6cEo4WXk1Z2dOTlN3WVJMZQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Fallen CFD firefighters honored at Stockyard Memorial",
+     "date": "2026-12-23",
+     "source": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeU1GeDVvT1BDamQ2TENLc2txMWNobV8zeGt3ajNsUzQ4eHg1emlvNl9JdTAtNTV2Mmc1VXVzTnpmTnJscENLMjZqZzdSc0IwUW5Yb0FxeTNGUjN1bjZIUVEzdDdMOFZleEdzd1hKSUp5d2p1b0daVXpGZWpGaHdNRXVQNGlMUmowOVlUVHJpTXZub0g2ejE0?oc=5"
+    }
+   ],
+   "lesson": "A boat has three main parts you must know. The mast is the tall vertical pole that holds up the sails. The genoa is the large front sail that overlaps the mast and helps pull the boat forward.\n\nWind pushes the genoa. The sail curves and turns that push into forward motion. The mast keeps the sail in the right place so the wind can do its work.\n\nA regatta is a race or series of races between sailing boats. It starts when boats cross an imaginary line at the same time. It ends when the first boat crosses the finish line.\n\nIn a regatta, sailors watch wind direction and trim the genoa. They steer so the mast stays upright and the sail stays full. This basic action moves the boat from start to finish.",
+   "check": [
+    {
+     "q": "What is the mast?",
+     "a": "The tall vertical pole that holds up the sails."
+    },
+    {
+     "q": "What does the genoa do?",
+     "a": "It is the large front sail that overlaps the mast and pulls the boat forward."
+    },
+    {
+     "q": "What is a regatta?",
+     "a": "A race or series of races between sailing boats."
+    }
+   ],
+   "ask": [
+    "How does wind angle change the force on the genoa?",
+    "What marks the exact start line in a regatta?"
+   ],
+   "writtenAt": "2026-12-23T16:57:30.196Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "one-design-classes-measurement",
+   "title": "One-Design Classes & Measurement",
+   "level": "basics",
+   "goal": "Identify popular one-design classes, explain what a measurement certificate is, and why class rules keep boats equal.",
+   "themes": [
+    "classassociationsonedesi",
+    "rulesmeasurement"
+   ],
+   "terms": [
+    "One-design",
+    "Measurement certificate",
+    "Class association"
+   ],
+   "searches": [
+    "one-design sailing classes list",
+    "measurement certificate sailing"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "LOOPER USA855 by Duane Yoslov - the Corinthian third of the 2026 Melges 24 North American Sailing Series",
+     "date": "2026-12-22",
+     "source": "Sail-World.com",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JbUE1LU02SVFpb0RiVnlFOS1UQjlPX1Qta1gwaVlDbWRNV1VUYXJlVGRtRXVDWmtqSW5WNVl6VzJ1WF91aEdMTUZsc1BFNEJj?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "McClennen and Gary top Melges 24 North American Sailing Series 2026",
+     "date": "2026-12-21",
+     "source": "Sail-World.com",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY0NpSUFWTjlVMy1QTk44U2VheHdTRzBOVDRmVURDZDRWQ1hHdlZfRjNJTjBvWnd1XzNXczE2UzNOYjBwZngtYXVTR1l5eE5Oa1NGUV9CR3FGU29YZW93VUdnRlhxR0E2RjJyMjdxTXZNNk93U3BsQUktd1VVazNvczdNQzg?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "MAVI USA874 by Bora Gulari - the third overall of the 2026 Melges 24 North American Sailing Series - Melges 24 World Championship 2026, Harbor Springs, MI, USA",
+     "date": "2026-12-21",
+     "source": "Yachts and Yachting Online",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84T296UFdKQTN2Y0NkNVF3X1BIQUVadVlndWJFTFF1NFNwVVgtNXpydVVMb2xPNGlwM1dqeDU4anVGbk5oUFVMRnBhTnVHZDNSbkZxQUtpb0MxQQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Season’s Greetings from the World Sailing President",
+     "date": "2026-12-23",
+     "source": "World Sailing",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNXEtaWVCOHFidk45SDJRTC03dlYyMG15MTZEWE9fSEE2Q2h1SlNsQ0ZMckRqOTQ5NHNRV1dmODBodS1QQml2c05KR3l0dnZOUG9kV2Iza2R0dDV4NG0zTTBVSzZBd2kyMC1UazNrVDFhTHVYblZ4UnJ2b25Wd2IzalB2RmR3ZG9GQ01jZ3k4LTVnel8wUEE?oc=5"
+    }
+   ],
+   "lesson": "One-design classes race boats that are built to the same plans. No design changes are allowed. This keeps competition fair.\n\nA class association writes and enforces the rules for one boat type. It issues measurement certificates. A measurement certificate is the official paper that proves a boat meets every rule.\n\nThe Melges 24 is a popular one-design class. In the 2026 North American Series, teams such as LOOPER USA855 and MAVI USA874 raced under the same rules. Only measured boats could enter.\n\nMeasurement checks happen at major events. Officials check hull shape, mast height, and sail size. If a boat fails, it cannot race until fixed.\n\nClass rules protect sailors from spending money on speed. When every boat is equal, results depend on crew work and tactics, not on who has the newest gear.",
+   "check": [
+    {
+     "q": "What does a measurement certificate prove?",
+     "a": "It proves the boat meets all class rules and can race."
+    },
+    {
+     "q": "Why do class associations limit design changes?",
+     "a": "To keep every boat equal so results depend on sailing skill."
+    },
+    {
+     "q": "Name one one-design class mentioned in the stories.",
+     "a": "Melges 24."
+    }
+   ],
+   "ask": [
+    "Which one-design classes are active at your club?",
+    "How often does your class association check measurement certificates?",
+    "What happens if a boat fails measurement at an event?"
+   ],
+   "writtenAt": "2026-12-23T16:57:30.768Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "how-boats-are-rated-why-it-matters",
+   "title": "How Boats Are Rated & Why It Matters",
+   "level": "core",
+   "goal": "Explain the purpose of a rating rule, calculate corrected time, and interpret how rating changes affect results.",
+   "themes": [
+    "rulesmeasurement",
+    "regattasevents"
+   ],
+   "terms": [
+    "Rating rule",
+    "Corrected time",
+    "Protest"
+   ],
+   "searches": [
+    "IRC rating rule explained",
+    "how corrected time works sailing"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Arizona's Statewide Microbusiness Loan Program Reaches Central and Eastern Arizona Through Growth Partners AZ, CIC, Groundswell, IRC-CEO and MicroCare",
+     "date": "2026-12-23",
+     "source": "The Gila Herald",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZ3NnOE9QX1dQRGdFUjA2ZE5reTRCZFM2YmNFOEdTMHZtaXpuajNTdFZSUmFLTkp2bkwtM3hmTUNoZmNJRndMZUlTX0NhN0RWMWdhNEE2TmxqRFpJMEZLR3ZrSFEwWjJrUjV0YXhvbTY2cUFSOG51dnU3M3YwOEN5eDZyX09NbE9DVzRvelFKbUROXy12aFlGRXJoQUszTmExUjB2SHhKaUppa09oYzFPcHY4ZWgxMzFFNmxmNkhqS0JIVDFtX2w2SHpTZ18tWWxKMUhRQVpxX2hFS2FwZkw4UzRQVS1Td19BcWNvRFl6VjB5cTNqemNrdmZxVWJoaldFV1E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "IRC 280E Relief Is Here, Sort Of",
+     "date": "2026-12-22",
+     "source": "Harris Sliwoski",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rWDNzTWg4TnRFVnpwbFljYnJfSDJuaTFXbFNHbEhXQ2F2RzAtLUxTYTlUblljZlREcUNCVXZpZUkxYUlVMXlTSUhXNjlEbEprbXAybWwzRzJtcDZxUXkwSGpCcndCd2ZUbmZhb2dZOFpCWDZXWXIwRnFXUUtZQQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "IRCE S.p.A. Market Cap – MIL:IRC",
+     "date": "2026-12-22",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80Y09xd0xiR2t3bHRNY3E0QTEyVjAtcWo2YTQtVXZVWTN1WThYQUlHZEN1bVpjMzlxX1RZdnBVQ2dZUlB6aDg1b3VVNm9UZV96RVEybmRsU1VGSjhVMmttMm1NNlpfcDEwMjA2Y21FdTdyRTdZ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Four 100-Foot Maxis Set for Sydney Hobart Showdown",
+     "date": "2026-12-23",
+     "source": "afloat.ie",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVmZoRXZoX1lxaUhUQVlyTzJCeXkyUFEtVDdfek1zUjA3STZET1RkbDdhd1VUMmhCMVBhSE9FamdWZlB3dzJXUkxGbHJUblpUaXFDdHljSlhDa2tuVWRLWFNMUll0ZmJDc2ppLUIwMm9jd3B1alc2UDlfY2dDVi1ma3lGdXE1YlJsalo4cmJ1QU01R3hGYkNVemstX1BpUWp2dEtCLXJCeVI1Mzdv?oc=5"
+    }
+   ],
+   "lesson": "A rating rule gives each boat a number so different designs can race fairly together.\n\nCorrected time is the time a boat actually sailed minus the time its rating allows. The boat with the lowest corrected time wins.\n\nExample: Boat A finishes in 3 hours 10 minutes. Its rating is 1.05. Boat B finishes in 3 hours 15 minutes with a rating of 0.98. After correction, Boat B wins.\n\nA protest is a formal complaint that a boat broke a rule. The protest committee decides the outcome.\n\nRating changes matter. A boat that gets a slower rating number gains time allowance and can finish later yet still win on corrected time.\n\nThe Sydney Hobart story shows four 100-foot maxis racing under the same rule. Their ratings decide who really wins after the raw finish times are adjusted.",
+   "check": [
+    {
+     "q": "What is the purpose of a rating rule?",
+     "a": "It assigns each boat a number so different designs can race fairly together."
+    },
+    {
+     "q": "How is corrected time calculated?",
+     "a": "Finish time minus the allowance given by the boat’s rating."
+    },
+    {
+     "q": "What happens when a boat’s rating is made slower?",
+     "a": "It gains time allowance and can finish later yet still win on corrected time."
+    }
+   ],
+   "ask": [
+    "Which rating rule does your fleet use?",
+    "How often are ratings reviewed in your class?",
+    "What protest decisions have changed corrected-time results for you?"
+   ],
+   "writtenAt": "2026-12-23T16:57:30.454Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "crew-roles-transfers-team-structure",
+   "title": "Crew Roles, Transfers & Team Structure",
+   "level": "core",
+   "goal": "List typical racing-crew positions, describe how a crew transfer can change boat speed, and track contract news.",
+   "themes": [
+    "racingteams",
+    "sailortransferscontracts"
+   ],
+   "terms": [
+    "Crew transfer",
+    "Helm",
+    "Tactician"
+   ],
+   "searches": [
+    "sailing team crew changes 2024",
+    "professional sailing contracts"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Mountain runner, pilot and SailGP star: Black Foils daredevil set for Hong Kong",
+     "date": "2026-12-23",
+     "source": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVnVCMmxZckhIMXZJR3BHT1dHUXA4WDFVdm8wNzVRbUpnWW80Q0wxeEk1UXk2dFVTOTlUS3liVkpKbGVJd1lsZERtV0RFZnpkMlMtblZwVmE3dHBLcFB6NmdYVFdTOF9OVWp6T0tpM2ZtTVJsMUZidGYtQWJNWlp3WWZyM0doMzNOaThHeGc0UVJ4R19DUW5rTTNFczY4QUlJOEtpQi13Q1pSUHNXRW85anFHZGVXRHEyU3JtUkNIbXJlMkc5eWpNZnlR0gHKAUFVX3lxTE9WdUIybFlySEgxdklHcEdPV0dRcDhYMVV2bzA3NVFtSmdZbzRDTDF4STVReTZ0VVM5OVRLeWJWSkpsZUl3WWxkRG1XREVmemQyUy1uVnBWYTd0cEtwUHo2Z1hUV1M4X05VanpPS2kzZm1NUmwxRmJ0Zi1BYk1aWndZZnIzR2gzM05pOEd4ZzRRUnhHX0NRbmtNM0VzNjhBSUk4S2lCLXdDWlJQc1dFbzlqcUdkZVdEcTJTcm1SQ0htcmUyRzl5ak1meVE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Nicolas Rolaz joins UAE SailGP Team on season-long loan",
+     "date": "2026-12-23",
+     "source": "Live Sail Die",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0FXRUZZN0RZSDFmcUpuTWZzcmZBV3AzcUNPd0ItSjVuN01sR293M1h3ZDljZFp0WnRIOElmRW1SVXRnNm8yN2c3MnRqVXliRWIxSG9JTkdYbUJySnA4Q0Q0aXFIZ1lUUTU2WExjbDl6dktwRGxJMmcwZDlCSEhFSjU0V2dISUZiRkcw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Team Australia Challenge reveals Yandoo, their AC75 for the 38th America's Cup in Naples 2027",
+     "date": "2026-12-23",
+     "source": "Sail-World.com",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6U2Exc3h5aVJSV2xFeVM3YkdmYjhrZUNHWFNaMGU0cC12MU1rQjhIaFF5T3RncGU4TmtoV2FXZzFjOGJBY2JGZVQzYVhwUzhR?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "weather-routing-on-water-decisions",
+   "title": "Weather, Routing & On-Water Decisions",
+   "level": "core",
+   "goal": "Read a basic weather map, understand how routing software picks a course, and see why a forecast shift can erase a lead.",
+   "themes": [
+    "weatherrouting",
+    "regattasevents"
+   ],
+   "terms": [
+    "Weather routing",
+    "GRIB",
+    "Isobar"
+   ],
+   "searches": [
+    "sailing weather routing basics",
+    "how sailors use GRIB files"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Why sailing’s busiest man is doing the brutal Sydney Hobart for free",
+     "date": "2026-12-17",
+     "source": "AFR",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNFlINl9SUzdnRkU2al9RX25uUXYyZzE4STZITkl1TGhPSXprMnpzdUowVEhmamthMzNTTE5rRi1BX1hoTVZSZWJBdF9icE5majBUQzFOa1hzTlVMR0lXVXU2dVNFMlVndDFuRnN0dnAzSG1ZZEh5TW9lNkl3RTdkZHotdEZqeDZUWkhXTlp1ajFWYnFfSjJzZ2ZSTTU5bWROYXNEZFdYVU9iS2h0VzhITWtNMnFVQmZaQ19PSHlQMmwtaHcyMUVaMWJWOGtDQVJyR3hMeVA1b1c?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Jiang Lin made Sydney Hobart history in 2025: ‘Never did I imagine this would happen to me’ - The Athletic",
+     "date": "2026-12-23",
+     "source": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXhOUXh6Z1E2bFhYTmdXc0dPQVAtZjlDRGxVbWdab0g2T3k5NXRsTnZMeWpyZjBMbk9fT3o0N21XRFhuTmRRWTQ5V0R6V2M5RENMb3BLN0lJNGpZMnU5TU5GWHpzTTdJVnM5MGR4aEotbU0xT0tMR25ZSUJWa3dvdlBKZjF5c3NiaFEtblFYZEdHMjBUdUE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "URM's final tune-up before the Rolex Sydney Hobart",
+     "date": "2026-12-23",
+     "source": "Live Sail Die",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbHY0TkxiemRzNmtMRDRLcllWQjN1U0JJc2dmYTFuZlVHa1VRSTJpRldUMVNaYTRxR2duUVJ0cjNsTlVCdURUNzRrV2JqUThGVGdGM1BGY21QWEEzU2dOZlNMUWxNbFAzM1FnZ1ZBRWM2OFYydmdCOERLWDZNd0lLc28xYkp6RVpsTkx6UA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Why doesn't Iceland send polar bears back to Greenland? Greenland and Denmark refused to take them",
+     "date": "2026-12-21",
+     "source": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTW12bU90aUc0X09sZzlIUlZiZ2xHZnB1TWpleG55UWVJWVhybEkyTjlfQWhob2RVUUNhd3VLTGlWSnRuZEk3ZjFGQnBDTDlfUl9KVVRhZkpxX015bHpCNzRBVEc3Zm5zZUduOUNsczVHYVFXMzhSSHptWnVLZWh5b0M3TXB2Y2xBSXBGQllST1MzZ0FXMWlVaG9Scnoxb2dsUlA3YVYzSER0SEQ0Y2hnVE1n?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "sails-rigs-performance-gains",
+   "title": "Sails, Rigs & Performance Gains",
+   "level": "deeper",
+   "goal": "Explain how sail shape, materials, and rig hardware affect speed, and identify recent sailmaking innovations.",
+   "themes": [
+    "sailmakingrigging",
+    "boatdesignengineering"
+   ],
+   "terms": [
+    "Sailmaker",
+    "Carbon mast",
+    "Vang"
+   ],
+   "searches": [
+    "sail design aerodynamics 2024",
+    "new sailing rig hardware"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Sustainable spectrophotometric resolution of overlapped amlodipine–metoprolol spectra using mathematical signal processing: analytical performance and comprehensive sustainability assessment",
+     "date": "2026-12-23",
+     "source": "Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fOGpmWDdKcXVLSXBLbS03TmI0SzNadjM5RkpBbUQya1Z2QWVyemlsQ0RzTXNMX21FYkVXS1N5WDRjRG1xc28wbTBBMXY5STJWNUZWSEtXcC1oN0FBM1pn?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Heat treatment alleviates chilling injury in cucumber by stabilizing membrane lipids, enhancing antioxidant capacity, and improving energy supply",
+     "date": "2026-12-23",
+     "source": "Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNQS1XWERSekJiMTRkdXNoZzJLWEpyQ202LXdxZ05nc3Z1TnVxcXNCczFXQzVGVVp2T0FMbDRfcGQ0Wnl1ZGx5NVU1Zzkwd0hKYnhXeTExcGVXZEtjc1I4?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Spectra Systems Corporation: Can Its Income Story Deliver Through the Next Market Cycle?",
+     "date": "2026-12-23",
+     "source": "kalkine.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcE5vZkhpMmQwMXZWRm1PQ0VqdHlUdTc0MHFzNV9rd0J0N1pKX0VBLVN0SnFTN2dEZFY2UnpiaDA4ek5iWjRucWtLbnpyeEh0Ui1lTXROdWF0MVdaaC1jOHBjOUNzbXpGY2lrUE9fN0d3ME5CSWEyZ3VfVGVZRElvLUhaQVY2V1NGUW9qejdfSlhraEZkbzFSWjlSbGhscklubW1Qbi1YbzJWb0F1VERhSkhFdm1iMWd6cEo4WXk1Z2dOTlN3WVJMZQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Spectra Systems Shares Rally on $26m-Plus Royal Mail Stamp Renewal",
+     "date": "2026-12-21",
+     "source": "AskTraders.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV2VFVzYwaGZDZjA1Q1k3SlhEUW1oWFIxcTUwa0k2TTd2UF9ENkZaY0xldW03OTVyLWxCTFRRMlJ3S0Nmem5weld1ejFLNHVWVW03Q3pITjFPV19MV3F0TkZiNEdEWEtYNDdoWER5WlUyX0djSkpPQzE4Tkh6cDJGWHVJODd6bUl0WnpuTVpYZlMxaURxWW9ram9Nd09EdlhUV1NvYg?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "foils-hulls-modern-boat-engineering",
+   "title": "Foils, Hulls & Modern Boat Engineering",
+   "level": "deeper",
+   "goal": "Describe how foils generate lift, compare recent hull-shape trends, and predict which design features may appear next season.",
+   "themes": [
+    "boatdesignengineering",
+    "classassociationsonedesi"
+   ],
+   "terms": [
+    "Foils",
+    "Hydrofoil",
+    "Appendage"
+   ],
+   "searches": [
+    "latest sailing foil technology",
+    "IMOCA hydrofoils development"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Fallen CFD firefighters honored at Stockyard Memorial",
+     "date": "2026-12-23",
+     "source": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeU1GeDVvT1BDamQ2TENLc2txMWNobV8zeGt3ajNsUzQ4eHg1emlvNl9JdTAtNTV2Mmc1VXVzTnpmTnJscENLMjZqZzdSc0IwUW5Yb0FxeTNGUjN1bjZIUVEzdDdMOFZleEdzd1hKSUp5d2p1b0daVXpGZWpGaHdNRXVQNGlMUmowOVlUVHJpTXZub0g2ejE0?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "No Expiry, No Weekends: Can CFD Brokers Keep Up with Perpetuals?",
+     "date": "2026-12-23",
+     "source": "Finance Magnates",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbU5vR2hvMFdvY0thYWJHS1FyejNBeGFZUW5qVmozd0F4dDRPT3g2THNNYzNjenpFTm9fc3hmT0Z5ZGVUOFpxN01BWVJwMlE5SFIyZDBaNmNvX1I5WElJSXlQVmVzTHFzTFNjcktzNnNkNWtTU09ZZlZfRndHTWhmU2JqcmtCYkx5T0VHMERfVzZkT1NDdjZwclNUYlVGLTJ4c0E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "CFD Platform OEXN to Offer Global Market Perpetuals Through Ostium's Gateway",
+     "date": "2026-12-23",
+     "source": "StreetInsider",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMXkwNjhDNEIxeThxQ1l6UXU0WlF2TzV5bTh5TmJoc0FEUUVuR3F3U0VLLWgzRjZlUFBqaEt5RmxsNFdjU195dGhGOG9qeXNvSm8yQWdQM3hZcy1wY1MzdGJMOTB0ZjUtb1diamVCOVRMSGo3SExzRjBfVnpUZlBUWTRoZnFkTkdUVHR1SG1KUTJ5cHVmaUwtdkRhTFNSM3pMRWZMQzQ3a0hZZHFMQ2RPVGNsUjJWYmZxei1BVEZiZ2trT2ctMXdpYm5vWUxKVXc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Slower Appendage Flow Linked to Thrombus Signs in Atrial Fibrillation",
+     "date": "2026-12-23",
+     "source": "Bioengineer.org",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ3lVUldCdXpjbUJJZ0JySTV2cHpoeDVOR00wM0VSX09GSFh2ckZIRFFBZDZoMXpVZFhRLXVDWEJmS3pXSUU1NnZQcDVRWW45dVdWOTIzZjh1SndzVHdsekNjMjdHM01NTHZwVU9TZTNBR1ZxQUVWeHdrVlhIeXdIeU9vbV9ibkU5SnlUYmZ2WWJhN3BFWWlqaC1n?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "current-rules-safety-standards-fleet-news",
+   "title": "Current Rules, Safety Standards & Fleet News",
+   "level": "now",
+   "goal": "Check the latest rule changes, confirm required safety equipment for upcoming events, and follow real-time regatta protests.",
+   "themes": [
+    "rulesmeasurement",
+    "safetyequipmentstandards",
+    "regattasevents"
+   ],
+   "terms": [
+    "Safety equipment",
+    "World Sailing regulations",
+    "Protest decision"
+   ],
+   "searches": [
+    "World Sailing rule changes 2024",
+    "offshore sailing safety requirements"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Season’s Greetings from the World Sailing President",
+     "date": "2026-12-23",
+     "source": "World Sailing",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNXEtaWVCOHFidk45SDJRTC03dlYyMG15MTZEWE9fSEE2Q2h1SlNsQ0ZMckRqOTQ5NHNRV1dmODBodS1QQml2c05KR3l0dnZOUG9kV2Iza2R0dDV4NG0zTTBVSzZBd2kyMC1UazNrVDFhTHVYblZ4UnJ2b25Wd2IzalB2RmR3ZG9GQ01jZ3k4LTVnel8wUEE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Why sailing’s busiest man is doing the brutal Sydney Hobart for free",
+     "date": "2026-12-17",
+     "source": "AFR",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNFlINl9SUzdnRkU2al9RX25uUXYyZzE4STZITkl1TGhPSXprMnpzdUowVEhmamthMzNTTE5rRi1BX1hoTVZSZWJBdF9icE5majBUQzFOa1hzTlVMR0lXVXU2dVNFMlVndDFuRnN0dnAzSG1ZZEh5TW9lNkl3RTdkZHotdEZqeDZUWkhXTlp1ajFWYnFfSjJzZ2ZSTTU5bWROYXNEZFdYVU9iS2h0VzhITWtNMnFVQmZaQ19PSHlQMmwtaHcyMUVaMWJWOGtDQVJyR3hMeVA1b1c?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Business Registration: ORC eyes 180,000 registrations, tighter insolvency regulation in 2027",
+     "date": "2026-12-23",
+     "source": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBOEtaT3c5eGc1S3gzNlY2c3dKcl9BQTlRWkM2aW4tMVFFX3NlaG5MTDZBckxkd1RlUTBsN3pyUUZIYXlvWktHOVdqMm1Iby00VHEtakZRa0x2NjZ0bFJfUG1TeFPSAVxBVV95cUxPTXpHTDhtNmhkOUlKMkktaWgxRjVFbE12TEY1dHdYTEVaa3NIXzRHX1psUU5HbG1SalpUSGZSSzR5bTBMaktBRHBTYUVjVl81T2R0M1FCVTE1akJTNQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Pimco Municipal Income Fund III Auction Rate Pfd Registered Shs Series E Market Cap – FINRA:ALIZF4134069",
+     "date": "2026-12-23",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWnh3OGh0dlotamZIOHYyZkQ3TmR1ZmJpdEhwR3VYcTlIQzVyTHMzcVlfcEVIT1Q0ODhhUXNnTDk4N2ZCY1IxclNzRlRlNVh1bjBTNWFCUUtybWFiOGVKUTVhajY4bG9TNlpjTlQxeGlwT1hpZ3RPc0lsQkVlZ3RDcDlHYw?oc=5"
+    }
+   ]
+  }
+ ]
+}

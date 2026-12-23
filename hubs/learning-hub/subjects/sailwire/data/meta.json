@@ -7,5 +7,44 @@
   "feedHealth": {
     "checkedAt": "2026-12-23T16:56:26.716Z",
     "flags": []
-  }
+  },
+  "headline": "Team Australia Challenge reveals its AC75 Yandoo as the America's Cup and Rolex Sydney Hobart dominate two weeks of sailing news.",
+  "forces": [
+    {
+      "t": "AC75 Reveal & Tech",
+      "b": "Team Australia Challenge unveiled its AC75 Yandoo for the 38th America's Cup in Naples 2027. Luna Rossa simultaneously tested new foiling appendages and systems in Cagliari.",
+      "s": [
+        "boatdesignengineering",
+        "racingteams"
+      ]
+    },
+    {
+      "t": "Sydney-Hobart Maxi Showdown",
+      "b": "Four 100-foot maxis are entered for the Rolex Sydney Hobart, with URM completing final pre-race tune-ups. Organizers issued strict harbour rules for spectator craft and safety briefings ahead of the start.",
+      "s": [
+        "regattasevents",
+        "safetyequipmentstandards"
+      ]
+    },
+    {
+      "t": "SailGP Roster Moves",
+      "b": "Nicolas Rolaz joined the UAE SailGP Team on a season-long loan, while Black Foils confirmed their multi-talented mountain-runner pilot will race in Hong Kong.",
+      "s": [
+        "racingteams",
+        "sailortransferscontracts"
+      ]
+    },
+    {
+      "t": "ETNZ Weather Focus",
+      "b": "Emirates Team New Zealand’s meteorology unit is already running dual operations from Auckland and Naples, underscoring the growing role of weather-routing expertise in Cup defence planning.",
+      "s": [
+        "weatherrouting",
+        "racingteams"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-23T16:57:16.379Z",
+  "ideasAt": "2026-12-23T16:57:19.374Z",
+  "glossaryAt": "2026-12-23T16:57:19.652Z",
+  "curatedAt": "2026-12-23T16:57:30.768Z"
 }

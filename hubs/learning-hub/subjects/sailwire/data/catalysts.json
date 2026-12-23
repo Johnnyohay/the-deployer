@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "c-20261226-rolex-sydney-hobart-yacht-race-2026-start",
+    "d": "2026-12-26",
+    "approx": false,
+    "title": "Rolex Sydney Hobart Yacht Race 2026 start",
+    "why": "Four 100-foot maxis and the fleet will start the Rolex Sydney Hobart Yacht Race 2026.",
+    "sectors": [
+      "regattasevents",
+      "racingteams"
+    ],
+    "ref": "u-20261223-four-100-foot-maxis-set-for-sydney-hobart-showdown"
+  },
+  {
+    "id": "c-20270115-38th-america-s-cup-in-naples",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "38th America's Cup in Naples",
+    "why": "Team Australia Challenge revealed their AC75 Yandoo for the 38th America's Cup in Naples 2027.",
+    "sectors": [
+      "racingteams",
+      "boatdesignengineering"
+    ],
+    "ref": "u-20261223-team-australia-challenge-reveals-yandoo-their-ac75"
+  }
+]
