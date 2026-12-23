@@ -37,7 +37,8 @@ window.DESK = window.ANU = (() => {
     const same = (d) => base(d.page) === file || home(file) && home(base(d.page));
     // Two tabs can open the same page (e.g. desk.html and desk.html#sectors): the hash picks one.
     const curDesk = desks.find((d) => same(d) && location.hash && d.page.endsWith(location.hash)) || desks.find((d) => same(d) && !d.page.includes("#")) || desks.find(same);
-    const isCur = (d) => d === curDesk;
+    let curNow = curDesk;
+    const isCur = (d) => d === curNow;
     const SHOW = 4, main = desks.slice(0, SHOW), rest = desks.slice(SHOW);
     const a = (d) => `<a href="${esc(d.page)}"${isCur(d) ? ' aria-current="page"' : ""}>${esc(d.label)}</a>`;
     const name = cfg.site?.name || "";
@@ -50,13 +51,34 @@ window.DESK = window.ANU = (() => {
     document.body.prepend(bar);
     const ban = document.querySelector(".banner");
     if (ban) ban.innerHTML = ban.innerHTML.replace(/\s*\/\/\s*/g, " · ");
-    const nav = bar.querySelector(".tabs-r"), pill = bar.querySelector(".tmark");
+    const nav = bar.querySelector(".tabs-r"), pill = bar.querySelector(".tmark"), more = bar.querySelector(".tmore");
     const place = (el) => { if (!el) { pill.style.width = "0"; return; } pill.style.left = el.offsetLeft + "px"; pill.style.width = el.offsetWidth + "px"; };
-    const cur = nav.querySelector(':scope>a[aria-current="page"]');
+    let cur = nav.querySelector(':scope>a[aria-current="page"]');
     pill.style.transition = "none"; place(cur); requestAnimationFrame(() => (pill.style.transition = ""));
     addEventListener("resize", () => place(cur));
     document.fonts?.ready.then(() => place(cur));
-    const more = bar.querySelector(".tmore");
+    // Mark the tab that matches the address now (pages switch views in place, by the part after #).
+    const links = [...bar.querySelectorAll(".tabs-r a[href], .tmore .menu a[href]")];
+    const remark = () => {
+      const hit = links.find((l) => { const u = new URL(l.href); return u.pathname === location.pathname && u.hash && u.hash === location.hash; })
+        || links.find((l) => { const u = new URL(l.href); return u.pathname === location.pathname && !u.hash; });
+      links.forEach((l) => (l === hit ? l.setAttribute("aria-current", "page") : l.removeAttribute("aria-current")));
+      more?.classList.toggle("cur", !!hit && !!hit.closest(".tmore"));
+      cur = hit && !hit.closest(".tmore") ? hit : null; place(cur);
+    };
+    addEventListener("hashchange", remark);
+    // A tab on the page you're already on switches the view at once, every time, without a reload.
+    bar.addEventListener("click", (e) => {
+      const l = e.target.closest("a[href]");
+      if (!l || !links.includes(l) || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      const u = new URL(l.href);
+      if (u.pathname !== location.pathname || !u.hash) return;
+      e.preventDefault();
+      more?.classList.remove("open");
+      if (location.hash !== u.hash) history.pushState(null, "", u.hash);
+      dispatchEvent(new HashChangeEvent("hashchange"));
+      scrollTo({ top: 0 });
+    });
     if (more) {
       const btn = more.querySelector("button");
       const set = (o) => { more.classList.toggle("open", o); btn.setAttribute("aria-expanded", String(o)); };

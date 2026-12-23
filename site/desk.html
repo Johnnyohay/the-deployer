@@ -342,7 +342,10 @@ function show(tab){
   document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==tab);
   document.querySelectorAll("[data-tab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===tab?"true":"false"));
   ls.set("desk-tab",tab);
+  // The address follows the view, so the top bar's tabs and the back button always match it.
+  if(location.hash!=="#"+tab){history.replaceState(null,"","#"+tab);dispatchEvent(new HashChangeEvent("hashchange"));}
 }
+addEventListener("hashchange",()=>{const t=location.hash.slice(1),p=t&&document.querySelector(`[data-panel="${t}"]`);if(p&&p.hidden&&!document.querySelector(`[data-tab="${t}"]`)?.hidden)show(t);});
 document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>show(b.dataset.tab));
 document.addEventListener("click",e=>{
   const g=e.target.closest("[data-goto]"); if(g){show(g.dataset.goto);window.scrollTo({top:0});return;}
