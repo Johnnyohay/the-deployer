@@ -459,6 +459,8 @@ function renderProgress(){
   const items=[];
   for(const {r,st} of web){
     const at=st?WEB_AT[st.stage]??1:Date.now()-r.at<15e3?0:1;
+    // Finished: it's in "Your subjects" now (kept here only to offer the morning-refresh sign-in).
+    if(at===LAST&&!(HUB.googleClientId&&!r.daily&&!st?.daily))continue;
     items.push({title:r.title,since:new Date(r.at).toISOString(),at:at<0?1:at,fail:at<0,r,st});
   }
   for(const t of issues)if(t.at>=0)items.push({title:t.issue.title.replace(/^Learn:\s*/i,""),at:t.at,fail:t.fail,since:t.issue.created_at,url:t.issue.html_url});
