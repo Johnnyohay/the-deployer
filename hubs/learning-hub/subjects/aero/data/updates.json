@@ -424,6 +424,26 @@
     ]
   },
   {
+    "id": "u-20261223-lake-orion-high-school-senior-of-the-week",
+    "d": "2026-12-23",
+    "title": "LAKE ORION HIGH SCHOOL SENIOR OF THE WEEK",
+    "body": "LAKE ORION HIGH SCHOOL SENIOR OF THE WEEK.",
+    "why": "Human missions test life-support systems and long-duration flight, which are needed for future trips to the Moon and Mars.",
+    "sectors": [
+      "humanspaceflight"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "The Lake Orion Review",
+      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM3k5LVpWYnc2ZnZrTTFHb0NpM0Y2MmlXRHlwYnJJSjJoYWRCZ2FLY0ExR20zc0JwSVhFbkx3ZUJaQ3gwMDQwZjdMY002bExkM0xlQkNxSUpyX0MxbzZKV01YN05LR2J2bDUwUlVBd1oxLVBuTDFDTE5PUWJKNHhkZjdyU0w5bEZoaEJhV2wtSFRQeVZiQ2p4VWlB?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261223-how-lsu-students-are-helping-make-nasa-s-moon-cran",
     "d": "2026-12-23",
     "title": "How LSU students are helping make NASA’s ‘moon crane’ more efficient for Artemis missions",
@@ -445,6 +465,58 @@
       "LSU",
       "NASA",
       "Artemis"
+    ]
+  },
+  {
+    "id": "u-20261223-stc-graduate-finds-strength-in-perseverance-builds",
+    "d": "2026-12-23",
+    "title": "STC graduate finds strength in perseverance, builds a brighter future for her family",
+    "body": "STC graduate finds strength in perseverance, builds a brighter future for her family.",
+    "why": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "South Texas College",
+      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNkNvTEs0TzIwMXkzb1R2QUp2TjIxM3A3XzhZRUpBQWF5azM5eU1fODhnREdadnJ0bXJsOHRwUmxoUHY0RGlvaC02UGFLMjJ1dmcxT1J1cFNNWTJGOGV4SU1mb1pMVzVxM3lrT0ZjOVhHSTFPd0JEcDJfVENYVlUxdWRKT3VOY1l4V0xidEU5cTdDZEdacE1nejlwaHhyVmI1TzF5dms1Y3pKWmt4LXU0eUFkX1I1VXR2d2kw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": [
+      "STC"
+    ]
+  },
+  {
+    "id": "u-20261222-lake-orion-vs-swartz-creek-girls-varsity-lacrosse-",
+    "d": "2026-12-22",
+    "title": "Lake Orion vs Swartz Creek - Girls Varsity Lacrosse 04/30/2027 | Watch Live & On Demand",
+    "body": "Lake Orion vs Swartz Creek - Girls Varsity Lacrosse 04/30/2027 | Watch Live & On Demand.",
+    "why": "Human missions test life-support systems and long-duration flight, which are needed for future trips to the Moon and Mars.",
+    "sectors": [
+      "humanspaceflight"
+    ],
+    "type": "News",
+    "companies": [
+      "Lake Orion",
+      "Swartz Creek",
+      "Girls Varsity Lacrosse",
+      "Watch Live"
+    ],
+    "src": {
+      "t": "NFHS Network",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjA1VlBYZE9NUDhHeXlSaVB3aUE4RkxrTUpKWlltbkVlU3VwSGdMMElQVjlvaWJfRkQxYVFfSnVLanZlZW9tQ0NKWl93T3dlc3Q3ZHZiR1hvSzJuSHBvemZTOHFNVGJYc05nTmR3SmJQWWV3M2d4dmt2bHIxME9lTzBLWEJKMkJac05aLTZB?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": [
+      "Lake Orion",
+      "Swartz Creek",
+      "Girls Varsity Lacrosse",
+      "Watch Live"
     ]
   },
   {
@@ -1277,6 +1349,30 @@
     ]
   },
   {
+    "id": "u-20261222-orion-energy-systems-inc-modifies-performance-crit",
+    "d": "2026-12-22",
+    "title": "Orion Energy Systems, Inc. Modifies Performance Criteria for Executive Awards",
+    "body": "Orion Energy Systems, Inc. Modifies Performance Criteria for Executive Awards.",
+    "why": "Human missions test life-support systems and long-duration flight, which are needed for future trips to the Moon and Mars.",
+    "sectors": [
+      "humanspaceflight"
+    ],
+    "type": "News",
+    "companies": [
+      "Orion Energy Systems, Inc"
+    ],
+    "src": {
+      "t": "Nasdaq",
+      "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUUhxd25UaFJZWXFkaWFKeG1IS3FYV01wMDRJemtnVE9zdE90R3hSWllVZFNjTlJlZkRTZS1na3lReUdTek4yZlNEUmdXUEdtaXJJUDBtQjF4RkNJTzQwbXo0Wi1KQ2dPMWxGMG1hRjlYSnpIc24wOFktR3BSSG4wOFNFdmdMa2s4Mi1kYTNUVXl3SFJBaV92Ty02YU8wOXRBbXJMdTJn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": [
+      "Orion Energy Systems, Inc"
+    ]
+  },
+  {
     "id": "u-20261222-fluid-behavior-in-microgravity-astronaut-anil-meno",
     "d": "2026-12-22",
     "title": "'FLUID BEHAVIOR IN MICROGRAVITY' 💧 Astronaut Anil Menon shared a video showing how liquids behave in microgravity aboard the International Space Station. (📸: Menon/Instagram)",
@@ -1819,6 +1915,46 @@
     ]
   },
   {
+    "id": "u-20261222-the-return-of-orion-by-dennis-mammana",
+    "d": "2026-12-22",
+    "title": "The Return of Orion, by Dennis Mammana",
+    "body": "The Return of Orion, by Dennis Mammana.",
+    "why": "Human missions test life-support systems and long-duration flight, which are needed for future trips to the Moon and Mars.",
+    "sectors": [
+      "humanspaceflight"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Creators Syndicate",
+      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rWjZiUnVCN0hWTHZpTjBha0RFT3pXX3BXSmM0U29QZm5vZEE3X29GTWFLUXRoblpsV3o3SFdBdWI4NGxna055Y1lKVUt2QzlJUml5blEweDRlOW9ZOE5IcjJ2RDU5SkEzQktzNk1vWHZtY2Zx?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261222-orion-advances-odm-112-into-clinic-for-pain-and-in",
+    "d": "2026-12-22",
+    "title": "Orion advances ODM-112 into clinic for pain and inflammation",
+    "body": "Orion advances ODM-112 into clinic for pain and inflammation.",
+    "why": "Human missions test life-support systems and long-duration flight, which are needed for future trips to the Moon and Mars.",
+    "sectors": [
+      "humanspaceflight"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "BioWorld News",
+      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXVMX2RRNjNVZ1BCS1lWaGdDNmROc1kycVVoaFFKTUtwSnVMc0Vva1gzSU5PdlBpWFh4TlZzX3k0TGg5VHNMYUJZQTZ6WnY4Y3c0aF9JNm9RaXlSaEFlUi1hZFdkY3RiVERHTWxYcDZjcWNyOHplYVBLMjNjR3oyZkg1V2xGVUJ4dEt1a1dKRG1GRUFab0NJeUI4VU5HTnNDOVVN?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261222-video-former-nasa-astronaut-explains-how-reusable-",
     "d": "2026-12-22",
     "title": "Video Former NASA astronaut explains how reusable rockets could change space exploration",
@@ -1839,6 +1975,26 @@
     "orgs": [
       "NASA"
     ]
+  },
+  {
+    "id": "u-20261222-orion-resource-partners-announces-equity-investmen",
+    "d": "2026-12-22",
+    "title": "ORION RESOURCE PARTNERS ANNOUNCES EQUITY INVESTMENT IN EURO MANGANESE INC.",
+    "body": "ORION RESOURCE PARTNERS ANNOUNCES EQUITY INVESTMENT IN EURO MANGANESE INC.",
+    "why": "Human missions test life-support systems and long-duration flight, which are needed for future trips to the Moon and Mars.",
+    "sectors": [
+      "humanspaceflight"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Yahoo! Finance Canada",
+      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmhEN3lJU2FpWjZKMXVPWVJZdHJycWdMQS1fdTViV3NvaEoyeW83bjdBTi12T0JLYnRTMVM4WEZvNDdfdVVCOVJtX3U3RkNPY21oMVY2M1dIcWp1Zl9ocVJvb1dmb242N1gtNTNKelJoSU9wVTBRRjBMd3ZkNUdfYmswbmpTU1JHeENRNTAyR3BmX3B5NWc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
   },
   {
     "id": "u-20261222-spacex-replaced-an-entire-heat-shield-in-30-days-i",
@@ -1886,6 +2042,26 @@
     ]
   },
   {
+    "id": "u-20261222-community-profile-perseverance-respect-and-basketb",
+    "d": "2026-12-22",
+    "title": "Community Profile: Perseverance, respect and basketball",
+    "body": "Community Profile: Perseverance, respect and basketball.",
+    "why": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "The Commercial Dispatch",
+      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT29aakJ1OXVxR1QyVlMtandYZGRlcHpySjI5MTh3SGlLMVR4VTY4R0t3OVRpZThmQjY2dUx3NzJsV08wWmVmelJmcHBhRDViUjJyU1prdzJsc21PcXN6TEZCLWl6TS12LVJVeGxLaW1CTlNpU3U4QWhHZTZhU1RBQVRLdnYxbHoy?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261222-curiosity-mars-rover-beats-opportunity-s-record-to",
     "d": "2026-12-22",
     "title": "Curiosity Mars Rover Beats Opportunity's Record To Become Longest-Serving Spacecraft On Another Planet",
@@ -1906,6 +2082,26 @@
     "orgs": [
       "Rover"
     ]
+  },
+  {
+    "id": "u-20261222-from-jamaica-to-canada-a-journey-of-faith-persever",
+    "d": "2026-12-22",
+    "title": "From Jamaica to Canada: A journey of faith, perseverance and trusting God",
+    "body": "From Jamaica to Canada: A journey of faith, perseverance and trusting God.",
+    "why": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "CHVN Radio",
+      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmtLaXEtY3hmTEYzMGlmZmlTRW9jQXJXOF9acF8zMzVlemhiWk5YWFZiNzREX3J1cldtRkNOajlPZ2cyTFczMXZhS1JkbEZvMVZKeW5qQ0ZKSkFqc19ScnRyLXgxUmhoNktINTZMa3psOVFiRXhUMENXOUlITlJFS3kzSXdvSW1QVDBvT0F5YlkyOW9kZDVYMmdnWm9obVFBR3RiZg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
   },
   {
     "id": "u-20261222-spacex-just-seized-the-holy-grail-of-rocketry-on-t",
@@ -2159,6 +2355,32 @@
     ]
   },
   {
+    "id": "u-20261221-am-best-affirms-orion-re-after-move-to-commercial-",
+    "d": "2026-12-21",
+    "title": "AM Best affirms Orion Re after move to commercial licence class",
+    "body": "AM Best affirms Orion Re after move to commercial licence class.",
+    "why": "Human missions test life-support systems and long-duration flight, which are needed for future trips to the Moon and Mars.",
+    "sectors": [
+      "humanspaceflight"
+    ],
+    "type": "News",
+    "companies": [
+      "AM Best",
+      "Orion Re"
+    ],
+    "src": {
+      "t": "Captive Insurance Times",
+      "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORHIyTVdmd0JlcUZfN01sblVLMTY3U0c2M2tReVpySkZwMTVNSEJqZjBCZW9MVk8wcXhVb0tTbS0yalJMa1RBM0pzdnlHUU81N19DSnppdUowR3Utc0owSHY5dlZUYnRlZl9JWHBxZUFMdDlJRy1nZDI3d2QwcndLNTlKeEtZWWI4V2xsaHVCWDBscWxoNTlJOHgwMWRYZHpzX0s5eVZ6b0RXYmlLS19lUWVqNTJtTG9qbGh2bWF6VkdSWENBbHhNZmVoNGRaTXh3empldW5vaUlVYjg1NXp3c1hNaHZjWXR1NmxZ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": [
+      "AM Best",
+      "Orion Re"
+    ]
+  },
+  {
     "id": "u-20261221-lockheed-martin-wins-276-3m-f-35-modification-and-",
     "d": "2026-12-21",
     "title": "Lockheed Martin wins $276.3M F-35 modification, and $31.8M GPS IIIF antenna award",
@@ -2373,6 +2595,30 @@
     ]
   },
   {
+    "id": "u-20261221-big-three-d2d-jv-taps-ast-spacemobile-as-starlink-",
+    "d": "2026-12-21",
+    "title": "Big Three D2D JV taps AST SpaceMobile as Starlink hedge",
+    "body": "Big Three D2D JV taps AST SpaceMobile as Starlink hedge.",
+    "why": "Satellites power GPS, internet, weather forecasts and military systems, so their numbers and orbits matter to everyday life.",
+    "sectors": [
+      "satellitesconstellations"
+    ],
+    "type": "News",
+    "companies": [
+      "Starlink"
+    ],
+    "src": {
+      "t": "Light Reading",
+      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOazN1SWFWRTgwbDJWRGFiUWJwMjRLVXVpUDNtWm9STlM4SFRjUkFFaTVqQnVPcFhobmI2R2dWUVRUNEdDdGw4OUJmUXdBVUwtM3BWMEktaEF0bVpVejBEQnFFelFyRHdUSWxJdFZKeEVmeFJiWmdrVGJDa3MtNXBsZEM4RHpQRjAxc2Fqd2YxRWZXMzdWZ0FkRVNVX2VMS2hFMkFwQ2pXSjJnQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": [
+      "Three"
+    ]
+  },
+  {
     "id": "u-20261221-artemis-ii-s-moon-mission-is-the-1st-in-more-than-",
     "d": "2026-12-21",
     "title": "Artemis II's moon mission is the 1st in more than 50 years. Why did it take the US so long to return?",
@@ -2439,6 +2685,32 @@
     "addedAt": "2026-12-23T15:18:50.741Z",
     "auto": true,
     "orgs": []
+  },
+  {
+    "id": "u-20261221-mercer-county-vs-orion-boys-junior-varsity-basketb",
+    "d": "2026-12-21",
+    "title": "Mercer County vs Orion - Boys Junior Varsity Basketball 12/21/2026 | Watch Live & On Demand",
+    "body": "Mercer County vs Orion - Boys Junior Varsity Basketball 12/21/2026 | Watch Live & On Demand.",
+    "why": "Human missions test life-support systems and long-duration flight, which are needed for future trips to the Moon and Mars.",
+    "sectors": [
+      "humanspaceflight"
+    ],
+    "type": "News",
+    "companies": [
+      "Mercer County"
+    ],
+    "src": {
+      "t": "NFHS Network",
+      "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUFRSNTZUdXpUbF9PSEQ5TnRWZGVJOFVwT0NHMVl4Q0d1SVhudWotTEJJZEZDM2FDc01IVC04YTNlV2FIOW9HZ0JWRDVQU2JhU0poUmVFOGRsR2RweXlvV0dGcjhrUGNYYkFXWjE4TUFkOTRveXpZbUxnVjctQW03OHdNVGdPcmktTEU0?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": [
+      "Mercer County",
+      "Orion",
+      "Live"
+    ]
   },
   {
     "id": "u-20261221-tennis-racket-effect-astronaut-don-pettit-demonstr",
@@ -2758,6 +3030,48 @@
     ]
   },
   {
+    "id": "u-20261221-save-orion-oaks-dog-park-important-update",
+    "d": "2026-12-21",
+    "title": "SAVE ORION OAKS DOG PARK — IMPORTANT UPDATE",
+    "body": "SAVE ORION OAKS DOG PARK — IMPORTANT UPDATE.",
+    "why": "Human missions test life-support systems and long-duration flight, which are needed for future trips to the Moon and Mars.",
+    "sectors": [
+      "humanspaceflight"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Change.org",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CeGl4ZTJHS3dzcGZfUUZjSFdFRVF5Q2NUd2IxcVZFMFlKOHhUazhVaWZuZEFCWjkyV29FbVVxWGMtaTlaUl83cmVtTC1NVDJTX3VyYmV2NFpmbGYwZ0xVNW1XSXhBQm5Ca3Y3cA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-orion-boys-varsity-basketball-geneseo",
+    "d": "2026-12-21",
+    "title": "Orion Boys Varsity Basketball @ Geneseo",
+    "body": "Orion Boys Varsity Basketball @ Geneseo.",
+    "why": "Human missions test life-support systems and long-duration flight, which are needed for future trips to the Moon and Mars.",
+    "sectors": [
+      "humanspaceflight"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "MaxPreps",
+      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDZrT1lSd2lmMTBXZFJucHROdjRkY1IzTXJ4MHQ1RHBnNEgwcTAxUlZ4T1ZwdWtFTktmUHRkRHVKSnBVWEVral8tLXlDd2k2ajN1VG1qX212TTQ0cjc0MjZYa2VjOHBRRV9xYTBpN1JDQmxHdlRIUVVpaUIwQ3M1bkJLRTBtNkxUTzhSMGNVVXNqODJDM0I5UFFqSlZNdG9PamVxQVFLUGtqVlB0YVE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": [
+      "Orion"
+    ]
+  },
+  {
     "id": "u-20261221-amazing-spacex-fires-flown-starship-42-raptor-engi",
     "d": "2026-12-21",
     "title": "AMAZING! SpaceX fires flown Starship 42 Raptor engines again just a week after flight",
@@ -2780,6 +3094,86 @@
     "orgs": [
       "SpaceX"
     ]
+  },
+  {
+    "id": "u-20261221-perseverance-pays-off-chicago-aquarium-workers-win",
+    "d": "2026-12-21",
+    "title": "Perseverance pays off: Chicago aquarium workers win better pay, benefits in first contract",
+    "body": "Perseverance pays off: Chicago aquarium workers win better pay, benefits in first contract.",
+    "why": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "afscme",
+      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRmVKS0hYbDlSbW1lZW84RkFsTWVvU2tNMFQ2YllLMk96ZWoxWVJvYThGd3RpdmV1akt2WWNteVduTmJaQkxabEdoYWpQWHE3R3Q3MmtXQml1MEpCYlNQaHQ5XzJKWXVXaElZRGxrVllKejJsRXVVb1Q3N1JlQmRRVUtIN01nX1NTaUxua1g4SnFOZFFRVzJjYnV4Z1lsZnZUMDkwLWxCbTNQdS15NmFEV1dKWQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-a-path-of-perseverance",
+    "d": "2026-12-21",
+    "title": "A Path of Perseverance",
+    "body": "A Path of Perseverance.",
+    "why": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "University of Nebraska at Omaha",
+      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV1pnTng4TVAzQ1FxakdxaG1JNHhueUk4VFBXRkwwbUQ4THo0WkQ1SFBDSmhuWXVIMThzSFE3YURlRUxXZlJTd3Z0bEhNS1dNS0hwZUhmcjBpX3pXekplSzdCc0xPSUhWaW1NUm5FWU56YnJMWHBKR0xLMVE0Y0pUX0pOLWxWODlnc0pkVlREbXdOZ215MWFZ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-growing-through-grit-helping-youth-discover-the-po",
+    "d": "2026-12-21",
+    "title": "Growing Through Grit: Helping Youth Discover the Power of Passion and Perseverance",
+    "body": "Growing Through Grit: Helping Youth Discover the Power of Passion and Perseverance.",
+    "why": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "UC Agriculture and Natural Resources",
+      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZelBFcmwtN3VaeFczRDhVYnNFRGh0cUZueTc1bWF6bkZTQVAtUjJtOXY1eEJHei1QTlNjakxmbTR3SnM3cTJPZlNDQXZ4aXg0azJOdmRVNWhKVC1COTlSOF9PSHRnMVNUMDNxM09QS0xtcUMtXzQ0?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-introducing-the-pragma-p1-perseverance-with-jade-o",
+    "d": "2026-12-21",
+    "title": "Introducing: The Pragma P1 Perseverance With Jade Or Sodalite Dials",
+    "body": "Introducing: The Pragma P1 Perseverance With Jade Or Sodalite Dials.",
+    "why": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Fratello Watches",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOUNMYkxXcmRIYkRybkdKaXBhc0w0SlRzcFpWOTN6c2VnWTNLTGhhLVdoSnVXUV9RZTN2c3hKOTRnUjZNLUlkRXNjdHlfaFM1Y0pHYWV3TmlwcmpzejhnNWNrUkFzMjZSQWExcWJ3eDd5ZjUzLWJLUHlXTk5CN1Q2ejd1QQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
   },
   {
     "id": "u-20261221-nasa-looks-ahead-to-moon-base-mission-control",
@@ -3185,6 +3579,28 @@
     "auto": true,
     "orgs": [
       "SpaceX"
+    ]
+  },
+  {
+    "id": "u-20261220-crystal-s-restaurant-quest-rise-lounge-in-lake-ori",
+    "d": "2026-12-20",
+    "title": "Crystal’s Restaurant Quest: Rise Lounge in Lake Orion",
+    "body": "Crystal's Restaurant Quest: Rise Lounge in Lake Orion.",
+    "why": "Human missions test life-support systems and long-duration flight, which are needed for future trips to the Moon and Mars.",
+    "sectors": [
+      "humanspaceflight"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Oakland County Times",
+      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2hTOXptUkUyODF4WnVVSWRPNFBzMDhSTmdnVTd5c2Eyek93UGNPbDdheDdzUDNDdGlRTzZQR202R0dfZllGLXp2QkdYWFBOSU9oUkVRM0FoR0hfcTNqaXFTUzNsYUNnYnFMNThMSUgwNjUxWDlydWs0MDVKWkFYX0x5RG5pX29GMFVFZEU2Si1tZW5kamlv?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": [
+      "Crystal"
     ]
   },
   {
@@ -3617,6 +4033,32 @@
       "Starlink",
       "Starshield",
       "Space Data Network"
+    ]
+  },
+  {
+    "id": "u-20261218-mark-anthony-green-to-write-direct-climbing-drama-",
+    "d": "2026-12-18",
+    "title": "Mark Anthony Green To Write & Direct Climbing Drama ‘Saraghina’ For Amazon MGM’s Orion Pictures",
+    "body": "Mark Anthony Green To Write & Direct Climbing Drama 'Saraghina' For Amazon MGM's Orion Pictures.",
+    "why": "Human missions test life-support systems and long-duration flight, which are needed for future trips to the Moon and Mars.",
+    "sectors": [
+      "humanspaceflight"
+    ],
+    "type": "News",
+    "companies": [
+      "Amazon MGM",
+      "Orion Pictures"
+    ],
+    "src": {
+      "t": "Deadline",
+      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTWZfN3VVZHUwakttQkx2dW5kbVV6ODF1MFNTSjZzbFlZRU9HeUtfeDdIMXVkZ2I3ektqZkgzckJSUm16eGpuSUJSTnl4bE1PTHZlazk4dWpOanBUd0ZHMG9PdDFBa2JoMm91Z3o5STlELVZ1ZkZ0WU04Z2Nna3c5RmlOTEp3dk9yRUlmVkFkQVV4Q0U3NzFLZ1VR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": [
+      "Amazon MGM",
+      "Orion Pictures"
     ]
   },
   {
@@ -4162,6 +4604,30 @@
     ]
   },
   {
+    "id": "u-20261217-elevate-work-celebrates-graduates-and-the-power-of",
+    "d": "2026-12-17",
+    "title": "Elevate Work celebrates graduates and the power of perseverance",
+    "body": "Elevate Work celebrates graduates and the power of perseverance.",
+    "why": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "type": "News",
+    "companies": [
+      "Elevate Work"
+    ],
+    "src": {
+      "t": "Branson Globe",
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVM2SHA5VHlVck5ObjNuWENJZzJrUS1VR3FaempZcmlXYmpoTTRqb1ZJTG0wUUNvVEh6RzRXUG5MSU5ZdmlZZlgyT0s1cWkwMEJrRzE3MUliRk5hYVdCQmRHR2NHUE9fbFlzVVRaLVZvRC1Da1U3UHd1UXhFU0hiQktJOFpuVHpVZlZBczN5Q3lyR1daQVBxYUpLNDQzdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": [
+      "Elevate Work"
+    ]
+  },
+  {
     "id": "u-20261217-can-congress-help-nasa-navigate-artemis-challenges",
     "d": "2026-12-17",
     "title": "Can Congress Help NASA Navigate Artemis Challenges?",
@@ -4218,6 +4684,146 @@
     "src": {
       "t": "Universe Today",
       "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUDdaeFVva0FBdmJtbUFxT1ZUMGQybWtXNE41QUcta0VBOFMzeS1kQ2dLSHI4NnJqd1RIQjQyblJ0UnZNSEtOYnVpaVh4WmNoWnRRODlsOFZYUWxNS3YwZTlXX2ctM1YxOXl4clp5NTBqUzV1ZHlYSU1pM1VvNHhXWVdZNjduX2llNlg0NUdYRWNGMTNSYlRqUnhNeHE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-perseverance-in-the-p-ramo",
+    "d": "2026-12-17",
+    "title": "Perseverance in the páramo",
+    "body": "Perseverance in the páramo.",
+    "why": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "The University of North Carolina at Chapel Hill",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCRFBfUXRoSE5BTEpURzktVURXTlg5OERzajJVb19hbEE3bUt6aXhJdFdYaEFvTzFIR2RzdnZjWWVCcDFhemgwZDF3SUJRSmtCdV9ZNlpWeU9HQnNDWGJBUzdkS1BRSWs?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-graduates-share-stories-of-perseverance-as-spc-cel",
+    "d": "2026-12-17",
+    "title": "Graduates Share Stories of Perseverance as SPC Celebrates 150th Commencement",
+    "body": "Graduates Share Stories of Perseverance as SPC Celebrates 150th Commencement.",
+    "why": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "St. Petersburg College",
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSEhEYVdOcGRlcWgtR1NYV09GSjdSc3NDNUhvOWROMmxLOUNkR1pXQjNaSTNEYURkS2FtVklaTUo4WHRJaGE0YnhFTzR3WnpXUzZqd24yeFNWYl9COHZqUXlEWmdqSjhGTWpvTlhMQUJUMUUxbl8yLTlCMkpSNU12X3NyOXhoNzVjaXpEN3gxUnFUaUMwRWFkZk16VjB5dXZiUEhKZ3IxR0tDalBZaWlRWm1naUZMQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-fall-2026-graduation-celebrates-student-success-pe",
+    "d": "2026-12-17",
+    "title": "Fall 2026 Graduation Celebrates Student Success, Perseverance",
+    "body": "Fall 2026 Graduation Celebrates Student Success, Perseverance.",
+    "why": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Chattanooga State Community College",
+      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUFlWaHFCNmRsN045T1ItUE5YRV94WWR2VkNKQzRtenpyOHZscjJYb1RDRjhFcEo4bmtFYXQyd2NNNUJiRl9Yd3VYQ015bTIyRVdJSWVqVndvbE9hOHRodkZ2S21zbURqVy1YWklpaWVRX084MXkzbXlkQ3NxOVdzcndneW10by00YTk0SmgxWWpfOU9Rdi1qV212a25ueE1GSExj?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-maiden-voyage-perseverance-pays-off",
+    "d": "2026-12-17",
+    "title": "Maiden Voyage: ‘Perseverance’ Pays Off",
+    "body": "Maiden Voyage: 'Perseverance' Pays Off.",
+    "why": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Western Outdoor News",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IU2FiZDcxV0kzVDU4TjRnb1FNdVpUMFR0a2FtY2s2aVUzSkg2dU1vVlVQVHM0cTlqbXVya05IY1U5eVVZV3VGdDhWRlYtc3dCR1Y5Y005TkZReDdqcjFWNnZaR0JUQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-mourning-and-perseverance-stitched-into-south-afri",
+    "d": "2026-12-17",
+    "title": "Mourning and Perseverance Stitched Into South African Tapestries",
+    "body": "Mourning and Perseverance Stitched Into South African Tapestries.",
+    "why": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Hyperallergic",
+      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNG1fY3Zwc1ZGRjg2NGRmYWUtUlFaV1I4NFR6X05RRmhGUGx0ZVdxVTVKQzQ3bkxBcWF4NlNtLVJwZWRsVGEwTy1qWkN0ZjFLb3lGa2ZkYW51MmlzMnd0ems2d0ZLOFRobF8tRlR3cklTejdnS3ZiWFUzNmNnbTIyVlQtUV9zbGNIMWxRNkF0X3k0bU9sdnc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-curiosity-perseverance-inspire-gu",
+    "d": "2026-12-17",
+    "title": "Curiosity, perseverance inspire Gu",
+    "body": "Curiosity, perseverance inspire Gu.",
+    "why": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "The University of North Carolina at Chapel Hill",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GSldOVGlTQm5ZOE9Wb3dwRUczaVJXU2JHRDUxeXQtT2t5XzBIdGJrNVZUSjVRMFBCc1JuSU8tSTRickw5ZXgyMFYwdkZOY2RnNXBJSU5OekFCVl95SGRSRGVRbVVzM1U?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-23T15:18:50.741Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-family-perseverance-fuel-quesnel-to-100",
+    "d": "2026-12-17",
+    "title": "Family, perseverance fuel Quesnel to 100",
+    "body": "Family, perseverance fuel Quesnel to 100.",
+    "why": "Robotic missions gather data about other worlds and test technologies needed for future human exploration.",
+    "sectors": [
+      "planetaryexploration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Addison Independent",
+      "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVjF6WENGN3NJM3k2NkEwYi1JUWZ3dnR6YUhTRkg2aU1wM2hVdHRXOUZ4M3poTGJRQkdKSjBQb2lUd3dqZ2p6ck03RFY0OU5GRkx1UzZERTFzUXNpdEpuU2NkcmVVMnRqeTI0c0t4dVJjT3gzQ2tFejdLSkxSXzB1c2lXdjlBeHFpdzhUMVZuOA?oc=5",
       "q": "news"
     },
     "addedAt": "2026-12-23T15:18:50.741Z",
