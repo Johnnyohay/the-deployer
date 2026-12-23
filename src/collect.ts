@@ -9,6 +9,7 @@ import { fetchFeedReport, fetchWpPosts, type FeedReport } from "./rss.ts";
 import { loadDesk, saveDaily, slug } from "./store.ts";
 import { buildApi } from "./build-api.ts";
 import { tagCompanies } from "./companies.ts";
+import { isSchoolSports, offTopic } from "./relevance.ts";
 import { briefTitle, classify, storyWhy } from "./classify.ts";
 import { briefSummary, dedupeEvents, isFiller, pickTop, storyGist, storyScore, weekLine } from "./brief.ts";
 import { cleanCopy, polishWhys, uniqueWhys } from "./why.ts";
@@ -98,6 +99,7 @@ for (const a of articles) {
   if (!sectors.length) continue; // not about anything this desk tracks
   if (SCOPE && !SCOPE.test(`${a.title} ${a.summary}`)) continue; // a theme keyword matched, but the story is about another field
   if (R.noise?.test(a.title) || isFiller(a.title, a.summary)) continue; // personnel moves, events listings, promos
+  if (isSchoolSports(a.title, a.source.name, topic.domain)) continue; // a school team that shares a name with the subject
   const titleKey = `${a.date}|${a.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()}`;
   let id = `u-${a.date.replace(/-/g, "")}-${slug(a.title)}`;
   const row = counts.get(a.feed)!;
@@ -148,8 +150,12 @@ for (let i = 0; i < fresh.length; i++) {
 
 // The same event told twice (today, or in the last week) keeps only its best write-up.
 const priorStories = desk.updates.filter((u) => u.d < today && u.d >= new Date(Date.parse(today) - 7 * 864e5).toISOString().slice(0, 10));
-const { kept, dropped } = dedupeEvents(added, priorStories);
-for (const row of dropped) console.log(`Deduped: ${row.item.title} — ${row.because}`);
+const deduped = dedupeEvents(added, priorStories);
+for (const row of deduped.dropped) console.log(`Deduped: ${row.item.title} — ${row.because}`);
+// The AI drops stories that only share a word with the subject (Orion the school vs Orion the spacecraft).
+const off = await offTopic(deduped.kept.map((u) => ({ id: u.id, title: u.title, body: u.body })), { domain: topic.domain, audience: topic.audience });
+for (const u of deduped.kept) if (off.has(u.id)) console.log(`Off-topic, dropped: ${u.title}`);
+const kept = deduped.kept.filter((u) => !off.has(u.id));
 const keptFresh = kept.map((u) => fresh.find((f) => f.id === u.id)!).filter(Boolean);
 const syncWhy = () => {
   for (const u of keptFresh) {
@@ -173,7 +179,7 @@ if (R.why.fallback === "sector") {
 }
 syncWhy();
 desk.updates.push(...keptFresh);
-console.log(`Added ${keptFresh.length} new updates (${dropped.length} dropped as the same event or filler already told).`);
+console.log(`Added ${keptFresh.length} new updates (${deduped.dropped.length} dropped as the same event or filler already told; ${off.size} off-topic).`);
 
 let priorHealth: FeedHealth | null = null;
 try {

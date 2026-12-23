@@ -27,6 +27,7 @@ const COMMANDS: Record<string, { file: string; about: string }> = {
   "build-api": { file: "build-api.ts", about: "check the pack and rebuild public/ from data/" },
   "build-app": { file: "build-pages.ts", about: "build the in-browser Ask app into public/app" },
   enrich: { file: "enrich.ts", about: "tag companies on stored updates" },
+  clean: { file: "clean.ts", about: "take off-topic stories out of the stored news and briefs" },
   kb: { file: "kb-cli.ts", about: "free lookups over the data" },
   ask: { file: "agent.ts", about: "ask questions on the command line" },
   serve: { file: "server.ts", about: "run the Ask app at http://localhost:8787" },
