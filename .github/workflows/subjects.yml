@@ -223,7 +223,7 @@ jobs:
           pids=()
           [ -f "subjects/$ID/topic/videos.yaml" ] && { deployer videos --pack "subjects/$ID" > "$RUNNER_TEMP/videos.log" 2>&1 || echo "::warning::Videos failed"; } & pids+=($!)
           [ -f "subjects/$ID/topic/series.yaml" ] && { deployer series --pack "subjects/$ID" > "$RUNNER_TEMP/series.log" 2>&1 || echo "::warning::Numbers failed"; } & pids+=($!)
-          LOOKBACK_DAYS=7 deployer collect --pack "subjects/$ID"
+          FAST_FIRST_BUILD=1 LOOKBACK_DAYS=7 deployer collect --pack "subjects/$ID"
           wait "${pids[@]}" || true
           deployer library --pack "subjects/$ID" --from-file "$RUNNER_TEMP/request.md" > /dev/null 2>&1 || true
           rm -f "subjects/$ID/library-report.md"

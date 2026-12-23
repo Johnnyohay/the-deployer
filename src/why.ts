@@ -293,11 +293,11 @@ export function uniqueWhys<T extends { title: string; why: string }>(items: T[])
  * The daily job and CI have no key, so they keep the rule-based lines.
  */
 export async function polishWhys(items: { id: string; title: string; body: string; why: string; sector?: string }[]): Promise<void> {
-  if (!process.env.GROQ_API_KEY || !items.length) return;
+  // FAST_FIRST_BUILD: a new subject's first build keeps the plain lines; the next refresh polishes them.
+  if (process.env.FAST_FIRST_BUILD || (!process.env.GROQ_API_KEY && !process.env.XAI_API_KEY) || !items.length) return;
   try {
-    const { PROVIDERS } = await import("./llm.ts");
-    const { chat } = await import("./llm.ts");
-    const res = await chat(PROVIDERS.groq(), {
+    const { PROVIDERS, chat } = await import("./llm.ts");
+    const res = await chat(process.env.XAI_API_KEY ? PROVIDERS.xai() : PROVIDERS.groq(), {
       temperature: 0.2,
       json: true,
       messages: [
