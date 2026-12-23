@@ -117,10 +117,12 @@ export async function makeDraft(env, fields) {
   }));
   // A Bing News search per theme (Google News blocks Cloudflare; Bing answers it), so every
   // theme has stories even when the publications' feeds are wrong or quiet.
-  const q = (ks) => ks.slice(0, 3).map((k) => `"${k.trim()}"`).join(" OR ");
-  const bingP = Promise.all(themes.data.sectors.slice(0, 12).map(async (sec, i) => {
+  // Bing answers plain searches well and OR searches badly: two plain ones per theme (its name and
+  // its first keyword), at most 20 searches, so the first page stays under Cloudflare's 50 calls.
+  const searches = themes.data.sectors.slice(0, 12).flatMap((sec, i) => [[sec.name, i], ...(i < 8 && sec.keywords[0] ? [[sec.keywords[0], i]] : [])]).slice(0, 20);
+  const bingP = Promise.all(searches.map(async ([q, i]) => {
     try {
-      const r = await fetch(`https://www.bing.com/news/search?q=${encodeURIComponent(q(sec.keywords))}&format=rss&setlang=en-US`, { headers: { "user-agent": "Mozilla/5.0 (compatible; TheDeployer/1.0)" }, signal: AbortSignal.timeout(6000) });
+      const r = await fetch(`https://www.bing.com/news/search?q=${encodeURIComponent(q)}&format=rss&setlang=en-US`, { headers: { "user-agent": "Mozilla/5.0 (compatible; TheDeployer/1.0)" }, signal: AbortSignal.timeout(6000) });
       if (!r.ok) return [];
       const xml = await r.text();
       const src = [...xml.matchAll(/<item>[\s\S]*?<\/item>/g)].map((m) => clean((m[0].match(/<News:Source>([\s\S]*?)<\/News:Source>/i) || [])[1]));
@@ -148,7 +150,7 @@ export async function makeDraft(env, fields) {
     preview: {
       name: fields.name || frame.data.name, tagline: frame.data.tagline, domain: frame.data.domain, audience: frame.data.audience,
       themes: themes.data.sectors.map((s, i) => ({ name: s.name, soWhat: s.soWhat, count: counts[i] })),
-      feeds: pubs.length + bing.length, feedsAnswered: lists.filter((l) => l.length).length, storiesWeek: stories.length,
+      feeds: pubs.length + searches.length, feedsAnswered: lists.filter((l) => l.length).length, storiesWeek: stories.length,
       stories: shown.map(({ title, link, date, summary, source, theme }) => ({ title, link, date, summary, source, theme })),
     },
   };
