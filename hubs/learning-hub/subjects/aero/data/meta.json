@@ -7,5 +7,40 @@
   "feedHealth": {
     "checkedAt": "2026-12-23T15:18:50.741Z",
     "flags": []
-  }
+  },
+  "headline": "SpaceX achieves the first full recovery of its Starship rocket with a historic double catch of both stages.",
+  "forces": [
+    {
+      "t": "Starship Double Catch",
+      "b": "SpaceX completed the first full recovery of an orbital rocket by catching both the Starship upper stage and Super Heavy booster. The successful landing marks a major step toward making Starship operational for future missions.",
+      "s": [
+        "rocketslaunch"
+      ]
+    },
+    {
+      "t": "ISS Cooling Emergency",
+      "b": "NASA scheduled emergency spacewalks on Christmas Eve to repair a failed ISS coolant loop after one of two cooling systems shut down. Astronauts will attempt to restore the primary thermal control system over the next week.",
+      "s": [
+        "humanspaceflight"
+      ]
+    },
+    {
+      "t": "Artemis III Prep",
+      "b": "NASA is preparing the Artemis III SLS rocket for a critical fueling test and short-stack rollout at Kennedy Space Center. The agency also continues testing the European Service Module's solar wing controller for Orion.",
+      "s": [
+        "rocketslaunch",
+        "humanspaceflight"
+      ]
+    },
+    {
+      "t": "Starlink Expansion",
+      "b": "Starlink secured a 10-year concession in El Salvador and plans a California launch to add up to 24 Tbps of network capacity. The company is also pushing to end a $42 billion U.S. broadband subsidy program.",
+      "s": [
+        "satellitesconstellations"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-23T15:19:35.364Z",
+  "glossaryAt": "2026-12-23T15:19:50.288Z",
+  "curatedAt": "2026-12-23T15:20:07.456Z"
 }

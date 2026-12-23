@@ -11,7 +11,7 @@
     "aliases": [
       "F9"
     ],
-    "latest": ""
+    "latest": "2026-12-19: SpaceX Falcon 9 launch lights up sky over Lancaster County"
   },
   {
     "id": "starlink",
@@ -25,7 +25,7 @@
     "aliases": [
       "Starlink V2 Mini"
     ],
-    "latest": ""
+    "latest": "2026-12-23: SpaceX set to end Starlink drought with California launch today"
   },
   {
     "id": "artemis-program",
@@ -41,7 +41,7 @@
       "Artemis I",
       "Artemis II"
     ],
-    "latest": ""
+    "latest": "2026-12-23: Victor Glover Honored in Shreveport for Artemis II Mission"
   },
   {
     "id": "sls",
@@ -55,7 +55,7 @@
     "aliases": [
       "Space Launch System"
     ],
-    "latest": ""
+    "latest": "2026-12-23: Artemis III Rollout Dec. 28: How to Watch the SLS Test"
   },
   {
     "id": "orion-spacecraft",
@@ -69,7 +69,7 @@
     "aliases": [
       "Orion MPCV"
     ],
-    "latest": ""
+    "latest": "2026-12-22: Artemis solar wing controller tested in Europe"
   },
   {
     "id": "boeing-737-max",
@@ -127,7 +127,7 @@
     "aliases": [
       "Mars 2020"
     ],
-    "latest": ""
+    "latest": "2026-12-19: VIDEO: Insane Engineering of Mars Perseverance Rover"
   },
   {
     "id": "blue-origin-new-shepard",
@@ -171,7 +171,7 @@
     "aliases": [
       "A6"
     ],
-    "latest": ""
+    "latest": "2026-12-22: Watch live: MetOp-SG-B1 launch on Ariane 6"
   },
   {
     "id": "iss",
@@ -185,7 +185,7 @@
     "aliases": [
       "International Space Station"
     ],
-    "latest": ""
+    "latest": "2026-12-23: NASA Schedules ISS Spacewalk Repairs"
   },
   {
     "id": "ula-vulcan-centaur",
@@ -211,6 +211,62 @@
     ],
     "about": "NASA mission launching 2024 to perform multiple flybys and assess habitability of Jupiter’s moon Europa.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-20: NASA's Europa Clipper spacecraft takes a stunning snap of Earth on its way to Jupiter — Space photo of the week"
+  },
+  {
+    "id": "starship",
+    "name": "Starship",
+    "kind": "rocket",
+    "type": "Rocket",
+    "sectors": [
+      "rocketslaunch",
+      "humanspaceflight"
+    ],
+    "about": "SpaceX's fully reusable super-heavy launch vehicle designed for crewed lunar and Mars missions.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T15:19:35.937Z"
+  },
+  {
+    "id": "artemis",
+    "name": "Artemis",
+    "kind": "mission",
+    "type": "Mission",
+    "sectors": [
+      "humanspaceflight",
+      "planetaryexploration"
+    ],
+    "about": "NASA's crewed lunar exploration program returning humans to the Moon and preparing for Mars.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T15:19:35.937Z"
+  },
+  {
+    "id": "orion",
+    "name": "Orion",
+    "kind": "rocket",
+    "type": "Rocket",
+    "sectors": [
+      "humanspaceflight",
+      "planetaryexploration"
+    ],
+    "about": "NASA's deep-space crew capsule that will carry astronauts to the Moon aboard SLS.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T15:19:35.937Z"
+  },
+  {
+    "id": "rocket-lab",
+    "name": "Rocket Lab",
+    "kind": "rocket",
+    "type": "Rocket",
+    "sectors": [
+      "rocketslaunch",
+      "satellitesconstellations"
+    ],
+    "about": "Electron and Neutron launch vehicles and spacecraft for small-satellite and constellation missions.",
+    "aliases": [],
+    "latest": "2026-12-23: Rocket Lab Can Now Take On Starlink, Here's How I'm Playing It (NASDAQ:RKLB)",
+    "addedAt": "2026-12-23T15:19:35.937Z"
   }
 ]

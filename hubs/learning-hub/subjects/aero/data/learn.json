@@ -1,0 +1,499 @@
+{
+ "builtAt": "2026-12-23T15:20:00.605Z",
+ "basis": "3b3dbdf3bd8d",
+ "goal": "I'm new to it. I want to understand the basics.",
+ "level": "beginner",
+ "intro": "This eight-module path starts with the physics of flight and ends with the missions and hardware flying today. Each module builds on the last, adding vocabulary, systems, and current events in plain language.",
+ "modules": [
+  {
+   "id": "why-things-fly",
+   "title": "Why Things Fly",
+   "level": "basics",
+   "goal": "Explain how lift, drag, thrust, and weight interact to keep an airplane or rocket in the air.",
+   "themes": [
+    "airplanesdrones",
+    "enginespropulsion"
+   ],
+   "terms": [
+    "Lift",
+    "Drag",
+    "Thrust",
+    "Weight"
+   ],
+   "searches": [
+    "four forces of flight basics",
+    "lift vs drag explained"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Is SpaceX s Starship finally \"operational\"? Yes, with a few caveats.",
+     "date": "2026-12-22",
+     "source": "Ars Technica - Space",
+     "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
+    },
+    {
+     "kind": "story",
+     "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+     "date": "2026-12-22",
+     "source": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1pCd2ZSOFc5UUlqM24wb093WkoxT0llUWRrcUtsQzFwNGpaclZ6Yklod2hTZzJVcGhWQXdic05jUnR4akEzMXZxTi1kVHh2VFFyUU5tbGY0ZXJkWENsUWpsM3hzNURpc3JrcjhqZnM1U1lELTJwaTJYZFpJeWJMbjNuTTZuLVZkMm5CY0xkeGx6YUZnU2Vr?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Falcon 10X opens 90% of envelope as flight tests pass 200h",
+     "date": "2026-12-22",
+     "source": "FlightGlobal",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSHJXbmZGQWhHMVlEWEczT2pwZ3hBZHF1blo1TTh5azBwU2tGM3cwQWpEZDlkek5pVFE1RHVHS0hNY2ltVlI0T3kyenFwZjBtZ0dweHRkXzBSWUlxaExwNmhpU3Rtd3pGdHQzSWFMWDlWdFcyb3hSTS10RkZzUGlCTEthZ3NYbFd0aDdEUmV2clpoSlQxSXBja2xxV1F1NENsU3BPNXBfUFo?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
+     "date": "2026-12-21",
+     "source": "Space.com",
+     "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026"
+    },
+    {
+     "kind": "video",
+     "title": "NASA’s SpaceX Crew-13 Dragon Spacecraft Port Relocation",
+     "url": "https://www.youtube.com/watch?v=R19FrlmQu7I",
+     "source": "NASA"
+    }
+   ],
+   "lesson": "Four forces act on every flying vehicle: thrust, weight, lift, and drag.\n\nThrust is the forward force produced by an engine that pushes a vehicle through air or space. A rocket engine creates thrust by expelling hot gas backward, so the vehicle moves forward.\n\nWeight is the downward pull of gravity on the vehicle’s mass. The heavier the vehicle, the stronger this force.\n\nLift is the upward force created when air flows faster over the top of a wing or body than underneath. The pressure difference pushes the vehicle up.\n\nDrag is the backward force caused by air resisting the vehicle’s motion. It always opposes thrust.\n\nFor steady flight, lift must equal weight and thrust must equal drag. When thrust exceeds drag, the vehicle speeds up. When lift exceeds weight, it climbs.\n\nSpaceX’s Starship test flights show these forces in action. The booster engines produce thrust to lift the huge vehicle off the pad. Once the booster returns, its lift surfaces and drag fins help steer it back to the landing pad [AP News].\n\nThe same balance of forces worked for Apollo 8 in 1968. Its Saturn V rocket supplied thrust to overcome weight and drag, while the spacecraft’s shape created lift during re-entry [Space.com].",
+   "check": [
+    {
+     "q": "What is thrust?",
+     "a": "Thrust is the forward force produced by an engine that pushes a vehicle through air or space."
+    },
+    {
+     "q": "Which two pairs of forces must balance for steady flight?",
+     "a": "Lift must equal weight and thrust must equal drag."
+    },
+    {
+     "q": "How does Starship’s booster use lift and drag on return?",
+     "a": "Lift surfaces and drag fins steer the booster back to the landing pad."
+    }
+   ],
+   "ask": [
+    "How does thrust change when a rocket engine throttles down?",
+    "What happens to lift if a wing’s angle to the airflow increases?",
+    "Why does drag rise sharply when a vehicle flies faster?"
+   ],
+   "writtenAt": "2026-12-23T15:20:07.321Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "getting-off-the-ground",
+   "title": "Getting Off the Ground",
+   "level": "basics",
+   "goal": "Describe how a rocket’s stages, engines, and payload work together to reach orbit.",
+   "themes": [
+    "rocketslaunch"
+   ],
+   "terms": [
+    "Stage",
+    "Payload",
+    "Thrust",
+    "Orbit"
+   ],
+   "searches": [
+    "how rockets reach orbit",
+    "rocket staging simple"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "SpaceX completes Starship booster catch on Flight 16 as Ship 43 reaches orbit",
+     "date": "2026-12-21",
+     "source": "Teslarati",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZFhIbHdPd2lRalc5WWtPSjZNM090b2RZLVhzWnhKTTl4LVUyQVlLWVVPZkctdVF0NVdwNm8zRGFWNGxoYVVNOHRMUHU2SmJDcm50Q3JrWUZBYmhnSUJfYU5LNEtZemc4S3ZwZldUWTI2cTdw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Rocket Lab Can Now Take On Starlink, Here's How I'm Playing It (NASDAQ:RKLB)",
+     "date": "2026-12-23",
+     "source": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORWVUcG1xQ1RGNDRzdkMwb0JGUUtGLWZhemw5NkVpQUVFUmdwbzVScXB2RGhGVTcxVmtlVnZHYnJ5NGRVOWRzajNTOUhJMmJCOXdQeDduOXhrUlFPaWNlZTlXbjZMUExRV3VpclpoaHF1RURaVTBBdzZrRDA3cGtNMnU3WFZ6cmd1eVlZX1JTSTBqQTVXWXNBSWRLc0l0dDdOUmc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket",
+     "date": "2026-12-23",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "MISSION SUCCESS: Rocket Lab Delivers LOXSAT Launch and Spacecraft Mission for Eta Space & NASA",
+     "date": "2026-12-23",
+     "source": "Rocket Lab",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa0xFTjIzU1A3T0NLczYwNmczZWNHeGFlSUdGNEFPVVpqVlgxZWNEdzJPdURwNzNGUDRHSUVqYUs0TTlnU2YwQ0xnZ3Etb0RxZDQyNW9QNlhOVjNPekQyWk4xYU9lWF9UWWVmWlFiWjlHeWUxRWwza2tIYzVvNENrSUdQb3pJWTJFUWxMbjZFckdkNE5FTkdTSldJNFpubXVNYXFiY2hBQWoxZWJkUlpWWm9uVXZjb3FGeDhMZzRKbXMxZXJzVERUbmJB?oc=5"
+    },
+    {
+     "kind": "video",
+     "title": "First Full Recovery Of Orbital Rocket! SpaceX Catch Them All",
+     "url": "https://www.youtube.com/watch?v=vYFO65M_uUY",
+     "source": "Scott Manley"
+    },
+    {
+     "kind": "video",
+     "title": "Welcome home S42! The first ever #Starship upper stage to be caught by the tower!",
+     "url": "https://www.youtube.com/watch?v=SOJPPrXQ_F8",
+     "source": "Everyday Astronaut"
+    }
+   ],
+   "lesson": "A rocket reaches orbit by using stages, engines, and a payload that work together.\n\nA stage is a section of the rocket that burns its fuel and then falls away. Dropping empty stages lightens the vehicle so the next stage can push harder.\n\nThrust is the forward force made by the engines. Each stage’s engines create thrust that pushes the rocket upward and then forward.\n\nThe payload is the cargo, instruments, or people the rocket carries. It rides on top and stays attached until the final stage places it in orbit.\n\nOrbit is the curved path an object follows around Earth because of gravity. Once the rocket reaches the right speed and height, the payload coasts along this path without more thrust.\n\nOn Flight 16, SpaceX’s Starship booster caught its first stage while Ship 43 continued to orbit with its payload [Teslarati]. Later, the upper stage landed in Texas, showing full recovery of an orbital rocket [Reuters].\n\nRocket Lab’s recent LOXSAT launch also used stages to deliver a spacecraft for Eta Space and NASA [Rocket Lab].",
+   "check": [
+    {
+     "q": "What is a stage on a rocket?",
+     "a": "A section that burns its fuel and then falls away to reduce weight."
+    },
+    {
+     "q": "What does thrust do?",
+     "a": "It pushes the rocket forward through air or space."
+    },
+    {
+     "q": "What is the payload?",
+     "a": "The cargo, instruments, or people the rocket carries to do its job."
+    }
+   ],
+   "ask": [
+    "How does dropping stages help a rocket reach orbit?",
+    "Why must the final stage give the payload the exact speed needed for orbit?",
+    "What happens to the payload once it is in orbit?"
+   ],
+   "writtenAt": "2026-12-23T15:20:06.421Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "staying-in-space",
+   "title": "Staying in Space",
+   "level": "core",
+   "goal": "Explain what keeps satellites in orbit and why different orbits are chosen for different missions.",
+   "themes": [
+    "satellitesconstellations",
+    "navigationavionics"
+   ],
+   "terms": [
+    "Orbit",
+    "Transfer Orbit",
+    "Constellation",
+    "Attitude Control"
+   ],
+   "searches": [
+    "types of Earth orbits",
+    "satellite constellation spacing"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Goodbye, Terra! NASA satellite takes final look at Earth before powering off forever | Space photo of the day for Dec. 22, 2026",
+     "date": "2026-12-22",
+     "source": "Space.com",
+     "url": "https://www.space.com/astronomy/earth/goodbye-terra-nasa-satellite-takes-final-look-at-earth-before-powering-off-forever-space-photo-of-the-day-for-dec-22-2026"
+    },
+    {
+     "kind": "story",
+     "title": "Starlink Says Latest Satellite Launch Will Add Up to 24 Tbps of Network Capacity",
+     "date": "2026-12-22",
+     "source": "CircleID",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXU0LUp2MVliTlBFb09DZms4NXNHQlprVkFZZ3ZYY21mcTRTc1VsNlJ6NGMtTmd1MW9OUS1pUWJOZDBpWi1ud05lNC1IYXdvbWNXTHdUVWZucEJ6LW1tN3ZEb0VDOWpvRFJmdkNDV0VlMXVjaHF6SnJYX0t1SHdpV0JQQkg3LXExU21VVnNTRlIxOG1QV1poOWtlMDhSUUNhRU1RcUhTSVdTQms?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Bipartisan group of senators want answers on Starlink disruptions, US support for Ukraine",
+     "date": "2026-12-21",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHJYaDM1dUFyUUk3YzR2Y29QOGVhOW13MGFJcTItUm9wWnZ6b2JyNXpOcFl4RHFBY0pYMF9XZjFQaVlRN05GSGZBMG9ickk5NnhXZ2hWRlRHN0MtaExsdW5xSnRadUVRcHhzVW5oVjJDU0hiMk9oT3dmRl9QbnpJMzBueTFDVkJ0WVYyMjdDZGlCTEpOZ0FYM0VUYUxJZnZ5YU40NXB3cnppX0w3M3ZVaXRhONIBuAFBVV95cUxOU1p0Ql9FeE9mN0RMUEhNcmNHeldOc016bHgxWGRVTmlMbUwxaU02VHFrWnktTXJBRXd5end0bjlibFhPYTZDYXFBWWtnMmhKUEhvNE1LV3hLenNaVnlQNWd4cnBGVEk4RzRkVEVzMDBueUhZUWpBOG54TXNabXZrVVhfTndkM1J3TEJ1cFlUTEQzdmNkZkRJeVpnaFlOZHpCQU0wVzAxVHJjcFNfNGljVHR0TVM2UVRD?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "China launches 9 more Guowang satellites to build mega-constellation to rival Starlink",
+     "date": "2026-12-22",
+     "source": "Starlust.org",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaE1xdWlkbDd1cWlhM3lDNE85Z2NTWnNHVGJ3SzR1RjNxaUpjQjJhOXVVWF8zNHItNjd6VHlwV3RyYjY3eEs1eDBxY2N4Y0NfR21BVHdRVS1ubXZCRXdTVTR5SU92NW5RMlhoSDlCR3pIMk11M1I5cUVLOVBvb0tFVFY2eTFvZW85Nmt5MF9LTHdWOGZkRkc4VzlFRHB6eGdDM0VPeHBycC14RXBj?oc=5"
+    },
+    {
+     "kind": "video",
+     "title": "First Full Recovery Of Orbital Rocket! SpaceX Catch Them All",
+     "url": "https://www.youtube.com/watch?v=vYFO65M_uUY",
+     "source": "Scott Manley"
+    },
+    {
+     "kind": "video",
+     "title": "[4K] Watch the FIRST Orbital Starship Catch!!!",
+     "url": "https://www.youtube.com/watch?v=AQFrpZaOpcQ",
+     "source": "Everyday Astronaut"
+    }
+   ],
+   "lesson": "An orbit is the curved path a satellite follows around Earth because gravity pulls it inward while its forward speed keeps it from falling straight down.\n\nDifferent missions need different orbits. Low Earth orbit is close to the surface and good for detailed pictures. Higher orbits let one satellite see a larger area.\n\nA transfer orbit is a temporary curved path used to move a satellite from one orbit to another. It saves fuel by using gravity to help change height.\n\nA constellation is a group of satellites that work together. Starlink and China’s new Guowang satellites are examples. They cover the whole planet so phones and planes can stay connected.\n\nAttitude control keeps each satellite pointed the right way. Small thrusters or spinning wheels turn the craft so its antennas or cameras face Earth or the Sun.\n\nNASA’s Terra satellite recently ended its long service after 27 years in orbit. It used attitude control to keep its instruments aimed at Earth until its final day. [Space.com]\n\nStarlink’s latest launch added more satellites to its constellation, increasing total network speed. [CircleID]\n\nChina’s nine new Guowang satellites show how nations build large constellations to rival each other. [Starlust.org]",
+   "check": [
+    {
+     "q": "What is an orbit?",
+     "a": "A curved path an object follows around a planet or star because of gravity."
+    },
+    {
+     "q": "Why do satellites use a transfer orbit?",
+     "a": "To move from one orbit to another while saving fuel."
+    },
+    {
+     "q": "What does attitude control do?",
+     "a": "It keeps a spacecraft pointed in the desired direction."
+    }
+   ],
+   "ask": [
+    "How does a constellation of many satellites give better coverage than one satellite?",
+    "Why might a weather satellite choose a higher orbit than a spy satellite?",
+    "What happens to a satellite if its attitude control fails?"
+   ],
+   "writtenAt": "2026-12-23T15:20:07.456Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "engines-that-push",
+   "title": "Engines That Push",
+   "level": "core",
+   "goal": "Compare chemical, electric, and air-breathing engines by how they produce thrust and how efficient they are.",
+   "themes": [
+    "enginespropulsion"
+   ],
+   "terms": [
+    "Specific Impulse",
+    "Thrust",
+    "Propellant",
+    "Nozzle"
+   ],
+   "searches": [
+    "rocket engine specific impulse",
+    "ion thruster vs chemical rocket"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "AMAZING! SpaceX fires flown Starship 42 Raptor engines again just a week after flight",
+     "date": "2026-12-21",
+     "source": "Starlust.org",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OSzdTaUhyQTdkWFFJNzVPQTljcm1NV3dFbWRRUVQwVVJhRkhBTmFPQlhHcVVNaHI2TmhScWEtTk5rcmQ5RktGZjU3OU9xZDdQMFJqa2YySk8?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Lockheed Martin Flies Ramjet PrSM Increment 4 From HIMARS in Test",
+     "date": "2026-12-18",
+     "source": "ClashReport",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSllqU040VWVUeUNYSHZpeTdMZklXYWpELU5oMmNWLV9RQ2VTTlBQaWstT2JhX29ERE5iemNTWXh0dzQySnhYcEVOTW5OT3pJSlZvQWc0anBJSzYydEF3Z3pHT0hNN3p0UnNobnl6UnYzTEhaY1ZJYUh0bFpDMDlPWDh1T2Z3NnJkODZzNl9rc05FX1d1WmpXcVByb1RObGhCRUc0b1ZYS2ZodVoyZ2E1cGEyd1FKb0dXSUtwY1BQNjRqUmNwdE96WldQWXhoUQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "‘Focused Like a Laser’: Elon Musk Spent 2 Hours on SpaceX’s Raptor Heat Shield as Twitter Approved His $4",
+     "date": "2026-12-17",
+     "source": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOYXhBUFUzTFNmMUwxRFlXRW1WQ1NCUGN3RjV3V2x3SHBOV01XNHVzRGJ2WXN1ODJnRXhCNGl2OEo2TU9WYUFtblVBLTNqUERoYkplTy1yTVlYVnpGckkxYUNRTEpQWVBmUVhYckxpRVo3dWx6U2w5TUR3YnR4Qjg1Vk9iUTlKTlBuNWUwbk9memozNVRFbVJma3UtRmxsbHliekI1QWJDLV9rZjdCVXQxbXRtSE1nZW9hQXV1TUdrRFBSNEhaQUxvRHVGcF9RaG9TRTd2T05adk9VcFBJRHV3RzlabzNxdXE1WTBiN19WdW9ZeHZUSFVQYUdQeG1oVkJja0JFa2U4aEo3aGZwSzRmNXJKVVdKSlI5M3U3RA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "heat-and-strength",
+   "title": "Heat and Strength",
+   "level": "deeper",
+   "goal": "Explain why re-entry creates extreme heat and how heat-shield materials protect spacecraft.",
+   "themes": [
+    "materialsstructures"
+   ],
+   "terms": [
+    "Re-entry",
+    "Heat Shield",
+    "Ablation",
+    "Carbon composite"
+   ],
+   "searches": [
+    "spacecraft heat shield materials",
+    "re-entry heating explained"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "SpaceX Replaced an Entire Heat Shield in 30 Days in 2024",
+     "date": "2026-12-22",
+     "source": "NextBigFuture.com",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM3FPZzBoSXowUk5MUnFyVURtQVM1OGRSQVNLM0wzaHFQTGhxU0U1ZXlnUi1yQXpycWJlVlA0d0s2Yjl6eU94TFlLZ0RyMHdsU1Y4WjAyVmxHUGU1M2JCS0JVaG9IZzY5UzJ3ZVJRWjRtemREdF9LazNBQjljZkZWV0N0YVBFcy03VjFLMDR0T0hpcDYwZjAwZndSSGl3ZTBl?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "‘Focused Like a Laser’: Elon Musk Spent 2 Hours on SpaceX’s Raptor Heat Shield as Twitter Approved His $4",
+     "date": "2026-12-17",
+     "source": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOYXhBUFUzTFNmMUwxRFlXRW1WQ1NCUGN3RjV3V2x3SHBOV01XNHVzRGJ2WXN1ODJnRXhCNGl2OEo2TU9WYUFtblVBLTNqUERoYkplTy1yTVlYVnpGckkxYUNRTEpQWVBmUVhYckxpRVo3dWx6U2w5TUR3YnR4Qjg1Vk9iUTlKTlBuNWUwbk9memozNVRFbVJma3UtRmxsbHliekI1QWJDLV9rZjdCVXQxbXRtSE1nZW9hQXV1TUdrRFBSNEhaQUxvRHVGcF9RaG9TRTd2T05adk9VcFBJRHV3RzlabzNxdXE1WTBiN19WdW9ZeHZUSFVQYUdQeG1oVkJja0JFa2U4aEo3aGZwSzRmNXJKVVdKSlI5M3U3RA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Elon Musk Explains Why SpaceX Chose $3 Steel Over $135 Carbon Fiber",
+     "date": "2026-12-20",
+     "source": "Men's Journal",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ0otRlVxVFhpUklocnhTeVl3a1B3M3hMZzVOZDBISk1Bd1FNTHJtNFZyWXBXTlNtUk1OZ2hfOTdJeWNCNXpCOVQ2WXR5MHhpSmNYRjR4LVdzUFhZb0lJRldrMXA5R2dwTXNuSkEzN2wzQm9jVGRDWjQ5Mm5aVVVJRkYtOVpkbUVCU0Q4azBBa2xiOVFnODBtV19BM0JFYlE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "people-in-space",
+   "title": "People in Space",
+   "level": "deeper",
+   "goal": "Summarize the main life-support and safety challenges of keeping astronauts alive on long missions.",
+   "themes": [
+    "humanspaceflight"
+   ],
+   "terms": [
+    "Life support",
+    "Microgravity",
+    "Radiation shielding",
+    "Crew Dragon"
+   ],
+   "searches": [
+    "ISS life support systems",
+    "human spaceflight challenges 2024"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Victor Glover Honored in Shreveport for Artemis II Mission",
+     "date": "2026-12-23",
+     "source": "KTALnews.com",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT1hyZjF1cmlVcWZwM3VZeTVtZGN1WE8wUlQ2YW5vaExvdk5fbW03dzczYWhnS2sxOHplT0hQSnNVVHlXell4Zk5pR3p1dFE5UWdSREl4QzZuVnhhVGZMUFVOOGhENy14MHU4TFFtNFB2UC1idjFxLU03VV96a29hb2U2T2IzM0d3OVg2cWZCaWlKUHk0UUZiV0Myd2hNejBm?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "NASA Schedules ISS Spacewalk Repairs",
+     "date": "2026-12-23",
+     "source": "Aviation Week",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb0lzVUhzNWthTG5RUVZtejdjRVVYVEhnLW1xUmk3aU5BWmVwUXJxeU5XQktRWGNrX29PeWVyZWFQQy1IVDg4WG1ZeTV5enNGeExfcXRZc0IwQjg5MEFQeW13YWJuZXFNSW42Q3I0TmI1cGJGQUhiZ05IdVBEN0t6U3F2cHVSRXJibjVaMm1n?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Artemis II: splashdown",
+     "date": "2026-12-23",
+     "source": "ESA",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaWpDVlRsSjRzUThWNll5Z2Jmc3JMRHpiYVd3ZmlhZ3dXU2wybjllejczNFZXX2ZhWkN3NU5tU2w0bWpDWkVsbFhjRU5yZGVRWGhNeENjN1FYZjZvQlQwR1pvN1pHZ2p0SnU4OTlZQ2k1X2dzM0VvLURuYVBhUk1jZmZJeFRnX2x6NnRfT3F4cVQwWjluS3Nib3hVVnJJa3RRbXdEbnl5dzVRcXFES2VLTzV5Rmc5Uk9nc1E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+     "date": "2026-12-18",
+     "source": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi"
+    }
+   ]
+  },
+  {
+   "id": "robots-on-other-worlds",
+   "title": "Robots on Other Worlds",
+   "level": "deeper",
+   "goal": "Describe how robotic landers and rovers explore planets and test technologies for future crewed missions.",
+   "themes": [
+    "planetaryexploration"
+   ],
+   "terms": [
+    "Rover",
+    "Entry-descent-landing",
+    "Sample return",
+    "Mars helicopter"
+   ],
+   "searches": [
+    "Perseverance rover latest",
+    "planetary exploration missions 2024"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "VIDEO: Insane Engineering of Mars Perseverance Rover",
+     "date": "2026-12-19",
+     "source": "The Robot Report",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNF9id241NU50N2JWY1ZQZ3hqRUVwUjB4ZmozaDV5WjkxY1BIc1p4QlFURnpKTy1SM1RKOXBuNzREM0RZWGlRTk40NEEtUDAzaFNacUlIclpxclpWZjBvWUxpU2REV05tZE52d2g3NVRabWNEcElxcHc1bVdHcDJRbUZRTGNiRm1fX1pr?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "STC graduate finds strength in perseverance, builds a brighter future for her family",
+     "date": "2026-12-23",
+     "source": "South Texas College",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNkNvTEs0TzIwMXkzb1R2QUp2TjIxM3A3XzhZRUpBQWF5azM5eU1fODhnREdadnJ0bXJsOHRwUmxoUHY0RGlvaC02UGFLMjJ1dmcxT1J1cFNNWTJGOGV4SU1mb1pMVzVxM3lrT0ZjOVhHSTFPd0JEcDJfVENYVlUxdWRKT3VOY1l4V0xidEU5cTdDZEdacE1nejlwaHhyVmI1TzF5dms1Y3pKWmt4LXU0eUFkX1I1VXR2d2kw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Mars Perseverance Sol 2072: Left Mastcam-Z Camera",
+     "date": "2026-12-22",
+     "source": "NASA (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX2J3bEV3alctcmRMR0cwcWduSkQ3Nzh3UVMyS0dWV2pZd1dqMHRURndWemRlOGxnUzAyTzA0Yl9rNFdhUFktVWV0S1pVc09BZnVnVG5DME1Fbk10Ykg5RWxBZkp0OW5Ec1NSNHRDekhmZVF4OElGaERkWW1pVHc4QlE4MmJ2UHIwcDhNaFJDUW5nT3hlMDE3amdVMlBaNnZDYmZDNzRSVTJkd3JRemd1X0FqZXJza1hzZHdlWFhGQzdtQklHQUxlWDM1dUdNZjgwQnJ6Wl9Vbw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Mars Perseverance Sol 2072: Front Right Hazard Avoidance Camera (Hazcam)",
+     "date": "2026-12-22",
+     "source": "NASA (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORjRIR2pVOEVLTjR5M1Y5WllGMUg5ODFkOE1Vb2lfZ1lJRkpQUG9Ma2FaS1k0dFlFeFAtRTdGa2xCbmF3UU45UkRVWTV5TDdDcVFkUF93QU83ZS1ZNDU1Q0s2clhWMTVHZzZtSzdSNVVTRDJKckxBRDdWWUFrMVloOHpJMFR4ZTdMREMtYW8yQ09EdGNUNUNYWjc5OGQ0MFlmeGdzUGdpalZfbzZrM29HOEtycE1Pcmhnb3czTUl1X3RIejFrR3o2cmsyRzk1czdfbHl6LWFVYw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "what-s-flying-now",
+   "title": "What’s Flying Now",
+   "level": "now",
+   "goal": "List three current launch, satellite, or crewed missions and explain their goals in one sentence each.",
+   "themes": [
+    "rocketslaunch",
+    "satellitesconstellations",
+    "humanspaceflight"
+   ],
+   "terms": [
+    "Starship",
+    "Starlink",
+    "Artemis",
+    "Reusable booster"
+   ],
+   "searches": [
+    "latest orbital launch manifest",
+    "SpaceX Starship flight test update"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket",
+     "date": "2026-12-23",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Starlink Says Latest Satellite Launch Will Add Up to 24 Tbps of Network Capacity",
+     "date": "2026-12-22",
+     "source": "CircleID",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXU0LUp2MVliTlBFb09DZms4NXNHQlprVkFZZ3ZYY21mcTRTc1VsNlJ6NGMtTmd1MW9OUS1pUWJOZDBpWi1ud05lNC1IYXdvbWNXTHdUVWZucEJ6LW1tN3ZEb0VDOWpvRFJmdkNDV0VlMXVjaHF6SnJYX0t1SHdpV0JQQkg3LXExU21VVnNTRlIxOG1QV1poOWtlMDhSUUNhRU1RcUhTSVdTQms?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Is SpaceX s Starship finally \"operational\"? Yes, with a few caveats.",
+     "date": "2026-12-22",
+     "source": "Ars Technica - Space",
+     "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
+    },
+    {
+     "kind": "story",
+     "title": "What time will SpaceX launch Starship Flight 16 on double landing test today? (Full mission timeline)",
+     "date": "2026-12-18",
+     "source": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline"
+    },
+    {
+     "kind": "video",
+     "title": "BREAKING: SpaceX Just Made History With Starship's Double Catch!",
+     "url": "https://www.youtube.com/watch?v=mqULapneous",
+     "source": "Marcus House"
+    },
+    {
+     "kind": "video",
+     "title": "[4K] Watch Starship Flight 16's Starship Catch!!!",
+     "url": "https://www.youtube.com/watch?v=Atc9VPrTp7Q",
+     "source": "Everyday Astronaut"
+    }
+   ]
+  }
+ ]
+}

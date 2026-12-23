@@ -1,0 +1,96 @@
+[
+  {
+    "term": "Orbit",
+    "aliases": [],
+    "topic": "main",
+    "short": "A curved path an object follows around a planet or star because of gravity.",
+    "long": "An orbit is the curved path a spacecraft or satellite follows around a planet or star due to gravity. The speed and direction of the object balance the pull of gravity so it never falls straight down or flies away. Most satellites travel in low Earth orbit, a few hundred kilometers up, while GPS satellites are much higher. Understanding orbits helps people know when and where satellites pass overhead and why some missions need more fuel to reach higher or different paths. It also explains why astronauts in orbit feel weightless even though gravity is still pulling on them.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Payload",
+    "aliases": [],
+    "topic": "main",
+    "short": "The cargo, instruments, or people a rocket or aircraft carries to do its job.",
+    "long": "Payload is the useful cargo a rocket or aircraft is built to carry. It can be satellites, scientific instruments, supplies for astronauts, or even people. Engineers try to make the vehicle itself as light as possible so more of the total weight can be payload. When a rocket lifts off, only a small fraction of its mass is payload; the rest is fuel and structure. Knowing the payload helps compare rockets and missions, because a higher payload capacity often means more science, bigger satellites, or more crew can be sent on a single flight.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Thrust",
+    "aliases": [],
+    "topic": "main",
+    "short": "The forward force produced by an engine that pushes a vehicle through air or space.",
+    "long": "Thrust is the pushing force created by an engine or rocket motor. In airplanes it comes from spinning propellers or jet exhaust; in rockets it comes from hot gases shooting out the nozzle. The amount of thrust must overcome gravity and air drag to lift off and gain speed. Engineers measure thrust in newtons or pounds and compare it to the vehicle’s weight to see if launch is possible. Higher thrust allows heavier payloads or faster trips, but it usually requires more fuel and stronger materials, so designers balance thrust with weight and cost.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Stage",
+    "aliases": [
+      "rocket stage"
+    ],
+    "topic": "main",
+    "short": "A section of a rocket that burns its fuel and then falls away to reduce weight.",
+    "long": "A rocket stage is a complete section that contains its own engines and fuel tanks. After its fuel is used up, the stage separates and drops back to Earth or burns up, leaving a lighter vehicle to continue. Most orbital rockets have two or three stages. The first stage lifts the rocket off the ground; later stages operate in thinner air or space. By shedding dead weight, each stage increases the rocket’s ability to reach orbit. Reusable first stages, like those on Falcon 9, bring the hardware back for another flight, lowering cost.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Constellation",
+    "aliases": [
+      "satellite constellation"
+    ],
+    "topic": "main",
+    "short": "A group of satellites working together to cover the whole Earth or provide a service.",
+    "long": "A satellite constellation is a set of many satellites placed in planned orbits so that at least one is always visible from any point on Earth. GPS, broadband networks like Starlink, and some weather satellites use constellations. Because each satellite covers only a small area at a time, having dozens or hundreds ensures continuous service. Operators must track every satellite, plan launches to replace aging ones, and avoid collisions. For users, constellations mean reliable phone, internet, or navigation signals no matter where they are on the globe.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Re-entry",
+    "aliases": [
+      "atmospheric entry"
+    ],
+    "topic": "main",
+    "short": "The moment a spacecraft comes back into Earth’s atmosphere from space.",
+    "long": "Re-entry is the phase when a spacecraft or capsule returns from orbit and meets the atmosphere at several kilometers per second. Friction with air molecules slows the vehicle but also creates intense heat, so a heat shield is required. If the angle is too steep, heating is dangerous; if too shallow, the craft can skip back into space. After slowing, parachutes or engines finish the landing. Re-entry is critical for bringing astronauts home or recovering scientific samples, and it is one of the most stressful parts of any mission.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Specific Impulse",
+    "aliases": [],
+    "topic": "main",
+    "short": "A measure of how efficiently a rocket engine uses fuel to create thrust.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Attitude Control",
+    "aliases": [],
+    "topic": "main",
+    "short": "Systems that keep a spacecraft or aircraft pointed in the desired direction.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Transfer Orbit",
+    "aliases": [
+      "Hohmann transfer"
+    ],
+    "topic": "main",
+    "short": "An efficient curved path used to move a spacecraft from one orbit to another.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Heat Shield",
+    "aliases": [],
+    "topic": "main",
+    "short": "A protective layer that stops a spacecraft from burning up during re-entry.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  }
+]
