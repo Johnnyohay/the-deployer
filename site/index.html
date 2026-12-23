@@ -337,6 +337,12 @@ body.expert .teach{display:none!important}
     </div>
   </section>
 
+  <section class="wrap" aria-labelledby="videos-h" id="videos-wrap" hidden>
+    <div class="sec-head"><h2 id="videos-h">Watch</h2><p>The newest videos and reels from the channels this subject follows. <a class="more" style="margin:0" href="videos.html">All of them →</a></p></div>
+    <div class="vtabs" id="vtabs" role="group" aria-label="Videos or reels"></div>
+    <div class="vrow" id="vrow"></div>
+  </section>
+
   <section class="wrap" aria-labelledby="clips-h" id="clips-wrap" hidden>
     <div class="sec-head"><h2 id="clips-h">Watch with today's stories</h2><p id="clips-p">Only clips that share a program, system, or place with a story above.</p></div>
     <div id="clips"></div>
@@ -430,6 +436,56 @@ function termsIn(text, topicKind) {
   return found;
 }
 const termsHTML = list => list.length ? `<div class="terms teach"><p class="lbl">Key terms</p>${list.map(g => `<p><b>${esc(g.term)}:</b> ${esc(g.short)}</p>`).join("")}</div>` : "";
+
+/* A small generated illustration per theme (same theme, same picture): layered arcs and dots in
+   the site's blues and greys, so every story card has a picture without needing one. */
+function art(seed, big) {
+  let h = 2166136261; for (const ch of String(seed)) h = Math.imul(h ^ ch.charCodeAt(0), 16777619);
+  const r = () => ((h = Math.imul(h ^ (h >>> 15), 2246822507) ^ Math.imul(h ^ (h >>> 13), 3266489909)) >>> 0) / 4294967296;
+  const C = ["#2563EB", "#1E3A8A", "#93C5FD", "#0B0F17", "#CBD5E1"], W = 600, H = big ? 120 : 84;
+  let g = `<rect width="${W}" height="${H}" fill="#EEF2F8"/>`;
+  for (let i = 0; i < 5; i++) { const cx = r() * W, cy = r() * H * 1.4, rr = 30 + r() * 120; g += `<circle cx="${cx.toFixed(0)}" cy="${cy.toFixed(0)}" r="${rr.toFixed(0)}" fill="${C[i % C.length]}" opacity="${(0.1 + r() * 0.25).toFixed(2)}"/>`; }
+  for (let i = 0; i < 3; i++) { const y = r() * H; g += `<path d="M0 ${y.toFixed(0)} C ${W * 0.3} ${(y - 40 + r() * 80).toFixed(0)}, ${W * 0.6} ${(y - 40 + r() * 80).toFixed(0)}, ${W} ${(r() * H).toFixed(0)}" stroke="${C[(i + 1) % 4]}" stroke-width="${(1 + r() * 2).toFixed(1)}" fill="none" opacity=".5"/>`; }
+  for (let i = 0; i < 14; i++) g += `<circle cx="${(r() * W).toFixed(0)}" cy="${(r() * H).toFixed(0)}" r="${(1.5 + r() * 2.5).toFixed(1)}" fill="#0B0F17" opacity=".35"/>`;
+  return `<svg class="art" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}</svg>`;
+}
+
+/* Two charts under the numbers: stories per day (14 days, this week in blue) and where the week's news was. */
+function chartsHTML(nameOf) {
+  const ups = S.updates || [], DAYMS = 864e5, end = new Date(); end.setHours(0, 0, 0, 0);
+  const days = Array.from({ length: 14 }, (_, i) => new Date(end - (13 - i) * DAYMS));
+  const per = days.map((d) => ups.filter((u) => { const t = new Date(u.d); return t >= d && t < new Date(+d + DAYMS); }).length);
+  if (!per.some(Boolean)) return "";
+  const max = Math.max(...per), fmt = (d) => d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  const cols = per.map((n, i) => `<i class="${i >= 7 ? "wk" : ""}" style="height:${Math.max(3, n / max * 100)}%;animation-delay:${i * 35}ms" data-t="${fmt(days[i])}: ${n}"></i>`).join("");
+  const wk = ups.filter((u) => new Date(u.d) >= days[7]);
+  const by = new Map(); wk.forEach((u) => { const a = (u.sectors || [])[0]; if (a) by.set(a, (by.get(a) || 0) + 1); });
+  const rows = [...by.entries()].sort((a, b) => b[1] - a[1]), top = rows.slice(0, 5), rest = rows.slice(5).reduce((t, x) => t + x[1], 0), tot = rows.reduce((t, x) => t + x[1], 0) || 1;
+  const PAL = ["#2563EB", "#0B0F17", "#64748B", "#93C5FD", "#1E3A8A", "#CBD5E1"];
+  const parts = [...top.map(([a, n], i) => [nameOf(a), n, PAL[i]]), ...(rest ? [["Other", rest, PAL[5]]] : [])];
+  return `<div class="charts2"><div class="chart"><h3>Stories per day</h3><p class="sub2">Last 14 days; this week in blue. Point at a bar for its count.</p><div class="cols">${cols}</div><div class="cols-l"><span>${fmt(days[0])}</span><span>${fmt(days[13])}</span></div></div>
+    <div class="chart"><h3>Where this week's news was</h3><p class="sub2">${tot} stories, by their main area.</p><div class="share">${parts.map(([, n, c], i) => `<i style="width:${(n / tot * 100).toFixed(1)}%;background:${c};animation-delay:${i * 80}ms" title="${n}"></i>`).join("")}</div>
+    <div class="legend">${parts.map(([nm, n, c]) => `<span><i style="background:${c}"></i>${esc(nm)} · ${Math.round(n / tot * 100)}%</span>`).join("")}</div></div></div>`;
+}
+
+/* Videos and reels from the subject's channels, newest first (they play on YouTube). */
+async function renderVideos() {
+  const vids = await fetch("api/v1/videos.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
+  if (!Array.isArray(vids) || !vids.length) return;
+  const sorted = vids.slice().sort((a, b) => String(b.d).localeCompare(String(a.d)));
+  const long = sorted.filter((v) => !v.short).slice(0, 10), reels = sorted.filter((v) => v.short).slice(0, 12);
+  const card = (v) => `<a class="vc" href="https://www.youtube.com/${v.short ? "shorts/" : "watch?v="}${encodeURIComponent(v.id)}" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/${v.short ? "hqdefault" : "mqdefault"}.jpg" alt=""></div><b>${esc(v.title)}</b><span>${esc(v.channel || "")}${v.views ? ` · ${Number(v.views).toLocaleString("en-US")} views` : ""}</span></a>`;
+  const show = (which) => {
+    $("#vtabs").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.v === which)));
+    const list = which === "reels" ? reels : long;
+    $("#vrow").className = `vrow${which === "reels" ? " reels" : ""}`;
+    $("#vrow").innerHTML = list.map(card).join("");
+  };
+  $("#vtabs").innerHTML = `${long.length ? `<button data-v="videos">Videos · ${long.length}</button>` : ""}${reels.length ? `<button data-v="reels">Reels · ${reels.length}</button>` : ""}`;
+  $("#vtabs").onclick = (e) => { const b = e.target.closest("button"); if (b) show(b.dataset.v); };
+  show(long.length ? "videos" : "reels");
+  $("#videos-wrap").hidden = false;
+}
 
 function render() {
   TOPICS = topicsFrom(CFG);
@@ -540,7 +596,7 @@ function render() {
     const url = safeUrl(x.src?.u);
     const terms = termsIn(`${x.h} ${x.what}`);
     return `<article class="card${i === 0 ? " big" : ""}" data-topic="${esc(x.topic.id)}" style="--c:${c};--ci:${ci};--tc:${x.topic.dot}" aria-label="${esc(x.topic.label)} story ${n} of ${of}">
-      <div class="face${light ? " lightbg" : ""}"><div class="k"><span class="pill">${n === 1 ? "Top story" : `Story ${n} of ${of}`}</span><span>${esc(x.areaName)}</span></div><h3><button data-open="${i + 1}">${esc(x.h)}</button></h3></div>
+      <div class="face${light ? " lightbg" : ""}">${art(x.areaName || x.topic.label, i === 0)}<div class="k"><span class="pill">${n === 1 ? "Top story" : `Story ${n} of ${of}`}</span><span>${esc(x.areaName)}</span></div><h3><button data-open="${i + 1}">${esc(x.h)}</button></h3></div>
       <div class="body">
         <div><p class="lbl">What happened</p><p class="what">${esc(x.what)}</p></div>
         ${x.you && String(x.you).trim() ? `<div><p class="lbl">Why it matters</p><p>${esc(x.you)}</p></div>` : ""}
@@ -650,7 +706,7 @@ function render() {
     const ss = [...SERIES.series].filter(x => x.latest).sort((a, b) => !!b.notable - !!a.notable).slice(0, 4);
     groups.push(`<div class="numgroup" data-topic="${esc(dataT.id)}" style="--tc:${dataT.dot}"><h3><i></i>${esc(dataT.label)} <span>latest readings</span></h3><div class="kpis">${ss.map(x => `<div class="kpi"><span class="lbl">${esc(x.name)}</span><span class="val">${esc(String(+x.latest.value.toFixed(2)))}</span>${x.change?.pct != null ? `<span class="delta ${x.change.pct >= 0 ? "up" : "down"}">${x.change.pct >= 0 ? "▲ +" : "▼ −"}${Math.abs(x.change.pct).toFixed(1)}% vs last reading</span>` : ""}<span class="sub">${esc(x.unit || "")}${x.notable ? " · notable move" : ""}</span></div>`).join("")}</div><a class="more" href="data.html">Open the data desk →</a></div>`);
   }
-  $("#numbers").innerHTML = groups.join("");
+  $("#numbers").innerHTML = groups.join("") + chartsHTML(nameOf);
 
   // ---- coming up, idea, busiest areas
   $("#events").innerHTML = next.slice(0, 3).map(c => {
@@ -814,6 +870,7 @@ addEventListener("hashchange", fromHash);
   }
   S = all; H = hs; HN = hn || []; G = gl || []; SERIES = se;
   render();
+  renderVideos();
 })();
 </script>
 </body>

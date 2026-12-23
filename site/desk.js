@@ -46,7 +46,7 @@ window.DESK = window.ANU = (() => {
     bar.innerHTML = `<div class="in">${cfg.hub ? `<a class="back" href="../">← ${esc(cfg.hub.name || "All subjects")}</a>` : ""}
       <a class="brand" href="./"><i>${esc(name.slice(0, 1).toUpperCase())}</i>${esc(name)}</a>
       <nav class="tabs-r" aria-label="Pages"><span class="tmark" aria-hidden="true"></span>${main.map(a).join("")}${rest.length ? `<div class="tmore${rest.some(isCur) ? " cur" : ""}"><button type="button" aria-haspopup="true" aria-expanded="false">More</button><div class="menu" role="menu">${rest.map(a).join("")}</div></div>` : ""}</nav>
-      <a class="askb" href="app/">Ask</a></div><div class="tprog"></div>`;
+      </div><div class="tprog"></div>`;
     document.body.prepend(bar);
     const ban = document.querySelector(".banner");
     if (ban) ban.innerHTML = ban.innerHTML.replace(/\s*\/\/\s*/g, " · ");
@@ -54,9 +54,6 @@ window.DESK = window.ANU = (() => {
     const place = (el) => { if (!el) { pill.style.width = "0"; return; } pill.style.left = el.offsetLeft + "px"; pill.style.width = el.offsetWidth + "px"; };
     const cur = nav.querySelector(':scope>a[aria-current="page"]');
     pill.style.transition = "none"; place(cur); requestAnimationFrame(() => (pill.style.transition = ""));
-    // The marker follows the pointer, and slides back to the current tab.
-    nav.querySelectorAll(":scope>a").forEach((el) => el.addEventListener("mouseenter", () => place(el)));
-    nav.addEventListener("mouseleave", () => place(cur));
     addEventListener("resize", () => place(cur));
     document.fonts?.ready.then(() => place(cur));
     const more = bar.querySelector(".tmore");
@@ -77,5 +74,13 @@ window.DESK = window.ANU = (() => {
   const shell = () => { if (document.querySelector(".tbar,.tbar-shell")) return; const sh = document.createElement("div"); sh.className = "tbar tbar-shell"; sh.innerHTML = '<div class="in" style="height:57px"></div><div class="tprog" style="width:40%"></div>'; document.body.prepend(sh); };
   document.body ? shell() : document.addEventListener("DOMContentLoaded", shell);
   config().then((cfg) => { document.querySelector(".tbar-shell")?.remove(); topBar(cfg); });
+  // "Ask" goes to Grok, with the question and the subject's context (the separate Ask app is retired).
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="app/"]');
+    if (!a || !window.GROK) return;
+    e.preventDefault();
+    const q = new URL(a.getAttribute("href"), location.href).searchParams.get("q") || "";
+    window.GROK.run("ask", q);
+  });
   return { config, flag, renderDesks, esc };
 })();
