@@ -1,0 +1,46 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: PV Tech
+    url: https://www.pv-tech.org/feed/
+    tier: news
+  - name: PV Magazine
+    url: https://www.pv-magazine.com/feed/
+    tier: news
+  - name: Solar Builder Magazine
+    url: https://solarbuildermag.com/feed/
+    tier: news
+  - name: Reuters - Energy
+    googleNews: site:reuters.com ("panel maker" OR "module price" OR utility-scale OR "rooftop solar" OR polysilicon OR tariff)
+    tier: news
+    lang: en-US
+  - name: "Google News: Panel Makers"
+    googleNews: '"panel maker" OR "panel makers" OR "module manufacturer" OR "module manufacturers" OR "solar cell producer"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Module Prices"
+    googleNews: '"module price" OR "module prices" OR "panel price" OR "panel prices" OR ASP'
+    tier: news
+    lang: en-US
+  - name: "Google News: Utility Projects"
+    googleNews: utility-scale OR "large-scale solar" OR "solar farm" OR "solar farms" OR "solar park"
+    tier: news
+    lang: en-US
+  - name: "Google News: Distributed Solar"
+    googleNews: '"rooftop solar" OR "C&I solar" OR "commercial solar" OR "industrial solar" OR "residential solar"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Supply Chain"
+    googleNews: polysilicon OR ingot OR wafer OR cell OR glass
+    tier: news
+    lang: en-US
+  - name: "Google News: Policy & Tariffs"
+    googleNews: tariff OR tariffs OR AD/CVD OR anti-dumping OR "countervailing duty"
+    tier: news
+    lang: en-US
+  - name: "Google News: Grid & Storage"
+    googleNews: '"grid interconnection" OR curtailment OR "battery storage" OR BESS OR "energy storage"'
+    tier: news
+    lang: en-US

@@ -1,0 +1,148 @@
+{
+  "updatedAt": "2026-12-23T15:05:14.751Z",
+  "feeds": {
+    "Google News: Panel Makers": {
+      "url": "https://news.google.com/rss/search?q=%22panel%20maker%22%20OR%20%22panel%20makers%22%20OR%20%22module%20manufacturer%22%20OR%20%22module%20manufacturers%22%20OR%20%22solar%20cell%20producer%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 26,
+          "inWindow": 26,
+          "added": 4,
+          "duplicates": 1,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Supply Chain": {
+      "url": "https://news.google.com/rss/search?q=polysilicon%20OR%20ingot%20OR%20wafer%20OR%20cell%20OR%20glass%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Reuters - Energy": {
+      "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(%22panel%20maker%22%20OR%20%22module%20price%22%20OR%20utility-scale%20OR%20%22rooftop%20solar%22%20OR%20polysilicon%20OR%20tariff)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Utility Projects": {
+      "url": "https://news.google.com/rss/search?q=utility-scale%20OR%20%22large-scale%20solar%22%20OR%20%22solar%20farm%22%20OR%20%22solar%20farms%22%20OR%20%22solar%20park%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 73,
+          "duplicates": 4,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Grid & Storage": {
+      "url": "https://news.google.com/rss/search?q=%22grid%20interconnection%22%20OR%20curtailment%20OR%20%22battery%20storage%22%20OR%20BESS%20OR%20%22energy%20storage%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 3,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Module Prices": {
+      "url": "https://news.google.com/rss/search?q=%22module%20price%22%20OR%20%22module%20prices%22%20OR%20%22panel%20price%22%20OR%20%22panel%20prices%22%20OR%20ASP%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 5,
+          "duplicates": 1,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Distributed Solar": {
+      "url": "https://news.google.com/rss/search?q=%22rooftop%20solar%22%20OR%20%22C%26I%20solar%22%20OR%20%22commercial%20solar%22%20OR%20%22industrial%20solar%22%20OR%20%22residential%20solar%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 80,
+          "duplicates": 4,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Solar Builder Magazine": {
+      "url": "https://solarbuildermag.com/feed/",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 20,
+          "inWindow": 14,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "PV Tech": {
+      "url": "https://www.pv-tech.org/feed/",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 300,
+          "inWindow": 35,
+          "added": 8,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Policy & Tariffs": {
+      "url": "https://news.google.com/rss/search?q=tariff%20OR%20tariffs%20OR%20AD%2FCVD%20OR%20anti-dumping%20OR%20%22countervailing%20duty%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "PV Magazine": {
+      "url": "https://www.pv-magazine.com/feed/",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    }
+  }
+}

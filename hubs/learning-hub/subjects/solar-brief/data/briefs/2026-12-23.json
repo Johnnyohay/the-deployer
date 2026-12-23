@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-23",
+  "title": "Today in solar panels, prices and projects",
+  "big": "157 new stories. The new stories are led by distributed solar; the top five are about distributed solar, grid & storage, module prices, panel makers, utility projects.",
+  "stories": [
+    {
+      "tag": "Distributed Solar",
+      "h": "Gham Power secures $4 million investment from Dolma Impact Fund II to expand industrial solar projects",
+      "what": "Gham Power secures $4 million investment from Dolma Impact Fund II to expand industrial solar projects.",
+      "you": "Distributed solar drives incremental demand and policy fights at the state and utility level.",
+      "ref": "u-20261218-gham-power-secures-4-million-investment-from-dolma"
+    },
+    {
+      "tag": "Utility Projects",
+      "h": "ADS-TEC Energy to Supply Large-Scale Battery Storage System for Solar Farm in Northern Bavaria",
+      "what": "ADS-TEC Energy to Supply Large-Scale Battery Storage System for Solar Farm in Northern Bavaria.",
+      "you": "Utility projects represent the bulk of new demand and set the benchmark price developers must beat.",
+      "ref": "u-20261222-ads-tec-energy-to-supply-large-scale-battery-stora"
+    },
+    {
+      "tag": "Grid & Storage",
+      "h": "Recurrent Energy begins commercial operations at Arizona solar and BESS projects",
+      "what": "Canadian Solar subsidiary Recurrent Energy has commissioned its 150MWac Papago solar project and 600MWh Desert Bloom BESS in Arizona.",
+      "you": "Grid constraints and storage economics determine how much new solar can actually be dispatched and monetized.",
+      "ref": "u-20261218-recurrent-energy-begins-commercial-operations-at-a"
+    },
+    {
+      "tag": "Panel Makers",
+      "h": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
+      "what": "Solar manufacturing round-up: Midsummer secures CIGS equipment order, SolarMax builds US plant, Tongwei and Mission Solar ship new modules.",
+      "you": "Panel makers set technology roadmaps and pricing floors; their capacity decisions ripple through the entire supply chain.",
+      "ref": "u-20261218-manufacturing-round-up-midsummer-equipment-order-s"
+    },
+    {
+      "tag": "Module Prices",
+      "h": "Premier, Waaree Energies shares fall up to 11% as JM Financial flags decline in solar module prices",
+      "what": "Premier, Waaree Energies shares fall up to 11% as JM Financial flags decline in solar module prices.",
+      "you": "Module prices determine project IRR and financing viability; sudden drops can trigger cancellations or accelerate build-out.",
+      "ref": "u-20261218-premier-waaree-energies-shares-fall-up-to-11-as-jm"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "",
+    "why": ""
+  },
+  "auto": true
+}

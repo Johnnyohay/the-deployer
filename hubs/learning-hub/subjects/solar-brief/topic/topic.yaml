@@ -1,0 +1,311 @@
+# What Solar Brief follows: solar panels, pricing and projects
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: solar panels, pricing and projects
+audience: solar developers, investors and manufacturers who need to track panel prices, new capacity and policy shifts
+vocab:
+  theme: Sector
+  themes: Sectors
+  entity: Player
+  entities: Players
+  state: Where it stands
+  money: Key numbers
+  watch: What to watch
+  ideas: Plays
+  ideasIntro: Concrete moves developers or investors can consider based on today’s signals.
+  updatesIntro: Every sourced story, newest first.
+  searchExample: module price, polysilicon, utility-scale PPA, IRA domestic content, new GW factory
+entityKinds:
+  - id: company
+    label: Company
+    plural: Companies
+  - id: project
+    label: Project
+    plural: Projects
+  - id: country
+    label: Country
+    plural: Countries
+  - id: product
+    label: Product
+    plural: Products
+scope:
+  keywords:
+    - solar panel
+    - solar module
+    - utility-scale solar
+    - distributed solar
+    - rooftop solar
+    - solar supply chain
+    - solar tariff
+    - solar policy
+    - solar project
+    - solar storage
+    - solar inverter
+    - solar developer
+    - solar farm
+    - solar PPA
+    - solar auction
+    - solar subsidy
+    - solar import duty
+    - solar manufacturing
+    - solar capacity
+    - solar installation
+    - solar EPC
+    - solar tracker
+    - solar wafer
+    - solar cell
+    - solar glass
+    - solar polysilicon
+    - solar tender
+    - solar interconnection
+    - solar curtailment
+    - solar net metering
+    - solar ITC
+    - solar REC
+    - solar SREC
+    - solar FIT
+    - solar LCOE
+    - solar irradiance
+sectors:
+  - id: panelmakers
+    name: Panel Makers
+    keywords:
+      - panel maker
+      - panel makers
+      - module manufacturer
+      - module manufacturers
+      - solar cell producer
+      - solar cell producers
+      - wafer producer
+      - wafer producers
+      - JinkoSolar
+      - Trina Solar
+      - Longi
+      - JA Solar
+      - First Solar
+      - Canadian Solar
+      - Tongwei
+    soWhat: Panel makers set technology roadmaps and pricing floors; their capacity decisions ripple through the entire supply chain.
+  - id: moduleprices
+    name: Module Prices
+    keywords:
+      - module price
+      - module prices
+      - panel price
+      - panel prices
+      - ASP
+      - average selling price
+      - spot price
+      - spot prices
+      - poly price
+      - wafer price
+      - cell price
+    soWhat: Module prices determine project IRR and financing viability; sudden drops can trigger cancellations or accelerate build-out.
+  - id: utilityprojects
+    name: Utility Projects
+    keywords:
+      - utility-scale
+      - large-scale solar
+      - solar farm
+      - solar farms
+      - solar park
+      - solar parks
+      - ground-mount
+      - PV plant
+      - PV plants
+      - IPP solar
+      - power purchase agreement
+      - PPA solar
+    soWhat: Utility projects represent the bulk of new demand and set the benchmark price developers must beat.
+  - id: distributedsolar
+    name: Distributed Solar
+    keywords:
+      - rooftop solar
+      - C&I solar
+      - commercial solar
+      - industrial solar
+      - residential solar
+      - behind-the-meter
+      - net metering
+      - distributed generation
+    soWhat: Distributed solar drives incremental demand and policy fights at the state and utility level.
+  - id: supplychain
+    name: Supply Chain
+    keywords:
+      - polysilicon
+      - ingot
+      - wafer
+      - cell
+      - glass
+      - EVA
+      - backsheet
+      - silver paste
+      - inverter
+      - tracker
+    soWhat: Bottlenecks or oversupply in any tier can shift costs and delivery schedules for the entire industry.
+  - id: policytariffs
+    name: Policy & Tariffs
+    keywords:
+      - tariff
+      - tariffs
+      - AD/CVD
+      - anti-dumping
+      - countervailing duty
+      - Section 201
+      - IRA
+      - Inflation Reduction Act
+      - domestic content
+      - local content
+      - feed-in tariff
+      - FiT
+      - subsidy
+      - subsidies
+    soWhat: Trade duties and subsidy rules change landed costs and decide which factories win or lose orders.
+  - id: gridstorage
+    name: Grid & Storage
+    keywords:
+      - grid interconnection
+      - curtailment
+      - battery storage
+      - BESS
+      - energy storage
+      - transmission
+      - interconnector
+      - balancing
+    soWhat: Grid constraints and storage economics determine how much new solar can actually be dispatched and monetized.
+storyTypes:
+  - name: Price Move
+    weight: 3
+    keywords:
+      - price cut
+      - price cuts
+      - price hike
+      - price hikes
+      - price drop
+      - price drops
+      - price rise
+      - price rises
+      - price floor
+      - price ceiling
+  - name: Capacity Add
+    weight: 3
+    keywords:
+      - GW line
+      - GW factory
+      - new capacity
+      - capacity expansion
+      - new plant
+      - new fab
+      - new line
+  - name: Policy
+    weight: 3
+    keywords:
+      - tariff imposed
+      - tariff removed
+      - subsidy approved
+      - subsidy cut
+      - new rule
+      - regulation change
+  - name: Project Win
+    weight: 2
+    keywords:
+      - wins PPA
+      - awarded contract
+      - reaches COD
+      - financial close
+      - starts construction
+  - name: Launch
+    weight: 2
+    keywords:
+      - launches module
+      - new product
+      - efficiency record
+      - new technology
+  - name: M&A
+    weight: 2
+    keywords:
+      - acquires
+      - merger
+      - stake purchase
+      - divestiture
+  - name: Earnings
+    weight: 1
+    keywords:
+      - earnings
+      - results
+      - guidance
+defaultType:
+  name: News
+  weight: 1
+noise:
+  keywords:
+    - webinar
+    - podcast
+    - roundup
+    - personnel
+    - hires
+    - appoints
+    - promotes
+    - sponsored
+    - press release
+    - PR Newswire
+collect:
+  lookbackDays: 3
+curate:
+  ideas: true
+brief:
+  title: Today in solar panels, prices and projects
+  stories: 5
+learn:
+  goal: ""
+  level: beginner
+  modules: 8
+ask:
+  intro: Solar Brief is a personal news desk that tracks solar panel prices, new manufacturing capacity, and utility-scale projects for developers, investors, and manufacturers who need to stay ahead of market shifts.
+  rules:
+    - Always cite sources in brackets such as [BloombergNEF] or [PV Tech].
+    - Quote module prices in $/W and note the technology tier (e.g., TOPCon, HJT).
+    - Flag any policy or tariff changes that could affect project economics within 30 days.
+    - When discussing a company, include its latest announced capacity, shipment guidance, and margin trend.
+  examples:
+    cite: "[BloombergNEF] or [PV Tech]"
+    query: "'module ASP Q2' or 'AD/CVD petition update'"
+    company: "'JinkoSolar'"
+    paper: "'TOPCon yield curves' or 'US utility PPA price deck'"
+  modes:
+    - id: learn
+      label: Teach me
+      instruction: Explain the chosen solar topic in plain language with current data and key charts.
+      suggest:
+        - What is bifacial gain in utility projects?
+        - How do TOPCon cell efficiencies compare to PERC?
+        - Walk me through a simple LCOE model for a 100 MW farm
+    - id: news
+      label: Latest headlines
+      instruction: Summarize the last seven days of solar-panel, pricing, and project news with source links.
+      suggest:
+        - Any new AD/CVD filings this week?
+        - Which panel makers raised prices this month?
+        - Biggest project announcements in the last 48 hours
+    - id: advise
+      label: Market pulse
+      instruction: Give a concise market pulse on {scope} over {when}, highlighting price trends, capacity moves, and policy risks.
+      suggest:
+        - US module prices outlook for H2 2024
+        - Impact of new Southeast-Asia tariffs on project pipelines
+        - Storage-plus-solar PPA competitiveness this quarter
+    - id: company
+      label: Deep dive
+      instruction: "Provide a one-page brief on {entity}: capacity, technology roadmap, financial health, and upcoming catalysts."
+      suggest:
+        - JinkoSolar latest shipment guidance
+        - First Solar CdTe capacity ramp timeline
+        - Tongwei polysilicon utilization rates
+    - id: compare
+      label: Compare
+      instruction: Compare two or more tracked items (companies, products, or projects) across price, performance, and risk metrics.
+      suggest:
+        - TOPCon vs HJT module ASP and degradation
+        - "US utility project IRR: single-axis vs dual-axis trackers"
+        - Tier-1 Chinese vs US-made module landed cost
