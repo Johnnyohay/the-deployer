@@ -1,0 +1,423 @@
+{
+ "builtAt": "2026-12-23T14:35:10.907Z",
+ "basis": "8ebd6a417995",
+ "goal": "",
+ "level": "beginner",
+ "intro": "This eight-module path starts with the chemistry and vocabulary of EV batteries, then builds through cost drivers, supply-chain risks, and current market signals. Each module adds one layer of complexity so an investor can read news, spot bottlenecks, and track price or capacity inflection points.",
+ "modules": [
+  {
+   "id": "battery-basics-cells-packs-and-energy",
+   "title": "Battery Basics: Cells, Packs, and Energy",
+   "level": "basics",
+   "goal": "Define a lithium-ion cell versus a pack and state how energy (kWh) and specific energy (Wh/kg) govern vehicle range.",
+   "themes": [
+    "cathodematerials"
+   ],
+   "terms": [
+    "Cathode Active Material",
+    "Anode Active Material"
+   ],
+   "searches": [
+    "EV battery cell vs pack explained",
+    "specific energy Wh/kg EV range"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible",
+     "date": "2026-12-23",
+     "source": "InsideEVs",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SVHZzQWdYUkJvbE5ZdGpmX2REM2ZVVjZYX2NxNDBycFBZRzZMNHctUDczYWhDZnRaWmM3VVhwYlNGWWpMZVdwY1Y4SWdqOHdLcnB0cTBPM0hHcEtOb1FqWVhOM29PNGxEMGU5R1pfNGszby04UjJr?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Nio to use 46-millimetre CATL cells from 2028 onwards",
+     "date": "2026-12-23",
+     "source": "Electrive",
+     "url": "https://www.electrive.com/2026/12/23/nio-to-use-46-millimetre-catl-cells-from-2028-onwards/"
+    },
+    {
+     "kind": "story",
+     "title": "Solidion completes acquisition of Expion's LFP battery business",
+     "date": "2026-12-23",
+     "source": "grafa.com",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLTlJcE5nODAtSzFCMGlyMWZveERqWGhjXzh4c1BidkhlNXhSZldOWUJEcHhPZVZpUFRIbHpBdjFWemZPenF6Q0Itb2VUR1g4RU9vU0xzMy1tVEdJWjBNUE9OQUFvN3BTeUZ2emdreDZoYkQ4Zkl1YXRTVFhhcEw2blFXVTJtOFJPOG42RjB2aG5udm5fbmhGQzFINFptTmZJWkE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Posco Future M Makes South Korea's First Large-Scale LFP Cathode Material Shipment, Targets North American Energy Storage Market",
+     "date": "2026-12-22",
+     "source": "국민일보",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yYUNfVzdCQUw4dHh5QU5wWG1jMFFISVBCaC12cGFNdWlVT3pXX3NXZXEyTUNIdlBKdE92X0hFWXR1UGNUNWNjWjY2LUVEV3VfbXptbEozMElnVTJL?oc=5"
+    }
+   ],
+   "lesson": "A lithium-ion cell is the smallest sealed unit that stores energy. Inside it, the Cathode Active Material is the powder on the positive side that releases lithium ions during discharge. The Anode Active Material is the carbon powder on the negative side that accepts those ions when the cell is charged.\n\nCells are wired together into a pack. A pack adds cooling plates, wiring, and a case. The pack is what sits in the car.\n\nEnergy is measured in kilowatt-hours (kWh). One kWh equals one thousand watt-hours. A 60 kWh pack can deliver 60 000 watts for one hour.\n\nSpecific energy is watt-hours per kilogram (Wh/kg). It tells how much energy fits in each kilogram of pack weight. Higher specific energy gives longer range for the same weight.\n\nThe Ford Fathom uses a structural LFP pack that forms part of the vehicle floor. This design removes some metal, raises specific energy, and keeps the price near $30 000 [InsideEVs].\n\nNio will switch to 46 mm CATL cells in 2028. Larger cells cut the number of connections, raise pack energy, and improve range [Electrive].",
+   "check": [
+    {
+     "q": "What is the difference between a cell and a pack?",
+     "a": "A cell is the smallest sealed unit; a pack is many cells plus cooling, wiring, and case."
+    },
+    {
+     "q": "What does specific energy (Wh/kg) affect?",
+     "a": "It affects vehicle range for a given pack weight."
+    },
+    {
+     "q": "Which material releases lithium ions during discharge?",
+     "a": "The Cathode Active Material."
+    }
+   ],
+   "ask": [
+    "How does the structural pack in the Ford Fathom change pack weight?",
+    "What range gain might the 46 mm CATL cells give Nio?",
+    "Why is LFP chosen for the Posco Future M cathode plant?"
+   ],
+   "writtenAt": "2026-12-23T14:35:16.409Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "cathode-chemistries-and-cost",
+   "title": "Cathode Chemistries and Cost",
+   "level": "core",
+   "goal": "Compare NMC, NCA, and LFP cathodes and explain why nickel-rich cathodes raise pack cost but also energy density.",
+   "themes": [
+    "cathodematerials",
+    "rawmaterials"
+   ],
+   "terms": [
+    "Cathode Active Material",
+    "Nickel Sulfate"
+   ],
+   "searches": [
+    "NMC vs LFP cathode cost 2024",
+    "nickel sulfate price trend battery"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible",
+     "date": "2026-12-23",
+     "source": "InsideEVs",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SVHZzQWdYUkJvbE5ZdGpmX2REM2ZVVjZYX2NxNDBycFBZRzZMNHctUDczYWhDZnRaWmM3VVhwYlNGWWpMZVdwY1Y4SWdqOHdLcnB0cTBPM0hHcEtOb1FqWVhOM29PNGxEMGU5R1pfNGszby04UjJr?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Solidion completes acquisition of Expion's LFP battery business",
+     "date": "2026-12-23",
+     "source": "grafa.com",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLTlJcE5nODAtSzFCMGlyMWZveERqWGhjXzh4c1BidkhlNXhSZldOWUJEcHhPZVZpUFRIbHpBdjFWemZPenF6Q0Itb2VUR1g4RU9vU0xzMy1tVEdJWjBNUE9OQUFvN3BTeUZ2emdreDZoYkQ4Zkl1YXRTVFhhcEw2blFXVTJtOFJPOG42RjB2aG5udm5fbmhGQzFINFptTmZJWkE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Industrial Spray Dryer Supplier Longxin Drying Details Middle East LFP Project",
+     "date": "2026-12-23",
+     "source": "EIN Presswire",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRklmX0FBUC05cjBVazRaMUNQMzBnV05MMlhjaXNiX0U1UWk4OWJVSTVtSmlWZ1VSaVJ0TzNWZEo1LTF6djJFdkJXQ29HdEVBQTdfUDlTRi0zaHdiQXBLbzRaSk1YOHNzMmszVkh5ejNhWHBodmMyNm1lNHlWOENTa2N3VjVLSmpKQkJTR1o1UjVRTWVqVkdMSjEtWVFhRXVjQ0psbjdkbi03eDhxRThjMXQ3VjRBOEItczdCOXdOdmh6UGc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Iron-zinc salt battery cuts nickel use in 10-cell lab test",
+     "date": "2026-12-21",
+     "source": "Interesting Engineering",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVbm5xUGFpN0hfMGVWT2NoS2JPZWJKbnM5ZHk3amxaVE9uRmYyQVUyZm8xYUpCM1p0MjFBdi1HWFhrMlJkQlFGR0FodWt3R2txX1Q2Y2JyNnFkdGlySFJSaWs2N1Z4MzVKY05qeV9OMkJpUEdoR3ZGd0pCYw?oc=5"
+    }
+   ],
+   "lesson": "Cathode Active Material is the powder on the positive side of a cell that stores and releases lithium ions. Nickel Sulfate is a nickel chemical used to make high-nickel cathode powders.\n\nThree common cathode powders are NMC, NCA, and LFP. NMC and NCA contain nickel, cobalt, and manganese or aluminum. LFP uses iron and phosphate.\n\nNickel-rich NMC and NCA raise energy density. More nickel stores more lithium ions, so the cell holds more energy per kilogram. This lowers pack weight and cost per kilowatt-hour.\n\nYet nickel-rich powders also raise cost. Nickel Sulfate prices swing with nickel metal prices. Cobalt, often paired with nickel, is expensive and mined in few places.\n\nLFP avoids nickel and cobalt. It costs less and lasts longer, but stores less energy per kilogram. The Ford Fathom uses a structural LFP pack to offset lower energy density with a bigger, cheaper pack [InsideEVs].\n\nAn iron-zinc salt battery cut nickel use in a 10-cell lab test, showing another route to lower nickel content [Interesting Engineering].\n\nFor investors, the trade-off is clear: nickel-rich cathodes raise material cost but cut pack weight; LFP lowers material cost but needs more cells or space.",
+   "check": [
+    {
+     "q": "What is the main benefit of nickel-rich cathodes?",
+     "a": "They store more lithium ions, raising energy density and cutting pack weight."
+    },
+    {
+     "q": "Why does LFP lower pack cost?",
+     "a": "It avoids nickel and cobalt, whose prices swing and add material cost."
+    },
+    {
+     "q": "What is Nickel Sulfate used for?",
+     "a": "It is the nickel chemical used to make high-nickel cathode powders."
+    }
+   ],
+   "ask": [
+    "Which recent LFP projects change the cost outlook for 2027?",
+    "How much nickel price change would erase the energy-density gain of NMC over LFP?"
+   ],
+   "writtenAt": "2026-12-23T14:35:17.462Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "anode-materials-and-fast-charge-limits",
+   "title": "Anode Materials and Fast-Charge Limits",
+   "level": "core",
+   "goal": "Describe graphite versus silicon-blend anodes and show how silicon content affects cost, cycle life, and charging speed.",
+   "themes": [
+    "anodematerials"
+   ],
+   "terms": [
+    "Anode Active Material",
+    "Electrolyte"
+   ],
+   "searches": [
+    "silicon anode EV commercialization timeline",
+    "graphite anode supply China 2024"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Terra Innovatum Advances SOLO™ Manufacturing and Commercialization Readiness with New Graphite Machining Equipment at Mersen Facility",
+     "date": "2026-12-23",
+     "source": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOajU0ZzJDRWNfOWJGTGEtUE9QNUgtOWw4ZVUwNmNlV0Z5VVE2aDVNVzV4N2FDZndnY0VERHRndTlub05DWHVDMnFuNThKS1cxbkZOOHltVmkxN2pIcC0tWXMyYzJrczR4ZnVOWElWcHNSa2tkYlRPNEFBVkF5N0t4cU1EX045TUs0SlpyNkE3dnFhQ3BsWGFF?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "I Drove The 2027 Genesis GV70 3.5T Prestige Graphite: Here’s My Honest Review Of Genesis’ Sportier Take On Luxury",
+     "date": "2026-12-22",
+     "source": "Autoblog",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcFNPRGc5LVlxUF9VLTlFYXBvOVdUd05PenpNWXY3Z05FVVRFSWZjcmMyRHFDM0taVVpXMGZPUXJCYlRFbk1aQW9XclBlNGptTFJVaDBhNUYwN2JaR3Qxd2NiTXRQVjR2UTVrNlZLb2RvVS05cVBoMG9iY1d4V2tGQQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Evion charts EU route for Madagascar graphite",
+     "date": "2026-12-22",
+     "source": "The Australian",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOM1ZsUmVxMTAta01EWC02cDZBQk92d2RrY1BVTkFVUUlwT3hja0tlNXRTelhKNzB2MWZWUndxUE5sTjExcUJkTWhIN1R4WTA2c0tDV0d2V3RiWFpNRy11a2taYUt0QWwyZFhkQWJ4dDhOZTVaNVFiNVg1RF8wcWZ3dEtWdEtRdldDOGJoaTZkZlNpX2NrNjZWdVNfaFdObHd6Nm15ajBmMlI5NVF6OE5UTjFPcFNSUkNUVWtpZHB5OTl4bjJ5MmlKZy1ETHFJR0xCaDFHdW90ZjZjU1dnMTJCMm5LX2VnbXJwbjRoUWNSTFR3QktmX3JPVUlkVENPbGFobFlNOG9B?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Sovereign Metals Sizes Kasiya for 2029 Titanium Demand, With Graphite Below China's Cost",
+     "date": "2026-12-19",
+     "source": "Crux Investor",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa3Bsb2hqb1VXODRjV1kzcjZQaXd1YXJUODNBZXZvNUlNaWdOUkpTS1d1VGRPWWpwMHJGNkFfaS1LVllDdFQ4ejFDQUtHcHppWmgwSlYtbElEYjhqSXBvamxHY0RKQ1BmcDQ0TWZmakp5LVcyRHg0RnBFYzd0dDVGWTFKMUdfcTBROGozS0V2QUdVWlZoeE93NzZkdEsxby1ROWMtN2xsYmplODZuenVyemRfMnJIbGREbzBTMUtn?oc=5"
+    }
+   ],
+   "lesson": "An anode active material is the carbon-based powder on the negative side of a cell that accepts lithium ions when the battery is charged. Graphite is the standard anode active material today.\n\nSilicon-blend anodes mix small amounts of silicon with graphite. Silicon stores more lithium per gram than graphite, so even 5-10 % silicon can raise cell energy by 5-10 %.\n\nHigher silicon content raises cost. Silicon expands and contracts during charge and discharge, cracking the anode and shortening cycle life. Extra electrolyte and coatings are needed to protect the silicon, adding expense.\n\nFast-charge speed is limited by how fast lithium ions can move through the electrolyte and into the anode. Silicon swells, narrowing the pores that ions use, so cells with more silicon often need slower charging to avoid lithium plating.\n\nRecent graphite supply news shows the industry still depends on natural graphite. Terra Innovatum is installing new graphite machining equipment at Mersen to prepare for 2026 production. Evion is mapping an EU route for Madagascar graphite, and Sovereign Metals claims its Kasiya project can produce graphite below China’s cost by 2029. These projects aim to secure low-cost graphite even as silicon use grows.\n\nIn short, silicon improves energy but raises cost and slows fast-charge unless electrolyte and anode design keep pace.",
+   "check": [
+    {
+     "q": "What is the anode active material in a lithium-ion cell?",
+     "a": "The carbon-based powder on the negative side that accepts lithium ions during charge; graphite is the most common example."
+    },
+    {
+     "q": "How does adding silicon to the anode affect cost and cycle life?",
+     "a": "Silicon raises cost because it expands and cracks, requiring extra electrolyte and coatings; cycle life drops unless these protections are added."
+    },
+    {
+     "q": "Why can higher silicon content limit fast-charging speed?",
+     "a": "Silicon swells during charge, narrowing pores that lithium ions travel through, so charging must slow to avoid lithium plating."
+    }
+   ],
+   "ask": [
+    "Which silicon percentage is typical in current EV anodes, and what limits further increases?",
+    "How do electrolyte additives change silicon cycle life in lab tests?",
+    "What cost target for natural graphite would make silicon blends more attractive?"
+   ],
+   "writtenAt": "2026-12-23T14:35:17.536Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "electrolytes-separators-and-hidden-bottlenecks",
+   "title": "Electrolytes, Separators, and Hidden Bottlenecks",
+   "level": "core",
+   "goal": "Identify the role of liquid electrolyte and polymer separator and list two scenarios where they create sudden cell shortages.",
+   "themes": [
+    "electrolytesseparators"
+   ],
+   "terms": [
+    "Electrolyte",
+    "Separator"
+   ],
+   "searches": [
+    "separator film supply shortage EV",
+    "electrolyte additive battery cost"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Ion Exchange Separator Film Purification Market Grows as Biopharma Capacity Expands Through 2035",
+     "date": "2026-12-22",
+     "source": "IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdkt6WUFCQUdQa0Jsb2tBTHFaemhlMkM2VGgydGFkTXBzemlkbnpVb1JRZFhRcGZjT2YzSUtGTlV6TExsaUJZdzg4aEJYTUJwcEZkaTd1cnpkRUZ5T0RMMnhJT1p0d2FjOHBqbFNjOENVS016UzQ3clNEbUY4dHd6Mjh2VUtuV0RNaGlxbXFWVUZrdEcyNV9FYnVyS3pNQzBxY2tmazA3YnBWX1Myb2VqZW1TSUlvWGdOR3VpS0kybjJGcUV2?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "China's Domestic Computing Power Produces Top-Conference Model: Electrolyte AI Achieves Condition-Adjustable Formulation Generation for the First Time",
+     "date": "2026-12-23",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tZ2FKS1FnYnhtd2R2aXNtNzJadjRmWWtDZkFsRGdybEJHWTJaaXVDVUZjUHdxMS1ySENHMDRQNnFlNmFXVkNZMHo2RDBFTEgzUkdMaW5jMWNiNnlzSzJmeGpWWkVtOFg3RXBjV2FvZWlXNDJiYmc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "PTL: Plans to invest a total of 10.58 billion yuan in multiple projects including lithium-ion battery separator capacity",
+     "date": "2026-12-22",
+     "source": "Shanghai Metals Market",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQY0RfVUdpMWctTVJ5ZVd5TnBxS3RqVlNNandJRm45a18xWUpDamU1MFkzMFl4eUQtb2NMbUlSYm1LNkpHbHhOLWhWa2JlT2xjaDVOWHNpQ0ZTSXE5aG9kdWtoUjNVNm96TS1BaldQYWRyYzFNc09MRUczczk3bUtQXzN1eVVuTGM1NHN0NjVDOTFVUXBzbzVqN3VQaHRldjNtUm00Zzd5VDNvTDJVZUdDY3R5a2JVaFpnb1daUm5pUEJSODBpUlJpdnNEa1JGV3BuWkFKSU4zNGJBeF9fZGtZZkktNVByM2F4T1VCSlM2c19DUzJ6R1BtUGJmUDFBQzc5UG1VVS1sVUJ6NnI5dkVUZ0dHVzlPbUxtcnZHZTBR?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "India: Neogen Chemicals invests INR 1,795 crore to expand battery electrolyte capacity",
+     "date": "2026-12-21",
+     "source": "BigMint",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTGZHbW1XR0FoMXU4bGdibHk5UllGNGhFVFo5Nm05VnM1UjFLOVgyY1FIMUZHWm1vRUZVS2k2dW5aN0UtRUk5TXVBUXA0VkJyeWUtTUc2TFhta1QwcU1uNEFZTFl6dGRTVkpzNkItQmNTeEFId1NaY0VwcUY2aEw4NFNWQnhpMzEtYjNVSEJtZ3Rsd2FUZnA3Yy1QUmVPMlQ1NF9ERXI0Y2ctdkRzdTVDTEpNcGVfc1hNTGl1MG92eW8zSTJzMlJoa2ZCRQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "cell-manufacturing-yield-and-scale-economics",
+   "title": "Cell Manufacturing Yield and Scale Economics",
+   "level": "deeper",
+   "goal": "Calculate how a 5 % improvement in cell manufacturing yield lowers per-kWh cost and why utilization rates drive pricing power.",
+   "themes": [
+    "cellmanufacturing"
+   ],
+   "terms": [
+    "Cell Manufacturing Yield",
+    "Lithium Carbonate Equivalent"
+   ],
+   "searches": [
+    "gigafactory utilization rate impact cost",
+    "battery cell yield loss economics"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Nio’s CATL Deal: What It Means for Its Own Cells, Costs and Swapping",
+     "date": "2026-12-22",
+     "source": "Electric Vehicles",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnRSZnBtWUlLaVZieTBzSTAxMUhYcERYZDdrVDU1WHlNSFFjbER0V0NtRkZXd3lpT012Yy1MczZ5eGdrTUFYWEluN1pjd3p4LVFBUlFmaHNGMG14UGQ0aW9pdl9JRGFzcmNraExKTTVUUG9OX21TZWtMS2hoLXBodVQ0NHZuZC12VHdGN2w0X2Zpd29UeHhlNkFXajQ4dnNI?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "America’s Chinese Car Ban Could Cost Tesla More Than BYD (NASDAQ:TSLA)",
+     "date": "2026-12-21",
+     "source": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2hhc1lsLWhJbkxieXo5WGsyOVVQMk1VMWpXWnBHNXlXYnNFMkpORDJjUTBzdkdPX1RySkhpRHpTQWoyMS1UX25HNGpUNkM5elZZTnZCVW90REJ0clRwVGo1RFE1bHZwZDJUT2RqbUo1NmpOcjhfUjg1YkJTdmh4dWxCV3dzeVBObjZZWUZBQ1FHVUZEaEFoai1XeFE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "NIO Inc., CATL Deepen Strategic Cooperation in Battery Technology, Battery Swapping",
+     "date": "2026-12-23",
+     "source": "Gasgoo",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVJBbDNFcDZfUFI2NW1DanE5R2JRaUw1U09DeE1TRl9fRjRxNTE4aThNN19ZTFhhYldYQXNPNi1GRnVJQ2VuMElLSVZBTXNGS09qcU9hVEhkNUF4VGhiLTA4YVgtWTNuejdDVzBLQW1UTVR2T0Z2UWxuNlNRMHRuZnJWQXU5a2hLblc2UUVVUVRvYl9xN0ZZYWYyYjFrWlhBNFRfTTRfYmF2eWpfc3Y3RkxQLWxpdkpHbnhHajBJMFN3VFpadlhFaHAyajdPcVA3ZldoQ0syRjQydw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Nio to use 46-millimetre CATL cells from 2028 onwards",
+     "date": "2026-12-23",
+     "source": "Electrive",
+     "url": "https://www.electrive.com/2026/12/23/nio-to-use-46-millimetre-catl-cells-from-2028-onwards/"
+    }
+   ]
+  },
+  {
+   "id": "raw-material-price-transmission",
+   "title": "Raw-Material Price Transmission",
+   "level": "deeper",
+   "goal": "Trace a lithium or nickel mine outage to cell price change within a six-month horizon using carbonate and sulfate indices.",
+   "themes": [
+    "rawmaterials"
+   ],
+   "terms": [
+    "Lithium Carbonate Equivalent",
+    "Nickel Sulfate"
+   ],
+   "searches": [
+    "lithium carbonate spot price forecast 2024",
+    "nickel sulfate battery supply risk"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Alzamend Neuro reports AL001 matches lithium carbonate in blood levels",
+     "date": "2026-12-21",
+     "source": "StreetInsider",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSV9ISGtkaXdqUU85N3JhdHZEb2xuekE2RVMzX241WDBPMEM3ZWpxR255aTYyaGJySHJLeWpmSWhZcnl5SDF4YkxsWmhTUGU4YTZkb0FiMmdmWkVPejZMaGdTSzhDQjRyZmZxX2xnejBtRG9TTkxGSElNN1YzSFZ1bkM3RTlCM1B3dmREazZPbDc1eXFDZGhuMDlXR3RIWkZnZ2ZHZ1FKVzBLM3VzM3RPdm4wV2Yzb0lqOHNwcTFfakpvbWRCMkJWMw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "How is lithium carbonate used to treat bipolar disorder?",
+     "date": "2026-12-18",
+     "source": "Britannica",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMEZrb0tNRGN6SnZ6dElhUjZYYVUxTmthVWFGbGdvNkRFSXU5QXNmbFA2cXVydEg2Z1I1SUZyZkRBbkg0WGs1RTRob0EyTVBibS1PN29OTkJVcDVCWjRLakZxZlRkamcyckVXLTlESEFmZkd0NzZ4b0F0VmtWcFp3NHZORVZKX3czMDVJNHZ6QVpXcHM1?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Lithium Carbonate Sourcing: Latin America Dominates China’s Imports",
+     "date": "2026-12-18",
+     "source": "The China-Global South Project",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR0NnUUFDTmFfNTZJZm9DNmdDQVl1aHh5Um5nSkV5WUlMLUh5UTRaUFRnX3AyZjRPbGhfeXpEUDhMZ21vQW4wQ25aZW50c0w0NTBVOWo3VGU4c0RyX3BOM2stM2p4T2VBYnU1TFlTeXVSTjl5Ujd5TTRUNG5oUTRhQjQ4aWxITjMxZ2FjOHhZZGp6UWtBeWJheQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Researchers have unveiled a lithium-ion battery that charges up in 4 minutes — and it's all thanks to nickel and graphite",
+     "date": "2026-12-20",
+     "source": "TechRadar",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUF9iU1kwRTY1bEFyaDU4Nm5lX3JZOWlvNEZMOHZvaFV1VnBmb3VDVWtGRDNWazRjRmgtRTV6VlZ1SjhVbEJfeDNkMnZ1V2tNQzZZQ1NLMUNzT0pia1dGUGk1OG9vRGVkRXZQMDU0WmNvb0R0a0hXT1E5TmtQVEhfSUJ5RDktVFdDTzItTWxtMjJyS2E1bm1aZGJVOVB2MUZESFNtSEJUR05GNkFYR0xWbWdzWXZfM0NFNlBvQkF3eml4VDBHVWk0clRVay12cW14NzFUUHQxblRPQ1pfR3J5RHF2dURFTWIyV0pvSTZGSTdRRE1haHcxbERSZk4?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "recycling-rates-and-future-metal-demand",
+   "title": "Recycling Rates and Future Metal Demand",
+   "level": "deeper",
+   "goal": "Estimate how rising black-mass recovery rates could flatten primary demand for lithium, nickel, and cobalt by 2030.",
+   "themes": [
+    "batteryrecycling",
+    "rawmaterials"
+   ],
+   "terms": [
+    "Black Mass",
+    "Lithium Carbonate Equivalent"
+   ],
+   "searches": [
+    "EV battery recycling recovery rate 2025",
+    "black mass price Europe 2024"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Black mass export curbs could boost domestic battery recycling, but refining remains a challenge",
+     "date": "2026-12-22",
+     "source": "ET Auto",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdVo0WlQwZHBxRDJ2WVp3ZjRPdGotQ08wQUh6clA3MTRjNmhCS1BYdWFlSW81ZmRtTXFrQ0cyLUl3bFkyRDBKbEE3cS1YNk1kZUZpX29xQ0JFWWs5aUdEYVJuQ0hGZGVxRGRTZHVjelM3NFBObjh6UU56TGdnYWRtT3l1S1RRNm5wVllvN3BFeE5OOXVYSXZkX3ZiQ0tVeHdmMmJzTUVFbzFReUZ1OXJza3JHd0ljWDlHdjJHa0lVSnB3WGVpWDZXNVJDb0ZvUjNPTkFfU1pra3g3SlRFM2RUb3NfOXk1V0p4ZU85RFU5MUZqY3RmQW1xSVZZbGLSAfwBQVVfeXFMT3VaNFpUMGRwcUQydllad2Y0T3RqLUNPMEFIenJQNzE0YzZoQktQWHVhZUlvNWZkbU1xa0NHMi1Jd2xZMkQwSmxBN3EtWDZNZGVGaV9vcUNCRVlrOWlHRGFSbkNIRmRlcURkU2R1Y3pTNzRQTm44elFOekxnZ2FkbU95dUtUUTZucFZZbzdwRXhOTjl1WEl2ZF92YkNLVXh3ZjJic01FRW8xUXlGdTlyc2tyR3dJY1g5R3YyR2tJVUpwd1hlaVg2VzVSQ29Gb1IzT05BX1Naa2t4N0pURTNkVG9zXzl5NVdKeGVPOURVOTFGamN0ZkFtcUlWWWxi?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "India’s battery recycling sector set to gain from Black Mass curbs",
+     "date": "2026-12-21",
+     "source": "Awaz The Voice",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOHM4T3VITUt2WGRROWw4VmlqN1AxdVl3bklLbWYyLVdvYW83NXJKcXYyaFNsYTR2NW9KcUE0MGFTMUdhclR4emVBVzJUSHVkM01ubXNpZkpJQnNsMTFZajJJUThxMmpBcmFDR2prcWNuUHI1c1lhckRlMm8yZ0NBUkpUU2o3YV9LRXJZVFVhZjllR3dXd01mTjZlbFMwTGd0bWY1TXY5OTJGUm9OTHgxdS02MnNyWG9lNU5n?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Trump administration expands export restrictions on black mass",
+     "date": "2026-12-22",
+     "source": "Recycling Today",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjdZaV9jNm1lMUJlQ3pjaXozTklWX1FTTWh6MnhMVEhYd3NmSGtaQ09NUmhXak9rMENVSHZnQ2owaUJyTVpDUmRUdWlub1RaRlJQQmtNclh0azRHYndNUy1iWEJUbl9zNHl1Q2lvN3ljejRYUFpmTTF3azlUOU1HX0UxaFdZUFdtNDFtMThycnFiZzdvTF9LMVI1SDVlMThG?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Alzamend Neuro reports AL001 matches lithium carbonate in blood levels",
+     "date": "2026-12-21",
+     "source": "StreetInsider",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSV9ISGtkaXdqUU85N3JhdHZEb2xuekE2RVMzX241WDBPMEM3ZWpxR255aTYyaGJySHJLeWpmSWhZcnl5SDF4YkxsWmhTUGU4YTZkb0FiMmdmWkVPejZMaGdTSzhDQjRyZmZxX2xnejBtRG9TTkxGSElNN1YzSFZ1bkM3RTlCM1B3dmREazZPbDc1eXFDZGhuMDlXR3RIWkZnZ2ZHZ1FKVzBLM3VzM3RPdm4wV2Yzb0lqOHNwcTFfakpvbWRCMkJWMw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "policy-local-content-and-trade-risk-watch-list",
+   "title": "Policy, Local Content, and Trade Risk Watch-list",
+   "level": "now",
+   "goal": "List the three current policy instruments (local content requirement, carbon border adjustment, IRA tax credit) that most directly shift regional cell and cathode investments.",
+   "themes": [
+    "policytrade"
+   ],
+   "terms": [
+    "Local Content Requirement",
+    "Cathode Active Material"
+   ],
+   "searches": [
+    "IRA battery local content requirement update",
+    "EU carbon border adjustment battery cells"
+   ],
+   "readings": []
+  }
+ ]
+}

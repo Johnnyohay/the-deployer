@@ -11,7 +11,7 @@
     "aliases": [
       "Contemporary Amperex"
     ],
-    "latest": ""
+    "latest": "2026-12-23: NIO Inc., CATL Deepen Strategic Cooperation in Battery Technology, Battery Swapping"
   },
   {
     "id": "byd-battery",
@@ -39,7 +39,7 @@
     "aliases": [
       "LGES"
     ],
-    "latest": ""
+    "latest": "2026-12-22: The System Behind the Battery: LG Energy Solution’s Integrated Approach"
   },
   {
     "id": "panasonic-energy",
@@ -197,5 +197,71 @@
     "about": "North-American hydrometallurgical plant; commissioning milestones indicate recycled nickel and cobalt inflows.",
     "aliases": [],
     "latest": ""
+  },
+  {
+    "id": "first-canadian-graphite-inc",
+    "name": "First Canadian Graphite Inc",
+    "kind": "mine",
+    "type": "Mine",
+    "sectors": [
+      "anodematerials",
+      "rawmaterials"
+    ],
+    "about": "Canadian graphite mining company developing graphite projects for battery anode materials",
+    "aliases": [],
+    "latest": "2026-12-23: First Canadian Graphite Inc. (FCI.V) Stock Price, News, Quote & History",
+    "addedAt": "2026-12-23T14:34:49.942Z"
+  },
+  {
+    "id": "sumitomo-metal-mining",
+    "name": "Sumitomo Metal Mining",
+    "kind": "refinery",
+    "type": "Refinery",
+    "sectors": [
+      "rawmaterials"
+    ],
+    "about": "Japanese mining and refining company with nickel operations including Taganito HPAL nickel facility",
+    "aliases": [],
+    "latest": "2026-12-23: Sumitomo Metal Mining to buy remaining 25% of Taganito HPAL Nickel",
+    "addedAt": "2026-12-23T14:34:49.942Z"
+  },
+  {
+    "id": "tartisan-nickel-corp",
+    "name": "Tartisan Nickel Corp",
+    "kind": "mine",
+    "type": "Mine",
+    "sectors": [
+      "rawmaterials"
+    ],
+    "about": "Canadian nickel exploration company with Ontario nickel projects",
+    "aliases": [],
+    "latest": "2026-12-22: Tartisan Nickel Corp. (CSE:TN) Proposes Private Placement to Fund Exploration at Ontario Projects",
+    "addedAt": "2026-12-23T14:34:49.942Z"
+  },
+  {
+    "id": "posco-future-m",
+    "name": "POSCO Future M",
+    "kind": "cathode",
+    "type": "Cathode",
+    "sectors": [
+      "cathodematerials"
+    ],
+    "about": "Korean cathode materials manufacturer beginning LFP cathode mass production",
+    "aliases": [],
+    "latest": "2026-12-22: POSCO Future M Begins LFP Cathode Shipments",
+    "addedAt": "2026-12-23T14:34:49.942Z"
+  },
+  {
+    "id": "byd",
+    "name": "BYD",
+    "kind": "maker",
+    "type": "Maker",
+    "sectors": [
+      "cellmanufacturing"
+    ],
+    "about": "Chinese EV manufacturer and battery producer with global vehicle exports",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T14:34:49.942Z"
   }
 ]
