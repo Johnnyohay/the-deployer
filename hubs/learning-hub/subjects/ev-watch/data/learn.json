@@ -1,0 +1,431 @@
+{
+ "builtAt": "2026-12-23T17:35:16.597Z",
+ "basis": "c22e111c011f",
+ "goal": "",
+ "level": "beginner",
+ "intro": "This eight-module path takes an industry newcomer from first principles of electricity and vehicles to the latest battery, charging and market developments. Modules are sequenced so each new concept rests on the vocabulary and models introduced earlier.",
+ "modules": [
+  {
+   "id": "electricity-energy-and-motion-basics",
+   "title": "Electricity, Energy and Motion Basics",
+   "level": "basics",
+   "goal": "Explain how electrical energy is converted to vehicle motion and define the difference between energy and power.",
+   "themes": [
+    "electriccars"
+   ],
+   "terms": [
+    "energy",
+    "power",
+    "efficiency"
+   ],
+   "searches": [
+    "basics of electric vehicle energy conversion",
+    "difference between energy and power in EVs"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Wisconsin electric vehicle manufacturer lays off over 50 workers",
+     "date": "2026-12-22",
+     "source": "WFRV Local 5",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNa3BDYzhWRGtNQUJpallDU2RuRDJ4UEo2LV9XdTEwSkRMRkdlSVBjMHNWRXpCdUN6VXM3MVY2cm40RVExWVVYRUtFcnUtQm01TklVQUlkVy1HZUJxcFFPeDR3Z2RfdUF2ZTdWY2530gFzQVVfeXFMTVJTVEdsa1FsaHliSTBCZ29Qc2I4R3N2aUlhQWRaZ1YwQ1BnYWRreGhlOHM3RXpvS1l1WVBFMDFyaE4xSzV4MVUzZldTb2ZWbmtoWmdiZ0FrY2ROTWFOVWR5aW5OZzV2clBaU2hsaERNbVhRcw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Tesla: Electric vehicle maker | Notable",
+     "date": "2026-12-23",
+     "source": "Chattanooga Times Free Press",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xY2ZVcTJkVXQ2QUFiRXNXTDVzVjRoTF9lUWVaNU42ei1heU8xSE5peWxUclpvVjV4dnZOeXM1bGhWMHQ4Y2c2TE5sai0zTDdmT21ITThGekpURHNQREx1UGdjZ09WMEc0ZGNRZQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Electric vehicle repair, dealership safety: What we know now, how the regulations apply, and what we're still learning",
+     "date": "2026-12-23",
+     "source": "Car Dealership Guy News",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQlVXeENJbmFNT0s4SnVpbmVMYXZaRndIMURfSVJJb28xZWZKbHMyY01tVDF6SmlrUHJ6dlJJV3dtdllOOHZpcjJWSk9XSzJhVlZnbkZ0QlVJR2ZDM3hpeDJBb0pveklQOU9IQ2VJVGNjYnphSEgzaHF1TEV2djNiWUhTSnZuaHM3a2JHZ3JLMnFCUHk1dlZkYmNVQjlqckVXUURLZXd5b3pibjRXRnR3T1RkMGhyX3kwTUl0TkhwUHltQklCTFdxaktrQms?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Denmark is the second country where *nobody* buys gas cars anymore",
+     "date": "2026-12-21",
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/"
+    },
+    {
+     "kind": "video",
+     "title": "Zapheap Episode 1: Power Pullers!",
+     "url": "https://www.youtube.com/watch?v=G1hi8wvhDjk",
+     "source": "Fully Charged"
+    }
+   ],
+   "lesson": "Energy is the ability to do work. In an electric car, stored energy moves the vehicle.\n\nPower is the rate at which energy is used or delivered. A motor rated at 150 kilowatts uses energy faster than one rated at 80 kilowatts.\n\nThe battery holds chemical energy. When the driver presses the accelerator, the inverter changes the battery’s direct current into alternating current. The motor then turns electrical energy into mechanical energy that turns the wheels.\n\nEfficiency tells us how much of the stored energy becomes motion. If 90 percent of the battery energy reaches the wheels, only 10 percent is lost as heat and sound.\n\nA recent example is Denmark. In December 2026, no new petrol cars were sold there. All buyers chose electric cars that turn battery energy into motion with high efficiency [Electrek].\n\nThe same principle applies at factories. A Wisconsin electric-vehicle plant laid off workers in December 2026, showing that even efficient production must still control costs and energy use [WFRV Local 5].",
+   "check": [
+    {
+     "q": "What is the difference between energy and power?",
+     "a": "Energy is the total amount of work that can be done; power is how fast that work happens."
+    },
+    {
+     "q": "In an electric car, what device changes battery direct current into alternating current for the motor?",
+     "a": "The inverter."
+    },
+    {
+     "q": "If a motor wastes 10 percent of battery energy as heat, what is its efficiency?",
+     "a": "90 percent."
+    }
+   ],
+   "ask": [
+    "Which recent efficiency gain in motors or inverters interests you most?",
+    "How do you track real-world energy use versus rated power in fleet vehicles?"
+   ],
+   "writtenAt": "2026-12-23T17:35:21.283Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "electric-drivetrains-versus-internal-combustion",
+   "title": "Electric Drivetrains versus Internal Combustion",
+   "level": "basics",
+   "goal": "Compare the main components and energy flows of an electric drivetrain with a conventional gasoline power-train.",
+   "themes": [
+    "electriccars"
+   ],
+   "terms": [
+    "electric motor",
+    "inverter",
+    "single-speed gearbox"
+   ],
+   "searches": [
+    "electric vs internal combustion powertrain comparison",
+    "EV motor and inverter basics"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Tesla: Electric vehicle maker | Notable",
+     "date": "2026-12-23",
+     "source": "Chattanooga Times Free Press",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xY2ZVcTJkVXQ2QUFiRXNXTDVzVjRoTF9lUWVaNU42ei1heU8xSE5peWxUclpvVjV4dnZOeXM1bGhWMHQ4Y2c2TE5sai0zTDdmT21ITThGekpURHNQREx1UGdjZ09WMEc0ZGNRZQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Electric vehicle repair, dealership safety: What we know now, how the regulations apply, and what we're still learning",
+     "date": "2026-12-23",
+     "source": "Car Dealership Guy News",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQlVXeENJbmFNT0s4SnVpbmVMYXZaRndIMURfSVJJb28xZWZKbHMyY01tVDF6SmlrUHJ6dlJJV3dtdllOOHZpcjJWSk9XSzJhVlZnbkZ0QlVJR2ZDM3hpeDJBb0pveklQOU9IQ2VJVGNjYnphSEgzaHF1TEV2djNiWUhTSnZuaHM3a2JHZ3JLMnFCUHk1dlZkYmNVQjlqckVXUURLZXd5b3pibjRXRnR3T1RkMGhyX3kwTUl0TkhwUHltQklCTFdxaktrQms?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Electric vehicle catches fire inside Montgomery Mall parking garage",
+     "date": "2026-12-23",
+     "source": "WTOP News",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZWJkc3BoZW9RdXFJMmZ2QVZxVzdhbzBxYzlDa1Fhcm1VVjI0SUlSTnMxb2tqN3RRem9oTWhDM19jbWg4LXhCaUpaOU96ZDNTckpOMXRhVzl4azBWX3FWVHQzeExYQ1BCMEdiRU1LLTh0V2JDenFNTW5ZNUxGcTl1X1BGdF8tYVlxR2pjQnk2V2Y5V3BwcFdGekI4Z2daRWFHN3N6Rg?oc=5"
+    }
+   ],
+   "lesson": "An electric drivetrain moves a car with three main parts. An electric motor turns electricity into motion. An inverter changes direct current from the battery into alternating current the motor needs. A single-speed gearbox reduces motor speed and raises torque to the wheels.\n\nA gasoline power-train uses many more parts. Fuel burns in cylinders, pistons move a crankshaft, a multi-speed transmission adjusts torque, and an exhaust system removes waste gases.\n\nEnergy flow is simpler in an electric car. Battery energy goes to the inverter, then to the motor, then to the wheels. Very little energy is lost as heat. In a gasoline car, only about one-third of the fuel energy reaches the wheels; the rest leaves as heat and exhaust.\n\nTesla’s new Chattanooga plant will build motors and inverters on the same site, cutting transport steps [Chattanooga Times Free Press]. Dealership technicians now learn high-voltage safety rules because inverters and motors stay live for minutes after the car is switched off [Car Dealership Guy News].",
+   "check": [
+    {
+     "q": "What does the inverter do in an electric drivetrain?",
+     "a": "It changes battery direct current into alternating current for the motor."
+    },
+    {
+     "q": "Name one reason an electric drivetrain wastes less energy than a gasoline power-train.",
+     "a": "Fewer moving parts and no combustion heat losses."
+    },
+    {
+     "q": "Why do technicians wait after switching off an electric car?",
+     "a": "Inverters and motors can hold high voltage for several minutes."
+    }
+   ],
+   "ask": [
+    "How does the single-speed gearbox affect motor design choices?",
+    "What new high-voltage training is required at dealerships?"
+   ],
+   "writtenAt": "2026-12-23T17:35:21.643Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "battery-cell-chemistry-and-pack-architecture",
+   "title": "Battery Cell Chemistry and Pack Architecture",
+   "level": "core",
+   "goal": "Describe how a lithium-ion cell works and how cells are arranged into modules and packs to meet voltage and capacity targets.",
+   "themes": [
+    "evbatteries"
+   ],
+   "terms": [
+    "Lithium-ion Battery",
+    "cathode chemistry",
+    "amp-hour capacity"
+   ],
+   "searches": [
+    "lithium-ion cell construction EV",
+    "battery pack architecture 400 V 800 V"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Gillibrand and Torres celebrate passage of federal lithium-ion battery safety bill in the Bronx",
+     "date": "2026-12-22",
+     "source": "Bushwick Daily",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGJxd0dWZDlUbFBtd3V4Nzl0V0FTRTE2Q3pnXzRqYktSTzhFS1RtQ2I4aG5lLVpVaS1hRnh3QlFYdjlzWkowWER6QTBYaXpsZmgxWFpxZ0pISjN6aHY3MnhjR21yWVVqMk1JT1MzME1TOUd4VFloS0IxbTdpd2VEYlR4WXZRR2Jqa2UwTGl2Q01LbEIwWWo5QWhVZUc0WFJHTjFiaUhBblU0T1AtWFRMRDg0QUhVMGRMSURJUEVOZHRDOTJNY3c?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Tennessee officials share lithium-ion battery safety tips ahead of Christmas",
+     "date": "2026-12-21",
+     "source": "rocketcitynow.com",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbm1tdFRVcDJMaWg5ODZkVUtZdjVNNzlFQ0tnbDkzRDY4cWJwZEltblB0U0JIM2EtdFBBR19XRDdYSGtZY09lM3JMSkhHX1A4SnFWc2J3MUJsV2ZNd25YSHVTVHFjQlA2THE5RDdWZ1hMakdQeUZwcmpWTmVXaktYZmIzMlQwM21DNzZIeWo1SGwxTGNLVS1HMGExNFIxYWNxX3dWU09aMzF0U3ZkbUNuNVl4ZVVpc2lzeVUzQTlRRnJqOWZXX2hmWWtFNTg?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Lithium-ion battery safety tips for the holidays",
+     "date": "2026-12-18",
+     "source": "KELOLAND.com",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVGJkUzNXNEdGbEpfb0JwMHNNcGI3dThlVFA3T2NKT05kREh0MjhPdkpzajM4MWx2TzJLclZ1aWF2ek4ySXFlZkN4ajhpN3FVbGdaWWVqQzFCNlZ4cExXcDcybU5ZRnNTdmV5YVRjbnVhcU50d2ZOSTV2OVdqdjhyM3pGbkMxeURHTDM0OFF1VXM1WGFZ0gGaAUFVX3lxTE8tZ1Y4T2tUaEtmeHBGMzg0STR1TFV4X1VrcmtJU2FkNmZHbXQ0NjZIYkxUTHhiNVUzU2o1Ql9sMTFIZlR1bVlGU3RLME9SVGJURmN4dFpoNFM5ai1pN2NGNmpGSEktNk1Pc1p2aWFhcWEybnRIbHl6eGpfSHpvRTBCenQxLWpfQlU5cm9uTzRKTFZrUjdzUGZTMGc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "NIO Inc., CATL Deepen Strategic Cooperation in Battery Technology, Battery Swapping",
+     "date": "2026-12-23",
+     "source": "Gasgoo",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVJBbDNFcDZfUFI2NW1DanE5R2JRaUw1U09DeE1TRl9fRjRxNTE4aThNN19ZTFhhYldYQXNPNi1GRnVJQ2VuMElLSVZBTXNGS09qcU9hVEhkNUF4VGhiLTA4YVgtWTNuejdDVzBLQW1UTVR2T0Z2UWxuNlNRMHRuZnJWQXU5a2hLblc2UUVVUVRvYl9xN0ZZYWYyYjFrWlhBNFRfTTRfYmF2eWpfc3Y3RkxQLWxpdkpHbnhHajBJMFN3VFpadlhFaHAyajdPcVA3ZldoQ0syRjQydw?oc=5"
+    }
+   ],
+   "lesson": "A lithium-ion battery stores and releases energy by moving lithium ions between two electrodes.\n\nInside each cell, the cathode is the positive electrode. Its chemistry decides voltage, energy density, and cost. Common cathode types are nickel-manganese-cobalt (NMC) and lithium-iron-phosphate (LFP).\n\nThe anode is the negative electrode, usually graphite. During charging, lithium ions move from cathode to anode. During discharge, they move back, creating electric current.\n\nAmp-hour capacity measures how much current a cell can deliver over time. A 50 amp-hour cell can supply 50 amps for one hour.\n\nCells are first joined in series to raise voltage. Three 3.7-volt cells in series make an 11.1-volt module. Parallel groups increase capacity. Ten 50 amp-hour cells in parallel give 500 amp-hours.\n\nModules are then stacked into a full pack. The pack must meet the car’s voltage target, often 350–800 volts, and total energy target, measured in kilowatt-hours.\n\nRecent industry moves show continued focus on safety and performance. NIO and CATL are deepening cooperation on cell chemistry and battery swapping to improve pack design [Gasgoo].",
+   "check": [
+    {
+     "q": "What does amp-hour capacity tell us about a cell?",
+     "a": "It shows how much steady current the cell can supply for one hour."
+    },
+    {
+     "q": "Why are cells first connected in series inside a module?",
+     "a": "Series connections raise total voltage to meet the vehicle’s system needs."
+    },
+    {
+     "q": "Which recent partnership aims to improve both cell chemistry and swapping systems?",
+     "a": "NIO and CATL are working together on these two areas [Gasgoo]."
+    }
+   ],
+   "ask": [
+    "Which cathode chemistry is most common in current production packs?",
+    "How does module-level fusing protect the rest of the pack?",
+    "What thermal-management choices affect pack energy density?"
+   ],
+   "writtenAt": "2026-12-23T17:35:22.936Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "battery-management-safety-and-degradation",
+   "title": "Battery Management, Safety and Degradation",
+   "level": "core",
+   "goal": "Explain the functions of a BMS and the main factors that cause battery capacity to fade over time.",
+   "themes": [
+    "evbatteries"
+   ],
+   "terms": [
+    "Battery Management System",
+    "State of Charge",
+    "cycle life"
+   ],
+   "searches": [
+    "EV battery management system functions",
+    "lithium-ion battery degradation mechanisms"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "NIO Inc., CATL Deepen Strategic Cooperation in Battery Technology, Battery Swapping",
+     "date": "2026-12-23",
+     "source": "Gasgoo",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVJBbDNFcDZfUFI2NW1DanE5R2JRaUw1U09DeE1TRl9fRjRxNTE4aThNN19ZTFhhYldYQXNPNi1GRnVJQ2VuMElLSVZBTXNGS09qcU9hVEhkNUF4VGhiLTA4YVgtWTNuejdDVzBLQW1UTVR2T0Z2UWxuNlNRMHRuZnJWQXU5a2hLblc2UUVVUVRvYl9xN0ZZYWYyYjFrWlhBNFRfTTRfYmF2eWpfc3Y3RkxQLWxpdkpHbnhHajBJMFN3VFpadlhFaHAyajdPcVA3ZldoQ0syRjQydw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Gillibrand and Torres celebrate passage of federal lithium-ion battery safety bill in the Bronx",
+     "date": "2026-12-22",
+     "source": "Bushwick Daily",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGJxd0dWZDlUbFBtd3V4Nzl0V0FTRTE2Q3pnXzRqYktSTzhFS1RtQ2I4aG5lLVpVaS1hRnh3QlFYdjlzWkowWER6QTBYaXpsZmgxWFpxZ0pISjN6aHY3MnhjR21yWVVqMk1JT1MzME1TOUd4VFloS0IxbTdpd2VEYlR4WXZRR2Jqa2UwTGl2Q01LbEIwWWo5QWhVZUc0WFJHTjFiaUhBblU0T1AtWFRMRDg0QUhVMGRMSURJUEVOZHRDOTJNY3c?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Tennessee officials share lithium-ion battery safety tips ahead of Christmas",
+     "date": "2026-12-21",
+     "source": "rocketcitynow.com",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbm1tdFRVcDJMaWg5ODZkVUtZdjVNNzlFQ0tnbDkzRDY4cWJwZEltblB0U0JIM2EtdFBBR19XRDdYSGtZY09lM3JMSkhHX1A4SnFWc2J3MUJsV2ZNd25YSHVTVHFjQlA2THE5RDdWZ1hMakdQeUZwcmpWTmVXaktYZmIzMlQwM21DNzZIeWo1SGwxTGNLVS1HMGExNFIxYWNxX3dWU09aMzF0U3ZkbUNuNVl4ZVVpc2lzeVUzQTlRRnJqOWZXX2hmWWtFNTg?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Lithium-ion battery safety tips for the holidays",
+     "date": "2026-12-18",
+     "source": "KELOLAND.com",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVGJkUzNXNEdGbEpfb0JwMHNNcGI3dThlVFA3T2NKT05kREh0MjhPdkpzajM4MWx2TzJLclZ1aWF2ek4ySXFlZkN4ajhpN3FVbGdaWWVqQzFCNlZ4cExXcDcybU5ZRnNTdmV5YVRjbnVhcU50d2ZOSTV2OVdqdjhyM3pGbkMxeURHTDM0OFF1VXM1WGFZ0gGaAUFVX3lxTE8tZ1Y4T2tUaEtmeHBGMzg0STR1TFV4X1VrcmtJU2FkNmZHbXQ0NjZIYkxUTHhiNVUzU2o1Ql9sMTFIZlR1bVlGU3RLME9SVGJURmN4dFpoNFM5ai1pN2NGNmpGSEktNk1Pc1p2aWFhcWEybnRIbHl6eGpfSHpvRTBCenQxLWpfQlU5cm9uTzRKTFZrUjdzUGZTMGc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "charging-standards-power-levels-and-grid-impact",
+   "title": "Charging Standards, Power Levels and Grid Impact",
+   "level": "deeper",
+   "goal": "Differentiate Level 2, DC fast charging and megawatt charging and calculate approximate charge times for a 75 kWh pack.",
+   "themes": [
+    "charginginfrastructure"
+   ],
+   "terms": [
+    "Level 2 Charging",
+    "DC Fast Charging",
+    "Electric Vehicle Supply Equipment"
+   ],
+   "searches": [
+    "CCS vs NACS charging comparison 2024",
+    "EV charging time calculator 75 kWh"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Find out where the fast charging stations for EVs are located across the country",
+     "date": "2026-12-21",
+     "source": "TechPana",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTFZRLU5QOW5oRkNLc2Y4NlU3MGlNamZWMzdiVWxpUnVhYklFblN3SkJaclNWM2twUzVLdms5Zm9GR3Itb3gwRTl4aHBZbWRNc19BVVpIXy0tMVBrQUg3cFVZMWN1RVJ1YW5veURFalQ1Ym5JQUtFQVBINTNQb0tSTHAyOFM0Mm8?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "iPhone 18 Pro delivers equivalent fast charging even with non-AVS chargers, testing reveals",
+     "date": "2026-12-19",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DSXM5eXppeGRpdHYwWTNpTDNCbzBYZV85S2Y1c0F5R0xBTXRLeGtwNUl3VVJ4NlVKVFRmdS1YZUdPbkx2Und0Z1VFR21iQ0VfUUNJTTEwTHlWdWZvM1ZhSVgzemFaVm83cDI4YjZXX0Q2N1lkanc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Fast Charging vs. Battery Swapping: Which Will Mining EVs Use?",
+     "date": "2026-12-18",
+     "source": "IDTechEx",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb1VmZGt0YnBlRWc1N0ozd3h3ODJiRXZnSC1lOFE4Qm1iT3JwNk10QWp0eVdlVHp3bDdOMkZrRVBCLW1HemFiZDF5UDQ2cldoUWRNc3BFMjc0b1VMbHllaTNsWkcyYk1yUjFJRkhIY3Y2WTdaVGlqV1RISVJqem9DRVdQZWhybkFzZGJCZ2s2WVdURWpKVDhXRnVxZngwZFJUMGRGZXV3dzRMV1p0dTZJ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Universal EV Chargers Opens New NEVI-Funded Charging Station in Owensboro, Kentucky",
+     "date": "2026-12-23",
+     "source": "Bluefield Daily Telegraph",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdlNvQlFDQUg3UTVYd3BkOF9ZZkxCODIwbWZYZEswcVhTTDVhUVJLSVFMMnQwcWRhQU8tZWl4S0FWQ1BveHZnNllQazF3cnJJSGJfdEdNZm52Q3R2WDBFWjRuZGhyUHI4ZnJMd0haMFRldEdNMmhJTThwbG1wM0JIVU14djEwQjFLY0lhNUxReWo0aVRoQ2IwNHQ3TUxLUEljX25IT2NQTEE1MUI1VWxUZjZxbFR5dU5mRmpuOU1BMTIzUlVTejFmRnIyeGFnQi1JRVZwcFlpRG1ONjRucmdtRG9wV1pxUGZtakNzaHBvd09xeE1oMkdaOQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "vehicle-to-grid-renewables-integration-and-polic",
+   "title": "Vehicle-to-Grid, Renewables Integration and Policy Levers",
+   "level": "deeper",
+   "goal": "Analyze how V2G-capable EVs can support renewable integration and what policy mechanisms accelerate or slow adoption.",
+   "themes": [
+    "evpolicyandregulation",
+    "sustainableenergyandevs"
+   ],
+   "terms": [
+    "Vehicle-to-Grid",
+    "time-of-use tariff",
+    "grid services"
+   ],
+   "searches": [
+    "vehicle-to-grid pilot results 2024",
+    "EV policy incentives renewable integration"
+   ],
+   "readings": []
+  },
+  {
+   "id": "next-gen-chemistries-solid-state-cells-and-cobal",
+   "title": "Next-Gen Chemistries, Solid-State Cells and Cobalt-Free Cathodes",
+   "level": "now",
+   "goal": "Summarize the claimed performance gains and remaining commercialization hurdles for solid-state and other cobalt-free battery technologies.",
+   "themes": [
+    "evtechnologyadvancements",
+    "evbatteries"
+   ],
+   "terms": [
+    "solid-state battery",
+    "LFP cathode",
+    "silicon anode"
+   ],
+   "searches": [
+    "solid-state battery commercialization timeline 2024",
+    "cobalt-free EV battery chemistries latest"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Louisiana State Fire Marshal Issues Lithium-Ion Battery Safety Warning Following Juvenile Injury",
+     "date": "2026-12-17",
+     "source": "KQKI News",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOHJibXd5X2w0WWlZV3dpVlA0eXdpaVJUY0RIWDIyM2pJWXZrVkM3WjgyV3BDd0pCRGpKM25Kdkk3VzhnNE5KNWZ2WGNHTGY2dEUyREpuNmp3ZDZYbWpWWWp3V0F0TmQyTDAyWkNKLW16SWJnaTlKMEc4eVFsRkJPaFl2UzlTV240M3hzbEVBUFluWnhKcHFrWTgwNkQ2X0dIc2prdUZacWJvUmpWSkJsVnZPZldQT1BMaFE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "K-State Agriculture Today: 2331 – Lithium-Ion Battery Safety…Grassland Recovery After Wildfire",
+     "date": "2026-12-17",
+     "source": "The Sunflower State Radio Network",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYXctMHMxenQ2RjZUUlo4WUpBMlZyZFhrYzZDaFdNeVdGQ2xlN2hwNWRtX1lSZzRveUZ2MkxEcjVydHF5TWFCeWh5V2RrTUNNZ21CUlF5TkRqbVo5aURIS01WLXhmQWVPZkZHOHgtLXNERHFseXFhZnQ5T29PVk9MYTRodXhDZFUxRmF3ZVB6Qm1TcXE5RzJ1Wkk3Yl9XdTZGcXBfQWduS3p4ZkRTZGNjcExVNlhDM291LU05M2NkR0dTeTh4T1pTT0pDX3NBVFVrZVpWZUZTbGdoR3FnamxZVXRaYXUzd0ZOWjdETGt3?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "NIO Inc., CATL Deepen Strategic Cooperation in Battery Technology, Battery Swapping",
+     "date": "2026-12-23",
+     "source": "Gasgoo",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVJBbDNFcDZfUFI2NW1DanE5R2JRaUw1U09DeE1TRl9fRjRxNTE4aThNN19ZTFhhYldYQXNPNi1GRnVJQ2VuMElLSVZBTXNGS09qcU9hVEhkNUF4VGhiLTA4YVgtWTNuejdDVzBLQW1UTVR2T0Z2UWxuNlNRMHRuZnJWQXU5a2hLblc2UUVVUVRvYl9xN0ZZYWYyYjFrWlhBNFRfTTRfYmF2eWpfc3Y3RkxQLWxpdkpHbnhHajBJMFN3VFpadlhFaHAyajdPcVA3ZldoQ0syRjQydw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Gillibrand and Torres celebrate passage of federal lithium-ion battery safety bill in the Bronx",
+     "date": "2026-12-22",
+     "source": "Bushwick Daily",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGJxd0dWZDlUbFBtd3V4Nzl0V0FTRTE2Q3pnXzRqYktSTzhFS1RtQ2I4aG5lLVpVaS1hRnh3QlFYdjlzWkowWER6QTBYaXpsZmgxWFpxZ0pISjN6aHY3MnhjR21yWVVqMk1JT1MzME1TOUd4VFloS0IxbTdpd2VEYlR4WXZRR2Jqa2UwTGl2Q01LbEIwWWo5QWhVZUc0WFJHTjFiaUhBblU0T1AtWFRMRDg0QUhVMGRMSURJUEVOZHRDOTJNY3c?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "market-signals-2024-production-ramp-regional-pol",
+   "title": "Market Signals: 2024 Production Ramp, Regional Policies and Supply-Chain Moves",
+   "level": "now",
+   "goal": "Interpret the latest quarterly EV sales data, announced gigafactory projects and policy changes to identify near-term supply and demand risks.",
+   "themes": [
+    "evmarkettrends",
+    "evmanufacturers",
+    "evpolicyandregulation"
+   ],
+   "terms": [
+    "gigafactory",
+    "IRA tax credit",
+    "CATL LFP"
+   ],
+   "searches": [
+    "global EV sales Q2 2024",
+    "new US EU EV factory announcements 2024"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Denmark is the second country where *nobody* buys gas cars anymore",
+     "date": "2026-12-21",
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/"
+    },
+    {
+     "kind": "story",
+     "title": "Tesla: Electric vehicle maker | Notable",
+     "date": "2026-12-23",
+     "source": "Chattanooga Times Free Press",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xY2ZVcTJkVXQ2QUFiRXNXTDVzVjRoTF9lUWVaNU42ei1heU8xSE5peWxUclpvVjV4dnZOeXM1bGhWMHQ4Y2c2TE5sai0zTDdmT21ITThGekpURHNQREx1UGdjZ09WMEc0ZGNRZQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "NIO Inc., CATL Deepen Strategic Cooperation in Battery Technology, Battery Swapping",
+     "date": "2026-12-23",
+     "source": "Gasgoo",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVJBbDNFcDZfUFI2NW1DanE5R2JRaUw1U09DeE1TRl9fRjRxNTE4aThNN19ZTFhhYldYQXNPNi1GRnVJQ2VuMElLSVZBTXNGS09qcU9hVEhkNUF4VGhiLTA4YVgtWTNuejdDVzBLQW1UTVR2T0Z2UWxuNlNRMHRuZnJWQXU5a2hLblc2UUVVUVRvYl9xN0ZZYWYyYjFrWlhBNFRfTTRfYmF2eWpfc3Y3RkxQLWxpdkpHbnhHajBJMFN3VFpadlhFaHAyajdPcVA3ZldoQ0syRjQydw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Nio's Cheapest Electric Vehicle Is Doing Something Unexpected -- and It’s Good News",
+     "date": "2026-12-19",
+     "source": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSlVrRi1VX3YzaHFjS0c0cVVMVDVCZERWRkFBQWp5alBkMUVQYnV0NVZpRmVfYWRmTHZZaHpIYVZFSDlRVGhPd3FvbzVXVUQ5Ukt2My1lT0pSZlZEeUlaRDdZeEMzVHV6VzZVU28zMEg0cThqX0pacndTczVldW5IQ3VKeUtCeHBrMUZoR010WHRZSzg1SFR4NEh2WmVtMmZTZnVpdlFHcDNqSE9MTFVsVWVXUjRteDd3VVV2TThB?oc=5"
+    }
+   ]
+  }
+ ]
+}

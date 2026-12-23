@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "id": "electriccars",
+    "heat": 5,
+    "state": "Toyota says its all-solid-state EV batteries are on track for 2027-2028. Stellantis is developing a secret weapon in the EV race. Denmark now has 777,000 battery electric vehicles and is the second country where virtually no one buys gas cars. Lexus reached 10,000 EV sales in the UK, and Kia Canada grew its EV market share to 9.6% in 2026.",
+    "money": "Woodbridge will open a new Tennessee plant to supply BMW electric vehicle battery components. Universal EV Chargers opened a new NEVI-funded charging station in Owensboro, Kentucky. Global IME Bank established an EV charging station in Kamaladi.",
+    "watch": "BMW has patented technology allowing cars to autonomously find charging stations while owners sleep. Toyota's solid-state battery production timeline and Stellantis' undisclosed EV strategy are the next milestones to track.",
+    "briefedAt": "2026-12-23T17:34:48.505Z"
+  },
+  {
+    "id": "evbatteries",
+    "heat": 5,
+    "state": "NIO Inc. and CATL are expanding their joint work on battery technology and battery swapping. Multiple U.S. states and cities are issuing lithium-ion battery safety guidance ahead of the holidays, following a federal battery safety bill signed into law.",
+    "money": "No new funding or investment figures are reported in the stories.",
+    "watch": "NIO-CATL battery swapping pilots and any follow-up rules from the new federal lithium-ion battery safety law.",
+    "briefedAt": "2026-12-23T17:34:47.578Z"
+  },
+  {
+    "id": "charginginfrastructure",
+    "heat": 5,
+    "state": "Universal EV Chargers opened a NEVI-funded station in Owensboro, Kentucky. Tesla opened its first Semi charging station in Las Vegas with 4 Megacharger stalls. New EV charging stations opened in Effingham and Kamaladi. Volvo is testing wireless charging for electric vehicles. VMOTO is seeking partners for a European fast-charging network.",
+    "money": "Investments and Funding: The Owensboro station is funded through the NEVI program. Global IME Bank established an EV charging station in Kamaladi. VMOTO is actively seeking partners to fund a European fast-charging network.",
+    "watch": "Key Developments: BMW has patented technology for autonomous vehicle charging. Arizona airport will receive an electric aircraft charging station. Shell has developed a tiny EV with hyper-fast charging and new cooling system.",
+    "briefedAt": "2026-12-23T17:34:48.048Z"
+  },
+  {
+    "id": "evmanufacturers",
+    "heat": 5,
+    "state": "Tesla opened its first Semi charging station in Las Vegas with 4 Megacharger stalls and a private Robotaxi/Cybercab charging station in Austin, Texas. NIO and CATL deepened strategic cooperation in battery technology and battery swapping. XPeng’s IRON Robot solid-state battery entered small-batch production, with scale manufacturing targeted by year-end.",
+    "money": "No new funding rounds or investment figures were reported in the provided stories.",
+    "watch": "XPeng’s scale manufacturing of solid-state batteries and Tesla’s Robotaxi/Cybercab fleet growth numbers will be the next metrics to track.",
+    "briefedAt": "2026-12-23T17:34:47.314Z"
+  },
+  {
+    "id": "evpolicyandregulation",
+    "heat": 1
+  },
+  {
+    "id": "evtechnologyadvancements",
+    "heat": 5,
+    "state": "Lexus has reached 10,000 electric vehicle sales in the United Kingdom. Wawa now operates more than 300 EV charging stations in the United States. A new Global IME Bank EV charging station opened in Kamaladi and another station opened in Effingham.",
+    "money": "No investment or funding figures are reported in the provided stories.",
+    "watch": "Maruti Y43 is shown in spy shots at an EV charging station; holiday queues are expected at EV charging stations.",
+    "briefedAt": "2026-12-23T17:34:48.711Z"
+  },
+  {
+    "id": "sustainableenergyandevs",
+    "heat": 1
+  },
+  {
+    "id": "evmarkettrends",
+    "heat": 4
+  }
+]

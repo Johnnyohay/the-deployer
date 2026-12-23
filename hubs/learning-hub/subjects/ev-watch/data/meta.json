@@ -7,5 +7,44 @@
   "feedHealth": {
     "checkedAt": "2026-12-23T17:34:09.451Z",
     "flags": []
-  }
+  },
+  "headline": "Tesla opens the first dedicated Semi Megacharger station in Las Vegas while NIO and CATL deepen battery-swap cooperation and Toyota confirms solid-state EV batteries for 2027-28.",
+  "forces": [
+    {
+      "t": "Tesla launches first Semi Megacharger site",
+      "b": "Tesla opened its first dedicated Semi charging station in Las Vegas, featuring four Megacharger stalls. The move marks the commercial rollout of Tesla’s heavy-duty fast-charging network.",
+      "s": [
+        "charginginfrastructure",
+        "evmanufacturers"
+      ]
+    },
+    {
+      "t": "NIO-CATL expand battery-swap partnership",
+      "b": "NIO and CATL announced deeper cooperation on battery technology and swapping infrastructure. The partnership aims to accelerate standardized, swappable battery packs for NIO vehicles.",
+      "s": [
+        "evbatteries",
+        "charginginfrastructure"
+      ]
+    },
+    {
+      "t": "Toyota sets 2027-28 solid-state battery target",
+      "b": "Toyota confirmed its all-solid-state EV batteries remain on track for production in 2027 or 2028. The cells are expected to deliver longer range and faster charging than current lithium-ion packs.",
+      "s": [
+        "evbatteries",
+        "evtechnologyadvancements"
+      ]
+    },
+    {
+      "t": "EV sales dip raises market-concern",
+      "b": "Recent reports show U.S. electric-vehicle sales are falling sharply, prompting questions about long-term demand. Analysts warn that without fresh incentives or lower prices, EVs could become a niche segment.",
+      "s": [
+        "evmarkettrends",
+        "evpolicyandregulation"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-23T17:34:53.048Z",
+  "ideasAt": "2026-12-23T17:34:54.062Z",
+  "glossaryAt": "2026-12-23T17:35:01.903Z",
+  "curatedAt": "2026-12-23T17:35:22.937Z"
 }
