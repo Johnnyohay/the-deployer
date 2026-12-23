@@ -12,5 +12,44 @@
         "flag": "stale: newest item 2026-12-20 is more than 2 days old"
       }
     ]
-  }
+  },
+  "headline": "Robusta coffee futures rose for the sixth straight session as Vietnam supply forecasts hit a record, while Starbucks highlighted its most viral drinks of 2026 and new espresso machines launched in India.",
+  "forces": [
+    {
+      "t": "Robusta Prices Surge",
+      "b": "Robusta coffee prices rose for the sixth consecutive session, with Vietnam's supply forecast to set a record. Buying pressure continues to prevail in the commodity market.",
+      "s": [
+        "coffeeprices",
+        "coffeegrowers"
+      ]
+    },
+    {
+      "t": "Starbucks Viral Drinks",
+      "b": "Starbucks revealed its five most viral drinks of 2026, with three still available to order. The company is betting on social media buzz to draw consumers in.",
+      "s": [
+        "cafechains",
+        "specialtycoffee"
+      ]
+    },
+    {
+      "t": "New Home Espresso Machines",
+      "b": "Dylect launched the Café Breve espresso machine in India at ₹6,999 with 20-bar pump and steam wand. Ninja Luxe Café Premier is on sale for $100.99 off.",
+      "s": [
+        "coffeeequipment",
+        "coffeeroasters"
+      ]
+    },
+    {
+      "t": "Starbucks Expansion Plans",
+      "b": "Starbucks plans new stores at Southgate Plaza and a South Texas beach location. The company announced four big changes coming in 2027.",
+      "s": [
+        "cafechains",
+        "coffeeregulation"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-23T16:06:28.360Z",
+  "ideasAt": "2026-12-23T16:06:33.914Z",
+  "glossaryAt": "2026-12-23T16:06:53.187Z",
+  "curatedAt": "2026-12-23T16:07:23.026Z"
 }

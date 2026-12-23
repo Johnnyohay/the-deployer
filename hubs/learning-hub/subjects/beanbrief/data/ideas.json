@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "id": "i-20261223-lock-in-robusta-before-the-next-leg-up",
+    "t": "Lock in Robusta before the next leg up",
+    "what": "Negotiate 3-6 month forward contracts for Robusta at current levels and add a 10-15 % price-escalator clause if futures breach the six-session high. Simultaneously, shift 20 % of blend volume to certified sustainable lots to hedge supply-risk from Vietnam’s record crop.",
+    "why": "Robusta just posted its sixth straight gain on forecasts of a record Vietnamese harvest; any weather setback or export-logistics snag could push prices higher before year-end, while the Karnataka crop-insurance push signals India may tighten domestic supply.",
+    "sectors": [
+      "coffeeprices",
+      "coffeegrowers",
+      "coffeesustainability"
+    ],
+    "at": "2026-12-23"
+  },
+  {
+    "id": "i-20261223-accelerate-equipment-financing-for-at-home-margin-",
+    "t": "Accelerate equipment financing for at-home margin capture",
+    "what": "Partner with Dylect and Ninja to offer staff-discount bundles on the Café Breve and Luxe Café Mini; promote these units in-store with a “make our holiday drinks at home” campaign that drives traffic and accessory sales.",
+    "why": "Starbucks’ viral-drink list and Aldi’s $10 French press are priming consumers to recreate café beverages at home; locking in equipment now lets operators monetize that trend before 2027 remodel spend hits Starbucks comps.",
+    "sectors": [
+      "coffeeequipment",
+      "cafechains"
+    ],
+    "at": "2026-12-23"
+  },
+  {
+    "id": "i-20261223-pre-position-specialty-micro-lots-for-q1-different",
+    "t": "Pre-position specialty micro-lots for Q1 differentiation",
+    "what": "Secure allocations from Rocky-Mountain and Southwest roasters that expanded in 2026; market these as limited-time single-origin flights tied to the viral cold-foam drinks Starbucks just highlighted.",
+    "why": "Daily Coffee News reports strong expansion among independent specialty cafés in the Rockies and Plains; early contracts lock in distinctive flavor profiles before larger chains chase the same origin lots in January.",
+    "sectors": [
+      "specialtycoffee",
+      "coffeeroasters",
+      "cafechains"
+    ],
+    "at": "2026-12-23"
+  }
+]
