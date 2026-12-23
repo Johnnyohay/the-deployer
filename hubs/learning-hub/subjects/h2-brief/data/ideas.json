@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "i-20261223-track-plug-power-electrolyzer-deployments",
+    "t": "Track Plug Power electrolyzer deployments",
+    "what": "Create a weekly alert for Plug Power order announcements and project FIDs. Monitor the Trafford project as a live case study for cost benchmarks and delivery timelines.",
+    "why": "Plug Power was just named electrolyzer supplier for the newly FID’d Trafford Green Hydrogen project, giving immediate visibility into real-world pricing and deployment schedules.",
+    "sectors": [
+      "electrolyzermakers",
+      "greenhydrogenprojects"
+    ],
+    "at": "2026-12-23"
+  },
+  {
+    "id": "i-20261223-map-german-subsidy-flows-to-indian-projects",
+    "t": "Map German subsidy flows to Indian projects",
+    "what": "Build a spreadsheet linking each German grant (e.g., €30 m to Pudimadaka/Juno Joule) with project size, offtake agreements and local content rules. Update it whenever new awards are announced.",
+    "why": "Multiple stories this week show Germany awarding ~€30 m plus ₹300 cr to Andhra Pradesh projects, signalling a repeatable funding channel you can anticipate and pre-position for.",
+    "sectors": [
+      "policysubsidies",
+      "greenhydrogenprojects"
+    ],
+    "at": "2026-12-23"
+  },
+  {
+    "id": "i-20261223-benchmark-electrolyzer-costs-via-chinese-tech-subs",
+    "t": "Benchmark electrolyzer costs via Chinese tech subsidies",
+    "what": "Request quotes from Chinese electrolyzer OEMs that recently won German state subsidies and compare them with Plug Power pricing from the Trafford deal. Track reported €/kW figures monthly.",
+    "why": "A German state just awarded a subsidy to a project explicitly using Chinese electrolyzer technology, providing the first public cost anchor for non-Western stacks in a subsidized EU context.",
+    "sectors": [
+      "electrolyzercosts",
+      "electrolyzermakers"
+    ],
+    "at": "2026-12-23"
+  }
+]

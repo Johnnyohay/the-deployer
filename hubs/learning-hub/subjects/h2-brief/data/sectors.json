@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "greenhydrogenprojects",
+    "heat": 5,
+    "state": "Carlton Power and Schroders Greencoat reached FID on the Trafford Green Hydrogen Project in the UK; Plug Power will supply the electrolyzers. Lhyfe secured its second €18.6 million payment for its 100 MW French plant and ordered a Schneider Electric substation. Enagás Renovable and Alter Enersun acquired stakes in Europe’s largest green hydrogen project.",
+    "money": "Germany awarded nearly €30 million (₹300 crore) to Juno Joule’s Pudimadaka project in Andhra Pradesh. A US judge ordered reinstatement of $1.2 billion for the California green hydrogen hub. NTPC unveiled a ₹1.85 lakh crore Visakhapatnam green hydrogen hub plan.",
+    "watch": "Next milestones are the start of electrolyzer deliveries for Trafford and the first hydrogen output from Lhyfe’s 100 MW French facility.",
+    "briefedAt": "2026-12-23T15:14:58.619Z"
+  },
+  {
+    "id": "electrolyzermakers",
+    "heat": 1
+  },
+  {
+    "id": "electrolyzercosts",
+    "heat": 1
+  },
+  {
+    "id": "policysubsidies",
+    "heat": 1
+  },
+  {
+    "id": "renewablepowersupply",
+    "heat": 1
+  },
+  {
+    "id": "hydrogenofftakeuse",
+    "heat": 1
+  },
+  {
+    "id": "hydrogentransportstorage",
+    "heat": 1
+  }
+]

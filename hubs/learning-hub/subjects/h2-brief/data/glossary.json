@@ -1,0 +1,108 @@
+[
+  {
+    "term": "Green Hydrogen",
+    "aliases": [
+      "Renewable Hydrogen"
+    ],
+    "topic": "main",
+    "short": "Hydrogen made by splitting water with electricity from wind or solar, producing no direct carbon emissions.",
+    "long": "Green hydrogen is produced when an electrolyzer uses electricity from wind or solar to split water into hydrogen and oxygen. Because the electricity itself is renewable, the process releases no carbon dioxide at the point of production. For project trackers, the label matters because many government subsidies and corporate purchase contracts are available only for hydrogen that meets a defined carbon-intensity threshold. Knowing whether a project claims “green” status helps analysts compare announced volumes with the stricter volumes that actually qualify for support or sales contracts.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Electrolyzer",
+    "aliases": [],
+    "topic": "main",
+    "short": "A machine that uses electricity to split water into hydrogen and oxygen.",
+    "long": "An electrolyzer is the core device in every green-hydrogen installation. Inside it, electricity passes through water, separating the hydrogen atoms that can later be used as fuel or feedstock. Different designs—alkaline, proton-exchange membrane, or solid oxide—offer trade-offs in efficiency, flexibility, and cost. For cost trackers, the electrolyzer often accounts for 30-60 % of total project capital cost, so changes in its price or performance directly affect the levelized cost of hydrogen. Monitoring which manufacturers win bids therefore gives early signals about future cost curves.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Levelized Cost of Hydrogen (LCOH)",
+    "aliases": [
+      "LCOH"
+    ],
+    "topic": "main",
+    "short": "The average cost to produce one kilogram of hydrogen over the full life of a project, expressed in dollars per kilogram.",
+    "long": "LCOH spreads all capital, operating, and financing costs across every kilogram of hydrogen a project is expected to deliver. It is the figure most often cited when comparing green hydrogen with fossil-based alternatives. Because electricity price and electrolyzer utilization dominate the calculation, LCOH falls fastest in regions with very low-cost renewable power and high capacity factors. Policy analysts watch published LCOH targets in subsidy programs to judge whether announced projects are on track to meet policy cost goals.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Final Investment Decision (FID)",
+    "aliases": [
+      "FID"
+    ],
+    "topic": "main",
+    "short": "The formal board decision that releases funds and starts construction on a project.",
+    "long": "FID marks the transition from study or front-end engineering to actual construction. Reaching FID usually requires signed offtake contracts, secured permits, and a financial package that includes equity and debt. For market trackers, the count and size of FIDs provide a more reliable indicator of future supply than headline announcements, which may never advance. Delays between announcement and FID also reveal where regulatory or commercial bottlenecks remain.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Power Purchase Agreement (PPA)",
+    "aliases": [
+      "PPA"
+    ],
+    "topic": "main",
+    "short": "A long-term contract to buy electricity at a fixed or indexed price from a specific renewable generator.",
+    "long": "A PPA locks in the cost and source of electricity for an electrolyzer. Because power can represent 50-80 % of green-hydrogen production cost, the terms of the PPA—price, volume, and hourly matching rules—largely determine the project’s LCOH. Developers without an on-site renewable plant typically sign PPAs to prove additionality and to satisfy subsidy requirements. Tracking PPA prices in a region therefore gives an early read on achievable hydrogen costs.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Offtake Agreement",
+    "aliases": [],
+    "topic": "main",
+    "short": "A binding contract under which a buyer agrees to purchase a set volume of hydrogen over multiple years.",
+    "long": "An offtake agreement gives lenders and investors the revenue certainty needed to close financing. Typical buyers include refineries, fertilizer plants, or mobility fleets that need hydrogen as feedstock or fuel. Contract length, price indexation, and volume flexibility clauses vary; stricter terms raise bankability but may limit project upside. Analysts scan announced offtake volumes to gauge whether future supply will meet or exceed contracted demand.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Capacity Factor",
+    "aliases": [
+      "Load Factor"
+    ],
+    "topic": "main",
+    "short": "The ratio of actual energy produced or consumed over a period to the maximum possible if the asset ran at full output continuously.",
+    "long": "For an electrolyzer, capacity factor shows how many hours per year it operates. Higher factors spread fixed costs over more kilograms of hydrogen and improve project economics. Because renewable electricity is variable, capacity factor depends on either co-located renewables or grid-supply rules that allow the electrolyzer to run whenever low-cost power is available. Published capacity-factor assumptions in project filings allow cost-model comparisons across regions.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Stack",
+    "aliases": [
+      "Electrolyzer Stack"
+    ],
+    "topic": "main",
+    "short": "The core assembly of cells inside an electrolyzer where the water-splitting reaction occurs.",
+    "long": "The stack consists of repeated cells—each containing electrodes, a membrane or diaphragm, and bipolar plates—connected in series. Its size, expressed in megawatts, determines the maximum hydrogen output of one electrolyzer unit. Degradation of the stack reduces efficiency over time and is a key maintenance cost driver. Manufacturers compete on stack lifetime, efficiency, and material costs; any announced improvement in stack durability can shift long-term LCOH forecasts.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Balance of Plant (BOP)",
+    "aliases": [
+      "BOP"
+    ],
+    "topic": "main",
+    "short": "All supporting equipment and systems outside the electrolyzer stack itself.",
+    "long": "BOP includes power electronics, water treatment, hydrogen purification, cooling, and grid-connection assets. While the stack performs the electrolysis, BOP can account for 30-50 % of total installed cost and affects reliability and maintenance budgets. Project developers often seek to standardize BOP packages to cut engineering hours and speed permitting. Cost-reduction roadmaps therefore track both stack and BOP learning rates.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Hydrogen Pipeline",
+    "aliases": [
+      "H2 Pipeline"
+    ],
+    "topic": "main",
+    "short": "A pipe network built or repurposed to transport hydrogen from production sites to users.",
+    "long": "Dedicated hydrogen pipelines move large volumes at lower unit cost than trucking or shipping. Existing natural-gas lines can sometimes be converted, but require material checks and leak-detection upgrades. Pipeline availability influences where new electrolyzer projects are sited and whether remote renewable resources can reach industrial clusters. Regulatory treatment of hydrogen pipelines—tariff rules, safety standards—remains under development in many jurisdictions.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  }
+]
