@@ -184,7 +184,7 @@ window.GROK = (() => {
 .grok-fab>button{display:flex;gap:8px;align-items:center;padding:12px 16px;border-radius:999px;border:0;background:#111;color:#fff;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
 .grok-fab>button:hover{background:#2a2a2a}
 .grok-menu{position:absolute;right:0;bottom:52px;width:290px;background:#fff;color:#111;border:1px solid #e5e5e5;border-radius:14px;box-shadow:0 12px 36px rgba(0,0,0,.18);padding:6px;display:none}
-.grok-fab.open .grok-menu{display:block}
+.grok-fab.g-on .grok-menu{display:block}
 .grok-menu button,.grok-btn{display:block;width:100%;text-align:left;padding:10px 12px;border:0;background:none;border-radius:10px;cursor:pointer;font:500 14px/1.3 Inter,system-ui,sans-serif;color:inherit}
 .grok-menu button:hover{background:#f3f3f3}
 .grok-menu small{display:block;color:#666;font-weight:400;font-size:12.5px;margin-top:2px}
@@ -244,14 +244,14 @@ window.GROK = (() => {
       <button aria-haspopup="menu" aria-expanded="false">${X} Grok</button>`;
     document.body.appendChild(f);
     const toggle = f.querySelector(":scope>button");
-    toggle.onclick = () => { const o = f.classList.toggle("open"); toggle.setAttribute("aria-expanded", o); };
+    toggle.onclick = () => { const o = f.classList.toggle("g-on"); toggle.setAttribute("aria-expanded", o); };
     f.querySelectorAll("[data-g]").forEach((b) => (b.onclick = () => {
-      f.classList.remove("open");
+      f.classList.remove("g-on");
       const k = b.dataset.g;
       k === "task" ? showTask() : k === "debate" ? chooseTheme() : run(k);
     }));
-    document.addEventListener("click", (e) => { if (!f.contains(e.target)) f.classList.remove("open"); });
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape") { f.classList.remove("open"); document.querySelector(".grok-modal")?.remove(); document.querySelector(".gp .gp-x")?.click(); } });
+    document.addEventListener("click", (e) => { if (!f.contains(e.target)) f.classList.remove("g-on"); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") { f.classList.remove("g-on"); document.querySelector(".grok-modal")?.remove(); document.querySelector(".gp .gp-x")?.click(); } });
   }
   /* An inline button for page-specific actions (story, lesson). */
   const button = (label, attrs) => (styles(), `<button type="button" class="grok-btn" ${attrs}>${X} ${esc(label)}</button>`);

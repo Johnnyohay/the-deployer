@@ -101,9 +101,9 @@ h3{font-weight:600!important;font-size:16px!important;line-height:1.3!important}
 .face .k .pill:first-child{background:var(--blue-soft)!important;color:var(--blue)!important;border-color:transparent}
 .close,.lightbg .close{background:var(--g1)!important;color:var(--k)!important;border:1px solid var(--g3)!important}
 .body .lbl,.blk h4,.kpi .lbl{color:var(--g6)!important;font-size:11.5px!important;letter-spacing:.05em!important;text-transform:uppercase!important;font-weight:600!important}
-.open:not(.grok-fab),.btn{background:var(--k)!important;color:#fff!important;border-radius:10px!important;font-family:var(--font)!important;text-transform:none!important;letter-spacing:0!important;font-size:14px!important;font-weight:600!important;transition:background .15s,transform .15s!important}
-.open:not(.grok-fab):hover,.btn:hover{background:var(--blue)!important}
-.open:not(.grok-fab):active,.btn:active{transform:scale(.98)}
+.open,.btn{background:var(--k)!important;color:#fff!important;border-radius:10px!important;font-family:var(--font)!important;text-transform:none!important;letter-spacing:0!important;font-size:14px!important;font-weight:600!important;transition:background .15s,transform .15s!important}
+.open:hover,.btn:hover{background:var(--blue)!important}
+.open:active,.btn:active{transform:scale(.98)}
 .btn.ghost{background:#fff!important;color:var(--k)!important;border:1px solid var(--g3)!important}
 .links .ask,a.more,.linkish,.lesson aside a,.qs a,.event .in,.areas .tagin,.terms .lbl{color:var(--blue)!important}
 .terms{background:var(--blue-soft)!important;border-color:transparent!important;border-radius:10px!important}
