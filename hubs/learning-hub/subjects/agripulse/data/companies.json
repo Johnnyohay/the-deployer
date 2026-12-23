@@ -1,0 +1,207 @@
+[
+  {
+    "id": "corn",
+    "name": "Corn",
+    "kind": "crop",
+    "type": "Crop",
+    "sectors": [
+      "grainsoilseeds"
+    ],
+    "about": "The world’s largest feed grain by volume, its U.S. yield and export data move global feed and ethanol prices.",
+    "aliases": [
+      "Maize"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "soybeans",
+    "name": "Soybeans",
+    "kind": "crop",
+    "type": "Crop",
+    "sectors": [
+      "grainsoilseeds"
+    ],
+    "about": "Primary source of vegetable oil and protein meal; U.S.–China trade flows set the benchmark soy price.",
+    "aliases": [
+      "Beans"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "wheat",
+    "name": "Wheat",
+    "kind": "crop",
+    "type": "Crop",
+    "sectors": [
+      "grainsoilseeds"
+    ],
+    "about": "Key food-security grain whose Black Sea and U.S. Gulf prices signal global bread-wheat supply.",
+    "aliases": [
+      "SRW",
+      "HRW"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "cattle",
+    "name": "Cattle",
+    "kind": "livestock",
+    "type": "Livestock",
+    "sectors": [
+      "livestockdairy"
+    ],
+    "about": "Fed-cattle and feeder-cattle futures prices drive beef margins for packers and cow-calf producers.",
+    "aliases": [
+      "Live Cattle",
+      "Feeder Cattle"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "hogs",
+    "name": "Hogs",
+    "kind": "livestock",
+    "type": "Livestock",
+    "sectors": [
+      "livestockdairy"
+    ],
+    "about": "Lean-hog futures and pork cutout values track U.S. and China demand swings.",
+    "aliases": [
+      "Lean Hogs",
+      "Pork"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "dairy",
+    "name": "Dairy",
+    "kind": "livestock",
+    "type": "Livestock",
+    "sectors": [
+      "livestockdairy"
+    ],
+    "about": "Class III milk prices and butter-powder stocks guide dairy farm revenue and hedging decisions.",
+    "aliases": [
+      "Milk",
+      "Class III"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "fertilizer",
+    "name": "Fertilizer",
+    "kind": "input",
+    "type": "Input",
+    "sectors": [
+      "inputsmachinery"
+    ],
+    "about": "Nitrogen, phosphate and potash prices directly affect per-acre crop budgets worldwide.",
+    "aliases": [
+      "Urea",
+      "DAP",
+      "MOP"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "farm-machinery",
+    "name": "Farm Machinery",
+    "kind": "input",
+    "type": "Input",
+    "sectors": [
+      "inputsmachinery"
+    ],
+    "about": "Tractor and combine sales data from Deere and CNH preview planted-acre and yield prospects.",
+    "aliases": [
+      "Deere",
+      "CNH"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "midwest-u-s",
+    "name": "Midwest U.S.",
+    "kind": "region",
+    "type": "Region",
+    "sectors": [
+      "weatherclimate"
+    ],
+    "about": "Corn-belt states whose weekly Crop Progress reports set the tone for global grain markets.",
+    "aliases": [
+      "Corn Belt"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "black-sea",
+    "name": "Black Sea",
+    "kind": "region",
+    "type": "Region",
+    "sectors": [
+      "tradetariffs"
+    ],
+    "about": "Ukraine–Russia grain corridor whose export curbs or reopenings swing world wheat and corn values.",
+    "aliases": [
+      "Black Sea Ports"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "farm-bill",
+    "name": "Farm Bill",
+    "kind": "policy",
+    "type": "Policy",
+    "sectors": [
+      "regulationenvironment",
+      "financeinsurance"
+    ],
+    "about": "U.S. multi-year legislation that sets commodity titles, crop insurance and conservation funding.",
+    "aliases": [
+      "2018 Farm Bill"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "epa",
+    "name": "EPA",
+    "kind": "policy",
+    "type": "Policy",
+    "sectors": [
+      "regulationenvironment"
+    ],
+    "about": "U.S. regulator whose biofuel, pesticide and nutrient-runoff rules alter input demand and cropping choices.",
+    "aliases": [
+      "Environmental Protection Agency"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "china-tariffs",
+    "name": "China Tariffs",
+    "kind": "policy",
+    "type": "Policy",
+    "sectors": [
+      "tradetariffs"
+    ],
+    "about": "Retaliatory duties on U.S. soy and pork that redirect trade flows and basis levels.",
+    "aliases": [
+      "Section 301"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "crop-insurance",
+    "name": "Crop Insurance",
+    "kind": "policy",
+    "type": "Policy",
+    "sectors": [
+      "financeinsurance"
+    ],
+    "about": "Federally subsidized yield and revenue policies that stabilize farm income and affect planting decisions.",
+    "aliases": [
+      "RMA",
+      "FCIC"
+    ],
+    "latest": ""
+  }
+]

@@ -1,0 +1,241 @@
+{
+  "updatedAt": "2026-12-23T15:02:42.969Z",
+  "feeds": {
+    "USDA Economic Research Service": {
+      "url": "https://news.google.com/rss/search?q=site%3Aers.usda.gov%20(corn%20OR%20cattle%20OR%20almond%20OR%20fertilizer%20OR%20drought%20OR%20tariff)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 9,
+          "inWindow": 7,
+          "added": 3,
+          "duplicates": 0,
+          "newest": "2026-12-18"
+        }
+      ],
+      "stale": true,
+      "flag": "stale: newest item 2026-12-18 is more than 2 days old"
+    },
+    "World Grain": {
+      "url": "https://news.google.com/rss/search?q=site%3Aworld-grain.com%20(corn%20OR%20cattle%20OR%20almond%20OR%20fertilizer%20OR%20drought%20OR%20tariff)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 28,
+          "inWindow": 25,
+          "added": 11,
+          "duplicates": 2,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "AgWeb": {
+      "url": "https://news.google.com/rss/search?q=site%3Aagweb.com%20(corn%20OR%20cattle%20OR%20almond%20OR%20fertilizer%20OR%20drought%20OR%20tariff)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 35,
+          "inWindow": 31,
+          "added": 15,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Successful Farming": {
+      "url": "https://news.google.com/rss/search?q=site%3Aagriculture.com%20(corn%20OR%20cattle%20OR%20almond%20OR%20fertilizer%20OR%20drought%20OR%20tariff)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 53,
+          "inWindow": 51,
+          "added": 25,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "DTN Progressive Farmer": {
+      "url": "https://news.google.com/rss/search?q=site%3Adtnpf.com%20(corn%20OR%20cattle%20OR%20almond%20OR%20fertilizer%20OR%20drought%20OR%20tariff)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 94,
+          "added": 17,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Grains & Oilseeds": {
+      "url": "https://news.google.com/rss/search?q=corn%20OR%20wheat%20OR%20soybean%20OR%20soybeans%20OR%20barley%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 75,
+          "duplicates": 23,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Inputs & Machinery": {
+      "url": "https://news.google.com/rss/search?q=fertilizer%20OR%20urea%20OR%20potash%20OR%20phosphate%20OR%20seed%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 23,
+          "duplicates": 5,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Livestock & Dairy": {
+      "url": "https://news.google.com/rss/search?q=cattle%20OR%20beef%20OR%20hog%20OR%20pork%20OR%20poultry%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 27,
+          "duplicates": 19,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Specialty Crops": {
+      "url": "https://news.google.com/rss/search?q=almond%20OR%20almonds%20OR%20grape%20OR%20grapes%20OR%20apple%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Finance & Insurance": {
+      "url": "https://news.google.com/rss/search?q=%22crop%20insurance%22%20OR%20futures%20OR%20options%20OR%20basis%20OR%20loan%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 3,
+          "duplicates": 7,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Reuters Commodities": {
+      "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(corn%20OR%20cattle%20OR%20almond%20OR%20fertilizer%20OR%20drought%20OR%20tariff)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 9,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Weather & Climate": {
+      "url": "https://news.google.com/rss/search?q=drought%20OR%20flood%20OR%20frost%20OR%20%22heat%20wave%22%20OR%20%22La%20Ni%C3%B1a%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 86,
+          "duplicates": 1,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Trade & Tariffs": {
+      "url": "https://news.google.com/rss/search?q=tariff%20OR%20%22export%20ban%22%20OR%20%22import%20quota%22%20OR%20WTO%20OR%20USMCA%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 2,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Regulation & Environment": {
+      "url": "https://news.google.com/rss/search?q=EPA%20OR%20nitrate%20OR%20runoff%20OR%20methane%20OR%20carbon%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 5,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Bloomberg Agriculture": {
+      "url": "https://feeds.bloomberg.com/markets/news.rss",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 20,
+          "inWindow": 20,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Farm Progress": {
+      "url": "https://www.farmprogress.com/rss.xml",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 50,
+          "inWindow": 50,
+          "added": 21,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Feedstuffs": {
+      "url": "https://www.feedstuffs.com/rss.xml",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 50,
+          "inWindow": 33,
+          "added": 12,
+          "duplicates": 1,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Brownfield Ag News": {
+      "url": "https://www.brownfieldagnews.com/news/rss",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 20,
+          "inWindow": 20,
+          "added": 13,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    }
+  }
+}
