@@ -1,0 +1,240 @@
+[
+  {
+    "id": "warner-bros",
+    "name": "Warner Bros.",
+    "kind": "studio",
+    "type": "Studio",
+    "sectors": [
+      "movieproduction",
+      "boxofficetrends"
+    ],
+    "about": "Major Hollywood studio that produces and distributes blockbuster films worldwide.",
+    "aliases": [
+      "WB"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "steven-spielberg",
+    "name": "Steven Spielberg",
+    "kind": "director",
+    "type": "Director",
+    "sectors": [
+      "movieproduction",
+      "movieawards"
+    ],
+    "about": "Acclaimed director whose films have shaped modern cinema and won multiple Oscars.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "tom-hanks",
+    "name": "Tom Hanks",
+    "kind": "actor",
+    "type": "Actor",
+    "sectors": [
+      "movieproduction",
+      "movieawards"
+    ],
+    "about": "Two-time Academy Award-winning actor known for versatile leading roles.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "avatar",
+    "name": "Avatar",
+    "kind": "movie",
+    "type": "Movie",
+    "sectors": [
+      "boxofficetrends",
+      "movieawards"
+    ],
+    "about": "Highest-grossing film ever that revolutionized 3D and motion-capture technology.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "action",
+    "name": "Action",
+    "kind": "genre",
+    "type": "Genre",
+    "sectors": [
+      "movieproduction",
+      "boxofficetrends"
+    ],
+    "about": "High-budget genre that consistently drives global box-office revenue.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "academy-awards",
+    "name": "Academy Awards",
+    "kind": "movie",
+    "type": "Movie",
+    "sectors": [
+      "movieawards",
+      "filmfestivals"
+    ],
+    "about": "Annual ceremony recognizing excellence in cinematic achievements.",
+    "aliases": [
+      "Oscars"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "cannes-film-festival",
+    "name": "Cannes Film Festival",
+    "kind": "movie",
+    "type": "Movie",
+    "sectors": [
+      "filmfestivals",
+      "movieawards"
+    ],
+    "about": "Prestigious international festival showcasing new films and awarding the Palme d’Or.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "universal-pictures",
+    "name": "Universal Pictures",
+    "kind": "studio",
+    "type": "Studio",
+    "sectors": [
+      "movieproduction",
+      "boxofficetrends"
+    ],
+    "about": "One of the 'Big Five' studios producing major franchises and tentpoles.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "netflix",
+    "name": "Netflix",
+    "kind": "studio",
+    "type": "Studio",
+    "sectors": [
+      "moviestreaming"
+    ],
+    "about": "Global streaming service that produces and distributes original films and series, reshaping how audiences watch movies.",
+    "aliases": [
+      "NFLX"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "disney",
+    "name": "Disney+",
+    "kind": "studio",
+    "type": "Studio",
+    "sectors": [
+      "moviestreaming"
+    ],
+    "about": "Disney’s direct-to-consumer streaming platform that carries its film library and new releases.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "industrial-light-magic",
+    "name": "Industrial Light & Magic",
+    "kind": "studio",
+    "type": "Studio",
+    "sectors": [
+      "specialeffects"
+    ],
+    "about": "George Lucas-founded VFX company that pioneered computer-generated imagery for blockbuster films.",
+    "aliases": [
+      "ILM"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "weta-digital",
+    "name": "Weta Digital",
+    "kind": "studio",
+    "type": "Studio",
+    "sectors": [
+      "specialeffects"
+    ],
+    "about": "New Zealand VFX studio renowned for work on The Lord of the Rings and Avatar franchises.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "christopher-nolan",
+    "name": "Christopher Nolan",
+    "kind": "director",
+    "type": "Director",
+    "sectors": [
+      "moviemarketing"
+    ],
+    "about": "Filmmaker known for large-format, non-linear epics that rely on event-style theatrical marketing.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "tom-cruise",
+    "name": "Tom Cruise",
+    "kind": "actor",
+    "type": "Actor",
+    "sectors": [
+      "moviemarketing"
+    ],
+    "about": "Star whose Mission: Impossible films use high-risk stunts as central marketing hooks.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "marvel-cinematic-universe",
+    "name": "Marvel Cinematic Universe",
+    "kind": "movie",
+    "type": "Movie",
+    "sectors": [
+      "moviemarketing",
+      "moviestreaming"
+    ],
+    "about": "Shared-universe franchise whose coordinated release campaigns and Disney+ series extensions dominate global box office.",
+    "aliases": [
+      "MCU"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "science-fiction",
+    "name": "Science Fiction",
+    "kind": "genre",
+    "type": "Genre",
+    "sectors": [
+      "specialeffects"
+    ],
+    "about": "Genre that historically drives advances in visual-effects technology and large-format exhibition.",
+    "aliases": [
+      "Sci-Fi"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "blockbuster-era",
+    "name": "Blockbuster Era",
+    "kind": "genre",
+    "type": "Genre",
+    "sectors": [
+      "filmhistory",
+      "moviemarketing"
+    ],
+    "about": "Late-1970s onward cycle of high-budget, wide-release films that introduced modern saturation marketing.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "silent-era",
+    "name": "Silent Era",
+    "kind": "genre",
+    "type": "Genre",
+    "sectors": [
+      "filmhistory"
+    ],
+    "about": "Pre-sound period that established fundamental narrative techniques still used in today’s industry.",
+    "aliases": [],
+    "latest": ""
+  }
+]

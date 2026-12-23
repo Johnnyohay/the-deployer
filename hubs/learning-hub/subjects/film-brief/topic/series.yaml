@@ -1,0 +1,14 @@
+# The numbers on the Data tab: public data series, refreshed daily
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+series:
+  - id: arts-entertainment-recreation-employment
+    name: Arts, entertainment & recreation employment
+    unit: thousands
+    theme: movieproduction
+    why: Shows monthly employment levels in the broader entertainment sector, a proxy for production activity.
+    better: up
+    source:
+      kind: fred
+      code: CES7071000001

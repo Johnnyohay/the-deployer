@@ -1,0 +1,285 @@
+# What Film Brief follows: the movie industry
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: the movie industry
+audience: someone who is curious about the movie industry and wants to learn more
+vocab:
+  theme: Topic
+  themes: Topics
+  entity: Studio
+  entities: Studios
+  state: Current Scene
+  money: Box Office
+  watch: Upcoming Releases
+  ideas: Insights
+  ideasIntro: Here are some interesting observations from today's news.
+  updatesIntro: Every sourced story, newest first.
+  searchExample: movie releases, box office results, film awards
+entityKinds:
+  - id: studio
+    label: Studio
+    plural: Studios
+  - id: director
+    label: Director
+    plural: Directors
+  - id: actor
+    label: Actor
+    plural: Actors
+  - id: movie
+    label: Movie
+    plural: Movies
+  - id: genre
+    label: Genre
+    plural: Genres
+scope:
+  keywords:
+    - box office
+    - box-office
+    - Oscars
+    - Academy Awards
+    - Cannes
+    - Sundance
+    - Disney+
+    - film marketing
+    - movie trailer
+    - film history
+    - Hollywood
+    - indie film
+    - box office revenue
+    - movie premiere
+    - movie sequel
+    - film release
+    - film adaptation
+sectors:
+  - id: movieproduction
+    name: Movie Production
+    keywords:
+      - film production
+      - movie studios
+      - cinematography
+      - screenplay
+      - filmmaking
+      - movie sets
+      - production companies
+      - movie budget
+      - film crew
+      - movie casting
+    soWhat: Understanding movie production helps to appreciate the effort and resources that go into creating a film.
+  - id: boxofficetrends
+    name: Box Office Trends
+    keywords:
+      - box office
+      - movie tickets
+      - film revenue
+      - ticket sales
+      - movie ratings
+      - blockbuster movies
+      - movie franchises
+      - cinema attendance
+    soWhat: Box office trends indicate the commercial success of movies and the overall health of the film industry.
+  - id: movieawards
+    name: Movie Awards
+    keywords:
+      - Oscars
+      - Golden Globes
+      - BAFTAs
+      - film awards
+      - movie nominations
+      - award ceremonies
+      - red carpet
+    soWhat: Movie awards recognize excellence in filmmaking and can impact a movie's popularity and credibility.
+  - id: filmfestivals
+    name: Film Festivals
+    keywords:
+      - Sundance Film Festival
+      - Cannes Film Festival
+      - Toronto Film Festival
+      - film festivals
+      - movie premieres
+      - independent films
+    soWhat: Film festivals showcase new and emerging talent, and can launch the careers of filmmakers and actors.
+  - id: moviestreaming
+    name: Movie Streaming
+    keywords:
+      - Netflix
+      - Amazon Prime
+      - Hulu
+      - movie streaming
+      - online movies
+      - streaming services
+    soWhat: The rise of movie streaming is changing the way people consume films and impacting the traditional movie industry.
+  - id: specialeffects
+    name: Special Effects
+    keywords:
+      - visual effects
+      - VFX
+      - CGI
+      - animation
+      - special effects
+      - movie magic
+    soWhat: Advances in special effects are enabling the creation of more realistic and immersive movie experiences.
+  - id: moviemarketing
+    name: Movie Marketing
+    keywords:
+      - movie trailers
+      - film marketing
+      - movie posters
+      - advertising campaigns
+      - promotional strategies
+      - movie branding
+      - trailer release
+      - teaser trailer
+      - poster reveal
+      - marketing campaign
+      - promotional event
+      - viral trailer
+      - marketing blitz
+      - campaign launch
+      - trailer debut
+      - poster campaign
+      - marketing push
+      - promotional tour
+      - trailer drop
+      - marketing strategy
+    soWhat: Effective movie marketing can make or break a film's success, and understanding marketing strategies can help to appreciate the business side of the industry.
+  - id: filmhistory
+    name: Film History
+    keywords:
+      - classic movies
+      - old films
+      - movie history
+      - film preservation
+      - restoration
+      - film archives
+      - historical films
+      - vintage cinema
+      - film heritage
+      - classic cinema
+      - film legacy
+      - historical cinema
+      - cinema history
+      - film classics
+      - archival footage
+      - film restoration
+      - historical footage
+      - vintage films
+      - cinema heritage
+      - film retrospectives
+    soWhat: Learning about film history provides context and appreciation for the evolution of the movie industry and its cultural significance.
+storyTypes:
+  - name: Release
+    weight: 3
+    keywords:
+      - new movie
+      - now playing
+      - in theaters
+  - name: Awards
+    weight: 3
+    keywords:
+      - Oscar
+      - Golden Globe
+      - award nomination
+  - name: Production
+    weight: 2
+    keywords:
+      - filming starts
+      - production begins
+      - casting news
+  - name: Review
+    weight: 2
+    keywords:
+      - movie review
+      - critic score
+      - audience rating
+  - name: Trend
+    weight: 1
+    keywords:
+      - box office trend
+      - industry shift
+      - market analysis
+defaultType:
+  name: News
+  weight: 1
+noise:
+  keywords:
+    - opinion piece
+    - editorial
+    - interview
+    - behind the scenes
+    - bts
+    - trivia
+    - fun facts
+collect:
+  lookbackDays: 3
+curate:
+  ideas: false
+brief:
+  title: Today in the Movie Industry
+  stories: 5
+learn:
+  goal: I'm new to it. I want to understand the basics.
+  level: beginner
+  modules: 8
+ask:
+  intro: Film Brief is a personal news desk for curious newcomers who want to understand the movie industry. It helps readers learn the basics of how movies get made, released, and talked about, starting from zero knowledge.
+  rules:
+    - Explain every term the first time it appears and keep language plain and simple.
+    - "Focus on the requested themes: production, box office, awards, festivals, streaming, effects, marketing, and film history."
+    - Cite only news sites, expert analysis, newsletters, or YouTube explainers; never blogs or unverified social posts.
+    - When a studio, director, actor, movie, or genre is mentioned, add one short follow-up fact so newcomers can connect the dots.
+  examples:
+    cite: "[Variety] or [The Hollywood Reporter]"
+    query: "'summer box office' or 'Oscar campaign timeline'"
+    company: "'Warner Bros.'"
+    paper: "'How VFX budgets are calculated' or 'Streaming window economics'"
+  modes:
+    - id: learn
+      label: Teach me
+      instruction: Explain the basics of the movie industry in plain language, using simple examples and avoiding jargon.
+      suggest:
+        - What is a movie studio and what does it do?
+        - How does a film get made from idea to screen?
+        - What are the main jobs on a movie set?
+    - id: news
+      label: Latest news
+      instruction: Summarize the most important recent movie-industry stories in plain language, focusing on what changed and why it matters.
+      suggest:
+        - What big box-office records happened this month?
+        - Which new streaming deals were just announced?
+        - Any major movie release date changes?
+    - id: advise
+      label: Advice
+      instruction: Give practical, beginner-friendly tips on how to follow or understand the movie industry better.
+      suggest:
+        - How can I track box-office numbers each weekend?
+        - What free newsletters should a newcomer subscribe to?
+        - Which YouTube channels explain movie marketing simply?
+    - id: company
+      label: Deep dive
+      instruction: Pick one studio, director, actor, movie or genre and explain how it works or why it matters, using simple terms.
+      suggest:
+        - Tell me about Pixar in plain English
+        - What makes Christopher Nolan’s movies different?
+        - Why is Marvel considered a genre of its own?
+    - id: compare
+      label: Compare
+      instruction: Compare two movie-industry items side-by-side so a beginner can see the key differences.
+      suggest:
+        - "Theater vs. streaming release: what’s the difference for viewers?"
+        - Compare big-studio movies with independent films
+        - How do superhero blockbusters differ from Oscar dramas?
+    - id: history
+      label: Film history
+      instruction: Explain key moments or eras in movie history in simple language so newcomers understand their impact today.
+      suggest:
+        - How did the studio system of the 1930s shape today’s Hollywood?
+        - What changed when streaming arrived?
+        - Why did practical effects give way to CGI?
+    - id: awards
+      label: Awards & festivals
+      instruction: Explain how film awards and festivals work, why they matter, and how newcomers can follow them.
+      suggest:
+        - What happens at the Oscars in simple steps?
+        - Why do some movies skip theaters and go straight to festivals?
+        - How do awards affect a film’s box-office chances?

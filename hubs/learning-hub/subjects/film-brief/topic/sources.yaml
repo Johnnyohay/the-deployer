@@ -1,0 +1,54 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: Deadline
+    url: https://deadline.com/feed/
+    tier: news
+  - name: The Wrap
+    url: https://www.thewrap.com/feed/
+    tier: news
+  - name: IndieWire
+    url: https://www.indiewire.com/feed/
+    tier: news
+  - name: Box Office Mojo
+    googleNews: site:boxofficemojo.com ("film production" OR "box office" OR Oscars OR "Sundance Film Festival" OR Netflix OR "visual effects")
+    tier: primary
+    lang: en-US
+  - name: Screen International
+    googleNews: site:screendaily.com ("film production" OR "box office" OR Oscars OR "Sundance Film Festival" OR Netflix OR "visual effects")
+    tier: news
+    lang: en-US
+  - name: "Google News: Movie Production"
+    googleNews: '"film production" OR "movie studios" OR cinematography OR screenplay OR filmmaking'
+    tier: news
+    lang: en-US
+  - name: "Google News: Box Office Trends"
+    googleNews: '"box office" OR "movie tickets" OR "film revenue" OR "ticket sales" OR "movie ratings"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Movie Awards"
+    googleNews: Oscars OR "Golden Globes" OR BAFTAs OR "film awards" OR "movie nominations"
+    tier: news
+    lang: en-US
+  - name: "Google News: Film Festivals"
+    googleNews: '"Sundance Film Festival" OR "Cannes Film Festival" OR "Toronto Film Festival" OR "film festivals" OR "movie premieres"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Movie Streaming"
+    googleNews: Netflix OR "Amazon Prime" OR Hulu OR "movie streaming" OR "online movies"
+    tier: news
+    lang: en-US
+  - name: "Google News: Special Effects"
+    googleNews: '"visual effects" OR VFX OR CGI OR animation OR "special effects"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Movie Marketing"
+    googleNews: '"movie trailers" OR "film marketing" OR "movie posters" OR "advertising campaigns" OR "promotional strategies"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Film History"
+    googleNews: '"classic movies" OR "old films" OR "movie history" OR "film preservation" OR restoration'
+    tier: news
+    lang: en-US
