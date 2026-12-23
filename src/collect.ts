@@ -153,7 +153,7 @@ const priorStories = desk.updates.filter((u) => u.d < today && u.d >= new Date(D
 const deduped = dedupeEvents(added, priorStories);
 for (const row of deduped.dropped) console.log(`Deduped: ${row.item.title} — ${row.because}`);
 // The AI drops stories that only share a word with the subject (Orion the school vs Orion the spacecraft).
-const off = await offTopic(deduped.kept.map((u) => ({ id: u.id, title: u.title, body: u.body })), { domain: topic.domain, audience: topic.audience });
+const off = await offTopic(deduped.kept.map((u) => ({ id: u.id, title: u.title, body: u.body })), { domain: topic.domain, audience: topic.audience, themes: R.sectors.map((x) => x.name) });
 for (const u of deduped.kept) if (off.has(u.id)) console.log(`Off-topic, dropped: ${u.title}`);
 const kept = deduped.kept.filter((u) => !off.has(u.id));
 const keptFresh = kept.map((u) => fresh.find((f) => f.id === u.id)!).filter(Boolean);

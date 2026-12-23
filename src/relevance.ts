@@ -18,35 +18,41 @@ export function isSchoolSports(title: string, source = "", domain = ""): boolean
   return SCHOOL_SPORTS.test(title) || SCHOOL_SOURCES.test(source.trim());
 }
 
-const OffTopic = z.object({
-  off: z.array(z.string()).describe("ids of the stories that are clearly NOT about the subject"),
+const Verdicts = z.object({
+  verdicts: z.array(z.object({
+    id: z.string(),
+    about: z.enum(["yes", "no", "unsure"]).describe("yes: the story is about the subject or one of its themes; no: it only shares a word with it (a school team, a person, a place, a film, a product or a common word); unsure: can't tell"),
+  })).describe("one verdict for every story, in the order given"),
 });
 
 /** The ids of stories the AI judges clearly off-topic (an empty set when unsure, slow or down). */
 export async function offTopic(
   items: { id: string; title: string; body?: string }[],
-  subject: { domain: string; audience?: string },
-  ms = 12_000,
+  subject: { domain: string; audience?: string; themes?: string[] },
+  ms = 15_000,
 ): Promise<Set<string>> {
   if (!items.length || (!process.env.XAI_API_KEY && !process.env.GROQ_API_KEY)) return new Set();
   const out = new Set<string>();
-  // Batches of 80 headlines, asked at once.
+  // Short numeric ids and batches of 40: the AI judges each story, and can't mix up ids.
   const batches: (typeof items)[] = [];
-  for (let i = 0; i < items.length; i += 80) batches.push(items.slice(i, i + 80));
+  for (let i = 0; i < items.length; i += 40) batches.push(items.slice(i, i + 40));
   const timeout = new Promise<null>((ok) => setTimeout(() => ok(null), ms).unref());
-  const answers = await Promise.all(batches.map((b) => Promise.race([
-    askJson(OffTopic, {
-      tier: "fast",
-      retries: 1,
-      temperature: 0,
-      system: `You keep a news desk on "${subject.domain}"${subject.audience ? ` (for ${subject.audience})` : ""} on topic. Keyword search brings in stories where a word only looks related: a sports team, a person, a place, a product or a film that shares a name with something in the subject. List the ids of the stories that are clearly NOT about the subject. When a story could be about the subject, leave it out of the list.`,
-      user: JSON.stringify(b.map((x) => ({ id: x.id, title: x.title, text: (x.body ?? "").slice(0, 160) }))),
-    }).catch(() => null),
-    timeout,
-  ])));
-  const known = new Set(items.map((x) => x.id));
-  for (const a of answers) for (const id of a?.off ?? []) if (known.has(id)) out.add(id);
-  // A check gone wrong would empty the desk: if it flags most of a batch, trust none of it.
-  if (out.size > items.length * 0.6) return new Set();
+  const themes = subject.themes?.length ? ` Its themes: ${subject.themes.join("; ")}. Any story on one of these themes is about the subject.` : "";
+  await Promise.all(batches.map(async (b) => {
+    const a = await Promise.race([
+      askJson(Verdicts, {
+        tier: "fast", retries: 1, temperature: 0,
+        system: `You check whether news stories belong on a news desk about "${subject.domain}".${themes} Keyword search sometimes brings in a story that only shares a word with the subject: a sports team, a person, a place, a film, a product, or an ordinary word used in another sense. Judge every story. Answer "no" only when the story is clearly about something else; otherwise "yes" or "unsure".`,
+        user: JSON.stringify(b.map((x, n) => ({ id: String(n), title: x.title, text: (x.body ?? "").slice(0, 160) }))),
+      }).catch(() => null),
+      timeout,
+    ]);
+    const v = a?.verdicts ?? [];
+    if (v.length !== b.length) return; // an answer that skipped stories isn't trusted
+    const no = v.filter((x) => x.about === "no");
+    // A check that throws out a big share of a batch has misread the subject: trust none of it.
+    if (no.length > Math.max(3, b.length * 0.25)) { console.warn(`    on-topic check ignored for a batch: it flagged ${no.length} of ${b.length}`); return; }
+    for (const x of no) { const item = b[Number(x.id)]; if (item) out.add(item.id); }
+  }));
   return out;
 }

@@ -6,6 +6,10 @@ on:
       hub:
         description: Which hub (its folder in hubs/)
         default: learning-hub
+      dry:
+        description: Only list what would be removed
+        type: boolean
+        default: true
 permissions:
   contents: write
   actions: write
@@ -23,8 +27,9 @@ jobs:
           groq-key: ${{ secrets.GROQ_API_KEY }}
           xai-key: ${{ secrets.XAI_API_KEY }}
       - name: Clean each subject
-        run: for d in subjects/*/; do [ -f "$d/topic/topic.yaml" ] || continue; echo "== $d"; deployer clean --pack "$d" || echo "::warning::$d failed"; done
+        run: for d in subjects/*/; do [ -f "$d/topic/topic.yaml" ] || continue; echo "== $d"; deployer clean --pack "$d" ${{ inputs.dry && '--dry' || '' }} || echo "::warning::$d failed"; done
       - name: Save and publish
+        if: ${{ !inputs.dry }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
