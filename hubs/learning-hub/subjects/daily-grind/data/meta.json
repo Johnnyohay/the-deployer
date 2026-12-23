@@ -12,5 +12,43 @@
         "flag": "stale: newest item 2026-12-18 is more than 2 days old"
       }
     ]
-  }
+  },
+  "headline": "Specialty coffee chains and roasters are rapidly expanding into new markets while coffee prices continue their upward trajectory.",
+  "forces": [
+    {
+      "t": "Specialty Coffee Expansion",
+      "b": "Third Wave Coffee opened three cafés in Surat, expanding to its 30th market, while abcoffee reached its 111th outlet in Mumbai. Coffeed is bringing its specialty concept to Mississauga and Mocha Melt Cafe opened in Philadelphia's Old City.",
+      "s": [
+        "specialtycoffee",
+        "cafechains"
+      ]
+    },
+    {
+      "t": "Coffee Price Momentum",
+      "b": "Coffee price predictions show upward momentum persisting as buyers dominate and resistance limits gains. Weekly coffee prices in Kenya continue to be tracked amid this sustained upward trend.",
+      "s": [
+        "coffeeprices"
+      ]
+    },
+    {
+      "t": "Human-Wildlife Conflict in Plantations",
+      "b": "Elephant attacks killed four coffee plantation workers in Karnataka's Kodagu region and injured two others. A Sumatran elephant calf was also found dead in a Central Aceh coffee plantation, highlighting growing conflicts between wildlife and coffee farming.",
+      "s": [
+        "coffeegrowers",
+        "sustainablecoffee"
+      ]
+    },
+    {
+      "t": "Growing Coffee Culture Markets",
+      "b": "China's budding coffee culture is propelling Starbucks and attracting rivals, while Saudi coffee culture moves home with dedicated brewing corners. North Texas and Vietnam are also seeing thriving coffee culture developments.",
+      "s": [
+        "coffeeculture",
+        "cafechains"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-23T17:31:55.199Z",
+  "ideasAt": "2026-12-23T17:31:58.180Z",
+  "glossaryAt": "2026-12-23T17:32:07.763Z",
+  "curatedAt": "2026-12-23T17:32:37.837Z"
 }
