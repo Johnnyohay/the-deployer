@@ -519,3 +519,6 @@ It refreshes every morning on its own. To change anything, ask for it in plain w
   await writeFile("setup-report.md", report);
   console.log(`\n${report}`);
 }
+
+// Done: exit now. A source check that never answered (a slow site) must not hold the run open.
+process.exit(process.exitCode ?? 0);

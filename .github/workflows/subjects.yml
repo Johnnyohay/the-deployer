@@ -263,7 +263,7 @@ jobs:
         continue-on-error: true
         uses: actions/deploy-pages@v4
       - if: steps.d1.outcome == 'failure'
-        run: sleep 8
+        run: sleep 4
       - id: d2
         if: steps.d1.outcome == 'failure'
         continue-on-error: true

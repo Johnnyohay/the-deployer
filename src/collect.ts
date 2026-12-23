@@ -244,3 +244,6 @@ desk.meta = {
 await saveDaily(desk, brief);
 await buildApi(desk);
 console.log(brief ? `Wrote the ${today} brief with ${brief.stories.length} stories.` : "Brief for today already exists or nothing new; kept it.");
+
+// Done: exit now, so a feed that never answered can't hold the run open.
+process.exit(process.exitCode ?? 0);
