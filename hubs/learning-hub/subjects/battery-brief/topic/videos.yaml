@@ -1,14 +1,10 @@
 # YouTube channels for the Watch tab (topic = a theme id)
-# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
-# A mistake here stops the build with a message naming the line, so the site never breaks.
+# Chosen on the hub page; change them there.
 
 keepDays: 60
 maxVideos: 400
+match: {}
 channels:
   - name: Just Have a Think
     id: UCRBwLPbXGsI2cJe9W1zfSjQ
     topic: batterychemistry
-  - name: Fully Charged Show
-    id: UCzz4CoEgSgWNs9ZAvRMhW2A
-    topic: batterychemistry
-match: {}

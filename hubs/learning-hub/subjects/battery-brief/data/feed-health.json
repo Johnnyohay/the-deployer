@@ -1,31 +1,6 @@
 {
-  "updatedAt": "2026-12-23T14:19:37.173Z",
+  "updatedAt": "2026-12-23T14:21:04.237Z",
   "feeds": {
-    "Google News: Battery cost": {
-      "url": "https://news.google.com/rss/search?q=%22pack%20price%22%20OR%20%24%2FkWh%20OR%20%22cell%20price%22%20OR%20ASP%20OR%20%22cost%20per%20kWh%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-23",
-          "fetched": 0,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0
-        }
-      ]
-    },
-    "Bloomberg": {
-      "url": "https://news.google.com/rss/search?q=site%3Abloomberg.com%20(LFP%20OR%20%22nickel%20sulfate%22%20OR%20graphite%20OR%20%22lithium%20carbonate%22%20OR%20gigafactory%20OR%20%22EV%20sales%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-23",
-          "fetched": 21,
-          "inWindow": 21,
-          "added": 1,
-          "duplicates": 0,
-          "newest": "2026-12-23"
-        }
-      ]
-    },
     "U.S. Department of Energy": {
       "url": "https://www.energy.gov/rss",
       "runs": [
@@ -33,22 +8,9 @@
           "date": "2026-12-23",
           "fetched": 10,
           "inWindow": 7,
-          "added": 1,
-          "duplicates": 0,
+          "added": 0,
+          "duplicates": 1,
           "newest": "2026-12-21"
-        }
-      ]
-    },
-    "Google News: Cathode materials": {
-      "url": "https://news.google.com/rss/search?q=%22nickel%20sulfate%22%20OR%20%22cobalt%20sulfate%22%20OR%20%22manganese%20sulfate%22%20OR%20precursor%20OR%20pCAM%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-23",
-          "fetched": 60,
-          "inWindow": 60,
-          "added": 2,
-          "duplicates": 0,
-          "newest": "2026-12-23"
         }
       ]
     },
@@ -59,111 +21,7 @@
           "date": "2026-12-23",
           "fetched": 20,
           "inWindow": 20,
-          "added": 1,
-          "duplicates": 0,
-          "newest": "2026-12-23"
-        }
-      ]
-    },
-    "Google News: Lithium supply": {
-      "url": "https://news.google.com/rss/search?q=%22lithium%20carbonate%22%20OR%20%22lithium%20hydroxide%22%20OR%20spodumene%20OR%20brine%20OR%20DLE%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-23",
-          "fetched": 83,
-          "inWindow": 83,
-          "added": 10,
-          "duplicates": 1,
-          "newest": "2026-12-23"
-        }
-      ]
-    },
-    "Google News: Recycling & second life": {
-      "url": "https://news.google.com/rss/search?q=%22battery%20recycling%22%20OR%20%22black%20mass%22%20OR%20hydrometallurgy%20OR%20second-life%20OR%20B2U%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-23",
-          "fetched": 88,
-          "inWindow": 88,
-          "added": 16,
-          "duplicates": 1,
-          "newest": "2026-12-23"
-        }
-      ]
-    },
-    "Google News: Anode materials": {
-      "url": "https://news.google.com/rss/search?q=graphite%20OR%20%22synthetic%20graphite%22%20OR%20%22natural%20graphite%22%20OR%20%22silicon%20anode%22%20OR%20%22anode%20active%20material%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-23",
-          "fetched": 100,
-          "inWindow": 100,
-          "added": 88,
-          "duplicates": 4,
-          "newest": "2026-12-23"
-        }
-      ]
-    },
-    "Reuters": {
-      "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(LFP%20OR%20%22nickel%20sulfate%22%20OR%20graphite%20OR%20%22lithium%20carbonate%22%20OR%20gigafactory%20OR%20%22EV%20sales%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-23",
-          "fetched": 100,
-          "inWindow": 100,
-          "added": 3,
-          "duplicates": 0,
-          "newest": "2026-12-23"
-        }
-      ]
-    },
-    "Google News: Policy & trade": {
-      "url": "https://news.google.com/rss/search?q=IRA%20OR%20%22EU%20Battery%20Regulation%22%20OR%20tariff%20OR%20%22local%20content%22%20OR%20%22critical%20minerals%20list%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-23",
-          "fetched": 100,
-          "inWindow": 100,
           "added": 0,
-          "duplicates": 0,
-          "newest": "2026-12-23"
-        }
-      ]
-    },
-    "Google News: Cell manufacturing": {
-      "url": "https://news.google.com/rss/search?q=gigafactory%20OR%20%22cell%20plant%22%20OR%20CATL%20OR%20BYD%20OR%20%22LG%20Energy%20Solution%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-23",
-          "fetched": 100,
-          "inWindow": 100,
-          "added": 9,
-          "duplicates": 1,
-          "newest": "2026-12-23"
-        }
-      ]
-    },
-    "Google News: EV demand": {
-      "url": "https://news.google.com/rss/search?q=%22EV%20sales%22%20OR%20BEV%20OR%20PHEV%20OR%20%22EV%20registrations%22%20OR%20Tesla%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-23",
-          "fetched": 100,
-          "inWindow": 100,
-          "added": 0,
-          "duplicates": 2,
-          "newest": "2026-12-23"
-        }
-      ]
-    },
-    "Google News: Battery chemistry": {
-      "url": "https://news.google.com/rss/search?q=LFP%20OR%20NMC%20OR%20NCA%20OR%20LMFP%20OR%20sodium-ion%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-23",
-          "fetched": 100,
-          "inWindow": 100,
-          "added": 45,
           "duplicates": 1,
           "newest": "2026-12-23"
         }
@@ -176,8 +34,8 @@
           "date": "2026-12-23",
           "fetched": 30,
           "inWindow": 30,
-          "added": 2,
-          "duplicates": 0,
+          "added": 0,
+          "duplicates": 2,
           "newest": "2026-12-23"
         }
       ]
