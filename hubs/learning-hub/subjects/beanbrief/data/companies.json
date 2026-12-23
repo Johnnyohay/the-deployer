@@ -1,0 +1,166 @@
+[
+  {
+    "id": "brazil",
+    "name": "Brazil",
+    "kind": "origin",
+    "type": "Origin",
+    "sectors": [
+      "coffeeprices",
+      "coffeegrowers"
+    ],
+    "about": "World’s largest arabica producer whose weather and harvest forecasts move global futures prices.",
+    "aliases": [
+      "BR"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "vietnam",
+    "name": "Vietnam",
+    "kind": "origin",
+    "type": "Origin",
+    "sectors": [
+      "coffeeprices",
+      "coffeegrowers"
+    ],
+    "about": "Top robusta exporter; dry-season rainfall swings often trigger sharp price spikes.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "colombia",
+    "name": "Colombia",
+    "kind": "origin",
+    "type": "Origin",
+    "sectors": [
+      "coffeeprices",
+      "coffeegrowers",
+      "specialtycoffee"
+    ],
+    "about": "Key mild-arabica supplier whose FNC weekly purchase prices serve as a benchmark for specialty buyers.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "starbucks",
+    "name": "Starbucks",
+    "kind": "chain",
+    "type": "Chain",
+    "sectors": [
+      "cafechains",
+      "coffeeroasters"
+    ],
+    "about": "Global chain whose annual volume purchases and pricing disclosures give early cues on wholesale cost trends.",
+    "aliases": [
+      "SBUX"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "nestl-nespresso",
+    "name": "Nestlé / Nespresso",
+    "kind": "chain",
+    "type": "Chain",
+    "sectors": [
+      "cafechains",
+      "specialtycoffee",
+      "coffeesustainability"
+    ],
+    "about": "Major buyer of both commodity and AAA-grade beans; sustainability premiums affect farmgate prices.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "costa-coffee",
+    "name": "Costa Coffee",
+    "kind": "chain",
+    "type": "Chain",
+    "sectors": [
+      "cafechains"
+    ],
+    "about": "UK/Europe operator whose sourcing contracts and hedging moves can foreshadow retail price adjustments.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "cooxup",
+    "name": "Cooxupé",
+    "kind": "grower",
+    "type": "Grower",
+    "sectors": [
+      "coffeegrowers",
+      "coffeeprices"
+    ],
+    "about": "Brazil’s largest cooperative; weekly export registrations provide real-time supply signals.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "daterra",
+    "name": "Daterra",
+    "kind": "grower",
+    "type": "Grower",
+    "sectors": [
+      "coffeegrowers",
+      "specialtycoffee",
+      "coffeesustainability"
+    ],
+    "about": "Large Brazilian estate known for traceable lots whose forward-sales data influences specialty differentials.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "finca-el-injerto",
+    "name": "Finca El Injerto",
+    "kind": "grower",
+    "type": "Grower",
+    "sectors": [
+      "coffeegrowers",
+      "specialtycoffee"
+    ],
+    "about": "Guatemalan farm whose Cup of Excellence wins move Central-American micro-lot prices.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "arabica-futures-arabica-c",
+    "name": "Arabica futures (Arabica 'C')",
+    "kind": "variety",
+    "type": "Variety",
+    "sectors": [
+      "coffeeprices"
+    ],
+    "about": "ICE-traded benchmark whose open interest and COT reports give the earliest macro price signals.",
+    "aliases": [
+      "KC futures"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "robusta-futures",
+    "name": "Robusta futures",
+    "kind": "variety",
+    "type": "Variety",
+    "sectors": [
+      "coffeeprices"
+    ],
+    "about": "London-traded contract reflecting Vietnamese and West-African supply swings.",
+    "aliases": [
+      "RC futures"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "geisha-gesha",
+    "name": "Geisha / Gesha",
+    "kind": "variety",
+    "type": "Variety",
+    "sectors": [
+      "specialtycoffee",
+      "coffeeprices"
+    ],
+    "about": "Ultra-premium panama-origin cultivar whose auction prices set the ceiling for high-end green coffee.",
+    "aliases": [],
+    "latest": ""
+  }
+]

@@ -1,0 +1,176 @@
+{
+  "updatedAt": "2026-12-23T16:05:38.840Z",
+  "feeds": {
+    "Perfect Daily Grind": {
+      "url": "https://news.google.com/rss/search?q=site%3Aperfectdailygrind.com%20(%22coffee%20futures%22%20OR%20%22coffee%20growers%22%20OR%20Starbucks%20OR%20%22specialty%20coffee%22%20OR%20%22coffee%20roasters%22%20OR%20%22espresso%20machine%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 4,
+          "inWindow": 4,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Coffee Sustainability": {
+      "url": "https://news.google.com/rss/search?q=%22coffee%20sustainability%22%20OR%20%22shade-grown%20coffee%22%20OR%20%22organic%20coffee%22%20OR%20%22rainforest%20alliance%20coffee%22%20OR%20%22fairtrade%20coffee%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 7,
+          "inWindow": 7,
+          "added": 0,
+          "duplicates": 1,
+          "newest": "2026-12-21"
+        }
+      ]
+    },
+    "Google News: Coffee Regulation": {
+      "url": "https://news.google.com/rss/search?q=%22coffee%20tariffs%22%20OR%20%22coffee%20import%20duty%22%20OR%20%22coffee%20export%20quota%22%20OR%20%22coffee%20regulation%22%20OR%20%22coffee%20standards%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 1,
+          "inWindow": 1,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-22"
+        }
+      ]
+    },
+    "Reuters Commodities": {
+      "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(%22coffee%20futures%22%20OR%20%22coffee%20growers%22%20OR%20Starbucks%20OR%20%22specialty%20coffee%22%20OR%20%22coffee%20roasters%22%20OR%20%22espresso%20machine%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 22,
+          "inWindow": 18,
+          "added": 2,
+          "duplicates": 1,
+          "newest": "2026-12-22"
+        }
+      ]
+    },
+    "Bloomberg Green": {
+      "url": "https://news.google.com/rss/search?q=site%3Abloomberg.com%20(%22coffee%20futures%22%20OR%20%22coffee%20growers%22%20OR%20Starbucks%20OR%20%22specialty%20coffee%22%20OR%20%22coffee%20roasters%22%20OR%20%22espresso%20machine%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 21,
+          "inWindow": 19,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Specialty Coffee": {
+      "url": "https://news.google.com/rss/search?q=%22specialty%20coffee%22%20OR%20%22third%20wave%20coffee%22%20OR%20%22single%20origin%22%20OR%20%22cupping%20score%22%20OR%20%22SCA%20score%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 30,
+          "inWindow": 30,
+          "added": 19,
+          "duplicates": 2,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Coffee Roasters": {
+      "url": "https://news.google.com/rss/search?q=%22coffee%20roasters%22%20OR%20%22roasting%20facility%22%20OR%20%22roast%20profile%22%20OR%20%22batch%20roaster%22%20OR%20roastery%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 53,
+          "inWindow": 53,
+          "added": 10,
+          "duplicates": 6,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Coffee Growers": {
+      "url": "https://news.google.com/rss/search?q=%22coffee%20growers%22%20OR%20%22coffee%20farmers%22%20OR%20%22coffee%20cooperatives%22%20OR%20%22coffee%20plantations%22%20OR%20%22coffee%20estates%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 44,
+          "inWindow": 44,
+          "added": 15,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Coffee Equipment": {
+      "url": "https://news.google.com/rss/search?q=%22espresso%20machine%22%20OR%20%22coffee%20grinder%22%20OR%20pour-over%20OR%20%22French%20press%22%20OR%20%22moka%20pot%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 59,
+          "inWindow": 59,
+          "added": 29,
+          "duplicates": 14,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Coffee Prices": {
+      "url": "https://news.google.com/rss/search?q=%22coffee%20futures%22%20OR%20%22arabica%20futures%22%20OR%20%22robusta%20futures%22%20OR%20%22coffee%20price%22%20OR%20%22coffee%20prices%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 76,
+          "inWindow": 76,
+          "added": 65,
+          "duplicates": 1,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Cafe Chains": {
+      "url": "https://news.google.com/rss/search?q=Starbucks%20OR%20%22Costa%20Coffee%22%20OR%20%22Peet's%20Coffee%22%20OR%20%22Tim%20Hortons%22%20OR%20Dunkin'%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 56,
+          "duplicates": 1,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Sprudge": {
+      "url": "https://sprudge.com/feed",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 10,
+          "inWindow": 6,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-20"
+        }
+      ],
+      "stale": true,
+      "flag": "stale: newest item 2026-12-20 is more than 2 days old"
+    },
+    "Daily Coffee News by Roast Magazine": {
+      "url": "https://dailycoffeenews.com/feed/",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 3,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "createdAt": "2026-12-23T16:05:37.555Z",
+  "request": "### What do you want to follow and learn about?\n\ncoffee: coffee prices, growers and cafe chains\n\n### Who is it for, and what do you want from it?\n\n_No response_\n\n### What do you want to be able to do, and where are you starting from?\n\n_No response_\n\n### A name for this subject\n\n_No response_\n\n### Sources you already read or trust\n\nPrefer: news sites, expert analysis and newsletters, youtube explainers. Write it plain and simple.\n\n### YouTube channels you like\n\n_No response_",
+  "collectedAt": "2026-12-23T16:05:38.840Z",
+  "week": "174 stories since 2026-12-09, led by cafe chains (55), coffee prices (53), coffee equipment (23).",
+  "weekAsOf": "2026-12-23",
+  "feedHealth": {
+    "checkedAt": "2026-12-23T16:05:38.840Z",
+    "flags": [
+      {
+        "name": "Sprudge",
+        "flag": "stale: newest item 2026-12-20 is more than 2 days old"
+      }
+    ]
+  }
+}

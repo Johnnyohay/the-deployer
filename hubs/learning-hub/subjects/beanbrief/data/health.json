@@ -1,0 +1,83 @@
+{
+ "checkedAt": "2026-12-23T16:05:38.840Z",
+ "feeds": [
+  {
+   "name": "Sprudge",
+   "url": "https://sprudge.com/feed",
+   "items": 10,
+   "recent": 6
+  },
+  {
+   "name": "Daily Coffee News by Roast Magazine",
+   "url": "https://dailycoffeenews.com/feed/",
+   "items": 10,
+   "recent": 10
+  },
+  {
+   "name": "Reuters Commodities",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(%22coffee%20futures%22%20OR%20%22coffee%20growers%22%20OR%20Starbucks%20OR%20%22specialty%20coffee%22%20OR%20%22coffee%20roasters%22%20OR%20%22espresso%20machine%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 22,
+   "recent": 18
+  },
+  {
+   "name": "Bloomberg Green",
+   "url": "https://news.google.com/rss/search?q=site%3Abloomberg.com%20(%22coffee%20futures%22%20OR%20%22coffee%20growers%22%20OR%20Starbucks%20OR%20%22specialty%20coffee%22%20OR%20%22coffee%20roasters%22%20OR%20%22espresso%20machine%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 21,
+   "recent": 19
+  },
+  {
+   "name": "Perfect Daily Grind",
+   "url": "https://news.google.com/rss/search?q=site%3Aperfectdailygrind.com%20(%22coffee%20futures%22%20OR%20%22coffee%20growers%22%20OR%20Starbucks%20OR%20%22specialty%20coffee%22%20OR%20%22coffee%20roasters%22%20OR%20%22espresso%20machine%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 4,
+   "recent": 4
+  },
+  {
+   "name": "Google News: Coffee Prices",
+   "url": "https://news.google.com/rss/search?q=%22coffee%20futures%22%20OR%20%22arabica%20futures%22%20OR%20%22robusta%20futures%22%20OR%20%22coffee%20price%22%20OR%20%22coffee%20prices%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 76,
+   "recent": 76
+  },
+  {
+   "name": "Google News: Coffee Growers",
+   "url": "https://news.google.com/rss/search?q=%22coffee%20growers%22%20OR%20%22coffee%20farmers%22%20OR%20%22coffee%20cooperatives%22%20OR%20%22coffee%20plantations%22%20OR%20%22coffee%20estates%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 44,
+   "recent": 44
+  },
+  {
+   "name": "Google News: Cafe Chains",
+   "url": "https://news.google.com/rss/search?q=Starbucks%20OR%20%22Costa%20Coffee%22%20OR%20%22Peet's%20Coffee%22%20OR%20%22Tim%20Hortons%22%20OR%20Dunkin'%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Specialty Coffee",
+   "url": "https://news.google.com/rss/search?q=%22specialty%20coffee%22%20OR%20%22third%20wave%20coffee%22%20OR%20%22single%20origin%22%20OR%20%22cupping%20score%22%20OR%20%22SCA%20score%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 30,
+   "recent": 30
+  },
+  {
+   "name": "Google News: Coffee Roasters",
+   "url": "https://news.google.com/rss/search?q=%22coffee%20roasters%22%20OR%20%22roasting%20facility%22%20OR%20%22roast%20profile%22%20OR%20%22batch%20roaster%22%20OR%20roastery%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 53,
+   "recent": 53
+  },
+  {
+   "name": "Google News: Coffee Equipment",
+   "url": "https://news.google.com/rss/search?q=%22espresso%20machine%22%20OR%20%22coffee%20grinder%22%20OR%20pour-over%20OR%20%22French%20press%22%20OR%20%22moka%20pot%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 59,
+   "recent": 59
+  },
+  {
+   "name": "Google News: Coffee Sustainability",
+   "url": "https://news.google.com/rss/search?q=%22coffee%20sustainability%22%20OR%20%22shade-grown%20coffee%22%20OR%20%22organic%20coffee%22%20OR%20%22rainforest%20alliance%20coffee%22%20OR%20%22fairtrade%20coffee%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 7,
+   "recent": 7
+  },
+  {
+   "name": "Google News: Coffee Regulation",
+   "url": "https://news.google.com/rss/search?q=%22coffee%20tariffs%22%20OR%20%22coffee%20import%20duty%22%20OR%20%22coffee%20export%20quota%22%20OR%20%22coffee%20regulation%22%20OR%20%22coffee%20standards%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 1,
+   "recent": 1
+  }
+ ]
+}

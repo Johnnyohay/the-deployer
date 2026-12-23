@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-23",
+  "title": "Today in coffee prices, growers and cafe chains",
+  "big": "174 new stories. The new stories are led by cafe chains; the top five are about cafe chains, coffee equipment, coffee prices, coffee sustainability, specialty coffee.",
+  "stories": [
+    {
+      "tag": "Cafe Chains",
+      "h": "Beach Boulevard Starbucks property sells for $3.64 million",
+      "what": "Beach Boulevard Starbucks property sells for $3.64 million.",
+      "you": "Chain expansions, menu changes, and store counts shape where you can reliably get coffee.",
+      "ref": "u-20261222-beach-boulevard-starbucks-property-sells-for-3-64-"
+    },
+    {
+      "tag": "Coffee Prices",
+      "h": "Arabica Coffee Futures Open Interest Down 1,969 contracts, September 25",
+      "what": "Arabica Coffee Futures Open Interest Down 1,969 contracts, September 25.",
+      "you": "Price swings directly affect what you pay at the store and in cafes.",
+      "ref": "u-20261222-arabica-coffee-futures-open-interest-down-1-969-co"
+    },
+    {
+      "tag": "Coffee Equipment",
+      "h": "Ninja Luxe Café Premier deal: Save $100.99 on the 3-in-1 espresso machine",
+      "what": "Ninja Luxe Café Premier deal: Save $100.99 on the 3-in-1 espresso machine.",
+      "you": "Gear updates and reviews help you improve home brewing and choose worthwhile upgrades.",
+      "ref": "u-20261222-ninja-luxe-caf-premier-deal-save-100-99-on-the-3-i"
+    },
+    {
+      "tag": "Coffee Sustainability",
+      "h": "Sustainable Harvest Bringing Let’s Talk Coffee to Guatemala in 2027",
+      "what": "Seattle-based green coffee trading company Sustainable Harvest is bringing its long-running Let's Talk Coffee event to Antigua, Guatemala, in 2027. Taking place Oct. 14-16, the 21st edition of the invitation-only…",
+      "you": "Sustainability stories flag long-term supply risks and ethical sourcing choices.",
+      "ref": "u-20261217-sustainable-harvest-bringing-let-s-talk-coffee-to-"
+    },
+    {
+      "tag": "Specialty Coffee",
+      "h": "Third Wave Coffee Expands Its Premium Dessert Brand Third Rush Into Mumbai",
+      "what": "Third Wave Coffee Expands Its Premium Dessert Brand Third Rush Into Mumbai.",
+      "you": "Specialty trends signal new flavor profiles and premium pricing you may encounter.",
+      "ref": "u-20261216-third-wave-coffee-expands-its-premium-dessert-bran"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "",
+    "why": ""
+  },
+  "auto": true
+}
