@@ -1,0 +1,457 @@
+{
+ "builtAt": "2026-12-23T15:06:33.454Z",
+ "basis": "fb76e3992fd9",
+ "goal": "",
+ "level": "beginner",
+ "intro": "This eight-module path takes beginners from the physics of sunlight to the latest factory, policy and price movements that shape today’s solar market. Each module builds on the last, moving from first principles to current events so developers, investors and manufacturers can track prices, capacity and policy shifts with confidence.",
+ "modules": [
+  {
+   "id": "sunlight-to-electricity",
+   "title": "Sunlight to Electricity",
+   "level": "basics",
+   "goal": "Explain how photons create current inside a solar cell and name the main cell technologies.",
+   "themes": [
+    "panelmakers"
+   ],
+   "terms": [
+    "Panel Maker",
+    "Capacity Factor"
+   ],
+   "searches": [
+    "solar cell physics basics",
+    "crystalline silicon vs thin film"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "SEG Solar continues expansion with 4GW US HJT solar module factory",
+     "date": "2026-12-21",
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/seg-solar-continues-expansion-4gw-us-hjt-solar-module-factory/"
+    },
+    {
+     "kind": "story",
+     "title": "Recurrent Energy begins commercial operations at Arizona solar and BESS projects",
+     "date": "2026-12-18",
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/recurrent-energy-begins-commercial-operations-arizona-solar-bess-projects/"
+    },
+    {
+     "kind": "story",
+     "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
+     "date": "2026-12-18",
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/manufacturing-roundup-midsummer-solarmax-tongwei-mission-solar/"
+    },
+    {
+     "kind": "story",
+     "title": "India freezes fresh rooftop solar applications, solar panel makers' shares tumble",
+     "date": "2026-12-18",
+     "source": "Dailyhunt",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYkZOUkZBOU1PRmFRMThiMHJPNnR0UW96cXFHVTJPSGp1bW1qZk9kem52VnZVdFJQQmF2UUROZE9YV1R0U01xUm1uOGttMnViY2RrTmRMSkhuVlphWjlkUzExVEtaRUFGd3VaR0w0UWJvZ0JhRUhLVC01Z0dDeFdQOUdpMUJYMmpROWE5NkZzYmNWM2c5V2ttemtKM0U0VUpreUstWDdoR0dmLTd3R29KT1hvSlZoZ3F1VUZzMTU0MXpYYk1JbEJPaWx4UFVYb2dtYzVncThmVzZDcmhMUkVSU3NXZ2dLdVZ1ek5SMmt2bmxjNkVtZTBLV0ljYWJPQQ?oc=5"
+    }
+   ],
+   "lesson": "A solar cell turns sunlight into electricity.\n\nLight travels as photons. When a photon hits the cell, it knocks an electron loose. The cell’s built-in electric field pushes that electron toward metal contacts, creating direct current.\n\nPanel Makers build the finished modules that hold many cells. SEG Solar is one such maker; it is adding a 4 GW HJT module plant in the United States [PV Tech].\n\nCapacity Factor measures real output versus the plant’s maximum rating. A 100 MW plant that runs at 25 % Capacity Factor delivers 25 MW on average.\n\nThree main cell technologies are used today. Silicon wafer cells dominate. Thin-film cells use less material. Emerging tandem cells stack two layers to catch more light.\n\nRecent factory news shows the industry scaling these technologies. Tongwei and Mission Solar are releasing new modules, while Midsummer booked equipment for thin-film lines [PV Tech].\n\nPolicy can shift demand quickly. India’s freeze on new rooftop permits caused panel-maker share prices to fall [Dailyhunt]. Developers track such moves because they change project timelines and module orders.",
+   "check": [
+    {
+     "q": "What happens inside a solar cell when a photon arrives?",
+     "a": "The photon knocks an electron free; the cell’s electric field drives the electron to the contacts, producing direct current."
+    },
+    {
+     "q": "Define Capacity Factor using the 100 MW example from the lesson.",
+     "a": "Capacity Factor is the share of maximum output actually delivered; a 100 MW plant at 25 % Capacity Factor averages 25 MW."
+    },
+    {
+     "q": "Name the three cell technologies mentioned.",
+     "a": "Silicon wafer, thin-film, and tandem cells."
+    }
+   ],
+   "ask": [
+    "Which Panel Maker’s expansion would you track first for HJT supply?",
+    "How might India’s rooftop freeze affect U.S. Capacity Factors?",
+    "What data do you need to forecast a project’s Capacity Factor?"
+   ],
+   "writtenAt": "2026-12-23T15:06:39.431Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "from-cell-to-module",
+   "title": "From Cell to Module",
+   "level": "core",
+   "goal": "Describe how cells are packaged into modules and list the key cost and efficiency drivers.",
+   "themes": [
+    "panelmakers",
+    "moduleprices"
+   ],
+   "terms": [
+    "Module Price",
+    "Panel Maker"
+   ],
+   "searches": [
+    "solar module bill of materials",
+    "module efficiency roadmap"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "SEG Solar continues expansion with 4GW US HJT solar module factory",
+     "date": "2026-12-21",
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/seg-solar-continues-expansion-4gw-us-hjt-solar-module-factory/"
+    },
+    {
+     "kind": "story",
+     "title": "Solar panel prices hold steady as upstream costs soften and year end demand stays weak",
+     "date": "2026-12-20",
+     "source": "Green Building Africa",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZzFWZU5kbk9uNF9GUFJ1SUtXb1p1aUlJVk41czBDa2RCbFNwY0o5OFo0SmJIU0RrX3c2UUZVbWxjT25LWjlaNkliMmpiUkxNLTYxQWRGenc4Y19acFlJVFJMU2NXQUs1aGdGOVlUNi03a2VmVHpiT0sxZ0xvTjgzMkJtMlRLRkdBWmhldlZjWVpReUtBRnpRcXh0Y18xUTV2ekhvSURUa3J4c0FWYXZZZUJxZXhPSGhqeVJjVkhoOUJHS3c?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Waaree Energies States Solar Panel Prices Will Rise On High Global Demand",
+     "date": "2026-12-22",
+     "source": "Sahi",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSURGMnBWdEhaMlo1Vi1VSXNMQmpPT2VCTUItRGpxZlB2cXRRWDlUaTZNeUVndXRtZjJJUTlObWlWOGluU1NiTGpYN1BicVFEb2t6dmpJbmpuMTVUQ3FhTXJFa29hd21iTk54Yk5DeUxHMjFFRlNmSE5yblozYWl3eWFWbzIyZ2Y5NFdsdkVKUGRWVjZnaW1aejd3Q3VpRWtr?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
+     "date": "2026-12-18",
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/manufacturing-roundup-midsummer-solarmax-tongwei-mission-solar/"
+    }
+   ],
+   "lesson": "A solar cell turns sunlight into electricity. A Panel Maker puts many cells together to make a solar panel, also called a module.\n\nCells are first cut, sorted and connected with thin metal strips. They are then placed between glass and plastic sheets. The stack is sealed with heat and pressure. This process is called lamination.\n\nModule Price is the cost of one watt of panel capacity. It rises or falls with cell price, glass price, labor and shipping.\n\nSEG Solar is building a 4 GW factory in the US that will use HJT cells. The new line will cut shipping cost for US buyers [PV Tech].\n\nPrices stayed flat in late 2026 because cell costs eased but demand was weak [Green Building Africa]. Waaree Energies warned that strong global orders will push prices up again [Sahi].\n\nPanel Makers also test new module sizes and frame designs to raise output per watt. These changes improve efficiency and can lower Module Price over time.",
+   "check": [
+    {
+     "q": "What does a Panel Maker do?",
+     "a": "A Panel Maker buys cells and assembles them into finished solar panels or modules."
+    },
+    {
+     "q": "Name two things that affect Module Price.",
+     "a": "Cell price and glass price are two key cost drivers."
+    },
+    {
+     "q": "Why might Module Price rise in 2027?",
+     "a": "High global demand can push prices up, as noted by Waaree Energies."
+    }
+   ],
+   "ask": [
+    "Which cost item—cells, glass or labor—has changed most for your projects this quarter?",
+    "How do new module sizes affect your installation labor cost?",
+    "What efficiency gain would make you switch to a new Panel Maker?"
+   ],
+   "writtenAt": "2026-12-23T15:06:39.927Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "module-pricing-mechanics",
+   "title": "Module Pricing Mechanics",
+   "level": "core",
+   "goal": "Calculate simple module ASP changes and explain why prices move with supply and demand.",
+   "themes": [
+    "moduleprices",
+    "supplychain"
+   ],
+   "terms": [
+    "Module Price",
+    "Supply Chain"
+   ],
+   "searches": [
+    "solar module ASP trend",
+    "polysilicon price impact on modules"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Waaree Energies States Solar Panel Prices Will Rise On High Global Demand",
+     "date": "2026-12-22",
+     "source": "Sahi",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSURGMnBWdEhaMlo1Vi1VSXNMQmpPT2VCTUItRGpxZlB2cXRRWDlUaTZNeUVndXRtZjJJUTlObWlWOGluU1NiTGpYN1BicVFEb2t6dmpJbmpuMTVUQ3FhTXJFa29hd21iTk54Yk5DeUxHMjFFRlNmSE5yblozYWl3eWFWbzIyZ2Y5NFdsdkVKUGRWVjZnaW1aejd3Q3VpRWtr?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Solar panel prices hold steady as upstream costs soften and year end demand stays weak",
+     "date": "2026-12-20",
+     "source": "Green Building Africa",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZzFWZU5kbk9uNF9GUFJ1SUtXb1p1aUlJVk41czBDa2RCbFNwY0o5OFo0SmJIU0RrX3c2UUZVbWxjT25LWjlaNkliMmpiUkxNLTYxQWRGenc4Y19acFlJVFJMU2NXQUs1aGdGOVlUNi03a2VmVHpiT0sxZ0xvTjgzMkJtMlRLRkdBWmhldlZjWVpReUtBRnpRcXh0Y18xUTV2ekhvSURUa3J4c0FWYXZZZUJxZXhPSGhqeVJjVkhoOUJHS3c?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Premier, Waaree Energies shares fall up to 11% as JM Financial flags decline in solar module prices",
+     "date": "2026-12-18",
+     "source": "Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNU2NDaWFSTE1CRnR2VzFQSjR1ODVaRlhyNUhDU0ZTakFmVFBoa2tRcG9MdVJRRlNxUTZIUmRYbXNua3FldWpCLUc0WkprZ3k4SVlNYmZoS05kMGF4TE1NVW5hNnZPMllaYlhnZkFxeFlianU3a1RpcS1GMnB5bzQzLS1zM0tINnEtQ2owYmo1b1BUeGhybjFBMGozSHRsd09jS1o2TUIydTlZTlVKeElJQlZrTXM0bWZpb21Ua3RCdG9sNWtKWkw4R0tDVDdyNG1LLWhCMVdVdVdONzRpbHNJVHBZRXg4ZDdXVDM0cWFQczBrRUVE0gH6AUFVX3lxTE52VXZzZlNsQnRXdlN3T1liOHNodWxSV1FNVFdLS01iZVhlNHFlR28xS0JIUzU1cS0tOVBhQld0cXg0Z0lHVXJmS0hwWDJabWtMYWtWVDdydEFoZzdTel9YenRKb2toLUdrMVNvSkl2NnlqNm9HQjdjMzN3Q1hHTmFuYy1MN1VILVpWVWdtQTUwWFotRV9xVE1qS21ZWWdHTFZOLUwwakpBNGlhVWFuYUUxV1NMcFlCLTVta0w0NHZnOHNqTm0yV2NFS0JaNldMLXhFTlFYZVV6bXhJN2VLWFczLXN0b005YURlSmZSa0Z2QjQtUGY0MGhibUE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "China’s polysilicon producers face binding green energy quotas",
+     "date": "2026-12-17",
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/china-polysilicon-regulation-green-energy-consumption-operations/"
+    }
+   ],
+   "lesson": "Module Price is the amount paid for one watt of solar-panel capacity.\n\nSupply Chain covers every step that turns raw materials into finished solar panels.\n\nPrices move when supply and demand change.\n\nHigh global demand can push prices up. Waaree Energies said prices will rise because demand is strong [Sahi].\n\nPrices can also stay flat. When upstream costs soften and year-end demand is weak, prices hold steady [Green Building Africa].\n\nPrices can fall when supply grows faster than demand. JM Financial flagged a decline in solar module prices, and shares of Premier and Waaree Energies dropped up to 11% [Moneycontrol.com].\n\nUpstream policy can also affect prices. China’s polysilicon producers now face binding green energy quotas, which may tighten supply and raise costs later [PV Tech].\n\nA simple ASP change example: if a 400 W module sold for $80 last quarter and now sells for $88, the ASP rose from $0.20/W to $0.22/W.\n\nDevelopers track these moves to time purchases and protect project budgets.",
+   "check": [
+    {
+     "q": "What does Module Price measure?",
+     "a": "The amount paid for one watt of solar-panel capacity."
+    },
+    {
+     "q": "Why did Waaree Energies say prices will rise?",
+     "a": "High global demand."
+    },
+    {
+     "q": "What caused shares of Premier and Waaree Energies to fall up to 11%?",
+     "a": "JM Financial flagged a decline in solar module prices."
+    }
+   ],
+   "ask": [
+    "How would a sudden drop in polysilicon supply affect next quarter’s ASP?",
+    "What data source would you check weekly to spot early ASP changes?"
+   ],
+   "writtenAt": "2026-12-23T15:06:39.015Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "utility-scale-project-economics",
+   "title": "Utility-Scale Project Economics",
+   "level": "deeper",
+   "goal": "Build a basic project cash-flow model and show how module price affects IRR and LCOE.",
+   "themes": [
+    "utilityprojects",
+    "moduleprices"
+   ],
+   "terms": [
+    "Utility Project",
+    "Module Price"
+   ],
+   "searches": [
+    "utility solar PPA pricing 2024",
+    "solar project IRR module cost"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Statkraft inks CfD PPA with Anesco for 16-MW solar farm in England",
+     "date": "2026-12-21",
+     "source": "Renewables Now",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd1VVcDItWDRxaFcxYmdSdmZJTVpRZEJybVJyWmJsbDA4Wm1Cb1Ayek8tNV8zbXZPTGVIZURIVWxLbURqU3pfVWlnQ2pzQjNtTG1EYmFSM0RWSmRvSDV6bnlWcGZVOEdCX2I5TGJwR0FWc2RSVG9pcTNRZEhCT3RBbElCUWxWRGRWRGl2alhadV9TamNoSmpIUy1lNm15Rm5BSE5ZYzVLRkFGZw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Green Hill Solar Farm approval to be quashed by government",
+     "date": "2026-12-23",
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0LTRVb1J3MDc3amRQRW5KWlJCMDA3ZjNTa2o1Nk1HVDQ3eFJLcjF1R1c1S205MFpMWG1zZGt5WmNPY2FxR0VrLTQ3aFMyTHJ1TzlmSnVUakhlRGs?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "York nonprofits to save more than $266K through new solar farm project",
+     "date": "2026-12-23",
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeno4RlNtdy1oUXQ5N05wM01UbDZGNjcwNmFESjFuNk15WnQ2eDB5alVWemNNbWJJZzItSmdHN2Q1bERuTGNvNjJQbVNMOVEwUXpHLTU1UlNuZ1hxQkJqVmwyVHZKZ1M2MEFLXzdWdVg5a0VpWFlHYjNRR3V4MkVTdVAxTjZFMWRC?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Solar panel prices hold steady as upstream costs soften and year end demand stays weak",
+     "date": "2026-12-20",
+     "source": "Green Building Africa",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZzFWZU5kbk9uNF9GUFJ1SUtXb1p1aUlJVk41czBDa2RCbFNwY0o5OFo0SmJIU0RrX3c2UUZVbWxjT25LWjlaNkliMmpiUkxNLTYxQWRGenc4Y19acFlJVFJMU2NXQUs1aGdGOVlUNi03a2VmVHpiT0sxZ0xvTjgzMkJtMlRLRkdBWmhldlZjWVpReUtBRnpRcXh0Y18xUTV2ekhvSURUa3J4c0FWYXZZZUJxZXhPSGhqeVJjVkhoOUJHS3c?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "distributed-solar-value-streams",
+   "title": "Distributed Solar Value Streams",
+   "level": "deeper",
+   "goal": "Compare net-metering, feed-in tariffs and retail rate savings for behind-the-meter systems.",
+   "themes": [
+    "distributedsolar",
+    "policytariffs"
+   ],
+   "terms": [
+    "Distributed Solar",
+    "Policy Support"
+   ],
+   "searches": [
+    "distributed solar policy changes",
+    "net metering reform impact"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "India's rooftop solar sector: Could subsidy and billing changes trigger a slowdown after March 2027? Bernstein explains",
+     "date": "2026-12-23",
+     "source": "Livemint",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQc2xaSk10enllZ3ppbG80dkt3N1NIS3duMWkzYW1ZZG00Uno3bTJSRkdUQndhaHdVMmQxb2V6YlhxX2RsMDN2amEzcENDelpoWkdmV3ZYZ3FvM2VqenR4NDZHdUJfVzhFZ25ZaWY2X2tYRDFnY1o4Zllia2ZnbXliZkhrbkZyckFsWnc3M2dTN1lUSDhGRGI0TWxSNGxDOHBqdVFwd01TalJvMlFLbzZYczJ3MHF4b3hGWnJXckM4WHRWbTRVZEV0VlBNOGdJUDlsM3JGOHZuZl9JRmI1OUZ1RHMxT0JvSWxCeEZoak50T3Q3cEdFVkprUjVneDZhR1ZGanZaS1BOMlVnZFlBZWFqcWYxUXPSAZoCQVVfeXFMTm1XZ1NHWmFUNTlhY0JweU9rWTF5dFQwNG1lZTU1OVRfeUxNd2d2R3dMbUNCbjhZU3FPRFRaRjFaRTZBNl9zWkhWU01PeHRuRHBrMWtrdTlPRmY4ZFprUW51SEhaWnp2eHU5c2Q2M3prQ2NWbXRjRW5DVXNIcmdsdDZ5X3JtSHI1UDFaYTRGSGZxOGVqZWdVd1ZVcGFIWDExUzhlbnd3eWE2c2pvV3k0dEtsWGFIODNsdzcwaWJPLThHYXhUYzNiejhzZmVtTHUtTG9oSWg3clhaZ0s3eWxmUi1od0FMNDZNeW5ibHd1OU14VURXeVlubjE1SFNYTmhRdU5jWV9RQ1hQLW5KN1FqT3Yzd0hnUDdCUmtB?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "PM Surya Ghar scheme crosses 75-lakh household mark, adds 22 GW of rooftop solar capacity",
+     "date": "2026-12-23",
+     "source": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOX2hYQmRvLTFJQ0hvb0Y4d1N6Q282a09XeWE1ZlhmNW41c2V1ZlNYWWVvbld3Rm1FZ05Kd0gxajlxSVluZklZN1dtT1JteG1KQzR5ZE9TMHk1M3l0VlJ2bzIzdHJhYXBtQjdGV3lsNW9DLUhLOWZQN1J6SHBURk1JN014NVJjY051V0hleGFYVGZyc19FbU5paG9tVThKYzRudGRtVk5wM25wRlVYUDd3aW10TWZlSGdNeS1rUURpUVJCSVgzZFY4SlB3cWhsVTVEMDIxQ2Nra2lGeWdxaVlrNG9nRmJ5WkJieWY4X0NOc181cW1z0gH6AUFVX3lxTE5Id2JCa3pjRlBXWjBxNF9FbzF4R0dJYXM0RmowODdnS3lnaUN0Qm1LekJ5cE82SHVqTnBVUjBaWHA4YnlJRjItdTlsVGl1Rnp6TkduM3pyU1BoMTQ4WXJuNHdycmZ2TVNvTHZFTFZSd0JqMmpWOGxtSThPTXNjN29sTG9IWGNINjhLN3dlT25oZkN1LXBRQjdnMmZEdzZXVzNHZnNGZW9SYVE2QzY0dGE1YjBBT21IcWMxVGt4RXRjTmljczJKMjd0eVNzNGxxZU9EZkVqYTBxTFNBQS1vWFNmSVpfWWlPNU5QRDFqQ2dBeFZuSC1mSEs0YXc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "7.5 mn households install rooftop solar panels under PM Surya Ghar: Joshi",
+     "date": "2026-12-23",
+     "source": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUG1WV2ZKaWRHQUd6ajAwQkcwT3pCSzdQREk5ZUppNHJJel9BbTltcDZtU0ZRdmZlYnFmVEN2RkJZZl95RE5STk0tMDNScGZlNWpsb2FXdlMzRGhGblItcHp1azFZUGdsb0J1QkNMSHkxenNsOXVGZDNwcmVSTW8yQUpvSW1pY2lYTTNXbkdKQy11UWhIX2d2LW1QRkpad2NwRnphZVIwaWdaRGsyQ2NWd2ZRNUhmWk5hRUxyQldmYjVHczZOYUR0WVZWM2RsY21XRXdWZGs1d9IB3AFBVV95cUxQcWJ2Z2NOZG83cmpCMmF5VFUtTEdXenk3NUczaTZrdmlSOUpSZ28xWnl2bzV1eUdJTDd5Q1ZyUEQtRnhmT0l0QkstSnlPcWFuMnQyS0pQRUJuVmxwc3pnVjIzVWRqNXcyeGNuWWUySmVRRDdFT1JmUVY3VmFJa0lRSGZXMVdJaXo5UkcxdWxBamhtR014Z0YyM0FNaTN1QmFSYmtxeUtSeGZTSXNtb3NKajlaTXJzTkdISW5SZGJvRXZ1bTNRQTJlSUZJVDMyTG1Xb3NJa1VjYS1oc0ll?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Gham Power secures $4 million investment from Dolma Impact Fund II to expand industrial solar projects",
+     "date": "2026-12-18",
+     "source": "myRepublica",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeURYMU9WenJXV3BIZFdsRVNJak54bkJLSzBtOWhuMHJlcW1EbTRfYncxRHBJSGhuQk9MZkhqZTVSMVNrLWN4SmMwMlJZU2g2MWF3TFpPUF91OVowOGNuWGl4elkzVm1fS3cxYTk3eVA4bkRfWVlHNDhBT1B0X0piMFAyMWV3OFpUWjF5bGZfa3BBMVphekVSaHAycTd1dWxKU19mdVdabGFhaFZzSEdobjV6LUhiQ0hmNjlaTzdXOFM1YW5OaFdFQm9wZnNQdlk?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "grid-integration-and-storage",
+   "title": "Grid Integration and Storage",
+   "level": "deeper",
+   "goal": "Explain curtailment risk, interconnection queues and how four-hour storage changes project revenue.",
+   "themes": [
+    "gridstorage",
+    "utilityprojects"
+   ],
+   "terms": [
+    "Grid Connection",
+    "Storage"
+   ],
+   "searches": [
+    "solar grid curtailment US",
+    "storage co-location solar economics"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Shell sells US solar developer stake to investment funds",
+     "date": "2026-12-23",
+     "source": "PV Magazine",
+     "url": "https://www.pv-magazine.com/2026/12/23/shell-sells-us-solar-developer-stake-to-investment-funds/"
+    },
+    {
+     "kind": "story",
+     "title": "China's solar farms feed the grid and grow food",
+     "date": "2026-12-22",
+     "source": "Vertical Farm Daily",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbF9DNFNoX3VUM1pJV2o4dlJtc3BzWHVyUVlIa3Zka011dW9QZlo1Y0hwNnVEbnZaOHdzMzhQcXRKU0Q5bzBZS1MyNVB5SThLYmd0ZWRBWkxyTWx4cERsYXZTNk81bktLSjU2NlpnWFR6VjZKUDBBY1pGQ01ISXZjdHp2RWhJeUtyN2c1NG9rR045cElIQ0Fia1oxV1B6SWc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Brazil solar curtailment forecast ranges from 14% to 29% in 2029",
+     "date": "2026-12-22",
+     "source": "pv magazine Global",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUUp0RG81a2FOSzZjYWgzM0dOYkktVmJ5Z3ZYMEI2ZmpsZ05JLWUzSzFSTThyV18xQ09kTnZwM2VDQmg3S28wWVc4YnVsVy1EVnY2STlkS3JuQk1TenJvblFNOS1Rb3dsd19jNWhHczlOS2dTeng1SmZjUE9qTURiRy1MLVAydDNSTERJck9vSG02bXA0aHVQcGptR25lNUM1UExtUA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Laos weighs 3.28 GW solar project with a 6.56 GWh BESS",
+     "date": "2026-12-22",
+     "source": "ESS News",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbklPNmZRTzVLekhld3N4SXNHRGsyVG15SktSN2xmQnF1VGtMUzAwTEJIR09rQjFtNExmZWpoQUJFbklrVDl3Q19sOGZHR1E3OUJfUXNva0t5aWhlcUNLOS1uSk9hbU1LZ3VPWXZCRHBBMmgxRm1NNGhVOEVxRVZmc3hJZVJDN2xjekhtYVNBaUllV2MxdGc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "trade-policy-and-supply-chain-shifts",
+   "title": "Trade Policy and Supply-Chain Shifts",
+   "level": "now",
+   "goal": "Map the latest tariff rulings and forced-labor rules to landed-cost changes for each supply tier.",
+   "themes": [
+    "policytariffs",
+    "supplychain"
+   ],
+   "terms": [
+    "Tariff",
+    "Supply Chain"
+   ],
+   "searches": [
+    "solar import tariffs update",
+    "Uyghur Forced Labor Prevention Act shipments"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "India's rooftop solar sector: Could subsidy and billing changes trigger a slowdown after March 2027? Bernstein explains",
+     "date": "2026-12-23",
+     "source": "Livemint",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQc2xaSk10enllZ3ppbG80dkt3N1NIS3duMWkzYW1ZZG00Uno3bTJSRkdUQndhaHdVMmQxb2V6YlhxX2RsMDN2amEzcENDelpoWkdmV3ZYZ3FvM2VqenR4NDZHdUJfVzhFZ25ZaWY2X2tYRDFnY1o4Zllia2ZnbXliZkhrbkZyckFsWnc3M2dTN1lUSDhGRGI0TWxSNGxDOHBqdVFwd01TalJvMlFLbzZYczJ3MHF4b3hGWnJXckM4WHRWbTRVZEV0VlBNOGdJUDlsM3JGOHZuZl9JRmI1OUZ1RHMxT0JvSWxCeEZoak50T3Q3cEdFVkprUjVneDZhR1ZGanZaS1BOMlVnZFlBZWFqcWYxUXPSAZoCQVVfeXFMTm1XZ1NHWmFUNTlhY0JweU9rWTF5dFQwNG1lZTU1OVRfeUxNd2d2R3dMbUNCbjhZU3FPRFRaRjFaRTZBNl9zWkhWU01PeHRuRHBrMWtrdTlPRmY4ZFprUW51SEhaWnp2eHU5c2Q2M3prQ2NWbXRjRW5DVXNIcmdsdDZ5X3JtSHI1UDFaYTRGSGZxOGVqZWdVd1ZVcGFIWDExUzhlbnd3eWE2c2pvV3k0dEtsWGFIODNsdzcwaWJPLThHYXhUYzNiejhzZmVtTHUtTG9oSWg3clhaZ0s3eWxmUi1od0FMNDZNeW5ibHd1OU14VURXeVlubjE1SFNYTmhRdU5jWV9RQ1hQLW5KN1FqT3Yzd0hnUDdCUmtB?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "A simple molecular treatment improves solar cell efficiency and durability by repairing hidden defects and facilitating charge transport.",
+     "date": "2026-12-22",
+     "source": "EurekAlert!",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEaF9lN0libW12NUdHSkdTTHdLeVprS1J2WVIzR1U1UjVIbV8wT25RZlYzd1F2MEZ0eTdxZzdTMm1QOEJ1TkNuU19XZnI5SThwV2piX3VDZ2QzTERV?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Domestic solar cell mandate from January to raise costs for smaller firms",
+     "date": "2026-12-21",
+     "source": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQjY1TC1jYmJfdk9FSUxBTVVXRDNNZWVIVk4yYWV2bl9JQWhQS0FURUt0N19id3ZiZElzNDEtdkdyZllFbFQzN29xRVZhc3RFUHRnNVFDTTFoSUZyRkRSc2ZkWHFKMXlSbkNOUk1jUGZvQU9FM0N4MUs1eWZGWmlGY3dWeEVqWkttU25ibERRMUkwOG5Cbkd4a24tX3VwRUc4cVRzanBFanplb2pWd1BsMzlRUWhiMGZEZGtOa094Wk5TZTJJdXozcnRJOWRPOE9hMXo3dXpoelDSAd4BQVVfeXFMTnlqODVvLXVDN2VoLVdXWWROOFh4T2Q3QXp4ZmlPMGViR29aVnMyTXdSdzI0ZjFqWjN1M0VOUGdPUldYYkJWMFJtNzhyWEFHdFVhR1dYLXFEeGhGLUJzUjlVTmxqYk9LbHEtajZRQzlBNmFqbVZkUjVRTVpnSkcxTkN5aFZDd08zcGZpc0Q0SUdTWUFCLWx4QTNFOGotNnBBVFN3QmlQd2ZxVG9jRWNqZlZGMEFEQ2RZRDdnZV9MUzBxUFdaam9seTZrVFVyUDJzZ19lckpKTTUzUW1MMzZ3?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "SWELECT, Caelux to manufacture tandem solar modules from 2028",
+     "date": "2026-12-16",
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/swelect-caelux-manufacture-tandem-solar-modules-2028/"
+    }
+   ]
+  },
+  {
+   "id": "factory-capacity-and-price-outlook",
+   "title": "Factory Capacity and Price Outlook",
+   "level": "now",
+   "goal": "Forecast near-term module ASP ranges by reading today’s capacity announcements and policy headlines.",
+   "themes": [
+    "panelmakers",
+    "moduleprices"
+   ],
+   "terms": [
+    "Panel Maker",
+    "Module Price"
+   ],
+   "searches": [
+    "solar manufacturing capacity expansion 2024",
+    "module price forecast next quarter"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "SEG Solar continues expansion with 4GW US HJT solar module factory",
+     "date": "2026-12-21",
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/seg-solar-continues-expansion-4gw-us-hjt-solar-module-factory/"
+    },
+    {
+     "kind": "story",
+     "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
+     "date": "2026-12-18",
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/manufacturing-roundup-midsummer-solarmax-tongwei-mission-solar/"
+    },
+    {
+     "kind": "story",
+     "title": "India freezes fresh rooftop solar applications, solar panel makers' shares tumble",
+     "date": "2026-12-18",
+     "source": "Dailyhunt",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYkZOUkZBOU1PRmFRMThiMHJPNnR0UW96cXFHVTJPSGp1bW1qZk9kem52VnZVdFJQQmF2UUROZE9YV1R0U01xUm1uOGttMnViY2RrTmRMSkhuVlphWjlkUzExVEtaRUFGd3VaR0w0UWJvZ0JhRUhLVC01Z0dDeFdQOUdpMUJYMmpROWE5NkZzYmNWM2c5V2ttemtKM0U0VUpreUstWDdoR0dmLTd3R29KT1hvSlZoZ3F1VUZzMTU0MXpYYk1JbEJPaWx4UFVYb2dtYzVncThmVzZDcmhMUkVSU3NXZ2dLdVZ1ek5SMmt2bmxjNkVtZTBLV0ljYWJPQQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Waaree Energies States Solar Panel Prices Will Rise On High Global Demand",
+     "date": "2026-12-22",
+     "source": "Sahi",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSURGMnBWdEhaMlo1Vi1VSXNMQmpPT2VCTUItRGpxZlB2cXRRWDlUaTZNeUVndXRtZjJJUTlObWlWOGluU1NiTGpYN1BicVFEb2t6dmpJbmpuMTVUQ3FhTXJFa29hd21iTk54Yk5DeUxHMjFFRlNmSE5yblozYWl3eWFWbzIyZ2Y5NFdsdkVKUGRWVjZnaW1aejd3Q3VpRWtr?oc=5"
+    }
+   ]
+  }
+ ]
+}

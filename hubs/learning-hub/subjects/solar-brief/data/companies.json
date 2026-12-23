@@ -53,7 +53,7 @@
     "aliases": [
       "CSIQ"
     ],
-    "latest": ""
+    "latest": "2026-12-18: Recurrent Energy begins commercial operations at Arizona solar and BESS projects"
   },
   {
     "id": "first-solar",
@@ -165,7 +165,7 @@
     "aliases": [
       "TOPCon"
     ],
-    "latest": ""
+    "latest": "2026-12-16: SWELECT, Caelux to manufacture tandem solar modules from 2028"
   },
   {
     "id": "india-rooftop-pm-surya-ghar",
@@ -179,7 +179,7 @@
     "aliases": [
       "PM Surya Ghar"
     ],
-    "latest": ""
+    "latest": "2026-12-23: PM Surya Ghar scheme crosses 75-lakh household mark, adds 22 GW of rooftop solar capacity"
   },
   {
     "id": "u-s-itc-step-down",
@@ -206,5 +206,19 @@
     "about": "Procurements that bundle solar-plus-storage, altering module selection and pricing.",
     "aliases": [],
     "latest": ""
+  },
+  {
+    "id": "india",
+    "name": "India",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "distributedsolar",
+      "policytariffs"
+    ],
+    "about": "Rooftop Solar Scheme has crossed one crore registrations",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-23T15:06:04.548Z"
   }
 ]

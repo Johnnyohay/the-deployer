@@ -1,0 +1,99 @@
+[
+  {
+    "term": "Panel Maker",
+    "aliases": [],
+    "topic": "main",
+    "short": "A company that makes solar panels.",
+    "long": "Panel makers design, assemble and sell the photovoltaic modules used in every solar project. Their output, technology choices and factory locations directly set the global supply of modules and influence average selling prices. Investors track capacity expansions, capacity-utilization rates and raw-material purchases because sudden additions or shutdowns can shift module availability within months. Policy support, such as local-content incentives or new tariffs, can favor certain makers over others, altering market shares. For developers, understanding which panel makers are ramping up production, securing polysilicon feedstock or qualifying for green financing helps forecast both price trends and technology roadmaps that will be available for upcoming bids.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Module Price",
+    "aliases": [
+      "Panel Price"
+    ],
+    "topic": "main",
+    "short": "The amount paid for one watt of solar-panel capacity.",
+    "long": "Module price is the clearest single metric linking factory economics to project costs. It is usually quoted in US dollars per watt-peak and moves with silicon prices, factory utilization, shipping costs and trade duties. Because modules can represent 30-40 % of a utility-scale EPC budget, even a one-cent-per-watt swing changes project IRR and financing needs. Price data are collected weekly by market analysts from spot transactions, long-term contracts and government import statistics. Developers and investors compare current offers against historical curves to decide when to lock orders or renegotiate. Sustained declines expand the range of viable sites; sudden spikes can delay final investment decisions until costs rebalance.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Utility Project",
+    "aliases": [
+      "Utility-Scale Solar"
+    ],
+    "topic": "main",
+    "short": "A large solar power plant that sells electricity to the grid.",
+    "long": "Utility projects are ground-mounted installations rated at tens or hundreds of megawatts and connected to the high-voltage transmission system. They are typically developed under long-term power-purchase agreements or utility solicitations that define exact volumes, delivery points and price ceilings. Because of their scale, these projects drive the bulk of annual module demand and set the benchmark prices that smaller segments follow. Grid-connection studies, land acquisition and transmission upgrades often determine schedules; delays here can push COD dates and alter module-buying windows. Investors model merchant exposure, curtailment risk and capacity value when evaluating bids, making transparent data on awarded projects essential for forecasting future module offtake.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Distributed Solar",
+    "aliases": [
+      "Rooftop Solar",
+      "C&I Solar"
+    ],
+    "topic": "main",
+    "short": "Solar panels placed on homes, businesses or industrial roofs.",
+    "long": "Distributed solar covers systems from a few kilowatts on a residence to several megawatts on a factory roof. These installations usually connect to the local distribution grid and offset on-site consumption or export surplus power under net-metering or feed-in tariffs. While each project is small, their combined volume now rivals utility-scale additions in many regions. Supply chains differ: distributed buyers often purchase through wholesalers or integrators rather than direct factory contracts, and they favor compact, high-efficiency modules that maximize limited roof space. Policy tools such as tax credits, streamlined permitting and virtual-net-metering programs directly control deployment rates. Tracking incentive step-downs or interconnection queues helps predict demand spikes or drops for the panel makers that serve this segment.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Supply Chain",
+    "aliases": [
+      "Value Chain"
+    ],
+    "topic": "main",
+    "short": "All steps that turn raw materials into finished solar panels.",
+    "long": "The solar supply chain stretches from quartz mining and polysilicon refining through ingot growth, wafer slicing, cell fabrication and module assembly. Each stage has its own capacity, cost structure and geographic concentration. Polysilicon plants require years to build; wafer and cell lines can be added in months. Bottlenecks at any node—such as silicon shortages or glass shortages—ripple outward and move module prices. Trade restrictions, export-license requirements and shipping constraints further segment the chain by region. Project developers monitor upstream utilization rates and announced expansions to anticipate price inflection points, while investors track contract coverage and inventory levels to gauge margin pressure on individual panel makers.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Tariff",
+    "aliases": [],
+    "topic": "main",
+    "short": "A government tax on imported solar products.",
+    "long": "Tariffs raise the landed cost of solar modules and cells that cross borders, altering competitive economics between domestic and foreign producers. They can be ad-valorem percentages or fixed amounts per watt and may be paired with quota systems or minimum-price undertakings. Because duties are often revised in annual reviews or sunset investigations, developers watch dockets from trade authorities to know when rates might change. A new tariff can shift module-buying patterns toward unaffected suppliers or accelerate local factory investments. Conversely, tariff rebates or exclusions for specific technologies can preserve access to high-efficiency products. Accurate duty schedules are therefore essential inputs for project cost models and for panel makers evaluating site-selection decisions.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Grid Connection",
+    "aliases": [],
+    "topic": "main",
+    "short": "The physical and contractual link between a solar plant and the electricity grid.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Storage",
+    "aliases": [
+      "Battery Storage"
+    ],
+    "topic": "main",
+    "short": "Equipment that stores electricity for later use.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Policy Support",
+    "aliases": [],
+    "topic": "main",
+    "short": "Government measures that improve project economics or lower risk.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Capacity Factor",
+    "aliases": [],
+    "topic": "main",
+    "short": "The share of maximum possible output a solar plant actually delivers.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  }
+]
