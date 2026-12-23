@@ -1023,28 +1023,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261222-bringing-corn-wins-home-for-the-holidays",
-    "d": "2026-12-22",
-    "title": "Bringing Corn Wins Home for the Holidays",
-    "body": "Bringing Corn Wins Home for the Holidays.",
-    "why": "Crops are the plants farmers grow for food, fuel and fiber; watching yields and prices shows how harvests are doing.",
-    "sectors": [
-      "crops"
-    ],
-    "type": "News",
-    "companies": [
-      "Corn"
-    ],
-    "src": {
-      "t": "National Corn Growers Association",
-      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1NkX3pveWhIWjVhVVBYc2U5SWhsZ3dTSENXX3JIVk5NRFRwajZ3R3VqaG9abzlfYkRMWnI2RFlqdlJUenphUnZhTDJ1Sy1yV09haWVfc3pDT1dOZTFDbEJJdDdiSmhOR2xPbGl0UEJwS245eXNzb0FkZUZqUi03emtsUjBXanNzMGdUcDdLRy1DTXkxYzgzUFdsMDF4WkxsTlpPS1ZNUldOY1Ix?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261222-northern-plains-soybean-farmers-could-soon-benefit",
     "d": "2026-12-22",
     "title": "Northern Plains soybean farmers could soon benefit from China demand",
@@ -1730,26 +1708,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261222-study-raising-flood-insurance-subsidies-for-homeow",
-    "d": "2026-12-22",
-    "title": "Study: Raising flood insurance subsidies for homeowners would save the government money",
-    "body": "Study: Raising flood insurance subsidies for homeowners would save the government money.",
-    "why": "Weather decides how much food is produced each season; extreme events can raise prices at the grocery store.",
-    "sectors": [
-      "weatherclimate"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "MIT News",
-      "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3dGM3I0cmtXazN3WGJyakdMbXBaSlhrdzZNNzM2WjBCb1dOZHd5dFUwbjlXMmFUenlPSHhySkMtaXJ1OGdvc3R0UGlOZW5TMzlSa2FKa1JUclQzTzd5X2Y0enc3dldFODY3MzFldGpaVGhvWFZtT05GVjdJM0pHQVU3YWlCT2d2S0pfUjgwT19uaVc2aVZ1MnVHN3BMdjVxSVFoakFR?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261222-drought-slowly-improving-across-state",
     "d": "2026-12-22",
     "title": "Drought slowly improving across state",
@@ -2193,31 +2151,6 @@
     "addedAt": "2026-12-23T14:58:53.180Z",
     "auto": true,
     "orgs": []
-  },
-  {
-    "id": "u-20261221-wheat-ridge-vs-dakota-ridge-colorado-high-school-b",
-    "d": "2026-12-21",
-    "title": "Wheat Ridge vs. Dakota Ridge: Colorado High School Boys Basketball, Jan. 22, 2027",
-    "body": "Wheat Ridge vs. Dakota Ridge: Colorado High School Boys Basketball, Jan. 22, 2027.",
-    "why": "Crops are the plants farmers grow for food, fuel and fiber; watching yields and prices shows how harvests are doing.",
-    "sectors": [
-      "crops"
-    ],
-    "type": "News",
-    "companies": [
-      "Wheat",
-      "Colorado High School"
-    ],
-    "src": {
-      "t": "CHSAA",
-      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSVFiYkloOTVmSDQzMzhmS3JOb3FVa2JyRU1XZ3U4bWdUZm5JWXhzbW1idklXZ3JrcWhFRURpT1RnRjlJNjJzUlZ0MFFUSFJDNmhidjBOdWlsdUtuT3h1aGJMWEFLV3FVX0laaHZrY09fQWctUDFKUkoxTksyQ08wLThxNEFLU3B3X1AyN05OWU9rdw?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": [
-      "Colorado High School"
-    ]
   },
   {
     "id": "u-20261221-phosphate-fertilizer-prices-stay-above-900-in-the-",
@@ -3088,26 +3021,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261221-is-the-rainbow-sheen-on-my-roast-beef-safe-to-eat",
-    "d": "2026-12-21",
-    "title": "Is the Rainbow Sheen on My Roast Beef Safe To Eat?",
-    "body": "Is the Rainbow Sheen on My Roast Beef Safe To Eat?",
-    "why": "Livestock are animals raised for meat, milk and eggs; disease outbreaks or feed costs can quickly change supply.",
-    "sectors": [
-      "livestock"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Simply Recipes",
-      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdng4NTVOd2tqVmIybFFOaV9qNmt0VWU5eUUtLWNVT3RMUmZoTVpMX1p5TGttVW9GaTZuSVRfRnNCcGU1MjdvX2M3b01rcGpEZXc2cDlJbXVQeVFrNDRDeWk1NUlfRXB4WUZtbDhSdmNCR0ZaVlpoTmtDdVpaaFQzM1Q1Tlg?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261221-the-consumer-has-the-final-say-lessons-from-22-yea",
     "d": "2026-12-21",
     "title": "The Consumer Has the Final Say: Lessons From 22 Years at the National Pork Board",
@@ -3173,46 +3086,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261221-i-asked-3-chefs-how-to-tell-when-beef-tenderloin-i",
-    "d": "2026-12-21",
-    "title": "I Asked 3 Chefs How To Tell When Beef Tenderloin Is Perfectly Cooked",
-    "body": "I Asked 3 Chefs How To Tell When Beef Tenderloin Is Perfectly Cooked.",
-    "why": "Livestock are animals raised for meat, milk and eggs; disease outbreaks or feed costs can quickly change supply.",
-    "sectors": [
-      "livestock"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Simply Recipes",
-      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTGRaNlRwNFRCZlRaSFY5Q1BKeVJueTFPYVh2SHowRDZkWlowTEVtMFlidFVaZUNyZUJpYmI5ZTNFWnBXb19SZFJndmRrMENMeTQ0cnRHVFNXQzIwb2wzTHpTQnAtUlljYlNUNVozS2JlWXo4RjRKS2gtTFNTa2tmSUduTFRocHR6amJhUFNlUEc?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261221-data-centers-are-coming-to-a-drought-prone-texas-c",
-    "d": "2026-12-21",
-    "title": "Data Centers Are Coming to a Drought-Prone Texas County. How Much Water Will They Need?",
-    "body": "Data Centers Are Coming to a Drought-Prone Texas County. How Much Water Will They Need?",
-    "why": "Weather decides how much food is produced each season; extreme events can raise prices at the grocery store.",
-    "sectors": [
-      "weatherclimate"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Inside Climate News",
-      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUGprTUFlNnJaaVhJbm5EVUVhRGlhai1zMjlJUTR6SjFpUU9qWS1TS3BqbjMzQ0pYZWF2SU1acjBvQ3o3ZlpQS1pFcFFFeUdibXpxQ1A3LWo4WkFaOUxRR3JIS1pDY0ctOGk1ZkVqRE13ZUlVSHhNeGkxYkk5M1djM1F6bTI0aEhNby13eUR4ZlZJNmF5aTUyWkZWRlZIZ2ZZazlDUkZGRmpxQVU3TElhTFBxUGZSUXNNNFFGak5NaEN5dmFZRTQtVkhB?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261221-southern-drought-persists-despite-fall-rainfall-bu",
     "d": "2026-12-21",
     "title": "Southern Drought Persists Despite Fall Rainfall, but Winter Forecast Offers Hope",
@@ -3226,46 +3099,6 @@
     "src": {
       "t": "DTN Progressive Farmer",
       "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ3FseS1yelA3cWdVRnhWT1AxMUVldXIyMnBHRnZyemdQaEdvMGE1Nm9YQklFak1IR0FfWHpEcU1vano1OVFqTjVmeXY0cHVnQ2d6SkVxNDZMbUdmS2hudHJBYnhKVXZ4LWhDX1V2OUhZLW11bWN3ZEU5RkROLWQxTENrZUROVnhJSHplQW0wMjNCeUFQaTdZckZzNnA0ZnJT?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261221-falcons-commanders-week-15-recap-victory-flows-aft",
-    "d": "2026-12-21",
-    "title": "Falcons - Commanders Week 15 recap: Victory flows after a long drought",
-    "body": "Falcons - Commanders Week 15 recap: Victory flows after a long drought.",
-    "why": "Weather decides how much food is produced each season; extreme events can raise prices at the grocery store.",
-    "sectors": [
-      "weatherclimate"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "The Falcoholic",
-      "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaUVWR2xHQlBkNERieTZuNUdXa0VJczVBR3RQNmdWVzhYYWNWOEY3OFkwWnpsc0daS3Q3VWZKeTIwUFhzUWNWU0FLMnpDU3UwTmZzeTBhZlhYVG5aX0V3NXEzVzBsR3FlR2k5cGEtOF8zTl8yNWhuMFJOSFVFV243ZDdEbjg0M1hNN3hld0k2bF9DQWpxU3U5SHVMUERnMTNzb19sSVU4U2dtMmlPdHRMNUZfNWR5ZU9iYTU4ek5LT3JYMnJUdVI2SmktWmo4SzNxUTg5cjdtaDdGQTVTRVlwbThfXzdqMTJweHZjMXBaYVhlNmpvNkEzazhwejB2cjJpNGY0?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261221-trump-administration-proposes-childcare-subsidy-fo",
-    "d": "2026-12-21",
-    "title": "Trump administration proposes childcare subsidy for stay-at-home parents",
-    "body": "Trump administration proposes childcare subsidy for stay-at-home parents.",
-    "why": "Government rules and payments shape what farmers plant and how much risk they take each year.",
-    "sectors": [
-      "farmpolicysubsidies"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "EWTN News",
-      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU01DMHh0NkF4aGxWcV9wLVlqaTl1aElLenBvbHpWZUpUU084cVhTeE51eWkwaElPYlhBSTVFTm8xYjFBY0c3eVRWLWY0SjN5UGluRFhaZG85N3o2dmhiZG82N3cyVmloY1JiQ2l4Q2l6djE1X1d6czY0Tng1UGs4QzRpVTg2dXZ3WUI1czVHVDRUS2VjRmlFWkUweXNqQzV3allNT192cWpYZVBvVFE?oc=5",
       "q": "news"
     },
     "addedAt": "2026-12-23T14:58:53.180Z",
@@ -3524,50 +3357,6 @@
     ]
   },
   {
-    "id": "u-20261220-antti-niemi-who-helped-blackhawks-end-cup-drought-",
-    "d": "2026-12-20",
-    "title": "Antti Niemi, who helped Blackhawks end Cup drought, dies",
-    "body": "Antti Niemi, who helped Blackhawks end Cup drought, dies.",
-    "why": "Weather decides how much food is produced each season; extreme events can raise prices at the grocery store.",
-    "sectors": [
-      "weatherclimate"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Reuters",
-      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPODhwaGhCaHVwZGpOd2ZYM0JoZ3JWNzJYMWN0TFY3WnZhblF5RjVtSFFCMWJJR2lZdE53Z1g2OHljSjBDZ1l2TEJ3SUZlalN5WTM3cTlWTXdVRkNqMEI3Z29UV3VSTDdKSEJNV1B2R0dIMkhiUjc0MmdaX2djcnA4X0pKMDI2MU51czBkQWpnbTN2WlB6U0hiWFRfNEZvMm15WTBNdQ?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": [
-      "Blackhawks"
-    ]
-  },
-  {
-    "id": "u-20261220-dallas-best-beef-carpaccio-dishes-ranked",
-    "d": "2026-12-20",
-    "title": "Dallas' Best Beef Carpaccio Dishes Ranked",
-    "body": "Dallas' Best Beef Carpaccio Dishes Ranked.",
-    "why": "Livestock are animals raised for meat, milk and eggs; disease outbreaks or feed costs can quickly change supply.",
-    "sectors": [
-      "livestock"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "D Magazine",
-      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa1dmSFp4QlJ0bk00R3hiS09wQ3NocUJoNkloNEk4SWRXTGdBQWJ1X1ZyRlJ2MjNYWDF1OEkwdmhSdFVxX0VuYlhzWmtjLUNjWGJrel9iamRUb01qRlpRSzRJZzdGcWFoUFctbzlTRWVZbU80ZjNJcWdUYk1FcU9GelJPM3Z2cG10dzZMZndQZTJmeGg1QVYtcnZuaHdIeWo0T2gxYVVZd1FmSktuWWMxcWZqZmt2cXc?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": [
-      "Dallas"
-    ]
-  },
-  {
     "id": "u-20261220-for-cows-bigger-isn-t-always-better-beef-and-dairy",
     "d": "2026-12-20",
     "title": "For cows, bigger isn’t always better. Beef and dairy industries may have gone too far",
@@ -3581,26 +3370,6 @@
     "src": {
       "t": "MPR News",
       "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZm1oczJ0Y05MVWtFbTNGOHczTWd6b2hMcFZuZ05WS1NENE8zZEdUc2V3VFlMQmg5ZlczdVBhc3FObm1Mc1hMSFdvRDAtUGtPNnJLWXBkaG1nT3paYUxBcExHSVlaTFppZ3dXbXVKYVR0NktOSTlNbE5ValhwSWdueXowUFl5cVBzZlp3NXV6VlpSMG1ucUNlQWRYNlpsZk9YcUxkZHdnWk1GdWJfcEpXc3Q0X21aUDJIWUw2NmxJRWk?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261220-lebron-james-private-chef-calls-this-the-louis-vui",
-    "d": "2026-12-20",
-    "title": "LeBron James’ Private Chef Calls This the ‘Louis Vuitton of Beef’",
-    "body": "LeBron James' Private Chef Calls This the 'Louis Vuitton of Beef.",
-    "why": "Livestock are animals raised for meat, milk and eggs; disease outbreaks or feed costs can quickly change supply.",
-    "sectors": [
-      "livestock"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Food & Wine",
-      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90WDNOWGpjZ250ZXk2VzY1LWZiRGpfMGlXR0pyNDJoNnZtd3R2clltaUFUN1c2emVFakMtcjJlTi03a0VWd0dOZ3VJWkN0RU5RTWZuUnRWYWNPeVJuQnhuRUx6b3Judm9ocDBkSWFKS1JkcFNRbkxVajhCZ2kzUQ?oc=5",
       "q": "news"
     },
     "addedAt": "2026-12-23T14:58:53.180Z",
@@ -3861,26 +3630,6 @@
     "orgs": [
       "SNAP"
     ]
-  },
-  {
-    "id": "u-20261219-where-to-find-the-best-bbq-pork-ribs-in-every-stat",
-    "d": "2026-12-19",
-    "title": "Where To Find The Best BBQ Pork Ribs In Every State",
-    "body": "Where To Find The Best BBQ Pork Ribs In Every State.",
-    "why": "Livestock are animals raised for meat, milk and eggs; disease outbreaks or feed costs can quickly change supply.",
-    "sectors": [
-      "livestock"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Tasting Table",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZTlFDZDNsNVMwWjZSUXRhRjREbVd2LUNLU3VSeTFEMExyWm5vTDRuMVJUdUVsOXUxTy0tUW1PVzNpRDJzYVlKNTlxOXRZenRGaVlOcTU0QktLRFo3NjFFdWVUQlJjUVdrR1FHQm8yZ1lCQQ?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
   },
   {
     "id": "u-20261219-current-drought-advisories-for-the-hampton-roads-a",
@@ -5297,46 +5046,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261218-beef-season-3-is-currently-being-cast-says-creator",
-    "d": "2026-12-18",
-    "title": "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
-    "body": "'Beef' Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin.",
-    "why": "Livestock are animals raised for meat, milk and eggs; disease outbreaks or feed costs can quickly change supply.",
-    "sectors": [
-      "livestock"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Variety",
-      "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFdZd0NjMjZFTmRmYjNXS1AtZkdGS0xWMHBtVXdqOUVhM2V6UkM1SUc2T21sVnhSSGtFaEdPZDhfM3E4ZkpBTVp2OXJWVENCblJPOTVQWnUwdGx1X0ZuYVFNZjFMRU1KbEo5RUZPMThUeGJDN0hKNk1aaW5KTkpSZWc2dFFWS2R4d1ZKYUZTUQ?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261218-how-the-yakima-valley-was-won-after-a-long-democra",
-    "d": "2026-12-18",
-    "title": "How the Yakima Valley Was Won After a Long Democratic Drought",
-    "body": "How the Yakima Valley Was Won After a Long Democratic Drought.",
-    "why": "Weather decides how much food is produced each season; extreme events can raise prices at the grocery store.",
-    "sectors": [
-      "weatherclimate"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "The Urbanist",
-      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTWV4dkstSnJZUkFnZTZTemdzcExwdXRnRUhHanBBelJQUnJOU1Itc21oWURVWXhVVEJ1eUFwQXp3dWdmeW1xWFhKV2Y3NTl2NXNGTEVWYzdGdzlCTDMwc0ZSQW9lVXZ1cEFhWGE3Q2twSXNocmJkTkFNeVFSaUpwSmcxUmNrYVhrZmZUYzNXb1lqdGxy?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261218-boom-the-fertilizer-mafia-gets-slapped-with-a-majo",
     "d": "2026-12-18",
     "title": "BOOM! The Fertilizer Mafia Gets Slapped With A Major Antitrust Lawsuit",
@@ -5964,46 +5673,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261217-splurging-on-beef-tenderloin-this-christmas-this-b",
-    "d": "2026-12-17",
-    "title": "Splurging on Beef Tenderloin This Christmas? This Butcher’s Trick Keeps It From Overcooking",
-    "body": "Splurging on Beef Tenderloin This Christmas? This Butcher's Trick Keeps It From Overcooking.",
-    "why": "Livestock are animals raised for meat, milk and eggs; disease outbreaks or feed costs can quickly change supply.",
-    "sectors": [
-      "livestock"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Serious Eats",
-      "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00SWdQODVmMkwyUVRZSnRDUVc4UTZwVGlHY29FTVctcFhxT0dFQkMzRVVIbUFGRWVCdFRFazFuZnBkSHVYOEZiR2FzbXYydDd1SDEtTnBDYkxzbnViTzUxQlNKUUZZOG9UZXlla0d1d3RoQlBCM2kxTw?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261217-police-investigating-possible-hate-crime-after-por",
-    "d": "2026-12-17",
-    "title": "Police investigating possible hate crime after pork sent to Center City Mosque",
-    "body": "Police investigating possible hate crime after pork sent to Center City Mosque.",
-    "why": "Livestock are animals raised for meat, milk and eggs; disease outbreaks or feed costs can quickly change supply.",
-    "sectors": [
-      "livestock"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "NBC10 Philadelphia",
-      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbmh5anlhZ3hVTnBCSXg3d1VrcVhQNE1DeXdOLTlkdjdGbGpreWpxTVQxSHg5NWhLOVhaN1ZTX194bFAwRzB0anhldE1JY1dOYW5tSU1XTlp3Wl9PREVJZFB5TGJpb3RDOEFmLXpIUERualNXVVZOUVlKQmhXZEQxNjdOc2tXSFJuWWlzRVVMaUNacWtJa3djMlQyZjkwRVZBMnFZbkdSUFhGQXJXX1R4ajU2UlBFSFJBSWxkOWFJdlN0Z3lRdW9Gb1R30gHSAUFVX3lxTE5UYjlUenkxMHJ4dDM0R1VNQ3BkdWhpbzQ2NzRKamQ1ejhPRmhRdERJeFZEdzBzZS12X09YU2JsN0NwOEVRZ3VscXRlQmNuUndDa29tNklWZWtsdGVIb01hNXNrd3N4ZjBkWEI4X1l5QVN6ZDY5N2dnRERkN2pfMUVQcm9aT0VnUkJ2dGhwQjJmV0JTd2ZxSTl5NWZ4V2dTOE5NdUFPNGNQN2U3UnlsaDNsLVJYc042LTNPMC0tNmRkdmFnZ2xnclUtUDhuZDB6YlVOQQ?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261217-us-officials-found-forever-chemicals-from-sewage-s",
     "d": "2026-12-17",
     "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
@@ -6017,26 +5686,6 @@
     "src": {
       "t": "AP News",
       "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU093OEpudVFPQzRqZV9KY0NmUUxhT0kybzBDbTROMmpCNy1USjR1ZVF3ODN5WWFjZVgtUFgtazY1S2p1dXRDeGRfZFBtdFB4RVlKMEZCWThYbkdRQnNBclZMck1Bak5EbXR4bGN0VlExVUQxMGlQNWhCZEtqZU92djN6ZjJhSXdOc3N0aWgxRHpuRkVfYkE?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261217-anti-muslim-letter-pork-sent-to-center-city-mosque",
-    "d": "2026-12-17",
-    "title": "Anti-Muslim letter, pork sent to Center City Mosque; Philadelphia police, federal partners investigate",
-    "body": "Anti-Muslim letter, pork sent to Center City Mosque; Philadelphia police, federal partners investigate.",
-    "why": "Livestock are animals raised for meat, milk and eggs; disease outbreaks or feed costs can quickly change supply.",
-    "sectors": [
-      "livestock"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "FOX 29 Philadelphia",
-      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTDFoVlYzdFFTM0x4bTVLZV9ZZnJhellwQUxhc0Z6clZ1UEpSQ3VQVVF5VXA5NlBwU1Bsc0JIcl96VGRFbzcyWU03WjVZemlYRjZLMXdiSnJ2VU5tVGRuZi03VF9VTEhTR2Y1WTFWdWtFcjlPYlhSY0I3QkJDOExIZDUyZzFySW9wbk10ZUhCQU80TnJtSGx1cHNLeEVjOFViNnN0LVdoM1BUakJ2OThpQmZ0d2E0SHltQ0o5bE4wa2vSAcYBQVVfeXFMTXpqa1gzSHVybUstUmZCUUdzR2RvS2NPRDdDWUs4WXBXX3pnWFdDWmZkeExRd1R0WUVnNEgtdDhZVmtKQnJwLWlrN1c3elI0UG9qcGNMajRIZzFyaWRtczBENVU0TTR4RTZXS2ZKdnhjcmZ1Y2cwR0tySkZBTE5MVzF1TGpFd3Y1QlRjaC11TWI3bTBxTzVpZ3A4UWFzU1h6cVJIcEJsdm1GVDNIcjlBVUdWQUhHVy1QUHA2cFpPekZTWU8wMmxn?oc=5",
       "q": "news"
     },
     "addedAt": "2026-12-23T14:58:53.180Z",
@@ -6077,26 +5726,6 @@
     "src": {
       "t": "WUNC News",
       "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVmxGemJZelhzb2dXdTRMU0k2WTZKZ3pXS2lkekxVYkRUYnFBc0pLMDhIVXluSzFCUUI0SGxGSWNVTlprWWtscFFVOWRpNnFQX2pmNU1ObEduT0FlVFBROTl3bmlCbkRxN1JrNGNqYXgzTFFIVENnZUh4bUpHbUVra0xab3htcGU2NTIzQlhEaWt3b2ZfVFBaanJ4ZG4yQ2lpcFRFTEtwbjRaejNwekJMWFgyZw?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261217-china-hints-at-potential-foreign-subsidy-probes-ag",
-    "d": "2026-12-17",
-    "title": "China hints at potential foreign subsidy probes against EU firms",
-    "body": "China hints at potential foreign subsidy probes against EU firms.",
-    "why": "Government rules and payments shape what farmers plant and how much risk they take each year.",
-    "sectors": [
-      "farmpolicysubsidies"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Reuters",
-      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEFnQ3NBZFluRkhUa3lpalpfQmhwMmYzVmdKdkFjOGRSUEpjTUJ6bE5YNjhZaS1GdHdwX2NaZGVrT2xCMk9sZUVvUVpFaEhDbU9WUVlOb2ZOVDhVZ1BrWEVMLUI4dC16NEZjR2labkJjZTJmMWNaQ1J1ejlUZ0Y1WlB6SVZsWFZNY2EwcUladFF3UXVSc3NIMGRhREM1YUp1X2wzUEFxOW11MVBPd0E?oc=5",
       "q": "news"
     },
     "addedAt": "2026-12-23T14:58:53.180Z",
@@ -6354,26 +5983,6 @@
     "orgs": [
       "EPA"
     ]
-  },
-  {
-    "id": "u-20261216-get-the-recipes-for-beef-tenderloin-2-ways-oven-ro",
-    "d": "2026-12-16",
-    "title": "Get the Recipes for Beef Tenderloin 2 Ways: Oven Roasted and Sliders",
-    "body": "Get the Recipes for Beef Tenderloin 2 Ways: Oven Roasted and Sliders.",
-    "why": "Livestock are animals raised for meat, milk and eggs; disease outbreaks or feed costs can quickly change supply.",
-    "sectors": [
-      "livestock"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "TODAY.com",
-      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUnhBRmZtRzB1Nm54V0pQdG1sMzg5NFUzSHRQdjluT0N5YWlOZE05UDVneUxfU0tXSE9HQUQxZWV3eUtIUDRIMlZ1X1pjRGhJRTVtU2g4UVNmY0pDWGJyX0JxSERVNWE4dk1FZ0d5MU9aSWFHMjVlLVBvOHNJNWsxZEdZNEhFbjBhYi1qc2tQb2RFLXp5T0U2RXFMYmFCLVk5dzUzMjlaS1VsbG1J?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:58:53.180Z",
-    "auto": true,
-    "orgs": []
   },
   {
     "id": "u-20261216-california-s-next-drought-may-hit-harder-than-ever",

@@ -226,30 +226,6 @@
     ]
   },
   {
-    "id": "u-20261223-update-coastal-del-norte-under-a-high-wind-watch-t",
-    "d": "2026-12-23",
-    "title": "UPDATE: Coastal Del Norte under a high wind watch Thursday - gusts to hit 50 mph",
-    "body": "UPDATE: Coastal Del Norte under a high wind watch Thursday - gusts to hit 50 mph.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [
-      "Coastal Del"
-    ],
-    "src": {
-      "t": "Sacramento Bee",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAweGF1Z2s0N1JHUzBCTW1Hdmg0U0RZc0YxTTlVZ2NhV3pRWkFCb1FCQk8wTDlGbmVUWEk3Rkt1U3MxbUZhTHBJdjEzYmQ5NGZFMFJTcWpMSUtZNXRJUXJYRDItTTE2RnhYN2xFMUduMA?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": [
-      "Coastal Del"
-    ]
-  },
-  {
     "id": "u-20261223-30-000-ford-fathom-inside-the-structural-lfp-batte",
     "d": "2026-12-23",
     "title": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible",
@@ -572,26 +548,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261223-weather-alert-prepare-for-wind-and-rain-ahead",
-    "d": "2026-12-23",
-    "title": "Weather Alert: Prepare for Wind and Rain Ahead",
-    "body": "Weather Alert: Prepare for Wind and Rain Ahead.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "City of Norfolk (.gov)",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wU295dlhzZHd0b2hfLUVNSGNUT0lvTElHQ3Y2SkRlcVFZRFRiT1JRNDZTSkhLeUFrQ1RwM19PZURoMm1wS0lFbkZTYU1TaWVyZmRyYkJxUzBFbXZZallR?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261223-repurposing-offshore-wind-funds",
     "d": "2026-12-23",
     "title": "Repurposing offshore wind funds",
@@ -653,26 +609,6 @@
       "CCCC",
       "Omterra"
     ]
-  },
-  {
-    "id": "u-20261223-high-wind-strong-storms-to-impact-holiday-travel-t",
-    "d": "2026-12-23",
-    "title": "High wind, strong storms to impact holiday travel today",
-    "body": "High wind, strong storms to impact holiday travel today.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "WSMV",
-      "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQUlpNi1acFZTNjBkeC1FSWwyM1ZzTjVWNXllV3hab05BaWdpMmJPdzlQTGxBeXlHWFUzY3Z5SDJMUk8xZ0JKcEdRYUYxQmtnZjNpRVo0bFp1a1RtZlBnUk10NWtRWHJDZE1DcW9ZcGhBOG5DTXRwMTNCQXY1QzI1cU5PeHk5MDJpUVpTag?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
   },
   {
     "id": "u-20261223-scout-s-144mw-gonzaga-ridge-wind-farm-begins-comme",
@@ -757,128 +693,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261223-update-wind-advisory-in-place-for-northern-coastal",
-    "d": "2026-12-23",
-    "title": "UPDATE: Wind advisory in place for Northern Coastal Humboldt for Thursday",
-    "body": "UPDATE: Wind advisory in place for Northern Coastal Humboldt for Thursday.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Sacramento Bee",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EdWwzMV85aTBNTTRGNHdFX1oyR0lwWWhlZmdqcWY5ME9vZFpsSG50VUFBRHZwMWJacExzWDV6X3RhN1JGNHlWcEJRU0FEQUQzUFBxSTZLRmk4VnFtY0lncUZaeXJqVW9QMjlUaF9ycw?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": [
-      "Humboldt"
-    ]
-  },
-  {
-    "id": "u-20261223-update-high-wind-watch-for-central-siskiyou-county",
-    "d": "2026-12-23",
-    "title": "UPDATE: High wind watch for Central Siskiyou County for Thursday",
-    "body": "UPDATE: High wind watch for Central Siskiyou County for Thursday.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Sacramento Bee",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85Q3VrQU53emVSWTJmNWJNZ3FTbmlUZ0xQeDktM2tpVFBOLUVWRG1xVm5yZjNILXBMREJwV285bjBFSTBwZmZVSGV2Wm1naVVhOVk2bWhZdVZBQjlBUldiSlZwOGRkclRmZExaSVhJQQ?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261223-first-alert-days-wednesday-thursday-as-heavy-rain-",
-    "d": "2026-12-23",
-    "title": "First Alert Days - Wednesday & Thursday, as Heavy Rain and Gusty Wind Unfold",
-    "body": "First Alert Days - Wednesday & Thursday, as Heavy Rain and Gusty Wind Unfold.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "WVIR",
-      "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZzhTUlMyUkhQVkt0Z2RsWkZFYzZtUmN3Mm90eExycWR3WWpsdE9tR2htNkNtbEdzWFpDSWxCM3NZVDhnMXJwQi14a2hNR0ZtYmRxckhsOG85TmxGVVAyV3NVLThjQng4QW9faGZZSFR3eGtLeFY0Q0ZqVENkaW16RTFrR2h5ZllCZVNaakpUM3FsbFhqYVFEUkFMZl9NdW5s0gG0AUFVX3lxTE9TNjlsUU5JYnBtamFTa251aGRGbFNnajVHbElSLWtsMkt0VUVNWEZsb1FMS3FPV1ZRZHVvOENVeGFKQWdPUmpvYjNfOXhpNGd5UUR3UHUtZGN1UlBHOFllemR0NExMa0dJczFyeXNud1p4ZF9RWmFXWjNjR0ZVaUNGQ0xObHNSYW9ydm5HbEZ0T2haTlNkRjlfUDM5Q2I4NjNMWWsxX3lfTkY1cHNtQmVqbE16OA?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261223-alerts-issued-ahead-of-strong-wind-torrential-rain",
-    "d": "2026-12-23",
-    "title": "Alerts issued ahead of strong wind, torrential rain Christmas Eve in Vermont, New York",
-    "body": "Alerts issued ahead of strong wind, torrential rain Christmas Eve in Vermont, New York.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "WPTZ",
-      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU2t0d3FLTWFlRFBzdkZfTm9aNkpnbmpEamR6eU50SmxRS0xhZHNmRGFiYVBkMUtXQXFoY3lTNnd1T0RObTE0ZHlQOVR2dk1fSElpNkxIeDhsN1JfcU5VTWYtYng0d0E0RUVaYk9JZ2ZrYk0wdXNqLS1tbFRLdG5mWk5n?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261223-wind-driven-showers-downpours-isolated-strong-stor",
-    "d": "2026-12-23",
-    "title": "Wind-driven showers, downpours, isolated strong storms complicate Christmas week travel, shopping",
-    "body": "Wind-driven showers, downpours, isolated strong storms complicate Christmas week travel, shopping.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "WSMV",
-      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQajY3Zk5ocHRiOXRIXzlSWXJwX192TDRjQ25QTmRHMmVqRzRjSi0xR2dwZ3p1SUZWNmFoekJQOWlLaGowUmRna2RsSm9NWUJjLW1weFY0YUs4LXZMbmlZYmJEcDFpUVp6UkpMWExJeU4yOGpLM2E0TExIbVRfay1zTWZHbUxsRDFYS3ZsWllFZVhWSkUzMlJfUF90YnZndWhYQmRJdDlOeXJnZGdCc2U1TndCek1FS0dSaTljVWZKUExGMjR1SkE?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261223-cold-continues-with-wind-across-southern-colorado",
-    "d": "2026-12-23",
-    "title": "Cold continues with wind across southern Colorado",
-    "body": "Cold continues with wind across southern Colorado.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "KOAA News 5",
-      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQREdiTVYwQmhmTHBYVi1FRU5zcGJPcktrNEx6bU5FN1EwNnMtLWFQbWFuWmJLcTdIOTlIVi0zMTdWUjZHZktKSlFXQ3BORGUzM2Vwc0Y4LWMzOVNrdGE1ZWlYWTNpVFZwNG0xdzYtSkxLX0huX2xPR3pRdEstY25MaWVaVUQ?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261223-the-economics-of-india-s-standalone-battery-storag",
     "d": "2026-12-23",
     "title": "The economics of India’s standalone battery storage projects",
@@ -939,46 +753,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261223-lithium-ion-batteries-complicated-fight-against-fu",
-    "d": "2026-12-23",
-    "title": "Lithium-ion batteries complicated fight against Fulton Avenue business fire",
-    "body": "Lithium-ion batteries complicated fight against Fulton Avenue business fire.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "ABC10",
-      "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOM2pmQUdCanVRUlVzZjB2NEg3UjVuNTg3MGNLRmw5eTc3UGtZYnBpeG1QdHc0YnZ4XzcxTnpheXFMcHdSeXZnUjZfYTFEV2lMUmdHcFpQekRMVTU3c3daQ0lCdjl3anVSdDA0cjF1YUdNME9LZjQzNXlKT3B1cldrOW95V24tcDJHZ1cya09FYmJnSks5VHNkMm1IOGlmZjg4eHo2VDZfQXA2SGlYOTFQR3kzUXFnWWMzVEVOUXNjRkpTWE1WTC1DNGxMeWJPX1lJMzgzUHRNWHd3X01oZWF2ckRtNWM0M09NckdUZDFvOXFvUG1yM2daSExB?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261223-california-fire-lithium-ion-batteries-fueled-blaze",
-    "d": "2026-12-23",
-    "title": "California fire: Lithium-ion batteries fueled blaze at lawn equipment warehouse",
-    "body": "California fire: Lithium-ion batteries fueled blaze at lawn equipment warehouse.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "WXLV",
-      "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONEthUDJUOHJHczRuNGZUSUpsSEhYajBPN3p2NFVBcUhyUThRWEh4bWtlVGlPUnhCVE9BRGxNVGV0ZGpLUkxJVVJTTWcyY3NmQ0pOeC1PaVBwa2liajZ0TzRNQ0Zqc00wc0FKWmpkdEUzdDRCZ3loNUpXOWhSOVhXeTlIc2Ixd2MtQlQ4OVJxYjEyRll0UVhVUzU2SVhkenFUZ0hzNGp1NWk3cDRYeGdRaTlydXg0bXNma0c5a0NQc2hfOG11T0xDcVlSWmF0OC1GODEzOEstdU9aRGQ0Q2RhQjhlMlM5Mnc?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261223-orenda-says-bath-beach-battery-site-near-is-281-is",
     "d": "2026-12-23",
     "title": "Orenda Says Bath Beach Battery Site Near IS 281 Is 'Incapable of Exploding'",
@@ -997,28 +771,6 @@
     "addedAt": "2026-12-23T14:14:12.244Z",
     "auto": true,
     "orgs": []
-  },
-  {
-    "id": "u-20261223-2026-change-of-command-ceremony-for-battery-b-1st-",
-    "d": "2026-12-23",
-    "title": "2026 Change of Command Ceremony for Battery B, 1st Battalion, 487th Field Artillery Regiment – Retiree News",
-    "body": "2026 Change of Command Ceremony for Battery B, 1st Battalion, 487th Field Artillery Regiment – Retiree News.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Hawaii Department of Defense (.gov)",
-      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZGpXM0x3Q0xZemFVSDRmNXR1OHphR3lzNUxZZWFpYW1RZDMwREVBWDBwanFvRGpwNVRhTWU2WjJvdG94dG54UkxLd2pOMDVvNEFHRXltUUJaeERoNGRIbWZYSU9pM1NxM2h1Mkt3dGt0QmpXd1VwWEhRempPb1ZleXNIeFV4cmVaRDU0bHVkR1pSNmxiMEhFOUZMWUtDNUJOaWNDQ0Y4Rm9MZnVzMGRPcEdMSnRqcW9lU21wdUpBSXNsVnYzTmpOLUd1bHVSR1NMUTBz?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": [
-      "News"
-    ]
   },
   {
     "id": "u-20261223-brussels-proposes-five-year-delay-to-hourly-green-",
@@ -1201,32 +953,6 @@
     "orgs": [
       "Axpo",
       "Hansa Battery"
-    ]
-  },
-  {
-    "id": "u-20261222-pat-musi-racing-engines-partners-with-braille-batt",
-    "d": "2026-12-22",
-    "title": "Pat Musi Racing Engines Partners With Braille Battery as U.S. Drag Racing Distributor",
-    "body": "Pat Musi Racing Engines Partners With Braille Battery as U.S. Drag Racing Distributor.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [
-      "Pat Musi Racing Engines Partners",
-      "Braille Battery"
-    ],
-    "src": {
-      "t": "Performance Racing Industry",
-      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRWNwT0JMVTVPUnJaQmhxZE96VGIwOEhTZkNyYy0tQ0RmcldSSzNrb2V5ZG13NWNUVHI2N2ZlanJSZTNucGJPTU5YS3BjR2wyalRPVEJLSXBHQ1VxYjY5YXhrYnVuZVR5Znc3NzE0S0Z3N2x3R29vNnJSNzMwbDYzdGVGT3FnY1V4ekVuMXc3OEhpV2RFWlFySUd1MU5YY3BjX25USlJxaVFsNFNMa3g1U05peUdIekMtZXpqeGNLMzd4WXQ4Y3BFUnJ4MA?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": [
-      "Pat Musi Racing Engines Partners",
-      "Braille Battery"
     ]
   },
   {
@@ -2074,27 +1800,6 @@
     ]
   },
   {
-    "id": "u-20261222-scientists-release-first-3d-images-of-solar-wind-t",
-    "d": "2026-12-22",
-    "title": "Scientists Release First 3D Images of Solar Wind Taken By The PUNCH Mission",
-    "body": "Scientists Release First 3D Images of Solar Wind Taken By The PUNCH Mission.",
-    "why": "Solar is the cheapest new power source in most places, so cost drops and supply-chain news move the whole market.",
-    "sectors": [
-      "solar",
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Universe Today",
-      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd2l5VEVES3NIWXVBbGVsa1ZGbjRsZW5WZTFMTWpUTExESGgtOEZEZDJnN0ctWGVESXMyb25JbUo5R3dhTi0xdkMydzdUb2MyX19nOEkxcmxQbUN2SG5reTc0X0xtQXZuakpySFhYT0Y3MnNfR2FHYmlrbkpvdEhZNG13WU5Id21UeEJremk5cnE?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261222-framingham-celebrates-new-solar-lights-on-cochitua",
     "d": "2026-12-22",
     "title": "Framingham celebrates new solar lights on Cochituate Rail Trail",
@@ -2281,46 +1986,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261222-wind-believed-the-culprit-in-home-construction-col",
-    "d": "2026-12-22",
-    "title": "Wind believed the culprit in home construction collapse on Olive Street",
-    "body": "Wind believed the culprit in home construction collapse on Olive Street.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "KCTV",
-      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaE9VbVRJOXNMalUxNkdjNlJMZ3hJZDN6cEk5SXYtZ0U2azBJbE9obFhLem9QVDJ4MU1NR0VhNzJjbHpfRVJDbzQ3OGJoNjE5NEI5cUh2cDI1ZExKZldTYlo2b0paV0NGb01Ya2s2V016X2UxelZYMldNMmlkczgwR05Kc3FWR0JlNlBpVWpCNWliQkNiRERQNXpRcw?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261222-how-the-wind-affects-your-golf-ball",
-    "d": "2026-12-22",
-    "title": "How the wind affects your golf ball",
-    "body": "How the wind affects your golf ball.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "GolfWRX",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFWHdJUVBkM0NVazlkWWRJUHRjbmhlVVUzRXdmdnFTM3NtZ1RzNHZwdF9wendZc1E4bVZMUEprU3F5c3ZSVmU5ZHlPcUJPWjl0LU04bUZ5dGwtZTNpUWItWm9HcGdTS005NU1HWnlaWjU?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261222-japanese-firms-move-to-build-an-offshore-wind-supp",
     "d": "2026-12-22",
     "title": "Japanese Firms Move to Build an Offshore Wind Supply Chain",
@@ -2354,26 +2019,6 @@
     "src": {
       "t": "Bangor Daily News",
       "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU0g1X0RMLWFPUkFGeG1lWlRIelBRLWVXX1I0RWc1bkoxMTFQMUFsa0FNR2xtWHVWc1oyUHVlaUZlUm5zRS1HZVNDempVWm5Vcm5pMGpqd3E1c1dwYllBb2swaXJTcG5OSzRnQzA3WTEtOGFsdFhIT0xMZm1PcEVndlZyMm9BNnFEbk05ZDI0MXpMc05mTldnZDY2aXNEMUg2QmlLcEttLWJCQ0pKRERocGx6VW54bGdCaWc?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261222-wind-storm-causes-power-outages-across-lubbock-sou",
-    "d": "2026-12-22",
-    "title": "Wind storm causes power outages across Lubbock, South Plains",
-    "body": "Wind storm causes power outages across Lubbock, South Plains.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "KCBD",
-      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR3FWTkNkb2JhLWRUQjFMNGVfMF9kVnNQaUNrM2pUMDA1RjZ4VjViWjZsTTRwd3I5bzAwT3ZiUmtoYnQxUlBGMkJ4blozaVRNc041VGVHbVdXNDhfRF9lb3F2SXB4UXY4dHQ5WlpQY3dUbHZtbmpOR25KNDZpNzFjS0kxVTByZUtOMjQwcXNWSFRMcS1Db1I4?oc=5",
       "q": "news"
     },
     "addedAt": "2026-12-23T14:14:12.244Z",
@@ -2421,26 +2066,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261222-heavy-rain-wind-possible-flooding-may-complicate-h",
-    "d": "2026-12-22",
-    "title": "Heavy rain, wind, possible flooding may complicate holiday travel across N.Y.",
-    "body": "Heavy rain, wind, possible flooding may complicate holiday travel across N.Y.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Spectrum News",
-      "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVVR1YmRRQmZzcnlJVjBSX3FEM2xyQ0dzSjRjVmRRVFEwcEt1bU5sY3drX0xLdmpSTjJTSXdBMk5JbGdCOVR1UHlnS2pXUnFVQ005dWZmTmtYU0dITmprZTM1d1NQX05xNlN3RGMxdVRrbmh5VTlFeVJSZG1VOXB5MnJORkFsVTRaX3VMaWl4LUhyU2FZVTY1TnVvdjN4RHRpQi1iN09fT1pUaU8yVTItbURGUmUtM0lxLUU3MFhuSi1wdTRqLXpVWklJUG9vUzNuTFhVblF0MzZfZmVyeFFoWFlReWRLZzNOOWYzR2Vn?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261222-nordex-secures-orders-for-550-mw-of-wind-turbines-",
     "d": "2026-12-22",
     "title": "Nordex secures orders for 550 MW of wind turbines in the USA",
@@ -2461,46 +2086,6 @@
     "orgs": [
       "Nordex"
     ]
-  },
-  {
-    "id": "u-20261222-update-high-wind-warning-for-southern-california-u",
-    "d": "2026-12-22",
-    "title": "UPDATE: High wind warning for Southern California until Tuesday evening",
-    "body": "UPDATE: High wind warning for Southern California until Tuesday evening.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Sacramento Bee",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vWDh3dHRneU5IOHAwY3h6b2swdS1BUHc3SDRNVmVtdkJvZFpiZDZvazFPN1dFUGxOTlNJeWZ6QlhyazE1dHViTGhuR1cwQXNJUUlqY2tZcWdlbmsxZnVfQ0wwSlpraGdVSzF6cEQ3dw?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261222-first-alert-disruptive-rain-and-wind-storm-hits-on",
-    "d": "2026-12-22",
-    "title": "First Alert: Disruptive rain and wind storm hits on Christmas Eve",
-    "body": "First Alert: Disruptive rain and wind storm hits on Christmas Eve.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "WCAX",
-      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGNPZ1MxYWI3Z0ktanJEOXctcmxQbWgyMjc4MXdFbTRZbFdnN09OSkxEZHRUejhDWW9adHdYSlFLaTRfQ2hJelFOQkJNTm90NG9BMUhWbTZxLU5pQ3UtRm9oZTZEaVhmN214VUNOSXcyQUFKUXhWMFo2VE8xTlp6cG5QUU8tbDhwbEV2ZnZkQmtPSlRR0gGoAUFVX3lxTE5fWE4zQnRLSFA4SmhvR2dCLWNvcThqUXRTbEFxVmtwaWhoUlRvTms2TEZCRVEyLTc4TnJtZXZibzR6NmFEZmVJS29ybXZ0aV9NQzZYeklRR3YxSHNVV0E1NmFHSXFYaXV6TnZ5akJIOFlQX0QxNlVRMm5RQVY0Tm5ibDQzaDlUc2V1Q1ZRS2ZLSUpVTi1aRVdwVUpEZ3pBZXFwRlJWWS1MNA?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
   },
   {
     "id": "u-20261222-fishing-communities-concerned-by-offshore-wind-far",
@@ -2543,66 +2128,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261222-cold-and-wind-are-here-for-everybody-but-only-some",
-    "d": "2026-12-22",
-    "title": "Cold and wind are here for everybody, but only some will see impacts from snow",
-    "body": "Cold and wind are here for everybody, but only some will see impacts from snow.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "KSNB",
-      "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRFMzblBjOFBaVmVXVy0tenhRbDNqYXhCdWRLUlN1MUFFdmNxZG5Bd0N1RnA2MXNvRGsyUTFDVVVZenNralhIQ29pejRjLXM2Z1pRdGhvamd5Rkd1N2FoMy0wLTJnVW9fNVpIT2tBSjdHdEFtcHAzMHk4c1NkQVJSWElBblU1MTNKSlFReW9uQ3oxTmVJZVdXN2lhMTZkLTFR0gG0AUFVX3lxTE9ZV2xibUw2c2NKOXhYS2lWRXVLT2xtMjc0cGp6a3BfeUpLZWF5SkRuRElGWF9pRUx0Y0hjbzJmYm04YUpBUmhmM29BMnRueUNFYjc3dnlOcGl4ZUdpbTlkTGNVa2VVVTZ4Q0VsNGVFbGxNdFF6LXkwNm12NGZTZkFXelhkYTlUTFhTcU1GZW5JZFY2V1JfVDIwN0JINFdNamE2OFpYVndtOE5uWXdTMS1RVmwtZw?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261222-strong-cold-front-brings-wind-snow-to-arizona",
-    "d": "2026-12-22",
-    "title": "Strong cold front brings wind, snow to Arizona",
-    "body": "Strong cold front brings wind, snow to Arizona.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "AZ Family",
-      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkJBNWFrZGItVkxVZk0zcjg5ZG1acmlncjV5aFhNM29HbnlEaFFwa1gyV0F5R1BuZFNzNmJWTldKdi05NWwzU2dzc2luT3MxaDVJOUNqQlR4U0NzQnRtUDNxWVl1cFdEMlRtSTVuSTdGX21jcVlhU1A3XzhIX0dCaEp1SXRYdw?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261222-weather-alert-day-snow-wind-and-cold-tonight-and-w",
-    "d": "2026-12-22",
-    "title": "Weather Alert Day: Snow, wind and cold Tonight and Wednesday",
-    "body": "Weather Alert Day: Snow, wind and cold Tonight and Wednesday.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQld0eEpKWFJsUUdzbmtZQWJqbmNhRE8wdXlHSXFHcWFzU2V1dXFjQVB2U2YxS0h1ZVJVSzJRVEx1VFFua2VTdlZ0NlEwTEQ3WnoyQXJFRHlscFFBeUduRHN2ZWdTZ21FcHl3VGVJeTJuZGlCZjdwZUltTlBaVnhucllHSGFHY3N0Si00MEtQRdIBowFBVV95cUxNVFpUZ3JIdGhFcWZVZkNBYnpYTWhHdVpLTUZ1SUszdTVBcWRZYXNIazhmSElnMEdwRXVhM1FBNmRqVGtGUUp6c3hYbmFGTFkxQ2RRSXBZM3hZTlZEMFJ1ekdaY0NDa3dIa1g4QkduTVRwTXVsQ1FlUHlPWTVqb0tYZjVXODdjTzV3OFRfaEhPVmhBRThKSTNUS0NIYlJ5V01jV3cw?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261222-toyota-still-wants-to-launch-an-ev-with-solid-stat",
     "d": "2026-12-22",
     "title": "Toyota Still Wants To Launch An EV With Solid-State Batteries As Early As Next Year",
@@ -2638,66 +2163,6 @@
     "src": {
       "t": "InsideEVs",
       "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QR0QxdEpVUW5DdjBsLXQtT01jQWNNZWt2cF92eHR0cktWSGROOTVQU1VNNzRwY1M2cVhlWl9uM0tFR01COTdsRk5zbWJLSUVOZDdHWmphelJEM09pbDRmYWFGbTlOT1NPbVdOTFhscjV0Zk1lTDRxamNNeVU0dw?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261222-steps-to-help-avoid-lithium-ion-battery-fires",
-    "d": "2026-12-22",
-    "title": "Steps to help avoid lithium-ion battery fires",
-    "body": "Steps to help avoid lithium-ion battery fires.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "KSAT",
-      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZnBOa2dGMW41M3ViZ0h5UTdraGt6VE05bzk0MDNqVEpjN3RtRWlkeW9qeHcyYkJZWkNwUmJSd3dTdU1aRDlxYXNjcU5YemlqLW0wWnlFZmtROFlGVmRfdktZdjFqM08xVFRYSU4yS3ZqdnMydWVuWS1CckQ4UkM5NV9EN25yNHU5eXM4aUFxZGoxeDA?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261222-be-aware-that-your-lithium-ion-batteries-could-pos",
-    "d": "2026-12-22",
-    "title": "Be aware that your lithium-ion batteries could pose a holiday fire hazard",
-    "body": "Be aware that your lithium-ion batteries could pose a holiday fire hazard.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Your Observer",
-      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX3pKQkxsLUtZMGNrdFBLeDZHY1NRUzd3TllBTml4Rld1TWVPRHN6SmZsZnpYTGd0NEtGYko5RnpMdXNnaGdfUmFWc2hEUFJxeVdGUmQ3aDhnSDByUG5yLWl2WVkzNkFlMXlnNjZoRWZSc2hIMzhzOEhSWjJNLXRydkxwRkVVeWctWVh4TXJrcjQxQQ?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261222-firefighters-warn-caution-on-lithium-ion-batteries",
-    "d": "2026-12-22",
-    "title": "Firefighters warn caution on lithium-ion batteries",
-    "body": "Firefighters warn caution on lithium-ion batteries.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "WBBJ-TV",
-      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPalR2MFlacEt6MnlrZmlVSXBEdF83VDl4THNkVVBLMTJtN3ZsVGZwbmtib3FVNEFSYU1fUU9NRlJRQjB4bk91b1JUWDJoMGJrSHBzQm5sc0JQbFBRRnp5WHp1WnBaR3o3ZXJWMlRnNUkyTE5qWmpIaVRaYkxET0ZPRXpLVU83QUM0NnfSAZ4BQVVfeXFMTVktdEVHZTZCRERqc3FENVhjcFc1Z0xuVERPeGFXUWJtdW9rZnRnd3JIWWpzb2FySGF0RFRLa3otYXdKNmlucl9heU1pOVhaQ1paYnJBaUhReTd5UXVLRUJ2QnBuMFpQaFMtSDNxNFFTbTRqelNvTjIzV2RpSkg0VGRWRlFLM0tuT2lxN1cyQ294Ulh6QjZodVRiUFpEMXc?oc=5",
       "q": "news"
     },
     "addedAt": "2026-12-23T14:14:12.244Z",
@@ -2767,26 +2232,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261222-fire-safety-101-check-batteries-on-tech-devices-e-",
-    "d": "2026-12-22",
-    "title": "Fire safety 101: Check batteries on tech devices, e-bikes",
-    "body": "Fire safety 101: Check batteries on tech devices, e-bikes.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Buckrail - Jackson Hole, news",
-      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOGlaaFg2d2hoWV9OYTVNcHdPRGl3bDY1SndwNnpSXzFQV2ZIc2pQUEpESmtkTkswdUlrYkFUZVJ0UmlwaDl0OG5hLUEydTQ4WUxJb05ZbHlVbXdGVEdsdktrRlZyUUN2TTU2d1U1SE4zU2l2MVVtSE9HeXJic3Bxdk1lQQ?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261222-is-the-battery-trashed-a-tesla-model-y-hits-111-00",
     "d": "2026-12-22",
     "title": "Is The Battery Trashed? A Tesla Model Y Hits 111,000 Miles With Zero Home Charging",
@@ -2848,28 +2293,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261222-inmate-sentenced-for-aggravated-battery-on-kansas-",
-    "d": "2026-12-22",
-    "title": "Inmate sentenced for aggravated battery on Kansas Department of Corrections employee",
-    "body": "Inmate sentenced for aggravated battery on Kansas Department of Corrections employee.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "KCTV",
-      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSHJxYnBXdEJZQzFhb1g3ZTliaDYwalM2TjI5SkRyUjFvT29ncl9OemlyLVN6dTBvd1FqaFhUbXJJTWd2Y29hcXVDOS0tZHk2a3pJLWl3amw0Z1RZZWw3NmlZRFlhY2REQURIWk1DMFVJTzJUb1luam1vRkNmcWpRYWhKeHp0Q3hxMDdZNVlxY3NhWXU2WTZUSGViVkY0YXdIMnc0c3NCVGwwa3dn0gHAAUFVX3lxTE1YZEhfWEt0YmdtOXM2Q0hiQWtmX21UNmZiV25XY1Njb2w4RXREekxwOEVXYVNsR0dMdjRpLXM1X190Ty1XU3d3emRvUTRRTkR1TWZaeW9JWjdwV19sQmNRZUtWT0JoWjU4eXFVRFEzbXJyczdBOHJaNHluUURQQzVNVWtuLXFxVTh5cXdNeXpxMERUZXQ3alhQdnZEZmlrSjB1YWk1c2NaQ0dhWmZhWno2ckxqSUJfMEpDRnU3UjFiSg?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": [
-      "Kansas Department of Corrections"
-    ]
-  },
-  {
     "id": "u-20261222-eu-battery-passport-deadline-brings-new-responsibi",
     "d": "2026-12-22",
     "title": "EU Battery Passport Deadline Brings New Responsibilities for Automakers and Suppliers",
@@ -2883,26 +2306,6 @@
     "src": {
       "t": "Gasgoo",
       "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQUVWd0l4cU1kU0EtWV9OT2hSMGxoR0hhOEdjOFNhdnAyM29tYkY5NDgyN2U1dGx3ZERrcnlUTkJ4YTR6RzZnMFNsSHh3MFliNlJuTGVueTdFNC1IdmVqTTlPYkc4b2xqX0U3U2RId2lZYTlxRU43T1U0ZXp0QWRiYUwxcFp2ZmxkWG02VFZvUUVHM1hmUDh1M1F4MkJIUTNJOTQzR3YteVJBbXppOG04bldpZlR5NnNidmVZbTlUYWxXNzl5WnYtR1hxM1dQWkxuQ1dKMk9BX1o4VWdFc0E?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261222-holiday-toy-safety-choking-button-batteries-and-ri",
-    "d": "2026-12-22",
-    "title": "Holiday toy safety: choking, button batteries and riding toy risks",
-    "body": "Holiday toy safety: choking, button batteries and riding toy risks.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Contemporary Pediatrics",
-      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZXZHd0pjVm5UZTZzdHgtYzRlWnV0aDRMM1JCVmFZa2h0bkkwMlF5d2RfaWtmOXowdVdNNG1DT1RxMjN5QV9hLVpfcEQwbWNwY19JV1Ffc29RbFU4NjVFZXVsMzM4cXU2c1VlSzJ4QllNd0JxV18ySWVLNzdaMUFGX0NRaElNVWR1R0lYN2QxR3lkMWFpLWxsMFZHVFVlU1YwQUJFdWJEMFk2UGI3?oc=5",
       "q": "news"
     },
     "addedAt": "2026-12-23T14:14:12.244Z",
@@ -3565,30 +2968,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261221-arkansas-storm-team-forecast-low-wind-tornado-risk",
-    "d": "2026-12-21",
-    "title": "Arkansas Storm Team Forecast: Low Wind & Tornado Risk Overnight Tuesday",
-    "body": "Arkansas Storm Team Forecast: Low Wind & Tornado Risk Overnight Tuesday.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [
-      "Arkansas Storm Team"
-    ],
-    "src": {
-      "t": "KARK",
-      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZkZnVGoxS1JUQWV5NGtZWWdyYnNBLWlLRWpTSmw3ZnBfLU5EQVpaaGlUSFF1TElkTU9SdWVFdlFrUU1GRnU5YjN4SDdlZjN6UHlRQW1MUklTYjI0VkIxOFQwNjFyWTBfcG8yTWh6aDhhVEN0Tl9sTC1JVmRBNDZHdWd0S0x6YUJFcTh6RElOMHJkbklWN19hUXdRYzJ5LVU?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": [
-      "Arkansas Storm Team"
-    ]
-  },
-  {
     "id": "u-20261221-green-hydrogen-from-new-zealand-powers-a-construct",
     "d": "2026-12-21",
     "title": "Green Hydrogen from New Zealand Powers a Construction Site in Singapore | News | Obayashi Global",
@@ -3975,26 +3354,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261221-first-indication-of-low-energy-solar-neutrino-elec",
-    "d": "2026-12-21",
-    "title": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data",
-    "body": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data.",
-    "why": "Solar is the cheapest new power source in most places, so cost drops and supply-chain news move the whole market.",
-    "sectors": [
-      "solar"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "APS Journals",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84TDhXUE5udDJFZXFsdVJ3Qm9SNVg3alFXZjhhckpIMzNNUXREeEdRN3V1NUdrTW5sRjZldmJhVmJnVGk2ZGxiaXBjU2N3VWV0V2J1cW5vMEtBRnVrdnNIbXR2cWlyZw?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261221-thailand-s-million-rooftop-solar-push-runs-up-agai",
     "d": "2026-12-21",
     "title": "Thailand’s million-rooftop solar push runs up against cost and other constraints",
@@ -4068,26 +3427,6 @@
     "src": {
       "t": "Semafor",
       "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjNPWXdxWFAza2Y1T3JZS1F1alJTNXdManZOQi1WWjN0T2g1UVdCX3hObHZvUkM2djdvcGFteWMwY2hIRkpfQVpGQTRENV9UaGlLR3RheWdTZXQ3cDhPLWNGQUk3cXA4YlhCeHVldFBWTEE2WkppSk9HaGlVWlhwQVlSNDlVNjls?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261221-skeletal-remains-found-at-st-lucie-county-solar-fa",
-    "d": "2026-12-21",
-    "title": "Skeletal remains found at St. Lucie County solar farm identified as 30-year-old Davie man",
-    "body": "Skeletal remains found at St. Lucie County solar farm identified as 30-year-old Davie man.",
-    "why": "Solar is the cheapest new power source in most places, so cost drops and supply-chain news move the whole market.",
-    "sectors": [
-      "solar"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "WPTV",
-      "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPel9GS21kQnkzWUJ6b1U0MnZBVlQzc3RWQTdaQlBMUmVQSjY0emNXaWItSWpuUkNGZFFVQ0VqRm00alhyRGowd1RFNjNqY2pTMTBVX1dLMGZFQ1dxanhOQXF0TFNfNkNmTHVNY1pURXR6Mmw3VlpxTFdtUFRseVFYd0h3VExuVXB2VUplVkpBVzM5WjZuUkIxRlVSZ1UwVDhEYWxWRm1ITXctb0NRNVZvQXNjWmlGLVpVV1NJZVg1cjFzT09qM3duUG5WQlluMXRybWlNZE5wRDh3cVRtRU1kRFVHSjFJeVE?oc=5",
       "q": "news"
     },
     "addedAt": "2026-12-23T14:14:12.244Z",
@@ -4273,26 +3612,6 @@
     "src": {
       "t": "upi",
       "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQejR4NTI0RFhxNm1VX25NRlVNVFppbGpZcmpTSGN0eHBwbl9oMWhJSDYySkhqREFKQzhaeWZPR1EtNDZuS1MzMmItQTVJd2RUV1lvejd4YWhDQkNsV2piTDNqSFdxWUtQSXI0V3dubWVwSW4td3ZfQnowNndJUHJwOWFsLVF1YWt0WDJRQ2JZVDXSAZYBQVVfeXFMTnRaMi00NlYwMjNGTC1qRjBHeDN2TjBJbDdDd1BWZ2pROURta2pJYjZQRTVEeWFwQWhfeS0wVkNxUnhtMGdVXy1kaGpzMUNrZmRPbDlWWlRLQ19Ha0dCM0ctSnRPdExfT2U0ckZfYXZnVFFpNVk2YThwenJVOTdjVlFETU9CRmV1SnRScWdwald3SjY0VE5n?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261221-wind-turbines-the-weak-link-of-hybrid-warfare",
-    "d": "2026-12-21",
-    "title": "Wind turbines, the weak link of hybrid warfare",
-    "body": "Wind turbines, the weak link of hybrid warfare.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "European Scientist",
-      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbVdMX1FmbEUxVDRCako4dGhaYmVncFlDWkxvRVlLb2hzUlFnTXBHby1RU29pOGE2Ukh2MzdWaEZzdFgwdDNhYWxGZ1l1M0txZlRKVWVwRE53VWhPNVphMEtqS0FHZGs2Ry14VW9GWnFQTmN3ZEVLOG8tczkxVFgyTE43NW1kd2lZeWF4QVZQai12VThhVDZF?oc=5",
       "q": "news"
     },
     "addedAt": "2026-12-23T14:14:12.244Z",
@@ -4722,28 +4041,6 @@
     "src": {
       "t": "ChemEngOnline",
       "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWE93cEFUM0p2TjFNQW43eUR4OEFkRWpTNTBhOUNGQXBGLWw5R0taeXo2UEtOMzBJd2VvLTVpX0k1Q09kbzVFMmVqNGNwT1FSZzYxaXRTU0lhUFNUazRKa1gxT1ZxZGVveFM2dFczNTRKNGVxWnFZQ1FrVm5uN3ZDVkk5RHpKUEJ5TnJpN3V5ZklOZ3dJRzRZLVRReVo0RGE1czVVanRrSnRCTVJoallKWXNRYw?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": [
-      "Evonik"
-    ]
-  },
-  {
-    "id": "u-20261221-evonik-taps-sino-german-jv-for-10-year-on-site-gre",
-    "d": "2026-12-21",
-    "title": "Evonik taps Sino-German JV for 10-year on-site green hydrogen supply",
-    "body": "Evonik taps Sino-German JV for 10-year on-site green hydrogen supply.",
-    "why": "Green hydrogen could replace fossil fuels in steel, shipping and chemicals; early project wins set the leaders.",
-    "sectors": [
-      "greenhydrogen"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "gasworld",
-      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXU4OXFBRDgyUlp2VTNxWDhBVlFsMGVWeDhfdW9FZGdES3lER1VCNUNMUU5odFNVRjBpb3Jzc0pkQWwzcWx0T1BBT1JPZzRiT0JpSm9DNW5EMFBwamF6alRJTXN2TDNFZ2wzUnVpbF9RcFpXUnV1QThPa3R6cUF5QTRyR3VuUEcwMU1NNFBkLXNaOC1yT0pST1NLZXc1ZVhFLUd1cVR2NG1rTnFsVjNOWU0teDBFdXc?oc=5",
       "q": "news"
     },
     "addedAt": "2026-12-23T14:14:12.244Z",
@@ -5556,46 +4853,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261219-diptyque-is-just-the-tip-of-the-wind-power-iceberg",
-    "d": "2026-12-19",
-    "title": "Diptyque Is Just The Tip Of The Wind Power Iceberg",
-    "body": "Diptyque Is Just The Tip Of The Wind Power Iceberg.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "CleanTechnica",
-      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNjQzTFlBUDUtTEduU3Ffc1d6LS11Q2RxdE5jREpxRExzbEhrUGlraWppZ3lfOC12OVJRZ3FCbTRJaDljS0NxUzUyUThGVzU5c1Z3S1pjdFlhRFBMNVU2VjllSk0wcVh4Zl9tSUFNY0tWMWZqOGdabnpQNnFCa05vUU4yZ2kySXN0RXJFNnZ1Q1JocnRuWVVHdVl2Ul9GREdmQ2l2ZC1nR0trcGlQN2hzeF9CMmE?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261219-snow-wind-subzero-nights-expected-next-week-weathe",
-    "d": "2026-12-19",
-    "title": "Snow, wind, subzero nights expected next week, weather service says",
-    "body": "Snow, wind, subzero nights expected next week, weather service says.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Santa Fe New Mexican",
-      "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORTFTWVhHRExxZlhKXzVEZU9qcmRSR19HVjVsckdDdXpZN0Jhckk2TmlrU0J3WjRUS01idmVWRDd3b210eVYzV0JWUjRvNW11TUdEamFCUjYxMS1WXzlNMEdjbGF5Q1pqa0tBTVdrT0pVcnN1cjZhakttMTRUNWp3YU5wSWw3WkNnWkdWbml4NGhYRkFYLVNtUGx1a2NvSkJLMzA2VXh5TWJsUmZ3T29fSDZYbGV3c0tSc0x4aExKNFhaRVc3eEc0OEN5YmphMGxHRUh4M0dTM3dHWUhULTNPSzRhd3Z6emFZSFowQmlRei0xTUI1UW9N?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261219-q-a-orange-county-hazmat-chief-talks-about-his-bat",
     "d": "2026-12-19",
     "title": "Q&A: Orange County Hazmat chief talks about his battery energy storage system fire experience",
@@ -5616,26 +4873,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261219-crews-respond-to-battery-fire-in-tigard-shipping-c",
-    "d": "2026-12-19",
-    "title": "Crews respond to battery fire in Tigard shipping container",
-    "body": "Crews respond to battery fire in Tigard shipping container.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "KATU",
-      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM0ZEVThzLURER292SmpPUW0xRXY2NEF0VjRCLUYyOGlONlVKWHhleGZYTkZwZVc3aWVxRGpRVEtrUmhEbzZ1VWpqOWdnLVdnSDBKcGtQekJOZDJKU1Npa1ZvLXA1RWFHQklaUkFGUkxQRFBwb1l3YnpxaTNiVFg2T0hSMzZ2LXM0WWxQLWRQdGEwc3F4NnFTd28xVk5rekpZU3M4LVdmckJaY1lEY0JfUGRpOThZNk8wZTU0UGl1OW1PY0hx?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261219-new-salt-battery-design-cuts-reliance-on-critical-",
     "d": "2026-12-19",
     "title": "New salt battery design cuts reliance on critical materials for grid storage",
@@ -5649,66 +4886,6 @@
     "src": {
       "t": "Tech Xplore",
       "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeHlzek02b3NJSjdmNHdMdG41NDQzRWhfRFdBY3JHTTRqU0NFR2ZmTnFURWg2WTRLN3Eyc3ZiYnFXODNVNVExT3lfVndEUXBzTWRFS25IVWFNdTNNT2NfMGVrNHhGdjdCNVBWRzRlYnEtWmVndWQxZ25ROERGMTZ5YnJIbnBLY2FL?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261219-man-sentenced-to-20-years-in-prison-for-battery-on",
-    "d": "2026-12-19",
-    "title": "Man sentenced to 20 years in prison for battery on Sarasota police officers",
-    "body": "Man sentenced to 20 years in prison for battery on Sarasota police officers.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "ABC7 WWSB",
-      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV2owcE1uSTBNUXdtQXNlbHI3OWdYRzVWMHZwX1ZwbHJKQTVLcktuR1o3bDZFeDF3LXBNS0RKNFBsWHBBdkZnbTFkXzlaTmdZZEZHVjFxcGh0U0FpTDl5REpGamVNLTVJYlNrWW1hRld2TE5faFhrRTBIRXFMYnlJRDhDQVJkWnh4dXZ1R29xWFhWX1VmQWRteXVfNjlncGQzOWhN0gG3AUFVX3lxTE1hRXpKc1NkQjFJU3VkMXpqUlBiemRfelFJeW9IVW00cnFvY3JJdHJVNldrZ2JyMjhzMUJYWGw4bjdlS1U1ZTBXMlkzU2tYcXZZM0lNeXprbzlFNS1VemlTNXZneFMwcHRocU1kblVXaTYwV1lpSGFvQ2ZTYm15V3F5NFhxRjFLQk9mTFpucUc2S243akZJYVpvSHJTcnE3TTJYN0psOW84RHhlZmFBXy11NGlIbm9IUQ?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261219-more-than-107-000-batteries-recalled-over-packagin",
-    "d": "2026-12-19",
-    "title": "More than 107,000 batteries recalled over packaging and labeling issues",
-    "body": "More than 107,000 batteries recalled over packaging and labeling issues.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "kare11.com",
-      "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ3RKdTRHUUJQV2RSUFR5VmtzbnNmaDNXb2pNOVltWm5CLVdRMWY4TnFUa0laUUQ4aTd4eFdEZFc0RzNYUm9vVEItdFR3SlhfbFlFaV9EV1lRUlEzM3oxaTEwRjFSZGxNbU03dEppemszc21ic3Y4d1VoZzBUbnpaeVA5UlFhWlR3TEQ2bTFTSjhBTjFsZ3F1eTJDWlQxSjM4eVJLSU5fWVdEUk5VUjJjaHE3OVNWNGVNYXBwT1hybXdUTXRYazlfQW02MTR5b0ZUWTlCYm9B?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261219-tri-valley-residents-raise-safety-concerns-over-pl",
-    "d": "2026-12-19",
-    "title": "Tri-Valley residents raise safety concerns over plans to manufacture nuclear batteries in Sunol",
-    "body": "Tri-Valley residents raise safety concerns over plans to manufacture nuclear batteries in Sunol.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Pleasanton Weekly",
-      "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc3c0NUVTSGRERHkzMzhwYXhBTHVZMW1YcVRDbVQwcGJZQmpHT21aczJ0ODh1RzFjcFV6S3FNX1pmSkNQNlNGYjkwdzNGMWtxa1BhdGk0NFpyQ0dTdGVpRURPNzFBNDBPNVlqRVBjT1lhSkhjeXVKUmllb3ctOGxLZmZBWFFONFpFa0E4QktJSzFTMnk4VE9oNHRFX3RIbExBTld6QlI5U0w5TVBibXdQLTl0bngtMWJaYWpROHJxWlZjcmVGblQ2bThCU2UtazJseG5NRmxqcHpmcmstZEE?oc=5",
       "q": "news"
     },
     "addedAt": "2026-12-23T14:14:12.244Z",
@@ -6020,30 +5197,6 @@
     ]
   },
   {
-    "id": "u-20261218-peeled-like-a-tin-can-wind-wrecked-missoula-school",
-    "d": "2026-12-18",
-    "title": "'Peeled like a tin can': Wind-wrecked Missoula School gets a new roof",
-    "body": "'Peeled like a tin can': Wind-wrecked Missoula School gets a new roof.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [
-      "Missoula School"
-    ],
-    "src": {
-      "t": "KPAX News",
-      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM3VfSWxjY2RCSzlxTGNEdGs0UjJoQ3lsYWNSQkRoaC1lMWRHZFF2dE1DRWlONG9RbTlSNmNDZmMzczhlWV9zeFVHVTFqLUxKTjVNZEJOMW9zeWxSMkpNNThwVG1YX1RCa21YOV9vWWVPbGZ6ZGJEWXhfLUE3NjNuV2JrN3hwTy1nTk9QQlhfY01Ea2lMam5n?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": [
-      "Missoula School"
-    ]
-  },
-  {
     "id": "u-20261218-german-state-awards-subsidy-to-green-hydrogen-proj",
     "d": "2026-12-18",
     "title": "German state awards subsidy to green hydrogen project using Chinese electrolyser technology",
@@ -6316,26 +5469,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261218-in-50-days-a-ring-of-fire-solar-eclipse-will-cross",
-    "d": "2026-12-18",
-    "title": "In 50 Days, A ‘Ring Of Fire’ Solar Eclipse Will Cross Two Continents",
-    "body": "In 50 Days, A 'Ring Of Fire' Solar Eclipse Will Cross Two Continents.",
-    "why": "Solar is the cheapest new power source in most places, so cost drops and supply-chain news move the whole market.",
-    "sectors": [
-      "solar"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Forbes",
-      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbENobmVFODJZZjRYZ1NRVjZTZUlkSjFVcEtsOHJJM3NVcXVPY3NzR0VzTUFYeDVhWnZVZ1FQdWZOdzFjOEtOQzE0enRPU01oX0w3VGsyUTZDTjQtcTlTeUp4cW5ySEZmcnJ1aDh0MkVXcnVfeEdkN1ZPNEhhVEVFOEY0cnA0b3hCY20yQjcwa2p6NG1tR1RKVk0xWDZ0TjhiUzRYczlLZzdZS2d4cnByMlhmeDJra2hqTXhR?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261218-it-s-over-court-action-ends-fight-against-solar-fa",
     "d": "2026-12-18",
     "title": "‘It’s over.’ Court action ends fight against solar farm at Belleville cemetery",
@@ -6376,26 +5509,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261218-exomoons-thought-to-orbit-planets-beyond-the-solar",
-    "d": "2026-12-18",
-    "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
-    "body": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life.",
-    "why": "Solar is the cheapest new power source in most places, so cost drops and supply-chain news move the whole market.",
-    "sectors": [
-      "solar"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Phys.org",
-      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oM2VQWXdYZUZmaWxsM2pKcDl2NnQ5ZkJXV2NoMl9XNmZPUk5kQ0dkemlGanlrWVU2blkzTVVWN2lKaFZoXzFFSXhxanRTV2d2X051Z2kxUXZqRXJJVjFFbFpjdXljOUg4cEh3ZmVOX0tDTGM1ZE5BSlJqUQ?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261218-mvrdv-completes-dome-shaped-taiwan-energy-facility",
     "d": "2026-12-18",
     "title": "MVRDV completes dome-shaped Taiwan energy facility with photovoltaic facade",
@@ -6416,26 +5529,6 @@
     "orgs": [
       "MVRDV"
     ]
-  },
-  {
-    "id": "u-20261218-nist-report-assesses-wind-damage-from-hurricane-ia",
-    "d": "2026-12-18",
-    "title": "NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida",
-    "body": "NIST Report Assesses Wind Damage From Hurricane Ian's Landfall in Florida.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "National Institute of Standards and Technology (.gov)",
-      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQkZ2cTNybkFXUkkxSm9POG0zeFZMTHlJYzQ4d01tcDE4dDJlR0dGMFdoT1BkaVhwUEg0S3JDSUtrbU5VaUxtTHdlYlV2cDRFWmhObnZIb0c0WVYzSjE4ekJ4cFZpU1c4R01ZYVlMQkk5dEFVbnV0dU5rWmlZb0pPOWpvczRBdmdWa2ZFcXV5eWhURVdxX1VJeG5QWlVCRkpZeFFYWDBycERzaGNSeGww?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
   },
   {
     "id": "u-20261218-kansan-files-lawsuit-to-stop-seward-county-wind-fa",
@@ -6560,26 +5653,6 @@
     "orgs": [
       "DOD"
     ]
-  },
-  {
-    "id": "u-20261218-wind-whipped-chugwater-persists-beyond-its-cattle-",
-    "d": "2026-12-18",
-    "title": "Wind-whipped Chugwater persists beyond its cattle town and Yellowstone Highway heyday",
-    "body": "Wind-whipped Chugwater persists beyond its cattle town and Yellowstone Highway heyday.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "WyoFile",
-      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQVVSc054N2ZKTnZueEJ4OWRXdXF1bm50dXlTb2ktQTZVVXcxQl9VeGU1d0J4VGdwTy1RNHFRWjNaTThNVFVXUzRIRHlvUm01N2pZSU16djlQV2cwS0J3Yy1GaDBXeTJxVVdqQmVwWTdnRHp3NWxvQXQyc2VYS3ItUXF3M1dCRDBzTS1iaEZsc05jVFhCMndMdEdBSjNvSTRvTWVCODZWdEhsUQ?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
   },
   {
     "id": "u-20261218-orsted-divests-its-50-stake-in-baltica-offshore-wi",
@@ -7175,30 +6248,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261217-arbor-scientific-recalls-digital-timers-and-calipe",
-    "d": "2026-12-17",
-    "title": "Arbor Scientific Recalls Digital Timers and Calipers Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
-    "body": "Arbor Scientific Recalls Digital Timers and Calipers Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [
-      "Arbor Scientific"
-    ],
-    "src": {
-      "t": "CPSC.gov",
-      "u": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOcXRBWjYzTXpISXhRVm4tNVV2cnpMcHBlQ3NhM3JhU3VFOFhTVUJNUFc1emNDV1paWUJvUklqWmN1TEN5cjR0em85LUJJamdmUDRWVVJmTG9jYzZTenFhMm1adE9kWjZaeUZ0UGpCeVVqVTRZVUZ5dXVKQVFlSU9Ta2ZwS3RmbW9tWG9QSjQ1SE85V1ZwVzkzdVhTcUpfOV9QNENpdUw2RjFrTW5rdVJoRjVvVmxyVHFZSWhsblM3UklqcW50YWhKX1lEMEY0M3RjOElLR195V1ZEX3FlV1J3MmM5eGp5MnNlMzBPOS1zTWtaaG9DUkNOZkRJMDRlczZQV05PbHVyN1RReHpMLTJpZ01TUEVpbHFQd19TUklFSjhseGc5YUl2UVByZTVmOVVnRklHdUpFVUxnOXp5YzdYYmxxRTA2eTg?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": [
-      "Arbor Scientific"
-    ]
-  },
-  {
     "id": "u-20261217-tiger-energy-disappointed-after-board-rejects-batt",
     "d": "2026-12-17",
     "title": "Tiger Energy disappointed after board rejects battery storage facility in rural Milan",
@@ -7567,46 +6616,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261217-casio-just-dropped-a-surprisingly-rugged-looking-s",
-    "d": "2026-12-17",
-    "title": "Casio Just Dropped a Surprisingly Rugged-Looking Solar Watch That Isn’t a G-Shock",
-    "body": "Casio Just Dropped a Surprisingly Rugged-Looking Solar Watch That Isn't a G-Shock.",
-    "why": "Solar is the cheapest new power source in most places, so cost drops and supply-chain news move the whole market.",
-    "sectors": [
-      "solar"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Gear Patrol",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90T0I1b3pXZUVWT3VwemxZZFRwczc5dGt3bWVoMzRfeDlwMWdTalBaZ1NrNW5TUzNEYUk3T0d4N2ljUF9CODFTa2JBTHpCal84Z0UxMzExamlVZnhXQ0JfRmZtNmZtdWs?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261217-possible-auroras-detected-from-a-planet-beyond-our",
-    "d": "2026-12-17",
-    "title": "Possible auroras detected from a planet beyond our solar system",
-    "body": "Possible auroras detected from a planet beyond our solar system.",
-    "why": "Solar is the cheapest new power source in most places, so cost drops and supply-chain news move the whole market.",
-    "sectors": [
-      "solar"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Science News Explores",
-      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44NnBtS2E3T2hQYnpKN205MzB4WHdmb3Z5SkM3eldHLUE2THBhaG1nSmhuUGJqeHB2OEFXa1RvUW0wN0xJWlYwRWE3WGQxMk1fS3FCLWQwbXJXOTVJUi1MLW9KZU1rSEhua2U0VHB0OWNuV2xHbkNB?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261217-surplus-solar-wind-power-could-reshape-u-s-industr",
     "d": "2026-12-17",
     "title": "Surplus solar, wind power could reshape U.S. industrial energy use",
@@ -7690,66 +6699,6 @@
     ]
   },
   {
-    "id": "u-20261217-nyc-postpones-thanksgiving-parade-to-saturday-as-w",
-    "d": "2026-12-17",
-    "title": "NYC postpones Thanksgiving parade to Saturday as wind gusts threaten disaster",
-    "body": "NYC postpones Thanksgiving parade to Saturday as wind gusts threaten disaster.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Gothamist",
-      "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fN3JnbUtpTVQzVThZN1VXNFYxSTNiR252TVZwaWl6T2tydTNoLUVWUGxsMFZIdWhLZFRLeHVJejFVLTk3MlM4S3hmQzI?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261217-pasta-power-edible-batteries-charge-up-implants",
-    "d": "2026-12-17",
-    "title": "Pasta power: Edible batteries charge up implants",
-    "body": "Pasta power: Edible batteries charge up implants.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Chemical & Engineering News",
-      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGdGTDJLUFU2T2JsQjRRZTU1d2c3VzJ0My1WU1liblYyekk2SzdhRUMwb3FwbzRtZzJCVXZHTEdvQzlMbzdscXZZd1F4LWpEZVUtMDB5OWVTMmM3eFZuRGJOZldSdWxQcUZDUnhhSF9EaFc3QjM0T1hjQWtjazhOM0R1X0lFdkVXcG5oUWphdHZrc3p1c2l2NjlWc1hXaDdCM051MlBmdjBJR0JCWm52b0VR?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261217-how-to-fly-safely-with-lithium-ion-batteries",
-    "d": "2026-12-17",
-    "title": "How to Fly Safely With Lithium-Ion Batteries",
-    "body": "How to Fly Safely With Lithium-Ion Batteries.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "The New York Times",
-      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPblRMbnhHdUltOWlrTkhIT1BUcHNVZTBzWVAzTk9KMWs3eC1UNHUtSmVCYkxYUHFRZURXNS1RcEhfYnZIdEliNWhFcnR0dnFuUGtpZkpoQTQ0ZnF0Wm91ZnhOX3NuR1ozRVg5Z3h5RUgzUFIzcFFUZmpHTFRZeUJyRl96WUJEc2FZTVVERXZxM0psdEZIbDVB?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261217-beyond-backup-the-new-economics-of-battery-storage",
     "d": "2026-12-17",
     "title": "Beyond backup: The new economics of battery storage at AI data centers",
@@ -7783,26 +6732,6 @@
     "src": {
       "t": "Breaking Defense",
       "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1BTekdKSXhnbUpkQVlyMk5vQ2RXQkthNUoyYUJ0eGlkYS1jTW95aXNrZmE5eXJrY1hyUkk2b2tNcmRWQjB3WElBWnRONlpsd2ZSZmRvU1l4RVVJM0IzUmdxT3ZpOHplUDBYT1doVWw0TVV3a0ZWVWJBZGEwZlJWdUtRQTdXa3Y3bTBPcTdrNDJLNUs0MzN0YU9YNkJpUGpNQ2tqaVloNlY4MEhPbTluRGRwbw?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261217-gaza-girl-8-finally-got-a-bionic-hand-israel-seize",
-    "d": "2026-12-17",
-    "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-    "body": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "Al Jazeera",
-      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnhENGgtRmg5MVBmemRsUGNqYlRqNnFyU3dXOFlmcGI1Tl9SeUVhZ3hZTGZaOElCNUVPZlVOX3RfcE1jaVZKZF95RWNRUzRSUEg3MWdycjJuMVJXZG1qcU9GM2VXT200Z1ZrMkJMUE9KaGJ1LVJ6eDBLZ29MT2tTVXVudGFQeVFjbnBTdmhqaUg2elFCNDNNUGQweGlOMUVkTE81Y2tEWXLSAa4BQVVfeXFMUHJ2SDFucVVXeGtRWnJ6elNFMmwxT0JkU3hUSHhzUGhZSkYxRldvZjVzUEh6UHloRUVpQzdFazdxZkR2TkJIc3FOWTFGX3RpM253dURWNTVfTmlWam5hZFByZHdVQ2ZIU2p2Vml4WHp2VC1ONEs1eHF4VXdtZ19xWWdQMjNUUUlVZ0lPZzdDUlVSSU1BMDd0TnZHcllhaTkzcWF1UmpmUGNRZjgwNERn?oc=5",
       "q": "news"
     },
     "addedAt": "2026-12-23T14:14:12.244Z",
@@ -7883,26 +6812,6 @@
     "src": {
       "t": "Star Tribune",
       "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUGE0NjRoUGRXRU1lQzJ0YlNCaDlSRWFPdHlmdVpCWmZTT1hUNFljaWpuMW81dXZuMFVodTJscC11bVhuR1F2TjU5dnN3bDRFZVMyOG56d0pnOW4wcXdTRWZPS1l5cGRyUDdUel9GdFhHblhUZWVkUV9iZmxrN1ZZS1hkQzZmdjRYcUQ3OHZuV0FNano2cUhvWFpfbnJXYzBYZlc1MFlnSjlkSGpIUDZqT3c4NVkzbi1Ob0hz?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261217-battery-recall-expanded-to-more-than-100-000",
-    "d": "2026-12-17",
-    "title": "Battery recall expanded to more than 100,000",
-    "body": "Battery recall expanded to more than 100,000.",
-    "why": "Batteries let solar and wind run after sunset; shortages or price spikes can slow the whole transition.",
-    "sectors": [
-      "batterystorage"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "ABC27",
-      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1pqSDVhTzFBOWVBTEdwa0F4TEd1eG5IcE9NYkJ5VDZjY2pLeHA2OVgyMUZyZGRfYzJZQnFibUFnbHowdXRqSW1KdklFMm1XeVZoenpUaEdrR0dyeV9tdU1DbzFmZFlvQzhwSXF1R3NQbndSVUpJWEFxU2cxOTlNOGJuNlQybTh4Qm9DdEVUc01VQdIBlwFBVV95cUxPZWdjRnc3NFNGMG03WnF2MGJyRUItclcwaUpyTjhuSzVJQ0g5S0s4VVJud0tkZWthZklqM3Y3WjZUTHJua0pEMFJ3ZE9hWTVYUzR2bkJSdWRKcHBYX2pRelRuQ184WXQwSndDcWJUQTQ0ZFVxcEpNY3dyS2RKRlhZRlpCd1EwRWNrNF9yM05rX1VSdE1PUXRj?oc=5",
       "q": "news"
     },
     "addedAt": "2026-12-23T14:14:12.244Z",
@@ -8245,30 +7154,6 @@
     ]
   },
   {
-    "id": "u-20261216-solar-telescope-reveals-tiny-whirlpools-on-the-sun",
-    "d": "2026-12-16",
-    "title": "Solar Telescope Reveals Tiny Whirlpools on the Sun",
-    "body": "Solar Telescope Reveals Tiny Whirlpools on the Sun.",
-    "why": "Solar is the cheapest new power source in most places, so cost drops and supply-chain news move the whole market.",
-    "sectors": [
-      "solar"
-    ],
-    "type": "News",
-    "companies": [
-      "Solar Telescope"
-    ],
-    "src": {
-      "t": "Sky & Telescope",
-      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZU5FTUI4OWVfX0Jma1pZYkN3LXdyaTRRbjFiQnc3S0ZyS3Q4bHplcUJfOEZaN2pYU0NCRlo5anZEdlE1VG5DTm5MbW5ZZzUyeGFqVURzRHJhV3RFWVlYbjZJR3k4bTZBYlpQY0FLR3Nkck0yWWkyeVZoUDlUMU1BUE9aVGRFNzcxTERwVXRQQjhMenBYcDlqN1dR?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": [
-      "Solar Telescope"
-    ]
-  },
-  {
     "id": "u-20261216-nextera-energy-resources-pitches-battery-storage-p",
     "d": "2026-12-16",
     "title": "NextEra Energy Resources pitches battery storage project at Astra Enterprise Park",
@@ -8420,28 +7305,6 @@
     "orgs": []
   },
   {
-    "id": "u-20261216-nasa-s-skyfall-mission-completes-initial-wind-tunn",
-    "d": "2026-12-16",
-    "title": "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing",
-    "body": "NASA's SkyFall Mission Completes Initial Wind Tunnel Rotor Testing.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "NASA Jet Propulsion Laboratory (JPL) (.gov)",
-      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPblNIWVpQeDU1N29HN0gwbzZSQTVSTXhZUVlpZkEtbUVybGQ1OWo1X1NBWmdUVjNtY2dIOGc0TFNrQlZuVzRnU2RiMXlPTWdVclhrM1U5MENLTTRsWnJBODFfNVI1aE5rNTViOUJYNFZVSUdLMmZnVUtFUnhaWk1VS0k5a3VJeXVYSjNuYV92cjJjU2E3WVpKZ1g1SGE?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": [
-      "NASA"
-    ]
-  },
-  {
     "id": "u-20261216-examining-body-recommends-wind-farm-be-refused",
     "d": "2026-12-16",
     "title": "Examining body recommends wind farm be refused",
@@ -8460,28 +7323,6 @@
     "addedAt": "2026-12-23T14:14:12.244Z",
     "auto": true,
     "orgs": []
-  },
-  {
-    "id": "u-20261216-genesis-s-wind-wuthering-turns-50",
-    "d": "2026-12-16",
-    "title": "Genesis’s ‘Wind & Wuthering’ Turns 50",
-    "body": "Genesis's 'Wind & Wuthering' Turns 50.",
-    "why": "Wind projects take years to build, so policy changes and turbine prices affect future supply.",
-    "sectors": [
-      "wind"
-    ],
-    "type": "News",
-    "companies": [],
-    "src": {
-      "t": "WSJ",
-      "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNXzhQZ1ZjYXRZaU5Fd01RRGwyeXlrdFdzcmVyVEhKSkxBRnN4MEpYb0VTdTBHblpRVllvaXBZbGl0M1haZEFVVDJzRnNhSFNZdXVJNkMzVXl4M3I2Wmw1U3VreFFrcmNTNElRcE9WRkptcjdzTGt4Y1E3aTZ4UFROcWxmZXA2Zkk?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-23T14:14:12.244Z",
-    "auto": true,
-    "orgs": [
-      "Genesis"
-    ]
   },
   {
     "id": "u-20261216-some-push-back-against-proposed-wind-farm",
