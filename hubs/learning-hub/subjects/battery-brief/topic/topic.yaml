@@ -1,0 +1,344 @@
+# What Battery Brief follows: EV battery manufacturing, pricing and supply chains
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: EV battery manufacturing, pricing and supply chains
+audience: analysts and strategists who need early signals on battery cost, capacity and material flows
+vocab:
+  theme: Topic
+  themes: Topics
+  entity: Player
+  entities: Players
+  state: Where it stands
+  money: Key numbers
+  watch: What to watch
+  ideas: Implications
+  ideasIntro: Concrete sourcing, hedging or partnership moves suggested by today’s headlines.
+  updatesIntro: Every sourced story, newest first.
+  searchExample: LFP price, CATL gigafactory, lithium hydroxide contract, EU Battery Regulation
+entityKinds:
+  - id: maker
+    label: Maker
+    plural: Makers
+  - id: mine
+    label: Mine
+    plural: Mines
+  - id: refinery
+    label: Refinery
+    plural: Refineries
+  - id: cell
+    label: Cell plant
+    plural: Cell plants
+  - id: oem
+    label: OEM
+    plural: OEMs
+  - id: country
+    label: Country
+    plural: Countries
+scope:
+  keywords:
+    - EV battery
+    - lithium-ion battery
+    - battery chemistry
+    - cathode
+    - anode
+    - lithium supply
+    - cell manufacturing
+    - gigafactory
+    - battery cost
+    - battery price
+    - EV demand
+    - lithium mining
+    - lithium refining
+    - nickel
+    - cobalt
+    - graphite
+    - NMC
+    - LFP
+    - solid-state battery
+    - battery recycling
+    - second-life battery
+    - battery supply chain
+    - critical minerals
+    - battery trade
+    - cell production
+    - battery gigafactory
+    - lithium carbonate
+    - lithium hydroxide
+    - battery grade lithium
+    - cathode active material
+    - anode active material
+    - battery pack
+    - battery module
+    - battery cell
+sectors:
+  - id: batterychemistry
+    name: Battery chemistry
+    keywords:
+      - LFP
+      - NMC
+      - NCA
+      - LMFP
+      - sodium-ion
+      - solid-state
+      - cobalt-free
+      - high-nickel
+    soWhat: Chemistry shifts change raw-material demand and cell cost curves.
+  - id: cathodematerials
+    name: Cathode materials
+    keywords:
+      - cathode active material
+      - cathode precursor
+      - pCAM
+      - ternary precursor
+      - nickel sulfate
+      - cobalt sulfate
+      - manganese sulfate
+      - NMC precursor
+      - NCA precursor
+      - LFP precursor
+      - cathode powder
+      - cathode slurry
+      - cathode plant
+      - cathode factory
+      - cathode production
+      - cathode capacity
+      - cathode expansion
+      - cathode project
+      - cathode investment
+      - cathode supply
+      - precursor
+    soWhat: Cathode supply bottlenecks directly set cell prices and OEM margins.
+  - id: anodematerials
+    name: Anode materials
+    keywords:
+      - graphite
+      - synthetic graphite
+      - natural graphite
+      - silicon anode
+      - anode active material
+      - needle coke
+    soWhat: Anode capacity additions determine how fast cell makers can ramp output.
+  - id: lithiumsupply
+    name: Lithium supply
+    keywords:
+      - lithium carbonate
+      - lithium hydroxide
+      - spodumene
+      - brine
+      - DLE
+      - Salar de Atacama
+      - Mt Marion
+      - Greenbushes
+    soWhat: Lithium price swings are the largest single driver of pack ASPs.
+  - id: cellmanufacturing
+    name: Cell manufacturing
+    keywords:
+      - gigafactory
+      - cell plant
+      - CATL
+      - BYD
+      - LG Energy Solution
+      - Panasonic
+      - SK On
+      - Samsung SDI
+    soWhat: New lines and utilization rates set global cell availability and pricing power.
+  - id: evdemand
+    name: EV demand
+    keywords:
+      - EV sales
+      - BEV
+      - PHEV
+      - EV registrations
+      - Tesla
+      - BYD EV
+      - VW ID
+      - Model Y
+      - EV market share
+    soWhat: Demand forecasts dictate how much new cell capacity is actually needed.
+  - id: batterycost
+    name: Battery cost
+    keywords:
+      - pack price
+      - $/kWh
+      - cell price
+      - ASP
+      - cost per kWh
+      - battery pack cost
+      - price decline
+      - battery price
+      - cell ASP
+      - pack ASP
+      - battery ASP
+      - price per kWh
+      - battery cost
+      - cell cost
+      - pack cost
+      - battery pricing
+      - cell pricing
+      - pack pricing
+      - battery price drop
+      - battery price fall
+    soWhat: Cost trends decide which chemistries and makers stay competitive.
+  - id: policytrade
+    name: Policy & trade
+    keywords:
+      - IRA
+      - EU Battery Regulation
+      - tariff
+      - local content
+      - critical minerals list
+      - CBAM
+      - content requirement
+      - EV tariff
+      - battery tariff
+      - critical minerals
+      - local content requirement
+      - domestic content
+      - export tariff
+      - import tariff
+      - trade restriction
+      - trade policy
+      - battery regulation
+      - EV regulation
+      - EV subsidy
+      - battery subsidy
+    soWhat: Rules on content and subsidies redirect investment and material flows.
+  - id: recyclingsecondlife
+    name: Recycling & second life
+    keywords:
+      - battery recycling
+      - black mass
+      - hydrometallurgy
+      - second-life
+      - B2U
+      - closed loop
+      - recycled content
+    soWhat: Recycled supply reduces virgin-material demand and can cap price spikes.
+storyTypes:
+  - name: Capacity
+    weight: 3
+    keywords:
+      - gigafactory
+      - cell plant
+      - capacity
+      - line
+      - expansion
+  - name: Price
+    weight: 3
+    keywords:
+      - price
+      - $/kWh
+      - ASP
+      - cost
+      - contract
+  - name: Supply deal
+    weight: 3
+    keywords:
+      - of-take
+      - supply agreement
+      - long-term contract
+      - MOU
+  - name: Policy
+    weight: 2
+    keywords:
+      - tariff
+      - subsidy
+      - regulation
+      - IRA
+      - mandate
+  - name: Launch
+    weight: 2
+    keywords:
+      - launch
+      - introduce
+      - start production
+      - commercial
+  - name: M&A
+    weight: 2
+    keywords:
+      - acquire
+      - stake
+      - joint venture
+      - merger
+  - name: Tech
+    weight: 1
+    keywords:
+      - prototype
+      - pilot
+      - demonstration
+      - lab-scale
+defaultType:
+  name: News
+  weight: 1
+noise:
+  keywords:
+    - webinar
+    - podcast
+    - roundup
+    - personnel
+    - hire
+    - appointment
+    - executive move
+    - sponsored
+    - PR Newswire
+collect:
+  lookbackDays: 3
+curate:
+  ideas: true
+brief:
+  title: Today in EV batteries
+  stories: 5
+learn:
+  goal: ""
+  level: beginner
+  modules: 8
+ask:
+  intro: Battery Brief is a personal news desk that tracks EV battery manufacturing, pricing and supply chains for analysts and strategists who need early signals on cost, capacity and material flows.
+  rules:
+    - Lead with the latest number or date-stamped fact before any narrative.
+    - Always cite the source in square brackets and note the original publication date.
+    - Flag any announced but un-built capacity with the word 'planned' and the expected online year.
+    - Separate spot prices from contract prices and note the delivery quarter when available.
+    - Highlight policy or trade actions that change tariff, quota or incentive levels within the next 12 months.
+  examples:
+    cite: "[Reuters] or [Argus Media]"
+    query: "'nickel sulfate' or 'LFP cathode'"
+    company: "'CATL'"
+    paper: "'China export quota' or 'IRA tax credit'"
+  modes:
+    - id: learn
+      label: Teach me
+      instruction: Explain the chosen theme or subject in plain language, focusing on cost, capacity and material-flow implications for the next 12-24 months.
+      suggest:
+        - Walk me through how {scope} prices are discovered and who sets the benchmark.
+        - What are the three largest planned {scope} capacity additions coming online in {when}?
+        - How does a change in {entity} export policy affect global {scope} availability?
+    - id: news
+      label: Latest signals
+      instruction: List the five most recent developments (last 30 days) that move cost, capacity or material availability for {scope}.
+      suggest:
+        - Any new offtake agreements signed by {entity} in the last two weeks?
+        - Spot price moves for {scope} this month versus last—give the delta.
+        - Which {scope} project slipped its commissioning date?
+    - id: advise
+      label: Scenario check
+      instruction: Run a rapid scenario on how a 20 % swing in {scope} price or a six-month delay at {entity} would ripple through cell cost and EV affordability in {when}.
+      suggest:
+        - Model the cell-cost impact if lithium carbonate stays above $25 k/t through {when}.
+        - What is the margin of safety for an OEM if cathode metal prices rise 15 %?
+        - How much second-life capacity could offset a {scope} supply crunch in {when}?
+    - id: company
+      label: Deep dive
+      instruction: "Provide a concise dossier on {entity}: current nameplate capacity, announced expansions, key chemistries, upstream stakes, and offtake exposure."
+      suggest:
+        - What share of {entity} cathode output is LFP versus NMC this year?
+        - List {entity}'s announced mine or refinery investments and their online dates.
+        - Which OEMs have multi-year contracts with {entity} and at what volume?
+    - id: compare
+      label: Compare
+      instruction: Compare two tracked entities across cost position, expansion timelines, chemistry mix and policy risk for {scope}.
+      suggest:
+        - Rank {entity} versus its nearest rival on 2025 cell-cost outlook.
+        - Which of the two has more secured lithium supply for {when}?
+        - How do their exposure levels to China export controls differ?

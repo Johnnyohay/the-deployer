@@ -1,0 +1,243 @@
+[
+  {
+    "id": "catl",
+    "name": "CATL",
+    "kind": "maker",
+    "type": "Maker",
+    "sectors": [
+      "cellmanufacturing",
+      "batterychemistry",
+      "batterycost"
+    ],
+    "about": "World’s largest EV battery maker by volume, its pricing and capacity decisions set global cost benchmarks.",
+    "aliases": [
+      "Contemporary Amperex Technology"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "byd",
+    "name": "BYD",
+    "kind": "maker",
+    "type": "Maker",
+    "sectors": [
+      "cellmanufacturing",
+      "evdemand"
+    ],
+    "about": "Vertically integrated EV and battery producer whose in-house LFP cells influence pack prices.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "lg-energy-solution",
+    "name": "LG Energy Solution",
+    "kind": "maker",
+    "type": "Maker",
+    "sectors": [
+      "cellmanufacturing",
+      "batterychemistry"
+    ],
+    "about": "Major Korean cell supplier whose North-American plants are key to US OEM sourcing strategies.",
+    "aliases": [
+      "LGES"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "panasonic",
+    "name": "Panasonic",
+    "kind": "maker",
+    "type": "Maker",
+    "sectors": [
+      "cellmanufacturing",
+      "batterychemistry"
+    ],
+    "about": "Exclusive supplier of 2170 NCA cells to Tesla, its yield and chemistry shifts move supply-chain analytics.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "sk-on",
+    "name": "SK On",
+    "kind": "maker",
+    "type": "Maker",
+    "sectors": [
+      "cellmanufacturing"
+    ],
+    "about": "Korean cell maker rapidly expanding US footprint; its gigafactory timelines affect regional capacity forecasts.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "albemarle",
+    "name": "Albemarle",
+    "kind": "mine",
+    "type": "Mine",
+    "sectors": [
+      "lithiumsupply"
+    ],
+    "about": "Top-tier lithium producer whose Australian and Chilean output volumes are early indicators of hydroxide price direction.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "sqm",
+    "name": "SQM",
+    "kind": "mine",
+    "type": "Mine",
+    "sectors": [
+      "lithiumsupply"
+    ],
+    "about": "Major Chilean lithium brine operator; its expansion quotas and offtake contracts are watched for supply tightness.",
+    "aliases": [
+      "Sociedad Química y Minera"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "nickel-mines-limited",
+    "name": "Nickel Mines Limited",
+    "kind": "mine",
+    "type": "Mine",
+    "sectors": [
+      "cathodematerials"
+    ],
+    "about": "Indonesian nickel-pig-iron producer whose HPAL projects feed the battery-grade nickel sulfate chain.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "tianqi-lithium",
+    "name": "Tianqi Lithium",
+    "kind": "refinery",
+    "type": "Refinery",
+    "sectors": [
+      "lithiumsupply"
+    ],
+    "about": "Chinese refiner controlling significant spodumene conversion capacity; its utilization rates flag lithium chemical availability.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "gem-co-ltd",
+    "name": "GEM Co Ltd",
+    "kind": "refinery",
+    "type": "Refinery",
+    "sectors": [
+      "recyclingsecondlife",
+      "cathodematerials"
+    ],
+    "about": "Leading Chinese battery recycler whose black-mass output affects cobalt and nickel secondary supply.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "tesla-giga-nevada",
+    "name": "Tesla Giga Nevada",
+    "kind": "cell",
+    "type": "Cell plant",
+    "sectors": [
+      "cellmanufacturing",
+      "batterycost"
+    ],
+    "about": "First US-scale cell plant; its 4680 ramp-up progress is a bellwether for next-gen cost curves.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "northvolt-ett",
+    "name": "Northvolt Ett",
+    "kind": "cell",
+    "type": "Cell plant",
+    "sectors": [
+      "cellmanufacturing",
+      "policytrade"
+    ],
+    "about": "Flagship European cell gigafactory; delays or incentives here shape EU supply-security models.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "volkswagen",
+    "name": "Volkswagen",
+    "kind": "oem",
+    "type": "OEM",
+    "sectors": [
+      "evdemand",
+      "batterycost"
+    ],
+    "about": "Largest European EV investor; its unified cell and raw-material procurement signals demand trends.",
+    "aliases": [
+      "VW"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "general-motors",
+    "name": "General Motors",
+    "kind": "oem",
+    "type": "OEM",
+    "sectors": [
+      "evdemand",
+      "policytrade"
+    ],
+    "about": "US OEM scaling Ultium cells; its IRA-compliant sourcing plans move North-American supply forecasts.",
+    "aliases": [
+      "GM"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "china",
+    "name": "China",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "policytrade",
+      "cellmanufacturing"
+    ],
+    "about": "Controls ~70 % of cell production and most refining; its export quotas and subsidies drive global price signals.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "united-states",
+    "name": "United States",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "policytrade",
+      "lithiumsupply"
+    ],
+    "about": "Inflation Reduction Act incentives are redirecting cell and mineral investments; tracking IRA guidance is critical.",
+    "aliases": [
+      "USA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "indonesia",
+    "name": "Indonesia",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "cathodematerials",
+      "policytrade"
+    ],
+    "about": "World’s largest nickel producer; its export bans and HPAL incentives determine battery-grade nickel flows.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "australia",
+    "name": "Australia",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "lithiumsupply"
+    ],
+    "about": "Top spodumene exporter; mine approvals and rail/port bottlenecks give early lithium supply warnings.",
+    "aliases": [],
+    "latest": ""
+  }
+]

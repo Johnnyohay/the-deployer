@@ -1,0 +1,58 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: U.S. Department of Energy
+    url: https://www.energy.gov/rss
+    tier: primary
+  - name: Electrive
+    url: https://www.electrive.com/feed/
+    tier: news
+  - name: InsideEVs
+    url: https://insideevs.com/rss/google/
+    tier: news
+  - name: Reuters
+    googleNews: site:reuters.com (LFP OR "nickel sulfate" OR graphite OR "lithium carbonate" OR gigafactory OR "EV sales")
+    tier: news
+    lang: en-US
+  - name: Bloomberg
+    googleNews: site:bloomberg.com (LFP OR "nickel sulfate" OR graphite OR "lithium carbonate" OR gigafactory OR "EV sales")
+    tier: news
+    lang: en-US
+  - name: "Google News: Battery chemistry"
+    googleNews: LFP OR NMC OR NCA OR LMFP OR sodium-ion
+    tier: news
+    lang: en-US
+  - name: "Google News: Cathode materials"
+    googleNews: '"nickel sulfate" OR "cobalt sulfate" OR "manganese sulfate" OR precursor OR pCAM'
+    tier: news
+    lang: en-US
+  - name: "Google News: Anode materials"
+    googleNews: graphite OR "synthetic graphite" OR "natural graphite" OR "silicon anode" OR "anode active material"
+    tier: news
+    lang: en-US
+  - name: "Google News: Lithium supply"
+    googleNews: '"lithium carbonate" OR "lithium hydroxide" OR spodumene OR brine OR DLE'
+    tier: news
+    lang: en-US
+  - name: "Google News: Cell manufacturing"
+    googleNews: gigafactory OR "cell plant" OR CATL OR BYD OR "LG Energy Solution"
+    tier: news
+    lang: en-US
+  - name: "Google News: EV demand"
+    googleNews: '"EV sales" OR BEV OR PHEV OR "EV registrations" OR Tesla'
+    tier: news
+    lang: en-US
+  - name: "Google News: Battery cost"
+    googleNews: '"pack price" OR $/kWh OR "cell price" OR ASP OR "cost per kWh"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Policy & trade"
+    googleNews: IRA OR "EU Battery Regulation" OR tariff OR "local content" OR "critical minerals list"
+    tier: news
+    lang: en-US
+  - name: "Google News: Recycling & second life"
+    googleNews: '"battery recycling" OR "black mass" OR hydrometallurgy OR second-life OR B2U'
+    tier: news
+    lang: en-US

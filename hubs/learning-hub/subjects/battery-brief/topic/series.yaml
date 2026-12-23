@@ -1,0 +1,50 @@
+# The numbers on the Data tab: public data series, refreshed daily
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+series:
+  - id: us-ev-sales
+    name: US EV sales
+    unit: units
+    theme: evdemand
+    why: Tracks monthly light-vehicle sales, a leading indicator of battery demand.
+    better: up
+    source:
+      kind: fred
+      code: TOTALNSA
+  - id: industrial-production-primary-batteries
+    name: "Industrial production: primary batteries"
+    unit: index
+    theme: cellmanufacturing
+    why: Monthly output index for battery plants, proxy for cell-manufacturing capacity utilization.
+    better: up
+    source:
+      kind: fred
+      code: IPB53122S
+  - id: ppi-storage-batteries
+    name: "PPI: storage batteries"
+    unit: index
+    theme: batterycost
+    why: Tracks factory-gate prices for batteries, giving an early read on pack-cost trends.
+    better: down
+    source:
+      kind: fred
+      code: WPU117601
+  - id: producer-price-index-aluminum
+    name: "Producer price index: aluminum"
+    unit: index
+    theme: anodematerials
+    why: Aluminum is used in anode current collectors; its price affects overall cell cost.
+    better: down
+    source:
+      kind: fred
+      code: WPU102501
+  - id: industrial-production-all-manufacturing
+    name: "Industrial production: all manufacturing"
+    unit: index
+    theme: recyclingsecondlife
+    why: Broad manufacturing activity correlates with scrap availability for battery recycling.
+    better: up
+    source:
+      kind: fred
+      code: IPMAN

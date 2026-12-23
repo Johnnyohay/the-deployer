@@ -1,0 +1,89 @@
+{
+ "checkedAt": "2026-12-23T14:19:37.173Z",
+ "feeds": [
+  {
+   "name": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/rss",
+   "items": 10,
+   "recent": 7
+  },
+  {
+   "name": "Electrive",
+   "url": "https://www.electrive.com/feed/",
+   "items": 30,
+   "recent": 30
+  },
+  {
+   "name": "InsideEVs",
+   "url": "https://insideevs.com/rss/google/",
+   "items": 20,
+   "recent": 20
+  },
+  {
+   "name": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(LFP%20OR%20%22nickel%20sulfate%22%20OR%20graphite%20OR%20%22lithium%20carbonate%22%20OR%20gigafactory%20OR%20%22EV%20sales%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Bloomberg",
+   "url": "https://news.google.com/rss/search?q=site%3Abloomberg.com%20(LFP%20OR%20%22nickel%20sulfate%22%20OR%20graphite%20OR%20%22lithium%20carbonate%22%20OR%20gigafactory%20OR%20%22EV%20sales%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 21,
+   "recent": 21
+  },
+  {
+   "name": "Google News: Battery chemistry",
+   "url": "https://news.google.com/rss/search?q=LFP%20OR%20NMC%20OR%20NCA%20OR%20LMFP%20OR%20sodium-ion%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Cathode materials",
+   "url": "https://news.google.com/rss/search?q=%22nickel%20sulfate%22%20OR%20%22cobalt%20sulfate%22%20OR%20%22manganese%20sulfate%22%20OR%20precursor%20OR%20pCAM%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 60,
+   "recent": 60
+  },
+  {
+   "name": "Google News: Anode materials",
+   "url": "https://news.google.com/rss/search?q=graphite%20OR%20%22synthetic%20graphite%22%20OR%20%22natural%20graphite%22%20OR%20%22silicon%20anode%22%20OR%20%22anode%20active%20material%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Lithium supply",
+   "url": "https://news.google.com/rss/search?q=%22lithium%20carbonate%22%20OR%20%22lithium%20hydroxide%22%20OR%20spodumene%20OR%20brine%20OR%20DLE%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 83,
+   "recent": 83
+  },
+  {
+   "name": "Google News: Cell manufacturing",
+   "url": "https://news.google.com/rss/search?q=gigafactory%20OR%20%22cell%20plant%22%20OR%20CATL%20OR%20BYD%20OR%20%22LG%20Energy%20Solution%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: EV demand",
+   "url": "https://news.google.com/rss/search?q=%22EV%20sales%22%20OR%20BEV%20OR%20PHEV%20OR%20%22EV%20registrations%22%20OR%20Tesla%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Battery cost",
+   "url": "https://news.google.com/rss/search?q=%22pack%20price%22%20OR%20%24%2FkWh%20OR%20%22cell%20price%22%20OR%20ASP%20OR%20%22cost%20per%20kWh%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 0,
+   "recent": 0
+  },
+  {
+   "name": "Google News: Policy & trade",
+   "url": "https://news.google.com/rss/search?q=IRA%20OR%20%22EU%20Battery%20Regulation%22%20OR%20tariff%20OR%20%22local%20content%22%20OR%20%22critical%20minerals%20list%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Recycling & second life",
+   "url": "https://news.google.com/rss/search?q=%22battery%20recycling%22%20OR%20%22black%20mass%22%20OR%20hydrometallurgy%20OR%20second-life%20OR%20B2U%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 88,
+   "recent": 88
+  }
+ ]
+}
