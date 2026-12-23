@@ -15,6 +15,7 @@ const SITE_DIR = fileURLToPath(new URL("../site", import.meta.url));
 
 const escHtml = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
+const ASSET_V = Date.now().toString(36);
 /** Copies the pages and fills in {{name}}, {{tagline}} and {{domain}} from the pack. */
 async function buildPages(words: Record<string, string>) {
   // hub.html is the hub's home page (deployer hub site), not a subject's page.
@@ -22,7 +23,9 @@ async function buildPages(words: Record<string, string>) {
   if (existsSync("site")) await cp("site", "public", { recursive: true });
   for (const file of (await readdir("public")).filter((f) => f.endsWith(".html"))) {
     const html = await readFile(path.join("public", file), "utf8");
-    const filled = html.replace(/\{\{(\w+)\}\}/g, (m, key: string) => (key in words ? escHtml(words[key]) : m));
+    // A version tag on the shared files, so a new design shows at once instead of after the browser cache expires.
+    const filled = html.replace(/\{\{(\w+)\}\}/g, (m, key: string) => (key in words ? escHtml(words[key]) : m))
+      .replace(/(src|href)="(desk\.js|desk\.css|theme\.css|grok\.js)"/g, `$1="$2?v=${ASSET_V}"`);
     if (filled !== html) await writeFile(path.join("public", file), filled);
   }
 }

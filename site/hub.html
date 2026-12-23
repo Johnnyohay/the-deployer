@@ -50,7 +50,7 @@ section{margin-top:40px}
 
 /* Subject cards */
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
-.card{--c:#5b5bd6;position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:20px;display:flex;flex-direction:column;gap:12px;transition:transform .2s,box-shadow .2s,border-color .2s;animation:rise .5s both;animation-delay:calc(var(--i,0)*70ms)}
+.card{--c:#2563EB;position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:20px;display:flex;flex-direction:column;gap:12px;transition:transform .2s,box-shadow .2s,border-color .2s;animation:rise .5s both;animation-delay:calc(var(--i,0)*70ms)}
 .card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;border-radius:var(--r) var(--r) 0 0;background:var(--c)}
 .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-up);border-color:color-mix(in srgb,var(--c) 40%,var(--line))}
 .card .top{display:flex;gap:12px;align-items:center}
@@ -203,7 +203,7 @@ footer.site{margin:64px 0 40px;color:var(--muted);font-size:13px;display:flex;ga
   </section>
 
   <section id="how-sec">
-    <div class="sec-h"><h3>How adding a subject works</h3><span>About 3 minutes, start to finish</span></div>
+    <div class="sec-h"><h3>How adding a subject works</h3><span>About 90 seconds, start to finish</span></div>
     <div class="flow demo" id="demo"></div>
   </section>
 
@@ -265,13 +265,13 @@ footer.site{margin:64px 0 40px;color:var(--muted);font-size:13px;display:flex;ga
   </aside>
 </div>
 
-<script src="grok.js"></script>
+<script src="grok.js?v=2"></script>
 <script>
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const ago=d=>{if(!d)return"";const m=(Date.now()-Date.parse(d))/6e4;return m<1?"just now":m<60?`${Math.round(m)} min ago`:m<1440?`${Math.round(m/60)}h ago`:`${Math.round(m/1440)}d ago`;};
 // A few muted colors, far apart: each subject keeps its own, in the order subjects were added.
-const COLORS=["#5b5bd6","#0f9d8a","#d9822b","#d6457a","#2b8fd9","#3f9d4b","#8e5bd6","#b45309"];
+const COLORS=["#2563EB","#0B0F17","#64748B","#1E3A8A","#93C5FD"];
 const colorOf=i=>COLORS[i%COLORS.length];
 let HUB={},SUBJECTS=[];
 const issueUrl=(template,title,fields)=>`https://github.com/${HUB.repo}/issues/new?template=${template}&title=${encodeURIComponent(title)}`+Object.entries({hub:HUB.id||"",...fields}).map(([k,v])=>`&${k}=${encodeURIComponent(v)}`).join("");
@@ -455,7 +455,7 @@ async function googleButton(el,r){
   google.accounts.id.renderButton(el,{theme:"outline",size:"large",text:"continue_with",shape:"pill"});
 }
 
-const STATUS=["Sending your request…","Drafting your subject, checking its sources and building it with this week's news… about 2 minutes","Updating its sources and this week's news… about a minute","Done: it's on the hub."];
+const STATUS=["Sending your request…","Drafting your subject, checking its sources and building it with this week's news… about a minute","Updating its sources and this week's news… about a minute","Done: it's on the hub."];
 function renderProgress(){
   const items=[];
   for(const {r,st} of web){
