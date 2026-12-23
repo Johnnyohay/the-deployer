@@ -315,7 +315,7 @@ function card(s,i){
 function renderSubjects(){
   const idx=new Map(SUBJECTS.map((s,i)=>[s.id,i]));
   const mineList=SUBJECTS.filter(isMine), others=SUBJECTS.filter(s=>!isMine(s));
-  $("#subjects").innerHTML=mineList.length?mineList.map(s=>card(s,idx.get(s.id))).join(""):`<div class="empty"><p style="margin:0 0 14px">Nothing here yet. Add your first subject: it takes about 3 minutes, and no account is needed.</p><button class="btn primary" data-new>＋ Learn something new</button></div>`;
+  $("#subjects").innerHTML=mineList.length?mineList.map(s=>card(s,idx.get(s.id))).join(""):`<div class="empty"><p style="margin:0 0 14px">Nothing here yet. Add your first subject: it takes about 90 seconds, and no account is needed.</p><button class="btn primary" data-new>＋ Learn something new</button></div>`;
   $("#count").textContent=mineList.length?`${mineList.length} subject${mineList.length===1?"":"s"} · kept in this browser`:"";
   $("#others-sec").hidden=!others.length;
   $("#others").innerHTML=others.map(s=>card(s,idx.get(s.id))).join("");
