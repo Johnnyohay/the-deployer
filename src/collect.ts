@@ -122,7 +122,8 @@ for (const a of articles) {
 const fresh: Update[] = added.map(({ score, titleScore, ...u }) => u);
 // Tag companies with the local Hugging Face NER model; keyword matches above still stand if it can't load.
 try {
-  if (fresh.length) console.log(`Tagged companies on ${await tagCompanies(desk, fresh)} updates that had none.`);
+  // A new subject's first build skips loading the model (about 10 s); the keyword matches stand and the next refresh tags.
+  if (fresh.length && !process.env.FAST_FIRST_BUILD) console.log(`Tagged companies on ${await tagCompanies(desk, fresh)} updates that had none.`);
 } catch (err) {
   console.warn(`Company tagging skipped: ${err instanceof Error ? err.message : err}`);
 }
