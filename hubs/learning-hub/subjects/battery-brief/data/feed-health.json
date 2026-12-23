@@ -1,0 +1,122 @@
+{
+  "updatedAt": "2026-12-23T14:33:42.433Z",
+  "feeds": {
+    "Google News: Electrolytes & Separators": {
+      "url": "https://news.google.com/rss/search?q=electrolyte%20OR%20LiPF6%20OR%20separator%20OR%20%22wet%20separator%22%20OR%20%22dry%20separator%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 59,
+          "inWindow": 59,
+          "added": 27,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Battery Recycling": {
+      "url": "https://news.google.com/rss/search?q=%22black%20mass%22%20OR%20hydrometallurgy%20OR%20pyrometallurgy%20OR%20%22closed%20loop%22%20OR%20%22recycled%20nickel%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 52,
+          "inWindow": 52,
+          "added": 5,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Reuters Commodities": {
+      "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(NMC%20OR%20graphite%20OR%20electrolyte%20OR%20CATL%20OR%20%22lithium%20carbonate%22%20OR%20%22black%20mass%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 10,
+          "duplicates": 1,
+          "newest": "2026-12-22"
+        }
+      ]
+    },
+    "Google News: Anode Materials": {
+      "url": "https://news.google.com/rss/search?q=graphite%20OR%20%22synthetic%20graphite%22%20OR%20%22natural%20graphite%22%20OR%20%22silicon%20anode%22%20OR%20%22anode%20active%20material%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 85,
+          "duplicates": 4,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Raw Materials": {
+      "url": "https://news.google.com/rss/search?q=%22lithium%20carbonate%22%20OR%20%22lithium%20hydroxide%22%20OR%20spodumene%20OR%20brine%20OR%20nickel%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 77,
+          "duplicates": 6,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Cell Manufacturing": {
+      "url": "https://news.google.com/rss/search?q=CATL%20OR%20BYD%20OR%20%22LG%20Energy%20Solution%22%20OR%20Panasonic%20OR%20%22Samsung%20SDI%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 85,
+          "duplicates": 10,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Policy & Trade": {
+      "url": "https://news.google.com/rss/search?q=IRA%20OR%20%22EU%20Battery%20Regulation%22%20OR%20tariff%20OR%20%22local%20content%22%20OR%20%22critical%20minerals%20list%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Cathode Materials": {
+      "url": "https://news.google.com/rss/search?q=NMC%20OR%20NCA%20OR%20LFP%20OR%20LMFP%20OR%20%22nickel%20sulfate%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 51,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Electrive": {
+      "url": "https://www.electrive.com/feed/",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 30,
+          "inWindow": 30,
+          "added": 3,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    }
+  }
+}

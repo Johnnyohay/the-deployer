@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-23",
+  "title": "Today in EV batteries, prices and supply chains",
+  "big": "289 new stories. The new stories are led by cell manufacturing; the top five are about anode materials, cathode materials, cell manufacturing, electrolytes & separators, raw materials.",
+  "stories": [
+    {
+      "tag": "Cell Manufacturing",
+      "h": "NIO Inc., CATL Deepen Strategic Cooperation in Battery Technology, Battery Swapping",
+      "what": "NIO Inc., CATL Deepen Strategic Cooperation in Battery Technology, Battery Swapping.",
+      "you": "New lines and utilization rates set global capacity and pricing power.",
+      "ref": "u-20261223-nio-inc-catl-deepen-strategic-cooperation-in-batte"
+    },
+    {
+      "tag": "Anode Materials",
+      "h": "Northern Graphite Corp (0NG.HM) Stock Forum & Discussion - Yahoo Finance",
+      "what": "Northern Graphite Corp (0NG.HM) Stock Forum & Discussion - Yahoo Finance.",
+      "you": "Anode supply and silicon adoption determine fast-charge capability and cost.",
+      "ref": "u-20261219-northern-graphite-corp-0ng-hm-stock-forum-discussi"
+    },
+    {
+      "tag": "Cathode Materials",
+      "h": "Nano One advances Candiac LFP capacity expansion with engineering 85% complete",
+      "what": "Nano One advances Candiac LFP capacity expansion with engineering 85% complete.",
+      "you": "Cathode chemistry and price swings directly set pack cost and range.",
+      "ref": "u-20261217-nano-one-advances-candiac-lfp-capacity-expansion-w"
+    },
+    {
+      "tag": "Raw Materials",
+      "h": "Sumitomo Metal Mining to buy remaining 25% of Taganito HPAL Nickel",
+      "what": "Sumitomo Metal Mining to buy remaining 25% of Taganito HPAL Nickel.",
+      "you": "Mine and refinery outages translate into cell price shocks within months.",
+      "ref": "u-20261223-sumitomo-metal-mining-to-buy-remaining-25-of-tagan"
+    },
+    {
+      "tag": "Electrolytes & Separators",
+      "h": "Ion Exchange Separator Film Purification Market Grows as Biopharma Capacity Expands Through 2035",
+      "what": "Ion Exchange Separator Film Purification Market Grows as Biopharma Capacity Expands Through 2035.",
+      "you": "These hidden layers often create sudden bottlenecks and margin swings.",
+      "ref": "u-20261222-ion-exchange-separator-film-purification-market-gr"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "",
+    "why": ""
+  },
+  "auto": true
+}

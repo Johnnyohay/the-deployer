@@ -1,0 +1,40 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: Electrive
+    url: https://www.electrive.com/feed/
+    tier: news
+  - name: Reuters Commodities
+    googleNews: site:reuters.com (NMC OR graphite OR electrolyte OR CATL OR "lithium carbonate" OR "black mass")
+    tier: news
+    lang: en-US
+  - name: "Google News: Cathode Materials"
+    googleNews: NMC OR NCA OR LFP OR LMFP OR "nickel sulfate"
+    tier: news
+    lang: en-US
+  - name: "Google News: Anode Materials"
+    googleNews: graphite OR "synthetic graphite" OR "natural graphite" OR "silicon anode" OR "anode active material"
+    tier: news
+    lang: en-US
+  - name: "Google News: Electrolytes & Separators"
+    googleNews: electrolyte OR LiPF6 OR separator OR "wet separator" OR "dry separator"
+    tier: news
+    lang: en-US
+  - name: "Google News: Cell Manufacturing"
+    googleNews: CATL OR BYD OR "LG Energy Solution" OR Panasonic OR "Samsung SDI"
+    tier: news
+    lang: en-US
+  - name: "Google News: Raw Materials"
+    googleNews: '"lithium carbonate" OR "lithium hydroxide" OR spodumene OR brine OR nickel'
+    tier: news
+    lang: en-US
+  - name: "Google News: Battery Recycling"
+    googleNews: '"black mass" OR hydrometallurgy OR pyrometallurgy OR "closed loop" OR "recycled nickel"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Policy & Trade"
+    googleNews: IRA OR "EU Battery Regulation" OR tariff OR "local content" OR "critical minerals list"
+    tier: news
+    lang: en-US
