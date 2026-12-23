@@ -119,7 +119,7 @@ export default {
     }
 
     if (pathname === "/draft") {
-      if (!env.XAI_API_KEY) return reply(headers, 200, { off: true }); // GitHub drafts it, as before
+      if (!env.XAI_API_KEY && !env.AI) return reply(headers, 200, { off: true }); // GitHub drafts it, as before
       const status = await ownRequest(env, body.rid, body.key);
       if (!status || !status.fields) return reply(headers, 403, { error: "This request isn't yours, or it doesn't exist." });
       const have = await getDraft(env, body.rid);

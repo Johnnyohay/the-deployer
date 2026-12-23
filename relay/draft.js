@@ -10,8 +10,13 @@ import { draftTasks } from "../src/draft.ts";
 const strip = (v) =>
   Array.isArray(v) ? v.map(strip) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).filter(([k]) => k !== "$schema" && k !== "$id").map(([k, x]) => [k, strip(x)])) : v;
 
-/** One Grok call that must return JSON matching the zod schema; one retry with the problems. */
+/**
+ * One AI call that must return JSON matching the zod schema (retried with its problems).
+ * Grok when the relay has an xAI key; otherwise Cloudflare's own AI (Workers AI): it runs on the
+ * Cloudflare account, so no key is needed, within its free daily allowance.
+ */
 async function grok(env, task) {
+  if (!env.XAI_API_KEY) return cfAi(env, task);
   const schema = strip(z.toJSONSchema(task.schema));
   const messages = [
     { role: "system", content: `${task.system}\n\nReply with one JSON object only, matching this JSON Schema:\n${JSON.stringify(schema)}` },
@@ -40,6 +45,33 @@ async function grok(env, task) {
     messages.push({ role: "assistant", content }, { role: "user", content: `Fix these problems and reply with the whole corrected JSON object:\n${r.error.issues.slice(0, 12).map((i) => `- ${i.path.join(".") || "(top)"}: ${i.message}`).join("\n")}` });
   }
   throw new Error("Grok's answer didn't fit");
+}
+
+export const CF_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
+async function cfAi(env, task) {
+  const schema = strip(z.toJSONSchema(task.schema));
+  const messages = [
+    { role: "system", content: `${task.system}\n\nReply with one JSON object only, matching this JSON Schema:\n${JSON.stringify(schema)}` },
+    { role: "user", content: task.user },
+  ];
+  let json = true;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    let out;
+    try {
+      out = await env.AI.run(env.CF_MODEL || CF_MODEL, { messages, max_tokens: 4096, temperature: 0.3, ...(json ? { response_format: { type: "json_schema", json_schema: schema } } : {}) });
+    } catch (err) {
+      if (json) { json = false; continue; } // JSON mode refused: ask for plain JSON
+      throw err;
+    }
+    const content = typeof out?.response === "string" ? out.response : JSON.stringify(out?.response ?? "");
+    let parsed;
+    try { parsed = typeof out?.response === "object" && out.response ? out.response : JSON.parse(content.slice(content.indexOf("{"), content.lastIndexOf("}") + 1)); }
+    catch { messages.push({ role: "assistant", content }, { role: "user", content: "That was not valid JSON. Reply with the JSON object only." }); continue; }
+    const r = task.schema.safeParse(parsed);
+    if (r.success) return { data: r.data, tokens: out?.usage?.total_tokens || 0 };
+    messages.push({ role: "assistant", content: JSON.stringify(parsed) }, { role: "user", content: `Fix these problems and reply with the whole corrected JSON object:\n${r.error.issues.slice(0, 12).map((i) => `- ${i.path.join(".") || "(top)"}: ${i.message}`).join("\n")}` });
+  }
+  throw new Error("Cloudflare AI's answer didn't fit");
 }
 
 const clean = (s) => String(s || "").replace(/<!\[CDATA\[|\]\]>/g, "").replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#0?39;|&apos;|&#8217;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#\d+;/g, " ").replace(/\s+/g, " ").trim();
@@ -77,19 +109,34 @@ export async function makeDraft(env, fields) {
   // This week's stories from the feeds Grok named (at most 14 fetches, 6 s each).
   const pubs = (sources?.data.publications || []).filter((p) => /^https:\/\//.test(p.feed || "")).slice(0, 14);
   const week = Date.now() - 7 * 864e5;
-  const lists = await Promise.all(pubs.map(async (p) => {
+  const listsP = Promise.all(pubs.map(async (p) => {
     try {
       const r = await fetch(p.feed, { headers: { "user-agent": "Mozilla/5.0 (compatible; TheDeployer/1.0)" }, signal: AbortSignal.timeout(6000) });
       return r.ok ? parseFeed(await r.text()).map((s) => ({ ...s, source: p.name })) : [];
     } catch { return []; }
   }));
+  // A Bing News search per theme (Google News blocks Cloudflare; Bing answers it), so every
+  // theme has stories even when the publications' feeds are wrong or quiet.
+  const q = (ks) => ks.slice(0, 3).map((k) => `"${k.trim()}"`).join(" OR ");
+  const bingP = Promise.all(themes.data.sectors.slice(0, 12).map(async (sec, i) => {
+    try {
+      const r = await fetch(`https://www.bing.com/news/search?q=${encodeURIComponent(q(sec.keywords))}&format=rss&setlang=en-US`, { headers: { "user-agent": "Mozilla/5.0 (compatible; TheDeployer/1.0)" }, signal: AbortSignal.timeout(6000) });
+      if (!r.ok) return [];
+      const xml = await r.text();
+      const src = [...xml.matchAll(/<item>[\s\S]*?<\/item>/g)].map((m) => clean((m[0].match(/<News:Source>([\s\S]*?)<\/News:Source>/i) || [])[1]));
+      return parseFeed(xml).map((x, n) => ({ ...x, source: src[n] || "Bing News", hint: i }));
+    } catch { return []; }
+  }));
+  const [own, bing] = await Promise.all([listsP, bingP]);
+  const lists = [...own, ...bing];
   const rules = themes.data.sectors.map((s) => new RegExp(`\\b(${s.keywords.map(esc).join("|")})(s|es)?\\b`, "i"));
   const seen = new Set(), stories = [];
   for (const s of lists.flat().filter((s) => !s.date || s.date >= week).sort((a, b) => b.date - a.date)) {
     const key = s.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
     if (seen.has(key)) continue;
     seen.add(key);
-    const th = rules.findIndex((r) => r.test(`${s.title} ${s.summary}`));
+    const m = rules.findIndex((r) => r.test(`${s.title} ${s.summary}`));
+    const th = m >= 0 ? m : s.hint ?? -1;
     stories.push({ ...s, theme: th });
   }
   const counts = themes.data.sectors.map((_, i) => stories.filter((s) => s.theme === i).length);
@@ -101,7 +148,7 @@ export async function makeDraft(env, fields) {
     preview: {
       name: fields.name || frame.data.name, tagline: frame.data.tagline, domain: frame.data.domain, audience: frame.data.audience,
       themes: themes.data.sectors.map((s, i) => ({ name: s.name, soWhat: s.soWhat, count: counts[i] })),
-      feeds: pubs.length, feedsAnswered: lists.filter((l) => l.length).length, storiesWeek: stories.length,
+      feeds: pubs.length + bing.length, feedsAnswered: lists.filter((l) => l.length).length, storiesWeek: stories.length,
       stories: shown.map(({ title, link, date, summary, source, theme }) => ({ title, link, date, summary, source, theme })),
     },
   };

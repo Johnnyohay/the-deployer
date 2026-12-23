@@ -20,3 +20,7 @@ class_name = "Inbox"
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["Inbox"]
+
+# Cloudflare's own AI drafts the first page when the relay has no xAI key (free daily allowance, no key).
+[ai]
+binding = "AI"

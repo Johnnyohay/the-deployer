@@ -54,7 +54,7 @@ h2{font-size:19px;letter-spacing:-.02em;margin:0 0 12px}
 <header class="tbar"><div class="in"><a class="back" href="./">← All subjects</a><span class="brand"><i id="ini">·</i><span id="nm">Your new subject</span></span>
   <span class="state" id="state"><span class="spin"></span><span id="statetx">Drafting your first page…</span></span></div><div class="bar" id="bar"><i></i></div></header>
 <main>
-  <section><h1 id="title">Drafting your first page…</h1><p class="lede" id="lede">Grok is drafting this subject's themes and finding its sources. This takes about 15 seconds.</p></section>
+  <section><h1 id="title">Drafting your first page…</h1><p class="lede" id="lede">The AI is drafting this subject's themes and finding this week's stories. About 20 seconds.</p></section>
   <section class="facts" id="facts" hidden></section>
   <section id="themes-sec" hidden><h2>Themes</h2><div class="themes" id="themes" role="group" aria-label="Filter by theme"></div><p class="why" id="why"></p></section>
   <section id="stories-sec" hidden><h2 id="stories-h">This week's stories</h2><div class="list" id="list"></div></section>
@@ -72,7 +72,7 @@ function render(){
   $("#title").textContent=p.name; $("#lede").textContent=p.tagline;
   const top=p.themes.map((t,i)=>({...t,i})).sort((a,b)=>b.count-a.count)[0];
   $("#facts").hidden=false;
-  $("#facts").innerHTML=`<div class="fact"><b>${p.storiesWeek}</b><span>stories this week from ${p.feedsAnswered} of the publications' own feeds</span></div>
+  $("#facts").innerHTML=`<div class="fact"><b>${p.storiesWeek}</b><span>stories this week from ${p.feedsAnswered} sources</span></div>
     <div class="fact"><b>${p.themes.length}</b><span>themes${top&&top.count?`, busiest: ${esc(top.name)}`:""}</span></div>
     <div class="fact soon"><b>~1</b><span>minute until the full page, with Google News, lessons and data</span></div>`;
   $("#themes-sec").hidden=false;
@@ -83,7 +83,7 @@ function render(){
   $("#stories-h").textContent=on<0?"This week's stories":`This week in ${p.themes[on].name}`;
   $("#list").innerHTML=list.length?list.map((s,n)=>`<article class="story" style="animation-delay:${Math.min(n,10)*40}ms"><div class="k">${s.theme>=0?`<b>${esc(p.themes[s.theme].name)}</b>`:""}<span>${esc(s.source)}</span><span>${esc(ago(s.date))}</span></div>
     <h3><a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.title)}</a></h3>${s.summary?`<p>${esc(s.summary.slice(0,220))}</p>`:""}</article>`).join("")
-    :`<p class="note">No stories here from the publications' own feeds yet. The full page adds Google News searches for every theme in about a minute.</p>`;
+    :`<p class="note">No stories for this theme on the first page. The full page adds Google News searches for every theme in about a minute.</p>`;
 }
 $("#themes").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;on=Number(b.dataset.t);render();});
 async function loadDraft(){
