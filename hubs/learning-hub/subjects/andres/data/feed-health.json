@@ -1,0 +1,200 @@
+{
+  "updatedAt": "2026-12-23T14:14:12.244Z",
+  "feeds": {
+    "Renewable Energy World": {
+      "url": "https://www.renewableenergyworld.com/feed/",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 2,
+          "duplicates": 0,
+          "newest": "2026-12-22"
+        }
+      ]
+    },
+    "Utility Dive": {
+      "url": "https://www.utilitydive.com/feeds/news/",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 2,
+          "duplicates": 0,
+          "newest": "2026-12-22"
+        }
+      ]
+    },
+    "InsideEVs": {
+      "url": "https://insideevs.com/rss/google/",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 20,
+          "inWindow": 20,
+          "added": 3,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Electrek": {
+      "url": "https://electrek.co/feed/",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 150,
+          "inWindow": 73,
+          "added": 12,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "PV Tech": {
+      "url": "https://www.pv-tech.org/feed/",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 300,
+          "inWindow": 35,
+          "added": 28,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Canary Media": {
+      "url": "https://www.canarymedia.com/feeds/feed.rss",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 20,
+          "added": 8,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Energy Storage News": {
+      "url": "https://www.energy-storage.news/feed/",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 300,
+          "inWindow": 34,
+          "added": 15,
+          "duplicates": 1,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "International Energy Agency (IEA)": {
+      "url": "https://news.google.com/rss/search?q=site%3Aiea.org%20(solar%20OR%20wind%20OR%20battery%20OR%20%22green%20hydrogen%22%20OR%20%22EV%20charger%22%20OR%20%22transmission%20line%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 69,
+          "inWindow": 31,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-22"
+        }
+      ]
+    },
+    "Google News: Policy & subsidies": {
+      "url": "https://news.google.com/rss/search?q=IRA%20OR%20%22Inflation%20Reduction%20Act%22%20OR%20subsidy%20OR%20%22tax%20credit%22%20OR%20%22renewable%20portfolio%20standard%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Green hydrogen": {
+      "url": "https://news.google.com/rss/search?q=%22green%20hydrogen%22%20OR%20electrolyzer%20OR%20%22hydrogen%20project%22%20OR%20%22PEM%20electrolyzer%22%20OR%20%22alkaline%20electrolyzer%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 77,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Wind": {
+      "url": "https://news.google.com/rss/search?q=wind%20OR%20%22offshore%20wind%22%20OR%20%22onshore%20wind%22%20OR%20%22wind%20turbine%22%20OR%20%22wind%20farm%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 95,
+          "duplicates": 3,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Grid & transmission": {
+      "url": "https://news.google.com/rss/search?q=%22transmission%20line%22%20OR%20%22power%20grid%22%20OR%20interconnector%20OR%20%22grid%20upgrade%22%20OR%20high-voltage%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 3,
+          "duplicates": 2,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Solar": {
+      "url": "https://news.google.com/rss/search?q=solar%20OR%20photovoltaic%20OR%20PV%20OR%20%22rooftop%20solar%22%20OR%20%22solar%20farm%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 89,
+          "duplicates": 9,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: EV charging": {
+      "url": "https://news.google.com/rss/search?q=%22EV%20charger%22%20OR%20%22charging%20station%22%20OR%20%22electric%20vehicle%20charging%22%20OR%20%22DC%20fast%20charger%22%20OR%20%22Level%202%20charger%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 25,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Battery storage": {
+      "url": "https://news.google.com/rss/search?q=battery%20OR%20batteries%20OR%20%22energy%20storage%22%20OR%20%22grid%20battery%22%20OR%20lithium-ion%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 76,
+          "duplicates": 12,
+          "newest": "2026-12-23"
+        }
+      ]
+    }
+  }
+}
