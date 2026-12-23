@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "c-20320615-baltica-9-offshore-wind-farm-target-commercial-ope",
+    "d": "2032-06-15",
+    "approx": true,
+    "title": "Baltica 9+ offshore wind farm target commercial operation",
+    "why": "Sets the expected online date for the 1 GW Polish project after Engie and PGE finalize partnership.",
+    "sectors": [
+      "offshorewindfarms"
+    ],
+    "ref": "u-20261218-engie-and-pge-target-2032-for-baltica-9-offshore-w"
+  }
+]

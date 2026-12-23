@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "id": "offshorewindfarms",
+    "heat": 5,
+    "state": "Hornsea 3, the world’s largest offshore wind farm at 2.9 GW, has begun delivering first power to the UK grid. Ørsted has exited Baltica 3 in Poland, with Skyborn taking its place alongside PGE; Ørsted and PGE have already installed all substations at Baltica 2. CIP is acquiring a 50 % stake in SSE’s 1.4 GW Berwick Bank B project in Scotland.",
+    "money": "Key numbers: Trump refunds to cancel offshore wind projects total $4 billion. CIP’s purchase covers half of a 1.4 GW Scottish project. Ørsted has brought 920 MW of Taiwanese capacity into commercial operation.",
+    "watch": "What to watch: Belgium’s new tender for the first Princess Elisabeth Zone and the outcome of the Isle of Man’s extended review for the Mooir Vannin project.",
+    "briefedAt": "2026-12-23T15:10:36.889Z"
+  },
+  {
+    "id": "turbinemakers",
+    "heat": 5,
+    "state": "Vestas booked 87 MW of turbine orders in Greece on 22 Dec and four orders totalling 125 MW across Greece and South Korea the same day. On 18 Dec it added 64 MW in the UK and Czech Republic. A blade failure at a Dutch offshore wind farm was traced to handling damage; shares rose after the cause was disclosed.",
+    "money": "Key numbers: 87 MW, 125 MW, 64 MW, and one blade-failure incident.",
+    "watch": "Next orders from the same pipeline and any follow-up on the Dutch blade incident.",
+    "briefedAt": "2026-12-23T15:10:36.064Z"
+  },
+  {
+    "id": "turbinecosts",
+    "heat": 1
+  },
+  {
+    "id": "installationvessels",
+    "heat": 5,
+    "state": "Taihan Cable is adding a new installation vessel to its offshore cable business. The Biden Administration has moved offshore wind installation vessels to the front of the financing queue.",
+    "money": "Key numbers: No dollar amounts or financing figures are reported in the stories.",
+    "watch": "What to watch: Delivery and deployment dates for Taihan’s new vessel and any follow-on federal financing announcements for installation vessels.",
+    "briefedAt": "2026-12-23T15:10:36.043Z"
+  },
+  {
+    "id": "portslogistics",
+    "heat": 5,
+    "state": "Philippine Ports Authority has started building an offshore wind port. In South Korea, Jeonbuk Province, Gunsan City and Dongbu Construction are developing a dedicated offshore wind port at Gunsan Port.",
+    "money": "No project costs or funding figures are reported in the stories.",
+    "watch": "Track contract awards and first vessel calls at both new ports.",
+    "briefedAt": "2026-12-23T15:10:35.734Z"
+  },
+  {
+    "id": "gridtransmission",
+    "heat": 1
+  },
+  {
+    "id": "policyauctions",
+    "heat": 1
+  }
+]
