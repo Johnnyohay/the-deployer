@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "c-20261225-historic-christmas-weekend-box-office",
+    "d": "2026-12-25",
+    "approx": false,
+    "title": "Historic Christmas Weekend Box Office",
+    "why": "Multiple major releases including Avengers: Doomsday, Dune 3, and Jumanji: Open World are expected to drive a record-breaking $297M+ weekend.",
+    "sectors": [
+      "boxofficetrends"
+    ],
+    "ref": "u-20261223-doomsday-dune-3-jumanji-open-world-could-propel-ch"
+  },
+  {
+    "id": "c-20270115-sundance-film-festival-2027",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Sundance Film Festival 2027",
+    "why": "Tilda Cobham-Hervey's directorial debut and 'Zed Ain't Dead' are set to premiere in competition at the festival.",
+    "sectors": [
+      "filmfestivals"
+    ],
+    "ref": "u-20261223-tilda-cobham-hervey-s-feature-directorial-debut-to"
+  },
+  {
+    "id": "c-20270115-2027-oscars-shortlists",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "2027 Oscars Shortlists",
+    "why": "15 tracks have been shortlisted for Best Original Song at the 2027 Oscars.",
+    "sectors": [
+      "movieawards"
+    ],
+    "ref": "u-20261223-15-tracks-shortlisted-for-best-original-song-at-th"
+  }
+]

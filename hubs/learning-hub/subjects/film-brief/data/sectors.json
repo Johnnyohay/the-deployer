@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "movieproduction",
+    "heat": 5,
+    "state": "Film cameras dominate the Oscars 2027 shortlist for Best Cinematography. Brad Bird’s passion project Ray Gunn is the latest screenplay in Deadline’s Read the Screenplay series. Mumbai-set Getar Hero and the Ladakh talent program Waves Bazaar both made Oscar shortlists.",
+    "money": "A new $15 million film studio opened in Maryland. Production crews are fighting to keep work in California and Hollywood. Dunesday is expected to set box-office records.",
+    "watch": "Ray Gunn screenplay release and the final Oscar 2027 shortlists for cinematography and screenplay.",
+    "briefedAt": "2026-12-23T18:50:13.009Z"
+  },
+  {
+    "id": "boxofficetrends",
+    "heat": 5,
+    "state": "North American box office has crossed $10 billion for the first time since 2019, driven by 'Avengers: Doomsday' and 'Dune 3'. 'Avengers: Doomsday' has passed $1 billion globally after six days and posted a record $47.2 million Monday. 'Dune 3' is nearing $100 million domestically.",
+    "money": "Box Office: 'Avengers: Doomsday', 'Dune 3', and 'Jumanji: Open World' are projected to push the Christmas weekend to a record $297 million-plus. 'Avengers: Doomsday' is expected to dominate the holiday period while leaving room for new releases.",
+    "watch": "Upcoming Releases: 'Jumanji: Open World' targets a $50 million Christmas debut to challenge 'Avengers: Doomsday' and 'Dune 3'.",
+    "briefedAt": "2026-12-23T18:50:12.755Z"
+  },
+  {
+    "id": "movieawards",
+    "heat": 5,
+    "state": "Film cameras dominate the Oscars shortlist for Best Cinematography. Clint Eastwood, who won four Oscars for Unforgiven and Million Dollar Baby, died at 96. Fifteen tracks are shortlisted for Best Original Song at the 2027 Oscars, and five Animayo award winners made the Oscars animation shortlist.",
+    "money": "Box Office data not provided in the stories.",
+    "watch": "Upcoming Releases: The 2027 Oscars shortlists for Best Cinematography, Best Original Song, and Best Animated Short Film are now public.",
+    "briefedAt": "2026-12-23T18:50:12.397Z"
+  },
+  {
+    "id": "filmfestivals",
+    "heat": 5,
+    "state": "Sundance Film Festival 2027 will be held in Boulder, Colorado, with free shuttles connecting Denver hotels. Tilda Cobham-Hervey’s feature directorial debut and the documentary about Floodlight are set to premiere in competition. Sharifah Sakinah’s film “Sitora” is also heading to the festival.",
+    "money": "Box Office: No ticket prices or revenue figures are mentioned. Transportation and logistics planning for the 2027 Sundance Film Festival in Boulder is underway.",
+    "watch": "Upcoming Releases: Tilda Cobham-Hervey’s directorial debut and the documentary about Floodlight will premiere at Sundance 2027. The festival’s closing night selection has also been announced.",
+    "briefedAt": "2026-12-23T18:50:12.955Z"
+  },
+  {
+    "id": "moviestreaming",
+    "heat": 5,
+    "state": "Netflix is releasing three new original titles: the thriller anthology '8 Netflix Thriller Shows That Are Better Than Most Hollywood Thrillers' (Collider, 2026-12-21), the Sundance closer 'Saturn Return' starring Rachel Brosnahan, Charles Melton and Will Poulter (The Hollywood Reporter, 2026-12-17), and the Jhumpa Lahiri adaptation 'Unaccustomed Earth' (Variety, 2026-12-17).",
+    "money": "Box Office: No ticket or revenue figures are reported in the stories.",
+    "watch": "Upcoming Releases: 'Saturn Return' will close Sundance; 'Unaccustomed Earth' is in production.",
+    "briefedAt": "2026-12-23T18:50:14.316Z"
+  },
+  {
+    "id": "specialeffects",
+    "heat": 5,
+    "state": "The Best VFX Oscar shortlist is being assessed for 2026 contenders. Five Animayo award winners have made the Oscars animation shortlist, a festival record.",
+    "money": "Box Office figures are not provided in the stories.",
+    "watch": "The Oscars animation shortlist and Best VFX Oscar shortlist will be the next developments to watch.",
+    "briefedAt": "2026-12-23T18:50:14.360Z"
+  },
+  {
+    "id": "moviemarketing",
+    "heat": 4
+  },
+  {
+    "id": "filmhistory",
+    "heat": 1
+  }
+]

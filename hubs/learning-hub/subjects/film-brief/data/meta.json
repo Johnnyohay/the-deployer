@@ -7,5 +7,42 @@
   "feedHealth": {
     "checkedAt": "2026-12-23T18:49:35.124Z",
     "flags": []
-  }
+  },
+  "headline": "North American box office crossed $10 billion for the first time since 2019, driven by the record-breaking runs of 'Avengers: Doomsday' and 'Dune 3'.",
+  "forces": [
+    {
+      "t": "Historic Box-Office Milestone",
+      "b": "Domestic ticket sales topped $10 billion for the first time since 2019, with 'Avengers: Doomsday' and 'Dune 3' cited as the primary catalysts. Industry groups such as Cinema United hailed the rebound as proof of the theatrical sector’s post-pandemic strength.",
+      "s": [
+        "boxofficetrends"
+      ]
+    },
+    {
+      "t": "Marvel’s Record-Shattering Run",
+      "b": "'Avengers: Doomsday' crossed $1 billion globally in just six days and posted the best Monday ever with $47.2 million, outpacing previous franchise benchmarks. The Russo brothers’ film is expected to dominate the Christmas frame alongside 'Dune 3' and 'Jumanji: Open World'.",
+      "s": [
+        "boxofficetrends",
+        "movieproduction"
+      ]
+    },
+    {
+      "t": "Oscars Shortlists Spotlight Craft",
+      "b": "Film cameras dominate the Best Cinematography shortlist, while 15 original songs and several VFX entries were unveiled for the 2027 Academy Awards. Indian talent from Waves Bazaar also advanced from Ladakh to the Oscars conversation.",
+      "s": [
+        "movieawards",
+        "specialeffects"
+      ]
+    },
+    {
+      "t": "Festival & Legacy Notes",
+      "b": "Tilda Cobham-Hervey’s directorial debut and the horror title 'Zed Ain’t Dead' are set to premiere at Sundance 2027, while tributes marked the passing of Clint Eastwood, who won four Oscars across a 70-film career.",
+      "s": [
+        "filmfestivals",
+        "filmhistory"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-23T18:50:16.864Z",
+  "glossaryAt": "2026-12-23T18:50:33.456Z",
+  "curatedAt": "2026-12-23T18:50:46.759Z"
 }

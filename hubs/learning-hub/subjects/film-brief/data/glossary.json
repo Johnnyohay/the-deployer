@@ -1,0 +1,75 @@
+[
+  {
+    "term": "Box Office",
+    "aliases": [],
+    "topic": "main",
+    "short": "Box office is the total money a movie earns from ticket sales in theaters.",
+    "long": "Box office refers to the total revenue collected from ticket sales at theaters worldwide. Studios and distributors track these figures daily and weekly to measure a film's financial performance. Opening-weekend numbers often determine whether a movie will receive additional marketing support or be considered a hit. Cumulative totals help compare new releases with past successes and influence decisions about sequels or franchise expansions. International markets now account for a large share of most films' earnings, so global box office is closely watched. Trade publications publish charts that rank films by weekend and lifetime grosses, giving the public a simple way to follow which titles are succeeding financially.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Production Budget",
+    "aliases": [],
+    "topic": "main",
+    "short": "A production budget is the estimated amount of money spent to make a finished film before marketing costs.",
+    "long": "The production budget covers all expenses incurred while shooting and completing a movie, including cast and crew salaries, set construction, equipment rental, visual effects, and post-production. Studios break the budget into line items so producers can track spending against the approved total. High budgets raise the financial risk because more tickets must be sold to reach profitability. Trade press often reports budget figures obtained from industry sources, allowing observers to compare a film's cost with its eventual box-office return. Understanding budgets helps explain why certain projects receive green lights while others are placed in turnaround or never made.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Wide Release",
+    "aliases": [
+      "Broad Release"
+    ],
+    "topic": "main",
+    "short": "A wide release is when a movie opens in thousands of theaters on the same day across a country.",
+    "long": "A wide release strategy involves booking a film in a large number of theaters simultaneously, typically 2,000 or more in the United States. Distributors choose this pattern when they expect strong audience awareness created by national advertising campaigns. The goal is to maximize opening-weekend revenue before word-of-mouth or competition can affect attendance. Trade outlets publish theater counts alongside box-office estimates, giving readers an early signal of a film's market reach. Limited or platform releases, by contrast, start in fewer theaters and expand only if reviews or audience interest justify additional playdates.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Opening Weekend",
+    "aliases": [
+      "Debut Weekend"
+    ],
+    "topic": "main",
+    "short": "Opening weekend is the three-day period from Friday to Sunday when a new movie first plays in theaters.",
+    "long": "Industry analysts treat the opening weekend as the most important early measure of a film's popularity. Studios spend heavily on television, digital, and outdoor ads timed to peak during this window. Media coverage often highlights the dollar figure earned, the number of theaters booked, and the per-theater average, all of which are compared with similar films from prior years. A strong debut can trigger additional marketing spend or accelerate international rollouts. Conversely, a weak opening may prompt studios to cut planned advertising or reconsider release dates for similar upcoming titles. Tracking opening weekends allows observers to follow industry trends in real time.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Film Festival",
+    "aliases": [
+      "Movie Festival"
+    ],
+    "topic": "main",
+    "short": "A film festival is an organized event where new movies are screened and often compete for awards.",
+    "long": "Festivals such as Cannes, Sundance, and Toronto provide public premieres for independent and studio films alike. Programmers select titles that may later receive distribution deals or awards attention. Festivals also host panels, market screenings, and red-carpet events that generate press coverage. Industry reporters track which films secure standing ovations or distribution agreements, because those outcomes often predict wider release plans. For audiences, festival coverage offers early information about upcoming movies months before they appear in local theaters.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Streaming Rights",
+    "aliases": [
+      "Digital Rights"
+    ],
+    "topic": "main",
+    "short": "Streaming rights are the legal permissions that let a company show a movie on its online platform.",
+    "long": "After a film's theatrical run, distributors sell or license the right to exhibit it on internet services. The value of these rights depends on the territory, exclusivity period, and revenue model, whether subscription or transactional. Studios use the size of streaming deals to offset production costs and determine profit participation for talent. Trade coverage often discloses license fees or windowing strategies, helping readers understand how viewing habits and revenue flows are shifting from theaters to home entertainment.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  },
+  {
+    "term": "Visual Effects",
+    "aliases": [
+      "VFX"
+    ],
+    "topic": "main",
+    "short": "Visual effects are computer-generated images added to live-action footage to create scenes impossible to film directly.",
+    "long": "Modern movies rely on visual-effects teams to build digital environments, creatures, and action sequences. Work is divided into specialized departments that model, texture, animate, and composite elements into each frame. Budgets allocate separate line items for VFX, and release schedules include time for multiple review cycles. Industry outlets report on major effects houses and the number of shots they deliver, giving context for why certain films have lengthy post-production periods. Awareness of VFX terminology helps readers follow both technical achievements and cost discussions reported in the trade press.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-23"
+  }
+]

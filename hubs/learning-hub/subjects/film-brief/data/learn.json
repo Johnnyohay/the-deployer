@@ -1,0 +1,417 @@
+{
+ "builtAt": "2026-12-23T18:50:42.426Z",
+ "basis": "728c1c114430",
+ "goal": "I'm new to it. I want to understand the basics.",
+ "level": "beginner",
+ "intro": "This eight-module path starts with the basic vocabulary and first principles of how movies are made and sold, then moves step-by-step through the systems that finance, market, and distribute them, ending with the latest shifts in technology and audience behavior.",
+ "modules": [
+  {
+   "id": "what-is-a-movie",
+   "title": "What Is a Movie?",
+   "level": "basics",
+   "goal": "Define a motion picture and list the main stages from idea to screen.",
+   "themes": [
+    "filmhistory"
+   ],
+   "terms": [
+    "Production Budget",
+    "Wide Release",
+    "Opening Weekend"
+   ],
+   "searches": [
+    "motion picture definition stages",
+    "how a film is made timeline"
+   ],
+   "readings": [],
+   "lesson": "A movie is a motion picture. It is a story told with moving images and sound.\n\nThe process starts with an idea. A writer turns the idea into a script.\n\nNext comes the production budget. This is the estimated amount of money spent to make a finished film before marketing costs.\n\nAfter the script is ready, the film is shot. Crews record scenes on cameras.\n\nOnce shooting ends, editors cut the footage together. Sound and music are added.\n\nThe finished movie reaches theaters. A wide release means the film opens in thousands of theaters on the same day across a country.\n\nThe first three days matter most. Opening weekend is the period from Friday to Sunday when a new movie first plays in theaters.\n\nStudios watch these numbers closely. Strong results can lead to more screens and bigger profits.",
+   "check": [
+    {
+     "q": "What is a production budget?",
+     "a": "The estimated amount of money spent to make a finished film before marketing costs."
+    },
+    {
+     "q": "What does wide release mean?",
+     "a": "A movie opening in thousands of theaters on the same day across a country."
+    },
+    {
+     "q": "What is opening weekend?",
+     "a": "The three-day period from Friday to Sunday when a new movie first plays in theaters."
+    }
+   ],
+   "ask": [
+    "How does a wide release affect a film's chance of success?",
+    "Why do studios focus so much on opening weekend numbers?"
+   ],
+   "writtenAt": "2026-12-23T18:50:45.943Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "the-people-who-make-movies",
+   "title": "The People Who Make Movies",
+   "level": "basics",
+   "goal": "Name the key creative and business roles and what each one does during production.",
+   "themes": [
+    "movieproduction"
+   ],
+   "terms": [
+    "director",
+    "producer",
+    "cinematographer",
+    "editor"
+   ],
+   "searches": [
+    "film crew roles explained",
+    "who does what on a movie set"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Q&A: How does a film crew's experience affect box office success—or failure?",
+     "date": "2026-12-21",
+     "source": "Phys.org",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UQlpOeVNjak5FZW1nazFTeUY2Z3J0b2R0d05iVVE4Z2tCb01GOTA2SzhwSTdBdUU3ZWZIenlBX1YwNE90TWk4WFUtSlF2eUhPVm5MV3IwWXZiZVZZdENQbXgtSi1nRDA1b0gzaGQzd21wdw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "\"Dunesday\" could set box office records as film production crews fight to keep Hollywood alive",
+     "date": "2026-12-19",
+     "source": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSjJ1cWdrcll2X3VodmUtb0Q2VjhlRGtUNHQ3NXpfelpQSTMyTTVLeTV1SGx4VWNkSlF0YVJaLTdUYVJxTjJCRFREWmFfQmpnRUJmN3BBNGhSNldLRUpkZnFTaDZodDR2c0hTOFdGamVFbjRkSGI1dGVacGcwSGxDLU5OS0pyZ29LcmNsNmUyQ0F1NVNZdE1uMlRheXg3RmVyVFA1OUhNY19HeU5qdlhkNTVGNlJfVklrTngwbjgzelVxVkVNbW5yVUhZWS1zc0E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Deadline's Read the Screenplay series continues with Ray Gunn, two-time Oscar winner Brad Bird's passion project three decades in the making. Read more below.",
+     "date": "2026-12-23",
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2loU0pLUHZuSE5MUXMyUEQ3eGFVYURlNmJYNUFKREZlM1BQcGctbFhncnFKY19zZGl3Nld1OGZ6ZE9RMXUtR3JycXNUWUhqRG9nVUdQNmRnYVRITUU3NzBqODhyVU9SV3FJcjY4UHROdHhNbmhNNzRHZDRRVFpvMXBZXzFmb2VWbVFUbnJZbWRJM0p5Nkp1UDd5YlJ2RE5UWG12cHNxWGJSS2RjOTdaMUUycVNGU2p4R0ZRUFRoMGhrRmtUaUxzVUJLZTBlemVmUWlMMA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Mumbai-set ‘Getar Hero’ makes Oscar shortlist, highlighting New Jersey filmmaking duo",
+     "date": "2026-12-21",
+     "source": "News India Times",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjY4UkJzNEY3NzlFNEtjNFJMdDdUdFVpNEFkTGVLdkpTbzY5RG1ZTmJGbHNjaEh1azlLRVJSYnJ2cTFoanlUc3JkNW9ULUdpS0JNNkRoYm5MRzZhQ056ZEpucEJBN0tmdHBLUGdEeTJOYlpSME9hajJzRVROZ1Y3enZscjNTRDQtX3BPUDVaeFFJc3I4dkJUcHlfdDFYQXZFcnZ6QzRsTERGdzBKMDFJ?oc=5"
+    }
+   ],
+   "lesson": "A director decides how the story looks and sounds. They guide the actors and the crew.\n\nA producer finds the money and hires the people. They keep the schedule and the budget on track.\n\nA cinematographer chooses the camera and the lights. They work with the director to create the pictures.\n\nAn editor cuts the shots together. They shape the final story after filming ends.\n\nRecent stories show why these roles matter. A crew’s experience can raise or lower box-office numbers [Phys.org]. In the “Dunesday” report, crews fight to keep Hollywood working [CBS News]. Brad Bird’s long project proves a director’s vision can last decades [Facebook]. The New Jersey duo behind ‘Getar Hero’ shows producers and directors can come from anywhere [News India Times].\n\nThese four jobs form the core team on almost every film set.",
+   "check": [
+    {
+     "q": "Who finds the money and hires the crew?",
+     "a": "The producer."
+    },
+    {
+     "q": "Which role cuts the shots together after filming?",
+     "a": "The editor."
+    },
+    {
+     "q": "Who chooses the camera and lights?",
+     "a": "The cinematographer."
+    }
+   ],
+   "ask": [
+    "Which of these four roles would you like to learn about next?",
+    "Can you name one task a director does that is different from a producer?"
+   ],
+   "writtenAt": "2026-12-23T18:50:46.758Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "how-films-are-paid-for",
+   "title": "How Films Are Paid For",
+   "level": "core",
+   "goal": "Explain the main ways studios, streamers, and investors raise money to cover a production budget.",
+   "themes": [
+    "movieproduction"
+   ],
+   "terms": [
+    "production budget",
+    "negative cost",
+    "tax incentive",
+    "pre-sales"
+   ],
+   "searches": [
+    "film financing methods 2023",
+    "how movie budgets are funded"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Deadline's Read the Screenplay series continues with Ray Gunn, two-time Oscar winner Brad Bird's passion project three decades in the making. Read more below.",
+     "date": "2026-12-23",
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2loU0pLUHZuSE5MUXMyUEQ3eGFVYURlNmJYNUFKREZlM1BQcGctbFhncnFKY19zZGl3Nld1OGZ6ZE9RMXUtR3JycXNUWUhqRG9nVUdQNmRnYVRITUU3NzBqODhyVU9SV3FJcjY4UHROdHhNbmhNNzRHZDRRVFpvMXBZXzFmb2VWbVFUbnJZbWRJM0p5Nkp1UDd5YlJ2RE5UWG12cHNxWGJSS2RjOTdaMUUycVNGU2p4R0ZRUFRoMGhrRmtUaUxzVUJLZTBlemVmUWlMMA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Film Cameras Dominate the Oscars’ Shortlist for Best Cinematography",
+     "date": "2026-12-23",
+     "source": "PetaPixel",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUczZlJxemxmZnlEUmt5ZURGWHFkOU45UEMxbEtKaTl6em4yTEM4YXFNaG9QSFZTdDVLXzBUR0NzZG5PWWx1aGdRWXJFLWVaOWdWdHRaT0pUWEhOQVQ2V3NSVUtDbzdpN2lOZUVxVWVkOFZvb2Z4cjNQcTE1NnlCX25WSGk2alRCb2k5UjVYdi02dENweUk0a1hDbGdCYlJ2bVE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "WAVES BAZAAR TAKES INDIAN FILMMAKING TALENT FROM LADAKH TO THE OSCARS",
+     "date": "2026-12-23",
+     "source": "Magzter",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQmRURUNIbVFpZVRqRDZsNmxKUGF6MEZQeXRzYWQ5eC1ULUh6VDlBMTdrNnlieDhJcVVxNDJ1a1l2N2hvbHlDZjEzY1lGTi00YWlnNXRjVjV1a0pldlUxR1BMSzVPY3lCOVp1VkFJVzJEWmdjeDdzS1B4dGZldWlyMmVaNmpnWWNxTktsMFZ3TEd5UUZISjhYSGZXSjdmbnQ1X1RnNHpmRlU0aElPSk5PQzEyc3hkVXlRWnVLeW16NVdmZzdHaHpvdlR3?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "This Oscar-Winner Is Scared of the First Screenplay Line, Too",
+     "date": "2026-12-22",
+     "source": "No Film School",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jNF9DMW5vZnFkelEzNXBKZWp2Sm1hUnQ4c0tZT1o3Vm44YlluZkpqSGpBT2ZQdnZhTkNtczRucTNnc0tzaEpvVVJtdmx0OXFnRjhQcm5OcGtHOTJJYTh3QkNJVUY1Z0hXYnc?oc=5"
+    }
+   ],
+   "lesson": "A production budget is the estimated amount of money spent to make a finished film before marketing costs.\n\nStudios and streamers often pay this budget themselves. They use money from past hits or from their parent companies.\n\nInvestors can also supply cash. They give money now and hope to earn it back later from ticket sales or streaming rights.\n\nTax incentives lower the cost. A government returns part of the money spent in its region. This makes the final bill smaller.\n\nPre-sales bring money before shooting starts. A distributor pays for the right to show the film in one country. The payment arrives early and helps cover the negative cost, which is the total spent to finish the film.\n\nBrad Bird’s new project, Ray Gunn, shows how long-term passion projects still need these funding steps [Facebook].",
+   "check": [
+    {
+     "q": "What is a production budget?",
+     "a": "It is the estimated amount of money spent to make a finished film before marketing costs."
+    },
+    {
+     "q": "How do tax incentives help pay for a film?",
+     "a": "A government returns part of the money spent in its region, lowering the final cost."
+    },
+    {
+     "q": "What is a pre-sale?",
+     "a": "A distributor pays for the right to show the film in one country before shooting begins."
+    }
+   ],
+   "ask": [
+    "Which funding method is most common for big studio films?",
+    "How might a tax incentive change where a film is shot?",
+    "What risk does an investor take with pre-sales?"
+   ],
+   "writtenAt": "2026-12-23T18:50:46.587Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "getting-the-movie-to-audiences",
+   "title": "Getting the Movie to Audiences",
+   "level": "core",
+   "goal": "Describe the steps from finished film to wide release and the difference between theatrical and streaming windows.",
+   "themes": [
+    "boxofficetrends",
+    "moviestreaming"
+   ],
+   "terms": [
+    "wide release",
+    "streaming rights",
+    "release window",
+    "VOD"
+   ],
+   "searches": [
+    "movie distribution windows explained",
+    "theatrical vs streaming timeline"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "‘Doomsday’, ‘Dune 3’ ‘Jumanji: Open World’ Could Propel Christmas To Historic $297M+ Weekend – Box Office Preview",
+     "date": "2026-12-23",
+     "source": "Deadline",
+     "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-jumanji-projection-1237257257/"
+    },
+    {
+     "kind": "story",
+     "title": "‘Avengers’ Will Rule the Xmas Box Office, But There’s Plenty of Room for New Releases",
+     "date": "2026-12-23",
+     "source": "The Wrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-will-rule-the-xmas-box-office/"
+    },
+    {
+     "kind": "story",
+     "title": "Movies Are Back: Domestic Box Office Tops $10 Billion for First Time Since COVID",
+     "date": "2026-12-23",
+     "source": "IndieWire",
+     "url": "https://www.indiewire.com/news/box-office/domestic-box-office-surpasses-10-billion-since-2019-1235236396/"
+    },
+    {
+     "kind": "story",
+     "title": "8 Netflix Thriller Shows That Are Better Than Most Hollywood Thrillers",
+     "date": "2026-12-21",
+     "source": "Collider",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TbE1MTjhRLWdlSkdyLS1tVnIzam5pdVNEVDB1eEFkTEVLR3JhUDREM1cxUkJucFVFOVJNSzctcjNVVEtHQUZGZHNfWGk4MkhqalBCMkVIZC1HWUZOQkR0UGxvZk0zQjRXcW9oRVprZVN3WGRheDYzM2Z3aXJ1UQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "box-office-basics-and-trends",
+   "title": "Box Office Basics and Trends",
+   "level": "core",
+   "goal": "Calculate simple box-office metrics and interpret what opening-weekend numbers reveal about audience demand.",
+   "themes": [
+    "boxofficetrends"
+   ],
+   "terms": [
+    "box office",
+    "opening weekend",
+    "legs",
+    "multiplier"
+   ],
+   "searches": [
+    "box office terminology",
+    "how to read box office charts"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "‘Doomsday’, ‘Dune 3’ ‘Jumanji: Open World’ Could Propel Christmas To Historic $297M+ Weekend – Box Office Preview",
+     "date": "2026-12-23",
+     "source": "Deadline",
+     "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-jumanji-projection-1237257257/"
+    },
+    {
+     "kind": "story",
+     "title": "‘Avengers’ Will Rule the Xmas Box Office, But There’s Plenty of Room for New Releases",
+     "date": "2026-12-23",
+     "source": "The Wrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-will-rule-the-xmas-box-office/"
+    },
+    {
+     "kind": "story",
+     "title": "Movies Are Back: Domestic Box Office Tops $10 Billion for First Time Since COVID",
+     "date": "2026-12-23",
+     "source": "IndieWire",
+     "url": "https://www.indiewire.com/news/box-office/domestic-box-office-surpasses-10-billion-since-2019-1235236396/"
+    },
+    {
+     "kind": "story",
+     "title": "Q&A: How does a film crew's experience affect box office success—or failure?",
+     "date": "2026-12-21",
+     "source": "Phys.org",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UQlpOeVNjak5FZW1nazFTeUY2Z3J0b2R0d05iVVE4Z2tCb01GOTA2SzhwSTdBdUU3ZWZIenlBX1YwNE90TWk4WFUtSlF2eUhPVm5MV3IwWXZiZVZZdENQbXgtSi1nRDA1b0gzaGQzd21wdw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "marketing-and-word-of-mouth",
+   "title": "Marketing and Word-of-Mouth",
+   "level": "deeper",
+   "goal": "Outline the main marketing tactics used before and after release and how they influence revenue.",
+   "themes": [
+    "moviemarketing"
+   ],
+   "terms": [
+    "teaser trailer",
+    "day-and-date",
+    "audience tracking",
+    "exit polling"
+   ],
+   "searches": [
+    "movie marketing campaign timeline",
+    "how trailers affect box office"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "2 new movie trailers: The Exorcist: Martyrs and Not Alone",
+     "date": "2026-12-22",
+     "source": "Buttondown",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdjZJellSUW90ZHR3RTVrUkQ1Vy1Hb0o3R1lsblcteE0wdUVsWS1rTkdUcmZFdElfVHl1VDhhWGJsc0szYTFGTWl3dXA2NmUxai1MN2NIY29yMWMxSFQtc0xGczNaaEMzZ0ZWankxS2VEckliLU5wX1BsLW9xdEVJQ3pzX1NZTGFVTWlVRFVGTXNjeUpsMng1bg?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "festivals-awards-and-prestige",
+   "title": "Festivals, Awards, and Prestige",
+   "level": "deeper",
+   "goal": "Explain how film festivals and awards can change a film’s commercial path and cultural status.",
+   "themes": [
+    "filmfestivals",
+    "movieawards"
+   ],
+   "terms": [
+    "film festival",
+    "Oscar campaign",
+    "acquisition deal",
+    "limited release"
+   ],
+   "searches": [
+    "Sundance acquisition deals",
+    "Oscar voter demographics 2024"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Tilda Cobham-Hervey’s feature directorial debut to premiere in competition at Sundance Film Festival 2027",
+     "date": "2026-12-23",
+     "source": "FilmInk",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbXVoSUZGZ3FKbmN1N1NXSmlxQTBaOVRGMk02aHJJN3FLTlF4LVdFRE92dXpCQ0huMkd2V0QxSnhQdkxoM1J1Um9aNTctOWJkSTB2b0FqWS1ETm11V3huaTBydk9tNTBXQVk0TENTSm15UE42SlRJUGg3WXNxQ2FVelA2SWZfdHd5YmttVTlKdFpkOE5IVkhtdDNJRzl4NlVhVnFNVEtMUzhWaEUwMnhEZTBXb0NtNHRLa0RxWW1xS0Z0OVh3QnhxeGMxRERuMnpHcVhwdXp1V290U21pdzBN?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Premiering Soon At The 2027 Sundance Film Festival: ‘Zed Ain’t Dead’",
+     "date": "2026-12-23",
+     "source": "PopHorror",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbkJ0SG50d1puNmRVc2ZNUXFkNGNkTkRWb0NjaEU5c0tmSlIya2E3NmRCNGdHYjVKM25wM1RQc3QyeFdvYVBxTkZSTFZBODA1VTZUalpKQ3NrVnp4NnE0SzVtNTBLejg2YkMyUXgzNHp3UlNzZkRLWXVNNG8wYzVLXzdsaG41ZFF1LWRmU1I4Rjk?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "UGFTV Affiliations in the 2027 Sundance Film Festival",
+     "date": "2026-12-22",
+     "source": "NYU Tisch School of the Arts",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON3JDSHgzeC02QlpuWHlVOGVfRzBDOHFwRWRkZ0l0dkhCSGYtVU5VcTk0Vkhyakw0bXEzeHVnblJmd1RjM19RZEVvdTlySUJOdHQ5RjlMR0lDTFVYNXoyeXZiVVM4OFYxcHZmRHVGM3RGd0szbWNDWC1sc0Z6TUg1dlRvdVk3MEpwRTN1VDA1RktxMHZwSmU4cw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Film Cameras Dominate the Oscars’ Shortlist for Best Cinematography",
+     "date": "2026-12-23",
+     "source": "PetaPixel",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUczZlJxemxmZnlEUmt5ZURGWHFkOU45UEMxbEtKaTl6em4yTEM4YXFNaG9QSFZTdDVLXzBUR0NzZG5PWWx1aGdRWXJFLWVaOWdWdHRaT0pUWEhOQVQ2V3NSVUtDbzdpN2lOZUVxVWVkOFZvb2Z4cjNQcTE1NnlCX25WSGk2alRCb2k5UjVYdi02dENweUk0a1hDbGdCYlJ2bVE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "where-the-industry-is-headed",
+   "title": "Where the Industry Is Headed",
+   "level": "now",
+   "goal": "Summarize the current impact of generative AI tools, shifting streaming economics, and global box-office recovery.",
+   "themes": [
+    "moviestreaming",
+    "specialeffects"
+   ],
+   "terms": [
+    "generative AI",
+    "day-and-date release",
+    "PVOD pricing",
+    "global box office recovery"
+   ],
+   "searches": [
+    "AI tools in film production 2024",
+    "streaming subscriber growth Q2 2024"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Five Animayo Award Winners Make Oscars Animation Shortlist — A Festival Record",
+     "date": "2026-12-21",
+     "source": "Animation Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjY5VDE0OU9FWmJRMlRNdFNfVENXeG9BcHhuaC0xM1pySll6WkktRUFWVDQ3Ym1UTDZuTlVXdmdBVk9LcVhmRW40QjNRbVhQeTBqbTFoOGRzdnNreVNUX3paMXFyV0FjY3hac2dDcUV3TGxLM1BXX01vX0l6dUxFaTFEdmdFako5TkVmaGUza0xCTjFWbmUtVXQycVJEdW9OcGF6VmswRFU5U3A0VjdGT0RhMFRUMlM3OU9J?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "8 Netflix Thriller Shows That Are Better Than Most Hollywood Thrillers",
+     "date": "2026-12-21",
+     "source": "Collider",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TbE1MTjhRLWdlSkdyLS1tVnIzam5pdVNEVDB1eEFkTEVLR3JhUDREM1cxUkJucFVFOVJNSzctcjNVVEtHQUZGZHNfWGk4MkhqalBCMkVIZC1HWUZOQkR0UGxvZk0zQjRXcW9oRVprZVN3WGRheDYzM2Z3aXJ1UQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Netflix’s ‘Saturn Return’ Starring Rachel Brosnahan, Charles Melton and Will Poulter to Close Sundance",
+     "date": "2026-12-17",
+     "source": "The Hollywood Reporter",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXRSMkctOGFBc2VjdXg4NnkyLS1kYWdlNndyd0RLZ3FFcVZFSkU2Z013alRCY21zVm1lVWhYVW9oRG9ENGhaR0oyOVlJQ1ZuX0pwTmljWlFsSnBJY2EycldBNzhrUWJrQ1FibTNhMGdsVDNFbGxWX3BJVHN5N1JDU3NfcWI0c242U1I0N0xZWEtiSjNLaXFqT3U3UTNWQjI1WEh0blFlLXFoRW1ocF82Zzk5ajY2YWJKV0s0?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "How Netflix’s ‘Unaccustomed Earth’ Puts Jhumpa Lahiri’s Characters Around One Thanksgiving Table – and Why Its Creative Team Doubts Hollywood Has Changed",
+     "date": "2026-12-17",
+     "source": "Variety",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGdIbDQxRDlfT1lnbXBvUnJ0ZFJQTXp3cV9SSVVmdjZNVlZwVVR6VHJzODJsMWZfUWlfTnhuQ0FaaklCRmpnQjBKVFBDSUhvVUZ0UW9TVXJvaFVqTGhxUDBFcU5lcGxldTZLQ3BiaWxPR0x2eVdoWEM3a3VweXZ2SjFTT0hZYVRNdEREb3pQdjZ6Rk4tUHR5UA?oc=5"
+    }
+   ]
+  }
+ ]
+}
