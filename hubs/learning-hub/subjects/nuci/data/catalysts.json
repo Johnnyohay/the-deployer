@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "id": "c-20271215-site-bidding-for-spent-nuclear-fuel-disposal-facil",
+    "d": "2027-12-15",
+    "approx": true,
+    "title": "Site bidding for spent nuclear fuel disposal facility to begin",
+    "why": "Bidding marks the start of a multi-year process to select a final disposal site targeted for 2038.",
+    "sectors": [
+      "nuclearwastestorage"
+    ],
+    "ref": "u-20261223-site-bidding-for-spent-nuclear-fuel-disposal-facil"
+  },
+  {
+    "id": "c-20271215-radiation-protection-bill-expected-in-parliament",
+    "d": "2027-12-15",
+    "approx": true,
+    "title": "Radiation protection Bill expected in parliament",
+    "why": "The bill will set new national standards for radiation protection and emergency response.",
+    "sectors": [
+      "radiationprotection"
+    ],
+    "ref": "u-20261223-radiation-protection-bill-expected-in-parliament-n"
+  }
+]

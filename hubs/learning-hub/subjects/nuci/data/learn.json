@@ -1,0 +1,433 @@
+{
+ "builtAt": "2026-12-23T18:02:03.647Z",
+ "basis": "a3bba452406e",
+ "goal": "I'm new to it. I want to understand the basics.",
+ "level": "beginner",
+ "intro": "This eight-module path takes a beginner from the physics of the atom to today’s reactor projects, building vocabulary and concepts step by step so you can read technical reports and news with confidence.",
+ "modules": [
+  {
+   "id": "atoms-isotopes-and-radioactivity",
+   "title": "Atoms, Isotopes and Radioactivity",
+   "level": "basics",
+   "goal": "Explain what makes a nucleus unstable and name three common decay modes.",
+   "themes": [
+    "nuclearfuel"
+   ],
+   "terms": [
+    "Isotope",
+    "Radioactivity",
+    "Half-life"
+   ],
+   "searches": [
+    "isotopes decay modes",
+    "half-life examples"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Walsh Sees Nuclear Fuel Life Cycle Taking Shape in Oak Ridge",
+     "date": "2026-12-21",
+     "source": "Department of Energy (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbDRrVGdBVG1CSElHYTY1aGRJaW5RWGdrSTBBQl9YOU5WZF9DdW9ndzBjblVRa3l5ZzdpRWhvTnRRaWI3OHBadVBrcnhScW9MMjRaT2JHN1ZhcFY1SklIZVJ2U05fdDNLa3RDeDV3WUc3TWt5cGV3dFh0Rkx4V0hTTC1qX3Y3VUxtMFdTQUdxMjFUVENLWlZkcQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "BWXT to Nearly Quadruple TRISO Nuclear Fuel Manufacturing Capacity in Lynchburg",
+     "date": "2026-12-23",
+     "source": "Power Magazine",
+     "url": "https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/"
+    },
+    {
+     "kind": "story",
+     "title": "Engineers Are Expanding Advanced Nuclear Fuel Manufacturing",
+     "date": "2026-12-23",
+     "source": "Tomorrow’s World Today",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaVl1MFBjVk9CUDJ3RDBoWHM1Z2tUZ1JpUFBIVjdrZkdKUmFCQ0dVZ0tXQUpnR3BKRXZBX3lYa1JPbHhDTjJGZlRIR2VTbXpTLV9mcTY3T2pRZVhLMlRpUHZHWU5mWjNGd1lTeEZuSFNFS2JHUUw4aWQtVGw4ZGRwTkRpRmxqXzBieWtvUjNYS2JBNUZ5WlpZVi1WdHNqUDJQSEplWDZn?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "BWXT fires up Virginia expansion for nearly 4x TRISO nuclear fuel output",
+     "date": "2026-12-23",
+     "source": "Interesting Engineering",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzNBMTJVZ1BncDRUMGt1Nnh3QVpMRHBKOS1YaE5wZHVPM3h3VWgtUmEwTjBVSmpZQ01HUmNiZE1lR3ktYTdpcWQtd3JSSnNmZVZMa2FZZ0VuQnphSDhjTmR3cmRTdVpEby0tb1lTZGc3RE83d1cxLWNlOEQzSkpNTGtPZ2szNjlFWWhDRA?oc=5"
+    }
+   ],
+   "lesson": "An atom has a nucleus at its center. The nucleus holds protons and neutrons. An isotope is a version of an element with the same number of protons but a different number of neutrons.\n\nSome isotopes are stable. Others are unstable. An unstable nucleus gives off energy or particles. This process is called radioactivity.\n\nThree common decay modes are alpha decay, beta decay, and gamma decay. In alpha decay, the nucleus ejects two protons and two neutrons. In beta decay, a neutron turns into a proton and sends out an electron. In gamma decay, the nucleus releases high-energy light.\n\nEach radioactive isotope has its own half-life. Half-life is the time needed for half of the atoms to decay. After one half-life, 50 percent remain. After two half-lives, 25 percent remain.\n\nEngineers use this knowledge when they make new nuclear fuels. Recent work at Oak Ridge and Lynchburg focuses on TRISO fuel. TRISO particles contain uranium isotopes that must stay stable during use [Department of Energy (.gov)] [Power Magazine].",
+   "check": [
+    {
+     "q": "What is an isotope?",
+     "a": "An isotope is a version of an element with the same number of protons but a different number of neutrons."
+    },
+    {
+     "q": "Name the three decay modes taught in this lesson.",
+     "a": "Alpha decay, beta decay, and gamma decay."
+    },
+    {
+     "q": "What does half-life measure?",
+     "a": "Half-life measures the time for half of the radioactive atoms in a sample to decay."
+    }
+   ],
+   "ask": [
+    "How does the half-life of uranium-235 affect fuel design?",
+    "Why do engineers choose certain isotopes for TRISO particles?",
+    "What safety steps follow from knowing decay modes?"
+   ],
+   "writtenAt": "2026-12-23T18:02:10.843Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "fission-chain-reactions-and-criticality",
+   "title": "Fission, Chain Reactions and Criticality",
+   "level": "basics",
+   "goal": "Describe how one fission event can trigger others and define k-effective.",
+   "themes": [
+    "nuclearreactors"
+   ],
+   "terms": [
+    "Nuclear Fission",
+    "Chain Reaction",
+    "Criticality"
+   ],
+   "searches": [
+    "nuclear chain reaction basics",
+    "criticality k-effective"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "IAEA Mission Reviews Bangladesh's Nuclear Infrastructure Ahead of First Nuclear Power Plant Operation",
+     "date": "2026-12-23",
+     "source": "International Atomic Energy Agency",
+     "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-reviews-bangladeshs-nuclear-infrastructure-ahead-of-first-nuclear-power-plant-operation"
+    },
+    {
+     "kind": "story",
+     "title": "Decommissioning road map for Fukushima nuclear power plant to be revised",
+     "date": "2026-12-23",
+     "source": "The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDZIZUxFdWxlUlNtX2FzdTY2YzJDWHNhSlREM25VT0RWUmJfUEdXVzBuRUdTWVd1dExvVUJrSnI0R3R0eS14TTR6bzBORUZyQXdacHBVWkhTV0h5T1l1Sm1RUXAtYUpCSUVZVUVld2V3eDE5VWZTVzhraGpqbld0QjltX181WjRkb3A1MW1OWUZ5Y2VIN1E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "EU approves up to $32B in state aid for Czech nuclear power plant expansion",
+     "date": "2026-12-23",
+     "source": "Türkiye Today",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUDZZeU1aLVNUSDB5WEVpWnhqWGtMV1hiQ0pvWTJERW03ZUpBOUhDUmI1N2I0TDlIRE9XdTZlTmNoTWdpUDFDdlRJd3htQnVsNnZhck8wbzZYaTFFSjNXNl9WamFIeVZNV1NISUliUmlMalZwM0xCSGNGM2hIbkg0SmR4c2xvNTZ1X2JBbmlZN3JSY0xvdlFsNHoxRktxd1p3QXVRX3g0LWVGZE9FajdnWFpSTWlELVJ0Umc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Nuclear reactor - Research, Fission, Energy",
+     "date": "2026-12-19",
+     "source": "Britannica",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ybTJWbGd0T0xCZm1OQ1FuUEZ6N0syZHVsTzFyUlRMamhqc2t1cEFVWkY4c3lTeVFHcEdaUkNOak96aUJCVnFlQ0xYekNmdnRMYlRuRU5COUJySFRvTlloaWg2NFhxTUxlSTFzeGI1dkF3bkZ4cURoVDZWMA?oc=5"
+    }
+   ],
+   "lesson": "Nuclear fission is the splitting of a heavy nucleus into two lighter nuclei. When a neutron strikes uranium-235, the nucleus breaks and releases energy plus two or three new neutrons.\n\nThose new neutrons can hit other uranium-235 nuclei and cause more fissions. This repeating process is called a chain reaction.\n\nA chain reaction is controlled when exactly one neutron from each fission causes another fission. The factor that describes this balance is called k-effective. If k-effective equals 1, the reaction stays steady. If it is less than 1, the reaction dies out. If it is more than 1, the reaction grows.\n\nCriticality is the state when k-effective equals 1. A reactor is critical when the chain reaction is steady and power output is constant.\n\nOperators keep a reactor critical by moving control rods that absorb neutrons. They also use water to slow neutrons so they are more likely to cause fission.\n\nThe IAEA mission in Bangladesh checks that new plants can reach and hold criticality safely [International Atomic Energy Agency]. The revised Fukushima roadmap shows how engineers keep reactors sub-critical during decommissioning [The Japan Times].",
+   "check": [
+    {
+     "q": "What happens when a neutron hits uranium-235?",
+     "a": "The nucleus splits, releasing energy and two or three new neutrons."
+    },
+    {
+     "q": "What does k-effective equal 1 mean?",
+     "a": "The chain reaction is steady; one fission leads to exactly one more fission."
+    },
+    {
+     "q": "What is criticality?",
+     "a": "The state when k-effective equals 1 and the chain reaction is steady."
+    }
+   ],
+   "ask": [
+    "How do control rods change k-effective?",
+    "Why do reactors need slow neutrons to stay critical?",
+    "What happens if k-effective stays above 1 for a long time?"
+   ],
+   "writtenAt": "2026-12-23T18:02:12.140Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "reactor-core-components-and-coolants",
+   "title": "Reactor Core Components and Coolants",
+   "level": "core",
+   "goal": "List the main parts of a reactor core and explain why a coolant is needed.",
+   "themes": [
+    "nuclearreactors"
+   ],
+   "terms": [
+    "Fuel Assembly",
+    "Moderator",
+    "Coolant"
+   ],
+   "searches": [
+    "PWR reactor core layout",
+    "reactor coolant functions"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Akkuyu units mark construction landmarks",
+     "date": "2026-12-22",
+     "source": "World Nuclear News",
+     "url": "https://www.world-nuclear-news.org/articles/akkuyu-units-mark-construction-landmarks"
+    },
+    {
+     "kind": "story",
+     "title": "IAEA Mission Reviews Bangladesh's Nuclear Infrastructure Ahead of First Nuclear Power Plant Operation",
+     "date": "2026-12-23",
+     "source": "International Atomic Energy Agency",
+     "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-reviews-bangladeshs-nuclear-infrastructure-ahead-of-first-nuclear-power-plant-operation"
+    },
+    {
+     "kind": "story",
+     "title": "Decommissioning road map for Fukushima nuclear power plant to be revised",
+     "date": "2026-12-23",
+     "source": "The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDZIZUxFdWxlUlNtX2FzdTY2YzJDWHNhSlREM25VT0RWUmJfUEdXVzBuRUdTWVd1dExvVUJrSnI0R3R0eS14TTR6bzBORUZyQXdacHBVWkhTV0h5T1l1Sm1RUXAtYUpCSUVZVUVld2V3eDE5VWZTVzhraGpqbld0QjltX181WjRkb3A1MW1OWUZ5Y2VIN1E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Lead melting begins at Newcleo's non-nuclear reactor demonstrator",
+     "date": "2026-12-17",
+     "source": "World Nuclear News",
+     "url": "https://www.world-nuclear-news.org/articles/lead-melting-begins-at-newcleos-non-nuclear-reactor-demonstrator"
+    }
+   ],
+   "lesson": "The reactor core is the heart of a nuclear power plant. It holds the fuel that splits and releases heat.\n\nA fuel assembly is a bundle of long metal tubes filled with uranium pellets. These tubes keep the fuel in place and allow heat to flow out.\n\nA moderator is a material that slows down neutrons. Slower neutrons are more likely to cause new fissions. Water and graphite are common moderators.\n\nA coolant is a fluid that moves heat away from the fuel. Without a coolant, the core would overheat and damage the fuel.\n\nIn the Akkuyu project, each fuel assembly sits inside a pressure vessel filled with water. The water acts as both moderator and coolant [World Nuclear News].\n\nNewcleo’s test unit uses liquid lead as coolant. Lead stays liquid at high temperature and does not react with air or water [World Nuclear News].\n\nBangladesh’s first plant will also rely on water to cool its core [International Atomic Energy Agency].\n\nFukushima’s revised plan shows that removing damaged fuel and coolant systems is a key step in safe shutdown [The Japan Times].",
+   "check": [
+    {
+     "q": "What is the main job of a coolant in a reactor core?",
+     "a": "A coolant carries heat away from the fuel so the core does not overheat."
+    },
+    {
+     "q": "Name two materials often used as both moderator and coolant.",
+     "a": "Water and graphite."
+    },
+    {
+     "q": "Why is a moderator used in most reactor cores?",
+     "a": "It slows neutrons so they are more likely to cause fission."
+    }
+   ],
+   "ask": [
+    "Which coolant would you choose for a high-temperature reactor and why?",
+    "How does the choice of moderator affect the size of the reactor core?"
+   ],
+   "writtenAt": "2026-12-23T18:02:11.173Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "fuel-cycle-mining-to-spent-fuel",
+   "title": "Fuel Cycle: Mining to Spent Fuel",
+   "level": "core",
+   "goal": "Trace a uranium atom from mine to used fuel and name two waste streams.",
+   "themes": [
+    "nuclearfuel",
+    "nuclearwastestorage"
+   ],
+   "terms": [
+    "Front-end Fuel Cycle",
+    "Spent Nuclear Fuel",
+    "Enrichment"
+   ],
+   "searches": [
+    "uranium fuel cycle steps",
+    "spent fuel composition"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Uranium: Nuclear Fuel Security and Contracting Cycles",
+     "date": "2026-12-23",
+     "source": "kalkine.ca",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUEtPNzljX1FtYWNTUmY2VnNNeXp6TVQwWlo2bkVkcV9hUFFrRzgxUWVONC1pUTgwemtGYWNnSlk5aHBNVEVzOUtUd2ZIMy1YWmFjWF95c3pFTFVwOHAyZ1hMQ3lIRzFhNFJtcVBoaTlncllFSlpwYzFRVm1sQW9ITE1JSXBTek1FQWRhNUhIR292TTA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Cameco - Cash Availability and Uranium Contracts and Nuclear Fuel Supply",
+     "date": "2026-12-23",
+     "source": "kalkine.ca",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnJ2WXgwQXhmeTJCaTA0QjZXUG9RNmxoN2FWMzZ6TGNNcVdWMi1FNWcyeGhHbnI4U2ozaEp4dm9JUVprWHJaclEyYVhoMGxoUUJON0xaWjNVeTFpb3ljSEZFWlNUSWhBX3dKUXZEUkFiVGlaeXRCVldRX0MzMHRyTDVGRENaZ014OFdmZG9uU3hMMDBBOE1CQ0c1MDJFdTR6QmdJ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Cameco Shares Retreat as Uranium Market Volatility and Nuclear Fuel Investment Risks Weigh on Sentiment",
+     "date": "2026-12-23",
+     "source": "kalkine.ca",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaVRTOXY4ajVaMmV3ejMya2FmdHR6TGpTaDF6OFhSdG1FUVd2ODNuSnQ5a0RfSVdoaUNPajNqOXpLS2lHWmF4Q1hFS0ZUSHZqVmZkU3ZhMV8tRnY2WFV4R2o1OHVTdF9oaVVIdjNwallPc2hNSDBabGhpVnNOZjBXRnc4cnhla3JpVWtyUWN4U1BYYzZvakRnZWlUM18xR1h3QkdIRi1CLVlHVEpJWEl1Z192VF9xSk0tMFJyUU1UMXY1a1VDTzZsMk9qV1VseVE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Site bidding for spent nuclear fuel disposal facility to begin next year; final site selection targeted for 2038",
+     "date": "2026-12-23",
+     "source": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FcHhabXhTbUNFZFZuTENZMXI2NTVhbmtkN3dFOTR1M1Q1U2x2Z2xNN04zNGFPQXJpSlk5OFBWelBYcHJLTXZrRzlPYUxEMXBvbVhtb3E5RFRxSzhiWTM2VlRQN3NFVGlrRjNr?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "radiation-dose-shielding-and-alara",
+   "title": "Radiation Dose, Shielding and ALARA",
+   "level": "core",
+   "goal": "Calculate a simple dose rate reduction using time, distance and shielding.",
+   "themes": [
+    "radiationprotection"
+   ],
+   "terms": [
+    "Absorbed Dose",
+    "Dose Rate",
+    "ALARA"
+   ],
+   "searches": [
+    "ALARA principle examples",
+    "gamma shielding calculations"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "White River Health Adds Advanced Radiation Protection in Batesville",
+     "date": "2026-12-23",
+     "source": "Arkansas Radio",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMjVJalhXNS1ZLTNyV2o2RktaQWFNemZqTklxa3pIVmRlRnhSdDMzNlpyUkJFbEtrVWZfRzRBaTF5YlVKOGZzX19qczg5UlJUdWVZamRnTDVBSGlNS2JheEl1X1NDZTgtTU5pWHZuN25yUHpHVEpWWUJMRGM3b19VSVZCWXlnejdQaHRCWll4OUU4SnRKWTN2LQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "UAE sets new radiation protection standards for patients, nuclear emergencies",
+     "date": "2026-12-23",
+     "source": "Khaleej Times",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdXhubE8ySC1mUWowZnRyMUJQbGpzV2E4cFNGTWk2alZfRkZEei05YllmMnNaZk1rMnBwUkNlZTNiejlZVDN3M3ZxbG1LQXlEaDBGZzZKbDdTSGlONHFITkNpNkhILXcySGplbjFwajI1NEw4bkpjVnNWeVdkcmJNeEtfMzc1dkh5VGZyS0R4bkx0NXA3WlFBVXVnQ3RkS1ZRbnfSAaoBQVVfeXFMTTlpLVFNbDBWVzhCUUpXd1dxMV9vUzFDam1MMExxWnI0UXlYdFBpTy1BQnhqX1NJaWVFZzc4M0hta29WaHZWVzhHRlVBS3RVWmZTNW5YWDdTOGV3aS1wSzdTc3FRMlVPUDBaRnFGNXQza1JpS0JXemFSdDlHNjN2YVJ0QTZzcEQ0RW9nUEpqNHpKWFBQYVZRTl9FWFpLMXQyaXFnekF0TlNxU3c?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Radiation protection Bill expected in parliament next session",
+     "date": "2026-12-23",
+     "source": "ZBC NEWS",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZDR2X3pWZktSSFNFY2c2MW5aQlVweHpVdGpFNVNTQndHTjFEd0U2VXQ1S1haV2p1TlY4ckQwVEZnMmluQXBrLVRUS3hpTTVIcF84T0VJODIwVk01X1BBNDZJSWFmX2szOEFrZGtKV29IU2ZPSXNtelNLbjZoQ0ZSRU1sZTlfaUpDU0pOd1RyOG5hdw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "safety-systems-and-defense-in-depth",
+   "title": "Safety Systems and Defense-in-Depth",
+   "level": "deeper",
+   "goal": "Explain two active and two passive safety features found in Generation III reactors.",
+   "themes": [
+    "nuclearreactors",
+    "nuclearaccidents"
+   ],
+   "terms": [
+    "Emergency Core Cooling",
+    "Containment",
+    "Passive Safety"
+   ],
+   "searches": [
+    "defense in depth nuclear",
+    "ECCS passive systems"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "IAEA Mission Reviews Bangladesh's Nuclear Infrastructure Ahead of First Nuclear Power Plant Operation",
+     "date": "2026-12-23",
+     "source": "International Atomic Energy Agency",
+     "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-reviews-bangladeshs-nuclear-infrastructure-ahead-of-first-nuclear-power-plant-operation"
+    },
+    {
+     "kind": "story",
+     "title": "Decommissioning road map for Fukushima nuclear power plant to be revised",
+     "date": "2026-12-23",
+     "source": "The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDZIZUxFdWxlUlNtX2FzdTY2YzJDWHNhSlREM25VT0RWUmJfUEdXVzBuRUdTWVd1dExvVUJrSnI0R3R0eS14TTR6bzBORUZyQXdacHBVWkhTV0h5T1l1Sm1RUXAtYUpCSUVZVUVld2V3eDE5VWZTVzhraGpqbld0QjltX181WjRkb3A1MW1OWUZ5Y2VIN1E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "EU approves up to $32B in state aid for Czech nuclear power plant expansion",
+     "date": "2026-12-23",
+     "source": "Türkiye Today",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUDZZeU1aLVNUSDB5WEVpWnhqWGtMV1hiQ0pvWTJERW03ZUpBOUhDUmI1N2I0TDlIRE9XdTZlTmNoTWdpUDFDdlRJd3htQnVsNnZhck8wbzZYaTFFSjNXNl9WamFIeVZNV1NISUliUmlMalZwM0xCSGNGM2hIbkg0SmR4c2xvNTZ1X2JBbmlZN3JSY0xvdlFsNHoxRktxd1p3QXVRX3g0LWVGZE9FajdnWFpSTWlELVJ0Umc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Akkuyu units mark construction landmarks",
+     "date": "2026-12-22",
+     "source": "World Nuclear News",
+     "url": "https://www.world-nuclear-news.org/articles/akkuyu-units-mark-construction-landmarks"
+    }
+   ]
+  },
+  {
+   "id": "waste-management-and-repository-science",
+   "title": "Waste Management and Repository Science",
+   "level": "deeper",
+   "goal": "Compare interim storage and geological disposal options using half-life arguments.",
+   "themes": [
+    "nuclearwastestorage"
+   ],
+   "terms": [
+    "High-Level Waste",
+    "Deep Geological Repository",
+    "Decay Heat"
+   ],
+   "searches": [
+    "nuclear waste repository design",
+    "spent fuel decay heat"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Republican party unity and nuclear waste storage remain questions going into next legislative session",
+     "date": "2026-12-18",
+     "source": "News Channel 5 Nashville",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNY1ZfbVE5NC1kNlNzcWstVXhjU0ZxRFdwSnQxMG1qSlZ4Y1NzRkdud1VpZ1VfeUU1ODdyb0FoU2ZLcWZjek1ITVZnNVphYzV2LW1kdDJhaHh6MUxQNGZiT2VuOWt4cjZjUXd1aEpqQjZpS3YwSVJnV0hJQ1FXVVV6WTB3TDZ6azFkTlg2blFRUWVHTThob3dpMFY4aEZkS2JCSFlQWEV3OGZyR2FCYVFhdHlsMUpUYnphWGZIWWJ2THpmcVBrYVdpVGNGVFpGcmFNZWpRZXRhQ1I4eWxSYlZ4Mm1TLWh0ZVpZYTBxanh2U3lZSE02?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "advanced-reactors-and-current-global-projects",
+   "title": "Advanced Reactors and Current Global Projects",
+   "level": "now",
+   "goal": "Name three advanced reactor types under construction or licensing today and one policy driver.",
+   "themes": [
+    "advancedreactors",
+    "nuclearenergypolicy"
+   ],
+   "terms": [
+    "Small Modular Reactor",
+    "Generation IV",
+    "Non-proliferation"
+   ],
+   "searches": [
+    "SMR deployment 2024",
+    "Generation IV demonstration projects"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Proposals invited for SMR project in Argentina",
+     "date": "2026-12-21",
+     "source": "World Nuclear News",
+     "url": "https://www.world-nuclear-news.org/articles/proposals-invited-for-smr-project-in-argentina"
+    },
+    {
+     "kind": "story",
+     "title": "newcleo Starts Melting 110 Tons of Lead in Italy's Most Powerful Advanced Reactor Prototype",
+     "date": "2026-12-17",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BOVlMNGNvOERhTFJfYzlUbXljYzhST3dvVklsZXY3U281NVJJN0piX2o0Ym9ja1I1ZWdBdkpDSFpRWVNXeE9sNVlKWEIzaVRZaVpBSmFEZjVYeFZ4OC16blJfVEJDNWo2ekVtTV8wYmFDUDlSNFE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "First criticality for Kaleidos microreactor",
+     "date": "2026-12-17",
+     "source": "World Nuclear News",
+     "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-kaleidos-microreactor"
+    },
+    {
+     "kind": "story",
+     "title": "DOE Prepares 1950s Nuclear Plant to Produce Advanced Reactor Fuel",
+     "date": "2026-12-16",
+     "source": "National Association of Manufacturers - NAM",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbThGSnExQ0NURzJUZWZUZTlzSGp0NEU4aXdVRHBwUnAybS1Wd2xwQkZwQ01VZVZJMjlkelhVd3lRZDNJWF9va2tpTU9qdWRsN1Z0ZEJUdkdybkp0ZUlmMGhJeG1ld3U3NDA2XzkyY25HX1FtbDJVZnNNcDNUUkswVFd3eU5IUkpBbVE?oc=5"
+    }
+   ]
+  }
+ ]
+}
