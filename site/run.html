@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run The Deployer on your computer</title>
+<meta name="description" content="Run The Deployer on your own computer with one command, or in your browser with GitHub Codespaces. No cloning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root{--blue:#2563EB;--ink:#0B0F17;--mut:#5B6472;--line:#E3E6EB;--soft:#F6F7F9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--soft);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.03em;margin:0 0 10px}
+.lede{color:var(--mut);font-size:18px;margin:0 0 28px;max-width:60ch}
+.opt{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:18px}
+.opt h2{font-size:21px;margin:0 0 4px;letter-spacing:-.02em}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;color:var(--blue);background:#EAF1FE;padding:3px 10px;border-radius:99px;margin-bottom:10px}
+ol{padding-left:22px;margin:12px 0 0}li{margin:12px 0}
+.cmd{display:flex;gap:8px;align-items:stretch;margin-top:8px}
+.cmd code{flex:1;min-width:0;overflow-x:auto;white-space:nowrap;background:var(--ink);color:#fff;font:500 14.5px/1 "JetBrains Mono",ui-monospace,monospace;padding:16px;border-radius:10px}
+button,.btn{font:600 15px Inter,sans-serif;border:0;border-radius:10px;padding:0 18px;min-height:46px;cursor:pointer;background:var(--blue);color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+button:hover,.btn:hover{background:#1D4ED8}
+.os{display:flex;gap:6px;margin-top:6px}.os span{font-size:13px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--mut)}.os span.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.note{font-size:14px;color:var(--mut);margin:6px 0 0}
+a{color:var(--blue)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:24px;align-items:center}
+.qr{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center;font-size:12.5px;color:var(--mut)}
+.qr img{width:100%;display:block}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}.qr{max-width:220px}}
+</style>
+</head>
+<body>
+<main>
+ <h1>Run The Deployer on your computer</h1>
+ <p class="lede">Your own learning hub, running on your machine: tell it what you want to learn and it builds a page that refreshes itself every morning. No cloning, no account.</p>
+
+ <section class="opt">
+  <span class="tag">Option 1 · One command</span>
+  <h2>On your Mac, Windows or Linux computer</h2>
+  <ol>
+   <li><b>Install Node.js 22 or newer</b> from <a href="https://nodejs.org/en/download">nodejs.org</a> (skip if you have it: <code>node -v</code>).</li>
+   <li><b>Open <span id="term">Terminal</span></b> and paste this:
+    <div class="os" id="os"><span data-os="mac">Mac: Terminal</span><span data-os="win">Windows: PowerShell</span><span data-os="linux">Linux: Terminal</span></div>
+    <div class="cmd"><code id="c1">npx -y github:Johnnyohay/the-deployer start</code><button data-copy="c1">Copy</button></div>
+    <p class="note">The first run downloads The Deployer and its parts, which takes a few minutes. Later runs start in seconds.</p>
+   </li>
+   <li><b>Your hub opens</b> at <a href="http://localhost:4567">localhost:4567</a>. Press "Learn something new".</li>
+   <li><b>When it asks for an AI key,</b> paste a free one from <a href="https://console.groq.com/keys">console.groq.com/keys</a> (sign in with Google; no card). It stays on your computer. No key? Install <a href="https://ollama.com">Ollama</a> and run <code>ollama pull qwen3.5:9b</code>; it works with no key, but slowly.</li>
+  </ol>
+  <p class="note">Your hub is kept in a folder called <code>the-deployer-hub</code> in your home folder. To stop it, press Ctrl+C. To start it again, paste the same command. Subjects refresh while it runs.</p>
+ </section>
+
+ <section class="opt">
+  <div class="grid">
+   <div>
+    <span class="tag">Option 2 · In your browser</span>
+    <h2>Nothing to install: GitHub Codespaces</h2>
+    <p>Opens a ready computer in your browser with The Deployer already running. Works on a phone or tablet too. Needs a free GitHub account, and uses your free monthly Codespaces hours.</p>
+    <a class="btn" href="https://codespaces.new/Johnnyohay/the-deployer?quickstart=1">Open in Codespaces →</a>
+    <p class="note">It takes about two minutes to start. Then your hub opens in a new tab.</p>
+   </div>
+   <div class="qr"><img src="run-qr.svg" alt="QR code that opens this page">Scan to open this page on your phone</div>
+  </div>
+ </section>
+
+ <p class="note" style="margin-top:22px">The code: <a href="https://github.com/Johnnyohay/the-deployer">github.com/Johnnyohay/the-deployer</a></p>
+</main>
+<script>
+{
+ const ua=navigator.userAgent, os=/Win/.test(ua)?"win":/Mac/.test(ua)?"mac":"linux";
+ document.querySelectorAll("#os span").forEach(s=>s.classList.toggle("on",s.dataset.os===os));
+ document.getElementById("term").textContent=os==="win"?"PowerShell":"Terminal";
+ document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=async()=>{
+  try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent="Copied ✓";}catch{b.textContent="Select and copy";}
+  setTimeout(()=>b.textContent="Copy",2000);
+ });
+}
+</script>
+</body>
+</html>

@@ -1,5 +1,23 @@
 # The Deployer
 
+## Run it on your computer (no cloning)
+
+**Option 1: one command.** Install [Node.js 22+](https://nodejs.org/en/download), then paste this in Terminal (Mac, Linux) or PowerShell (Windows):
+
+```bash
+npx -y github:Johnnyohay/the-deployer start
+```
+
+Your hub opens at http://localhost:4567. When asked, paste a free AI key from [console.groq.com/keys](https://console.groq.com/keys) (it stays on your computer), or run [Ollama](https://ollama.com) for no key at all. The hub lives in `~/the-deployer-hub`; press Ctrl+C to stop, run the same command to start again.
+
+**Option 2: in your browser, nothing to install.** [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Johnnyohay/the-deployer?quickstart=1)
+
+**On your phone? Scan this** to open the step-by-step page ([johnnyohay.github.io/the-deployer/run](https://johnnyohay.github.io/the-deployer/run/)):
+
+<a href="https://johnnyohay.github.io/the-deployer/run/"><img src="docs/run-qr.svg" alt="QR code: open the Run The Deployer page" width="180"></a>
+
+---
+
 One hub, many subjects. You say what you want to follow and learn ("how the semiconductor supply chain works", "retail, supply chain and geopolitics", anything); the Deployer adds it to your hub as its own desk, an ANU for that subject: a brief every morning from the sources you chose, themes with summaries rewritten from the news, the names that matter, the numbers, a learning path built from your own documents, videos, and answers to your questions. It refreshes itself every day and changes when you ask in plain words. No code, and no new repo per subject.
 
 **One repo runs everything:** the engine, and every hub as a folder in `hubs/`, each with its own site at `https://<owner>.github.io/the-deployer/<hub>/`. A new hub is a new folder, not a new repo.

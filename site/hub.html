@@ -519,7 +519,7 @@ $("#back").onclick=()=>show(Math.max(0,pane-1));
 $("#next").onclick=async()=>{
   if(pane===0&&!v("#what")){$("#err0").textContent="Tell it what to follow first.";$("#err0").hidden=false;$("#what").focus();return;}
   if(pane<2)return show(pane+1);
-  if(!HUB.repo){alertNote("This hub doesn't know its GitHub repo yet; it fills in after its first build on GitHub.");return;}
+  if(!HUB.repo&&!HUB.relay){alertNote("This hub doesn't know its GitHub repo yet; it fills in after its first build on GitHub.");return;}
   const what=v("#what"), fields={what,who:who(),goal:goal(),name:v("#sname"),sources:sources(),youtube:v("#youtube"),documents:v("#docs")};
   if(viaGitHub()){
     window.open(issueUrl("1-learn.yml",`Learn: ${what.slice(0,90)}`,fields),"_blank","noopener");

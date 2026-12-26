@@ -1,0 +1,8 @@
+{
+  "name": "The Deployer",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "npm ci --no-audit --no-fund",
+  "postAttachCommand": "npx tsx src/cli.ts start --dir /workspaces/hub",
+  "forwardPorts": [4567],
+  "portsAttributes": { "4567": { "label": "The Deployer", "onAutoForward": "openBrowser" } }
+}

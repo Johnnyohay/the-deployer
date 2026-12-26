@@ -16,4 +16,6 @@ for d in hubs/*/; do
   name=$( (sed -n 's/^name:[[:space:]]*//p' "$d/hub.yaml" 2>/dev/null; sed -n 's/^  name:[[:space:]]*//p' "$d/topic/site.yaml" 2>/dev/null) | head -1 | tr -d '"')
   list="$list<li><a href=\"$h/\">${name:-$h}</a></li>"
 done
+# "Run it on your computer": the page the README's QR code opens.
+mkdir -p _site/run && cp site/run.html _site/run/index.html && cp site/run-qr.svg _site/run/
 printf '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Deployer</title><style>body{font:16px/1.6 system-ui,sans-serif;max-width:640px;margin:60px auto;padding:0 20px;color:#111}a{color:#4f46e5;font-weight:600;font-size:18px}li{margin:8px 0}</style></head><body><h1>The Deployer</h1><p>Hubs running here:</p><ul>%s</ul></body></html>\n' "$list" > _site/index.html

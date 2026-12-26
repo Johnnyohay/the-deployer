@@ -28,7 +28,7 @@ async function chat(env, messages, maxTokens) {
     return { text: (await res.json()).choices?.[0]?.message?.content || "", by: "Grok" };
   }
   const out = await env.AI.run(env.CF_MODEL || CF_MODEL, { messages, max_tokens: maxTokens, temperature: 0.3 });
-  return { text: typeof out?.response === "string" ? out.response : "", by: "Cloudflare AI (Llama 3.3)" };
+  return { text: typeof out?.response === "string" ? out.response : "", by: env.AI_LABEL || "Cloudflare AI (Llama 3.3)" };
 }
 
 export async function answer(env, body) {
