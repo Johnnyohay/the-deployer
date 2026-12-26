@@ -8,7 +8,7 @@
 npx -y github:Johnnyohay/the-deployer start
 ```
 
-Your hub opens at http://localhost:4567. When asked, paste a free AI key from [console.groq.com/keys](https://console.groq.com/keys) (it stays on your computer), or run [Ollama](https://ollama.com) for no key at all. The hub lives in `~/the-deployer-hub`; press Ctrl+C to stop, run the same command to start again.
+The first run downloads about 1 GB (the engine and its parts); later runs start in seconds. Your hub opens at http://localhost:4567. When asked, paste a free AI key from [console.groq.com/keys](https://console.groq.com/keys) (it stays on your computer), or run [Ollama](https://ollama.com) for no key at all. The hub lives in `~/the-deployer-hub`; press Ctrl+C to stop, run the same command to start again.
 
 **Option 2: in your browser, nothing to install.** [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Johnnyohay/the-deployer?quickstart=1)
 
