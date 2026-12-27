@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-27",
+  "title": "Today in Geopolitics",
+  "big": "350 new stories. The new stories are led by global conflicts; the top five are about economic sanctions, global conflicts, global governance, international relations, terrorism and security.",
+  "stories": [
+    {
+      "tag": "Terrorism and Security",
+      "h": "Iran Condemns Israeli Terrorist Attack in Southern Beirut",
+      "what": "Iran Condemns Israeli Terrorist Attack in Southern Beirut.",
+      "you": "Terrorism and security issues directly impact global safety and stability, and understanding them is vital for predicting potential threats.",
+      "ref": "u-20261227-iran-condemns-israeli-terrorist-attack-in-southern"
+    },
+    {
+      "tag": "Global Conflicts",
+      "h": "Russia warns US against ‘military intervention’ in Iran",
+      "what": "Russia warns US against 'military intervention' in Iran.",
+      "you": "Understanding global conflicts helps predict their impact on international relations and global stability.",
+      "ref": "u-20261226-russia-warns-us-against-military-intervention-in-i"
+    },
+    {
+      "tag": "Global Governance",
+      "h": "Hana Human Rights Organization Highlights Legal and Educational Challenges Facing Afghan Migrants in Iran",
+      "what": "Hana Human Rights Organization Highlights Legal and Educational Challenges Facing Afghan Migrants in Iran.",
+      "you": "Global governance structures and agreements influence international cooperation and the ability to address global challenges.",
+      "ref": "u-20261226-hana-human-rights-organization-highlights-legal-an"
+    },
+    {
+      "tag": "Economic Sanctions",
+      "h": "Trump, China agree to pause trade war for another 6 months",
+      "what": "Trump, China agree to pause trade war for another 6 months.",
+      "you": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+      "ref": "u-20261225-trump-china-agree-to-pause-trade-war-for-another-6"
+    },
+    {
+      "tag": "International Relations",
+      "h": "Signing of the United Nations Convention against Cybercrime; Strengthening International Cooperation for Combating Certain Crimes Committed by Means of Information and Communications Technology Systems and for the Sharing of Evidence in Electronic",
+      "what": "Signing of the United Nations Convention against Cybercrime; Strengthening International Cooperation for Combating Certain Crimes Committed by Means of Information and Communications Technology Systems and for the Sharing of Evidence in Electronic.",
+      "you": "International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.",
+      "ref": "u-20261224-signing-of-the-united-nations-convention-against-c"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "US-China Tech Decoupling Accelerates",
+    "why": "The US Congress has passed a bill to tighten AI chip export controls to China, but President Trump warns this could trigger a large-scale trade war and is considering a veto. China is reportedly weighing retaliatory bans on rare-earth mineral exports, causing rare-earth stocks to surge. The unanimous passage of the chip export bill and Trump’s public warnings, alongside China’s potential rare-earth export ban, signal an escalation in the tech rivalry between the two superpowers."
+  },
+  "auto": true
+}
