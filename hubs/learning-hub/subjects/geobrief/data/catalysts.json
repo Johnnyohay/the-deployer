@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "c-20261228-serbia-presidential-election",
+    "d": "2026-12-28",
+    "approx": false,
+    "title": "Serbia Presidential Election",
+    "why": "Voters will choose the next president amid a student protest movement seeking to extend its influence over the country.",
+    "sectors": [
+      "regionalpolitics"
+    ],
+    "ref": "u-20261227-with-presidential-election-sunday-student-protest-"
+  }
+]

@@ -2,10 +2,10 @@
   {
     "id": "globalconflicts",
     "heat": 5,
-    "state": "US officials are weighing military intervention in Cuba, with Trump stating there is no immediate need but leaving the option open if weapons are found. Mexico’s President Sheinbaum and China have publicly opposed any US military action, warning it would lead to disaster. Russia is expanding spare-parts depots and protection shields near the Ukraine war zone.",
-    "money": "Key Players: US President Donald Trump and Ambassador Mike Waltz hold decision power; Mexican President Claudia Sheinbaum and China lead diplomatic opposition; Russia is investing in logistics near Ukraine.",
-    "watch": "Next moves: Trump’s final call on Cuba, any new US weapons claims, and Russia’s depot expansion near Ukraine.",
-    "briefedAt": "2026-12-23T18:22:44.210Z"
+    "state": "US officials continue to weigh military intervention in Cuba; a US warship has been sighted off the coast and the Pentagon has discussed plans. Bipartisan congressional opposition is growing, with lawmakers including Cassidy, Gallego, Kim, Menendez, and Ocasio-Cortez warning against intervention and citing risks of greater suffering. Mexico, Brazil, and China have reiterated their opposition, calling for respect of Cuba’s sovereignty.",
+    "money": "Key Players: US President Donald Trump and Ambassador Mike Waltz retain decision authority; Republican and Democratic members of Congress are pushing back; Mexico’s President Claudia Sheinbaum and Brazil lead diplomatic opposition; China publicly warns against action.",
+    "watch": "Next moves: Trump’s final call on Cuba, any new US weapons claims, and the 48-hour congressional notification rule if intervention is ordered.",
+    "briefedAt": "2026-12-27T22:41:52.138Z"
   },
   {
     "id": "internationalrelations",
@@ -25,27 +25,43 @@
   },
   {
     "id": "terrorismandsecurity",
-    "heat": 5
+    "heat": 5,
+    "state": "Iran condemned an Israeli strike in southern Beirut. Saudi Arabia, Egypt, Algeria and the OIC condemned a terrorist attack on a Chadian army patrol in the Lake Chad region. A separate attack at a funeral in northwestern Pakistan killed at least 27 people; Iran and the OIC also condemned that incident.",
+    "money": "Key Players: Iraq’s counterterrorism agency deployed forces nationwide after Kataib Hezbollah warnings and arrested two suspects in Baghdad. The US Homeland Security Secretary visited Puerto Rico while a court blocked DHS border-wall construction on Tohono O’odham land.",
+    "watch": "Trends to Watch: Iraq’s nationwide deployment and Kataib Hezbollah tensions; next moves by Sudan at the UN Security Council over alleged Ethiopian intervention.",
+    "briefedAt": "2026-12-27T22:41:50.440Z"
   },
   {
     "id": "globalgovernance",
-    "heat": 5
+    "heat": 5,
+    "state": "In 2026 international law lost authority as states ignored rulings and disowned conflicts; Iran carried out public executions of protesters and faced calls to revive U.S. human-rights sanctions; Sudan is scheduled for a UN Human Rights Council review while the Taliban’s violations rose after its new morality law.",
+    "money": "Key Players: UN Human Rights Council (new chair and Syria inquiry member named); Hana Human Rights Organization (reports on Afghan migrants in Iran); 25 legal groups (demand release of Iranian lawyer Amirsalar Davoudi).",
+    "watch": "Trends to Watch: next UN Human Rights Council sessions on Sudan and Syria; possible new U.S. sanctions on Tehran; further Taliban enforcement actions after the morality law.",
+    "briefedAt": "2026-12-27T22:41:50.137Z"
   },
   {
     "id": "regionalpolitics",
-    "heat": 5
+    "heat": 5,
+    "state": "Serbia holds a presidential election on Sunday, with a student protest movement positioned to take full control. In Cuba, a U.S. warship is sighted offshore while President Trump leaves regime change on the table and says talks with Havana are underway. Israel sees pro-Netanyahu protesters clash with police and has shelved plans for a strike on Iran.",
+    "money": "Key Players: Serbia’s student protest movement, President Trump, U.S. Representative Gimenez, Israeli Prime Minister Netanyahu, and Cuban authorities.",
+    "watch": "Trends to Watch: Outcome of Serbia’s Sunday vote and any U.S. military moves near Cuba.",
+    "briefedAt": "2026-12-27T22:41:49.935Z"
   },
   {
     "id": "energyandresourcegeopoli",
-    "heat": 5
+    "heat": 5,
+    "state": "China’s oil and gas output hit a record high in 2026, while Brent crude rose 48% for the year before slipping to $90.14 on 24 Dec. Iran’s 2027 budget assumes $85/bbl oil, and Hormuz tanker traffic fell 41%. The EU proposed a new Energy Security Package and South Korea froze its oil-price cap while adding 1 trillion won to refiners.",
+    "money": "Key Players: China (record output), Iran (budget tied to $85 oil), EU Commission (new security package), South Korea (price-cap freeze and 1 trillion won support), Japan (stockpiling deals).",
+    "watch": "Trends to Watch: Brent and WTI forecasts for 2027 range from $77 to $94.90; ASEAN subsea power links and Gulf energy-security shifts could alter trade flows.",
+    "briefedAt": "2026-12-27T22:41:50.294Z"
   },
   {
     "id": "cybersecurityandespionag",
     "heat": 5,
-    "state": "Multiple U.S. entities reported data breaches on 22-23 December 2026: United States Postal Service, Voya Financial (thousands affected), itch.io (early users), Compass Housing Alliance (SSNs), Fidelity UK (customer data), Sompo Japan (27.6 million records), CNY Fertility, Kansas unemployment system, Nestle (1 million emails), Abbott (14.5 million individuals), Erie Insurance, ACA Exchange (100,000+ in Illinois/Nevada), and Orlando Health hospitals. Hong Kong is advancing a 48-hour breach notification law.",
-    "money": "Key Players: Voya Financial faces lawsuits; Sompo Japan disclosed a breach of 27.6 million records; Fidelity UK reported customer data access; Abbott notified 14.5 million individuals; Erie Insurance shut down online services after disclosure.",
-    "watch": "Trends to Watch: Hong Kong’s 48-hour notification law and U.S. regulatory scrutiny (FCC-AT&T settlement) may drive faster disclosure timelines and higher compliance costs.",
-    "briefedAt": "2026-12-23T18:22:44.465Z"
+    "state": "Vodafone, the UK's largest mobile network, reported a cyber attack exposing banking details of nearly 25,000 customers. Rogers warned of a data breach affecting internet and TV customers. Get Covered Illinois suffered a data breach and extended enrollment. Korea Customs Service reported a breach impacting 860,000 individuals, with AI use suspected. Mutual of Omaha disclosed a breach affecting more than 23,000 South Carolinians. Nexi confirmed a breach involving payment card details and some CVVs. Swiss railway subsidiary and KLM also reported breaches affecting 31,000 customers and employees' personal information, respectively. Two alleged ShinyHunters members were charged with a ransom plot.",
+    "money": "Vodafone faces exposure of banking details for nearly 25,000 UK customers. Nexi confirmed a breach involving payment card details and CVVs. Rogers warned of a data breach impacting internet and TV customers. Korea Customs Service breach puts 860,000 at risk. Mutual of Omaha disclosed a breach affecting over 23,000 South Carolinians.",
+    "watch": "ShinyHunters ransom plot charges and suspected AI use in the Korea Customs Service breach may signal evolving attack methods and enforcement focus.",
+    "briefedAt": "2026-12-27T22:41:53.371Z"
   },
   {
     "id": "migrationandrefugeecrisi",

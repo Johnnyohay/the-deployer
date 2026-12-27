@@ -16,7 +16,7 @@
       "US",
       "USA"
     ],
-    "latest": "2026-12-23: Turning Point USA conference fosters discussion on foreign policy and Israel"
+    "latest": "2026-12-27: Cuba and the Prospect of a United States Military Intervention"
   },
   {
     "id": "china",
@@ -33,7 +33,7 @@
     "aliases": [
       "PRC"
     ],
-    "latest": "2026-12-23: Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down"
+    "latest": "2026-12-27: China's oil, gas output sets record, underpinning energy security"
   },
   {
     "id": "russia",
@@ -49,7 +49,7 @@
     ],
     "about": "Russia is a nuclear-armed energy exporter whose actions in Ukraine and hybrid warfare tactics drive Western sanctions and NATO posture.",
     "aliases": [],
-    "latest": "2026-12-23: Russia strengthens protection shields and expands spare parts depot near the war zone of Ukraine"
+    "latest": "2026-12-26: Russia warns US against ‘military intervention’ in Iran"
   },
   {
     "id": "european-union",
@@ -65,7 +65,7 @@
     "aliases": [
       "EU"
     ],
-    "latest": "2026-12-22: Europe's Unjustified Trade Barrier: The European Union Deforestation-Free Regulation (EUDR)"
+    "latest": "2026-12-23: Some Implications of the European Union’s Deforestation-Free Regulation for the US Forest Sector"
   },
   {
     "id": "united-nations",
@@ -81,7 +81,7 @@
     "aliases": [
       "UN"
     ],
-    "latest": "2026-12-22: A Caretaker Secretary-General Won’t End the UN Leadership Deadlock"
+    "latest": "2026-12-24: Signing of the United Nations Convention against Cybercrime; Strengthening International Cooperation for Combating Certain Crimes Committed by Means of Information and Communications Technology Systems and for the Sharing of Evidence in Electronic"
   },
   {
     "id": "nato",
@@ -171,7 +171,7 @@
     ],
     "about": "Iran is a regional power whose nuclear program, proxy networks, and oil exports keep it at the center of Middle East sanctions and security debates.",
     "aliases": [],
-    "latest": "2026-12-23: Eisenkot: Iran is a ‘wounded animal’, but regime change is the wrong war aim"
+    "latest": "2026-12-27: Iran Condemns Israeli Terrorist Attack in Southern Beirut"
   },
   {
     "id": "north-korea",
@@ -273,5 +273,48 @@
       "GCF"
     ],
     "latest": ""
+  },
+  {
+    "id": "congress",
+    "name": "Congress",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "globalconflicts",
+      "internationalrelations",
+      "economicsanctions"
+    ],
+    "about": "United States Congress, the bicameral legislature of the federal government",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-27T22:41:52.822Z"
+  },
+  {
+    "id": "fbi",
+    "name": "FBI",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "terrorismandsecurity",
+      "cybersecurityandespionag"
+    ],
+    "about": "Federal Bureau of Investigation, the domestic intelligence and security service of the United States",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-27T22:41:52.822Z"
+  },
+  {
+    "id": "un-general-assembly",
+    "name": "UN General Assembly",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "globalgovernance",
+      "internationalrelations"
+    ],
+    "about": "United Nations General Assembly, the main deliberative, policymaking and representative organ of the United Nations",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-27T22:41:52.822Z"
   }
 ]
