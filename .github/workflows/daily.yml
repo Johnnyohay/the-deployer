@@ -69,8 +69,8 @@ jobs:
                 [ -f "$f" ] || continue
                 s=$(basename "$(dirname "$(dirname "$f")")")
                 [ "$WANT" = all ] || [ "$WANT" = "$s" ] || continue
-                # Added from the web: refreshed every morning only once its owner has signed in.
-                if [ "$EVENT" = schedule ] && [ "$(jq -r '.daily' "$d/subjects/$s/topic/owner.json" 2>/dev/null)" = false ]; then continue; fi
+                # Added from the web: waits for its owner to sign in, but only on a hub where sign-in is set up (googleClientId).
+                if [ "$EVENT" = schedule ] && grep -Eq '^googleClientId: *[^ #]' "$d/hub.yaml" && [ "$(jq -r '.daily' "$d/subjects/$s/topic/owner.json" 2>/dev/null)" = false ]; then continue; fi
                 items=$(jq -c --arg h "$h" --arg s "$s" '. + [{hub: $h, subject: $s}]' <<< "$items")
               done
             elif [ -f "$d/topic/topic.yaml" ]; then

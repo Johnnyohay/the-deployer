@@ -24,19 +24,19 @@ Example: "Trends in retail, supply chain and geopolitics" → a site with sector
   3. The person unticks and ticks **Build** (editing the bot's comment starts the job): `build` (phase 3) writes the subject from the ticks, reads the request's documents, and starts its first refresh.
 - **Daily:** a job per subject (matrix, fail-fast off), one step per phase (news, videos, data, documents, curator and lessons); then one publish job builds the hub. Any subject or phase can be run by hand (workflow_dispatch: subject, phase).
 - **Requests:** Learn, Change (one subject), Ask (one subject; the website's Ask box sends the question here, pre-filled), Remove.
-- The two sample deployments (deployer-demo, deployer-e2e) are superseded; ANU stays the reference site.
+- One repo runs everything (2026-12-21): no template, sample or test repos. Mentions of a template repo below are history.
 
 ## Library, learning path and a fresh end-to-end run (2026-12-05)
 
 - **Library** (`src/library.ts`): PDFs, Word files, notes and links (issue attachments, pasted links, or `library/`) become citable passages; Ask has `search_library`. **Learning path** (`src/learn.ts`): the curator draws a course from the person's goal, documents and themes and writes 3 cited lessons per run; a Learn tab shows it.
 - **Reliability**: the template's daily run retries a failed Pages deploy once with a fresh upload (both November failures were GitHub's "Fetching artifact metadata failed"), and opens a site-health issue after 3 failed runs in a row. The in-job model now starts with a 16k context: Ask had failed on GitHub with "prompt longer than the context".
-- **Ask on GitHub, fixed** (Dec 6): it now answers the title's question (the body is context), local models get no 5-minute reply cutoff (the fact-check had failed with "fetch failed"), and PDFs without a title take one from their cover. Verified on [deployer-demo#5](https://github.com/Johnnyohay/deployer-demo/issues/5): a cited answer from the UNCTAD report and a 90/100 fact-check, about 11 minutes on the in-job model.
+- **Ask on GitHub, fixed** (Dec 6): it now answers the title's question (the body is context), local models get no 5-minute reply cutoff (the fact-check had failed with "fetch failed"), and PDFs without a title take one from their cover. Verified on GitHub: a cited answer from the UNCTAD report and a 90/100 fact-check, about 11 minutes on the in-job model.
 - **Shelf Signal** got a data desk (7 FRED series and World Bank port traffic) and, from a "Change my setup" issue, a learning goal plus two reports (UNCTAD's Review of Maritime Transport, WTO's trade outlook: 547 passages).
-- **Fresh repo** [deployer-e2e](https://github.com/Johnnyohay/deployer-e2e) ("Grid Notes", climate tech), made with "Use this template" plus one "Set me up" issue, no key: setup took 17 minutes (reading and summarizing documents with the small model added about 7), the first refresh about 20. A link that refuses readers (IEA, 403) was reported in the reply, not fatal.
+- **Fresh repo** (since retired; "Grid Notes", climate tech), made with "Use this template" plus one "Set me up" issue, no key: setup took 17 minutes (reading and summarizing documents with the small model added about 7), the first refresh about 20. A link that refuses readers (IEA, 403) was reported in the reply, not fatal.
 
 ## Proven on GitHub (2026-11-05)
 
-Demo: [Johnnyohay/deployer-demo](https://github.com/Johnnyohay/deployer-demo), made with "Use this template" plus one "Set me up" issue, with no AI key (qwen3.5:4b runs inside the job): setup took 9 minutes, a daily refresh 10–18, and two "Change my setup" issues took about 4 minutes each. Found and fixed along the way:
+A sample desk (since retired), made with "Use this template" plus one "Set me up" issue, with no AI key (qwen3.5:4b runs inside the job): setup took 9 minutes, a daily refresh 10–18, and two "Change my setup" issues took about 4 minutes each. Found and fixed along the way:
 - ask.yml had a YAML error, so Ask never ran. CI now runs actionlint on the template's workflows.
 - The issue title went straight into the shell command; it is now passed through an env variable.
 - The job token can't switch GitHub Pages on. The setup reply asks for the one click.

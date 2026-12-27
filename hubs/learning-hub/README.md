@@ -2,12 +2,6 @@
 
 One site for everything you want to follow and learn. Each subject gets its own desk, like a personal analyst: a brief every morning from the sources you chose, themes with up-to-date summaries, the names that matter, the numbers, a learning path built from your own documents, and answers to your questions. Built and kept up to date by [The Deployer](https://github.com/Johnnyohay/the-deployer). No code.
 
-## Set up once (5 minutes)
-
-1. **Make your hub:** click **Use this template → Create a new repository** at the top of this page. Make it **public** (GitHub Pages and Actions are free for public repos). This is the only repo you need, however many subjects you add.
-2. **Switch on the site:** in your new repo, **Settings → Pages → Source: GitHub Actions**, then **Actions → Daily refresh → Run workflow**. Your hub's home page goes live at `https://<you>.github.io/<repo>/`.
-3. **Optional, recommended: a free AI key.** Create one at [console.groq.com/keys](https://console.groq.com/keys) (free, no card), then **Settings → Secrets and variables → Actions → New repository secret**, named `GROQ_API_KEY`. Without it everything still works, with a small free model inside GitHub: slower (a new subject takes about 30 minutes instead of 5) and less sharp.
-
 ## Add a subject
 
 On your hub's home page, fill in **Learn something new**: what you want to follow and learn, who it's for, where you're starting from, and (optionally) sources, channels and documents you trust.

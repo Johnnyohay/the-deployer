@@ -183,7 +183,7 @@ async function remove() {
 }
 
 /** The home page's summary of each subject: name, tagline, latest headline, when it last ran. */
-async function summary(id: string) {
+async function summary(id: string, signIn: boolean) {
   const dir = path.join(SUBJECTS, id);
   const read = async (f: string) => JSON.parse(await readFile(path.join(dir, f), "utf8").catch(() => "null"));
   const site = parse(await readFile(path.join(dir, "topic", "site.yaml"), "utf8").catch(() => "")) ?? {};
@@ -205,8 +205,8 @@ async function summary(id: string) {
     lessons: { written: modules.filter((m) => m.lesson).length, total: modules.length },
     documents: library.filter((d) => !d.error).length,
     goal: String(topic.learn?.goal ?? ""),
-    // Added from the web: refreshed every morning only after its owner signs in with Google.
-    ...(await (async () => { const o = await read("topic/owner.json"); return { web: o?.web === true, daily: o?.daily !== false }; })()),
+    // Added from the web: waits for its owner to sign in with Google, but only on a hub where sign-in is set up.
+    ...(await (async () => { const o = await read("topic/owner.json"); return { web: o?.web === true, daily: !signIn || o?.daily !== false }; })()),
   };
 }
 
@@ -226,7 +226,7 @@ async function site() {
     await cp(path.join(dir, "public"), path.join("public", id), { recursive: true });
     if (built) await cp(app, path.join("public", id, "app"), { recursive: true });
   }
-  const subjects = await Promise.all(ids.filter((id) => !failed.includes(id)).map(summary));
+  const subjects = await Promise.all(ids.filter((id) => !failed.includes(id)).map((id) => summary(id, Boolean(hub.googleClientId))));
   const pending = [];
   for (const d of existsSync(SUBJECTS) ? await readdir(SUBJECTS) : []) {
     const f = path.join(SUBJECTS, d, "topic", "pending.json");

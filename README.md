@@ -70,7 +70,7 @@ Anyone with the hub's link can add a subject from its page; nothing needs a GitH
 ```
 
 - **Your subjects** are the ones added from that browser (kept in it); the rest show under *Explore this hub*. The hub's owner opens the hub once with `#owner` to mark their browser.
-- A subject added from the web is refreshed every morning only after its owner signs in with Google (`googleClientId` in hub.yaml); until then it keeps the week it was built with.
+- Every subject is refreshed every morning. If the hub has Google sign-in set up (`googleClientId` in hub.yaml), one added from the web waits until its owner signs in.
 - **Set it up** (once): `npx wrangler login`, then in a hub's folder `deployer relay [--google-client-id <id>]`, commit its hub.yaml and push. One relay serves every hub. Cloudflare's free plan is enough (no card).
 - Times: about 70 s until the sources are ready, about 75 s from Build to the subject's page with this week's news.
 
