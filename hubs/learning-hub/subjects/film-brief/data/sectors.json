@@ -10,26 +10,26 @@
   {
     "id": "boxofficetrends",
     "heat": 5,
-    "state": "North American box office has crossed $10 billion for the first time since 2019, driven by 'Avengers: Doomsday' and 'Dune 3'. 'Avengers: Doomsday' has passed $1 billion globally after six days and posted a record $47.2 million Monday. 'Dune 3' is nearing $100 million domestically.",
-    "money": "Box Office: 'Avengers: Doomsday', 'Dune 3', and 'Jumanji: Open World' are projected to push the Christmas weekend to a record $297 million-plus. 'Avengers: Doomsday' is expected to dominate the holiday period while leaving room for new releases.",
-    "watch": "Upcoming Releases: 'Jumanji: Open World' targets a $50 million Christmas debut to challenge 'Avengers: Doomsday' and 'Dune 3'.",
-    "briefedAt": "2026-12-23T18:50:12.755Z"
+    "state": "Avengers: Doomsday has reached $1.54 billion worldwide after two weekends, including $118 million domestic over Christmas. Disney became the first studio in 2026 to cross $6 billion globally. Dune 3 has passed $400 million worldwide. Jumanji: Open World opened to $56 million domestically, and Werwulf earned $20 million.",
+    "money": "The Christmas weekend reached an estimated $273 million, up 59% from 2025. Avengers: Doomsday led with $118 million over the holiday frame. Jumanji: Open World posted the second-best opening in the franchise at $56 million.",
+    "watch": "Horror titles like Werwulf and upcoming 2027 releases will test counter-programming against Avengers: Doomsday. Dune 3 continues its run as the final film in the trilogy.",
+    "briefedAt": "2026-12-27T22:41:55.653Z"
   },
   {
     "id": "movieawards",
     "heat": 5,
-    "state": "Film cameras dominate the Oscars shortlist for Best Cinematography. Clint Eastwood, who won four Oscars for Unforgiven and Million Dollar Baby, died at 96. Fifteen tracks are shortlisted for Best Original Song at the 2027 Oscars, and five Animayo award winners made the Oscars animation shortlist.",
+    "state": "Film cameras dominate the Oscars shortlist for Best Cinematography. Clint Eastwood, who won four Oscars for Unforgiven and Million Dollar Baby, died at 96. Fifteen tracks are shortlisted for Best Original Song at the 2027 Oscars, and five Animayo award winners made the Oscars animation shortlist. Two Gaza war documentaries made the Oscars shortlist.",
     "money": "Box Office data not provided in the stories.",
-    "watch": "Upcoming Releases: The 2027 Oscars shortlists for Best Cinematography, Best Original Song, and Best Animated Short Film are now public.",
-    "briefedAt": "2026-12-23T18:50:12.397Z"
+    "watch": "The 2027 Oscars shortlists for Best Cinematography, Best Original Song, and Best Animated Short Film are now public.",
+    "briefedAt": "2026-12-27T22:41:54.457Z"
   },
   {
     "id": "filmfestivals",
     "heat": 5,
-    "state": "Sundance Film Festival 2027 will be held in Boulder, Colorado, with free shuttles connecting Denver hotels. Tilda Cobham-Hervey’s feature directorial debut and the documentary about Floodlight are set to premiere in competition. Sharifah Sakinah’s film “Sitora” is also heading to the festival.",
-    "money": "Box Office: No ticket prices or revenue figures are mentioned. Transportation and logistics planning for the 2027 Sundance Film Festival in Boulder is underway.",
-    "watch": "Upcoming Releases: Tilda Cobham-Hervey’s directorial debut and the documentary about Floodlight will premiere at Sundance 2027. The festival’s closing night selection has also been announced.",
-    "briefedAt": "2026-12-23T18:50:12.955Z"
+    "state": "Sundance Film Festival 2027 will be held in Boulder, Colorado, with free shuttles connecting Denver hotels. Tilda Cobham-Hervey’s feature directorial debut and the documentary about Floodlight are set to premiere in competition. Sharifah Sakinah’s film “Sitora” is also heading to the festival. 'The Storyteller' by Palestinian director Bisan Owda will premiere at Sundance. 'Zed Ain't Dead' and 'Scorn' starring Adria Arjona are also set to premiere at the 2027 festival.",
+    "money": "No ticket prices or revenue figures are mentioned. Transportation and logistics planning for the 2027 Sundance Film Festival in Boulder is underway. Changes to downtown Boulder parking are expected during the festival.",
+    "watch": "'The Storyteller', 'Zed Ain't Dead', and 'Scorn' are the next films scheduled to premiere at Sundance 2027.",
+    "briefedAt": "2026-12-27T22:41:54.909Z"
   },
   {
     "id": "moviestreaming",
@@ -49,7 +49,11 @@
   },
   {
     "id": "moviemarketing",
-    "heat": 4
+    "heat": 5,
+    "state": "Ashvin Borad from Gujarat has entered the Hollywood film marketing space. Trailers for The Legend of Zelda, Anything But Ghosts, The Exorcist: Martyrs, Asareeri, King, and Not Alone were released between December 22 and December 25, 2026.",
+    "money": "Box Office data is not provided in the stories.",
+    "watch": "The Exorcist: Martyrs and Not Alone trailers were released on December 22, 2026.",
+    "briefedAt": "2026-12-27T22:41:54.591Z"
   },
   {
     "id": "filmhistory",

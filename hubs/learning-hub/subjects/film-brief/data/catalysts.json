@@ -31,5 +31,38 @@
       "movieawards"
     ],
     "ref": "u-20261223-15-tracks-shortlisted-for-best-original-song-at-th"
+  },
+  {
+    "id": "c-20270115-2027-oscars-shortlist-announcement",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "2027 Oscars Shortlist Announcement",
+    "why": "Determines which films advance to nominations for the Academy Awards.",
+    "sectors": [
+      "movieawards"
+    ],
+    "ref": "u-20261226-which-movies-made-the-2027-oscars-shortlist"
+  },
+  {
+    "id": "c-20270515-62nd-annual-cannes-film-festival",
+    "d": "2027-05-15",
+    "approx": true,
+    "title": "62nd Annual Cannes Film Festival",
+    "why": "Major international film festival that showcases premieres and influences awards season.",
+    "sectors": [
+      "filmfestivals"
+    ],
+    "ref": "u-20261226-62nd-annual-cannes-film-festival-inglourious-baste"
+  },
+  {
+    "id": "c-20270515-67th-annual-cannes-film-festival",
+    "d": "2027-05-15",
+    "approx": true,
+    "title": "67th Annual Cannes Film Festival",
+    "why": "Major international film festival that showcases premieres and influences awards season.",
+    "sectors": [
+      "filmfestivals"
+    ],
+    "ref": "u-20261226-the-disappearance-of-eleanor-rigby-photocall-the-6"
   }
 ]
