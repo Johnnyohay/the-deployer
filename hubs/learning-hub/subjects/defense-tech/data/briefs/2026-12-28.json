@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-28",
+  "title": "Today in Defense Tech",
+  "big": "397 new stories. The new stories are led by pentagon procurement and contracts; the top five are about ai and command software, defense startups and funding, missiles and air defense, naval defense and ships, space defense.",
+  "stories": [
+    {
+      "tag": "AI and Command Software",
+      "h": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+      "what": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+      "you": "A story in this theme matters because it reveals how AI and advanced software are enhancing or disrupting military command structures and decision-making processes.",
+      "ref": "u-20261225-spacex-is-reportedly-buying-250-billion-worth-of-a"
+    },
+    {
+      "tag": "Space Defense",
+      "h": "Falcon 9 to Launch US Space Force Mission After Christmas as SpaceX Poised to Extend Gains and Challenge Previous $175 High",
+      "what": "Falcon 9 to Launch US Space Force Mission After Christmas as SpaceX Poised to Extend Gains and Challenge Previous $175 High.",
+      "you": "A story in this theme matters because it highlights the evolving role of space in military operations and the technologies being developed to support space defense.",
+      "ref": "u-20261225-falcon-9-to-launch-us-space-force-mission-after-ch"
+    },
+    {
+      "tag": "Defense Startups and Funding",
+      "h": "General Dynamics leverages “COTS Approach to Information Security” SBIR Phase III to secure $50M Navy NAVAIR support task",
+      "what": "General Dynamics leverages COTS Approach to Information Security SBIR Phase III to secure $50M Navy NAVAIR support task.",
+      "you": "A story in this theme matters because it identifies new entrants and innovations in the defense sector, as well as funding opportunities for founders and builders.",
+      "ref": "u-20261222-general-dynamics-leverages-cots-approach-to-inform"
+    },
+    {
+      "tag": "Missiles and Air Defense",
+      "h": "Japan Allocates $135M for Submarine-Launched Hypersonic Missile",
+      "what": "Japan Allocates $135M for Submarine-Launched Hypersonic Missile.",
+      "you": "A story in this theme matters because it affects the balance of power in air and missile defense, influencing the development and procurement of defense technologies.",
+      "ref": "u-20261228-japan-allocates-135m-for-submarine-launched-hypers"
+    },
+    {
+      "tag": "Naval Defense and Ships",
+      "h": "HII Lays Keel Of Aircraft Carrier Doris Miller At Newport News Shipbuilding",
+      "what": "HII Lays Keel Of Aircraft Carrier Doris Miller At Newport News Shipbuilding.",
+      "you": "A story in this theme matters because it shows how naval technologies and shipbuilding strategies are adapting to emerging threats and operational requirements.",
+      "ref": "u-20261227-hii-lays-keel-of-aircraft-carrier-doris-miller-at-"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "",
+    "why": ""
+  },
+  "auto": true
+}

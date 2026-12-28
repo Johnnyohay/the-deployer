@@ -1,0 +1,278 @@
+[
+  {
+    "id": "anduril-industries",
+    "name": "Anduril Industries",
+    "kind": "startup",
+    "type": "Startup",
+    "sectors": [
+      "dronesandautonomy",
+      "aiandcommandsoftware"
+    ],
+    "about": "U.S. defense startup building AI-powered autonomous systems and border-security lattice software that competes with traditional primes.",
+    "aliases": [
+      "Anduril"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "shield-ai",
+    "name": "Shield AI",
+    "kind": "startup",
+    "type": "Startup",
+    "sectors": [
+      "dronesandautonomy",
+      "aiandcommandsoftware"
+    ],
+    "about": "San Diego-based startup developing AI pilot software (Hivemind) that enables drones to operate in GPS-denied environments.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "general-atomics-aeronautical-systems",
+    "name": "General Atomics Aeronautical Systems",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "dronesandautonomy"
+    ],
+    "about": "Subsidiary of General Atomics that designs and manufactures the Predator and Reaper UAV families used worldwide.",
+    "aliases": [
+      "GA-ASI"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "aerovironment",
+    "name": "AeroVironment",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "dronesandautonomy"
+    ],
+    "about": "Public company known for small tactical drones like Raven, Puma and Switchblade loitering munitions.",
+    "aliases": [
+      "AVAV"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "palantir-technologies",
+    "name": "Palantir Technologies",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "aiandcommandsoftware"
+    ],
+    "about": "Software firm whose Gotham and Foundry platforms integrate battlefield data for U.S. and allied militaries.",
+    "aliases": [
+      "PLTR"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "lockheed-martin",
+    "name": "Lockheed Martin",
+    "kind": "contractor",
+    "type": "Contractor",
+    "sectors": [
+      "missilesandairdefense",
+      "spacedefense"
+    ],
+    "about": "Largest U.S. defense prime; builds THAAD, PAC-3, hypersonic missiles and SBIRS/NG space sensors.",
+    "aliases": [
+      "LMT"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "raytheon-technologies",
+    "name": "Raytheon Technologies",
+    "kind": "contractor",
+    "type": "Contractor",
+    "sectors": [
+      "missilesandairdefense"
+    ],
+    "about": "Major missile house behind SM-3, SM-6, AMRAAM, ESSM and the Lower Tier Air & Missile Defense Sensor.",
+    "aliases": [
+      "RTX"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "northrop-grumman",
+    "name": "Northrop Grumman",
+    "kind": "contractor",
+    "type": "Contractor",
+    "sectors": [
+      "missilesandairdefense",
+      "spacedefense"
+    ],
+    "about": "Prime contractor for GBSD/ICBM, Next-Gen Interceptor and the Space Development Agency’s tracking layer.",
+    "aliases": [
+      "NOC"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "spacex",
+    "name": "SpaceX",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "spacedefense"
+    ],
+    "about": "Commercial launch leader whose Starlink constellation and Starshield unit provide resilient comms and launch for national security space.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "rocket-lab",
+    "name": "Rocket Lab",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "spacedefense"
+    ],
+    "about": "Launch provider specializing in small-satellite missions and the Electron rocket for responsive space access.",
+    "aliases": [
+      "RKLB"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "missile-defense-agency",
+    "name": "Missile Defense Agency",
+    "kind": "agency",
+    "type": "Agency",
+    "sectors": [
+      "missilesandairdefense"
+    ],
+    "about": "U.S. DoD agency responsible for developing and fielding ballistic missile defense systems.",
+    "aliases": [
+      "MDA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "space-development-agency",
+    "name": "Space Development Agency",
+    "kind": "agency",
+    "type": "Agency",
+    "sectors": [
+      "spacedefense"
+    ],
+    "about": "Rapid-procurement agency building proliferated LEO constellations for missile tracking and data transport.",
+    "aliases": [
+      "SDA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "replicator-initiative",
+    "name": "Replicator Initiative",
+    "kind": "program",
+    "type": "Program",
+    "sectors": [
+      "dronesandautonomy"
+    ],
+    "about": "DoD program to field thousands of attritable autonomous systems within 18-24 months.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "golden-horde",
+    "name": "Golden Horde",
+    "kind": "program",
+    "type": "Program",
+    "sectors": [
+      "dronesandautonomy",
+      "missilesandairdefense"
+    ],
+    "about": "AFRL program demonstrating collaborative, networked munitions that share targeting data in flight.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "hii",
+    "name": "HII",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "navaldefenseandships"
+    ],
+    "about": "Newport News and Ingalls shipyards build U.S. Navy aircraft carriers and submarines, anchoring the industrial base for naval platforms.",
+    "aliases": [
+      "Huntington Ingalls"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "general-dynamics",
+    "name": "General Dynamics",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "navaldefenseandships"
+    ],
+    "about": "Electric Boat division designs and builds Virginia- and Columbia-class submarines, a critical supplier for undersea fleet recapitalization.",
+    "aliases": [
+      "GD"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "diu",
+    "name": "DIU",
+    "kind": "agency",
+    "type": "Agency",
+    "sectors": [
+      "pentagonprocurementandco",
+      "gapsindefensetech"
+    ],
+    "about": "Defense Innovation Unit scouts commercial tech and awards rapid OT contracts to inject dual-use capabilities into the joint force faster.",
+    "aliases": [
+      "Defense Innovation Unit"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "replicator",
+    "name": "Replicator",
+    "kind": "program",
+    "type": "Program",
+    "sectors": [
+      "pentagonprocurementandco",
+      "gapsindefensetech"
+    ],
+    "about": "DoD initiative to field thousands of attritable autonomous systems by 2025, targeting mass and cost-per-effect imbalances versus China.",
+    "aliases": [],
+    "latest": ""
+  },
+  {
+    "id": "palantir",
+    "name": "Palantir",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "defensestartupsandfundin",
+      "pentagonprocurementandco"
+    ],
+    "about": "Publicly traded software firm whose Gotham/Foundry platforms are now standard for DoD data integration and targeting workflows.",
+    "aliases": [
+      "PLTR"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "aukus",
+    "name": "AUKUS",
+    "kind": "program",
+    "type": "Program",
+    "sectors": [
+      "navaldefenseandships"
+    ],
+    "about": "Trilateral security pact to deliver nuclear-powered submarines to Australia and co-develop next-gen undersea technologies.",
+    "aliases": [],
+    "latest": ""
+  }
+]

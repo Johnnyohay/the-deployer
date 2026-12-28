@@ -1,0 +1,53 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: Breaking Defense
+    url: https://breakingdefense.com/feed/
+    tier: news
+  - name: DefenseScoop
+    url: https://defensescoop.com/feed/
+    tier: news
+  - name: The War Zone
+    url: https://www.thedrive.com/the-war-zone/rss
+    tier: news
+  - name: Air & Space Forces Magazine
+    url: https://www.airandspaceforces.com/feed/
+    tier: news
+  - name: GovConWire
+    googleNews: site:govconwire.com ("drone swarm" OR "artificial intelligence" OR "hypersonic missile" OR "space force" OR "aircraft carrier" OR "defense startup")
+    tier: news
+    lang: en-US
+  - name: "Google News: Drones and Autonomy"
+    googleNews: '"drone swarm" OR "unmanned aerial vehicle" OR UAV OR "autonomous system" OR "robotic warfare"'
+    tier: news
+    lang: en-US
+  - name: "Google News: AI and Command Software"
+    googleNews: '"artificial intelligence" OR "machine learning" OR "command and control" OR "C2 software" OR "tactical network"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Missiles and Air Defense"
+    googleNews: '"hypersonic missile" OR "ballistic missile defense" OR THAAD OR "Patriot missile" OR "Aegis Combat System"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Space Defense"
+    googleNews: '"space force" OR "satellite constellation" OR "space-based sensor" OR "missile warning system" OR "space situational awareness"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Naval Defense and Ships"
+    googleNews: '"aircraft carrier" OR destroyer OR "amphibious assault ship" OR "littoral combat ship" OR "unmanned surface vehicle"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Defense Startups and Funding"
+    googleNews: '"defense startup" OR "venture capital" OR SBIR OR STTR OR "defense innovation unit"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Pentagon Procurement and Contracts"
+    googleNews: '"defense contract" OR "Pentagon budget" OR "acquisition reform" OR FAR OR DFAR'
+    tier: news
+    lang: en-US
+  - name: "Google News: Gaps in Defense Tech"
+    googleNews: '"capability gap" OR "technology gap" OR "defense modernization" OR "emerging threat" OR "innovation challenge],"'
+    tier: news
+    lang: en-US

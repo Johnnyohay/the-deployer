@@ -1,0 +1,259 @@
+# What Defense Tech follows: defense technology and innovation
+# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: defense technology and innovation
+audience: a founder or builder who wants to track companies, competitors, and trends in defense tech
+vocab:
+  theme: Topic
+  themes: Topics
+  entity: Company
+  entities: Companies
+  state: Current Situation
+  money: Funding and Contracts
+  watch: What's Next
+  ideas: Insights and Opportunities
+  ideasIntro: Actionable ideas and opportunities for founders and builders in defense tech
+  updatesIntro: Every sourced story, newest first.
+  searchExample: drone technology, AI in defense, Pentagon contracts, defense startups
+entityKinds:
+  - id: company
+    label: Company
+    plural: Companies
+  - id: startup
+    label: Startup
+    plural: Startups
+  - id: agency
+    label: Agency
+    plural: Agencies
+  - id: program
+    label: Program
+    plural: Programs
+  - id: technology
+    label: Technology
+    plural: Technologies
+  - id: contractor
+    label: Contractor
+    plural: Contractors
+scope:
+  keywords: []
+sectors:
+  - id: dronesandautonomy
+    name: Drones and Autonomy
+    keywords:
+      - drone swarm
+      - unmanned aerial vehicle
+      - UAV
+      - autonomous system
+      - robotic warfare
+      - MQ-9 Reaper
+      - MQ-20 Avenger
+    soWhat: A story in this theme matters because it shows how autonomous systems are changing the face of modern warfare and what opportunities or challenges this presents for defense tech founders.
+  - id: aiandcommandsoftware
+    name: AI and Command Software
+    keywords:
+      - artificial intelligence
+      - machine learning
+      - command and control
+      - C2 software
+      - tactical network
+      - JADC2
+      - ABMS
+    soWhat: A story in this theme matters because it reveals how AI and advanced software are enhancing or disrupting military command structures and decision-making processes.
+  - id: missilesandairdefense
+    name: Missiles and Air Defense
+    keywords:
+      - hypersonic missile
+      - ballistic missile defense
+      - THAAD
+      - Patriot missile
+      - Aegis Combat System
+      - surface-to-air missile
+    soWhat: A story in this theme matters because it affects the balance of power in air and missile defense, influencing the development and procurement of defense technologies.
+  - id: spacedefense
+    name: Space Defense
+    keywords:
+      - space force
+      - satellite constellation
+      - space-based sensor
+      - missile warning system
+      - space situational awareness
+      - on-orbit servicing
+    soWhat: A story in this theme matters because it highlights the evolving role of space in military operations and the technologies being developed to support space defense.
+  - id: navaldefenseandships
+    name: Naval Defense and Ships
+    keywords:
+      - aircraft carrier
+      - destroyer
+      - amphibious assault ship
+      - littoral combat ship
+      - unmanned surface vehicle
+      - USV
+    soWhat: A story in this theme matters because it shows how naval technologies and shipbuilding strategies are adapting to emerging threats and operational requirements.
+  - id: defensestartupsandfundin
+    name: Defense Startups and Funding
+    keywords:
+      - defense startup
+      - venture capital
+      - SBIR
+      - STTR
+      - defense innovation unit
+      - DIUx
+    soWhat: A story in this theme matters because it identifies new entrants and innovations in the defense sector, as well as funding opportunities for founders and builders.
+  - id: pentagonprocurementandco
+    name: Pentagon Procurement and Contracts
+    keywords:
+      - defense contract
+      - Pentagon budget
+      - acquisition reform
+      - FAR
+      - DFAR
+      - contract award
+    soWhat: A story in this theme matters because it explains how the Pentagon buys and what changes in procurement policies or practices mean for defense tech companies.
+  - id: gapsindefensetech
+    name: Gaps in Defense Tech
+    keywords:
+      - capability gap
+      - technology gap
+      - defense modernization
+      - emerging threat
+      - innovation challenge],
+      - soWhat
+      - A story in this theme matters because it points out areas where current defense technologies are insufficient, indicating potential opportunities for new solutions and innovations.
+    soWhat: A story in this theme matters because it points out areas where current defense technologies are insufficient, indicating potential opportunities for new solutions and innovations.
+storyTypes:
+  - name: Contract Award
+    weight: 3
+    keywords:
+      - contract award
+      - wins contract
+      - pentaon contract
+  - name: Funding Announcement
+    weight: 3
+    keywords:
+      - funding round
+      - raises funding
+      - investment
+  - name: Product Launch
+    weight: 2
+    keywords:
+      - product launch
+      - new system
+      - unveils
+  - name: Regulatory Update
+    weight: 2
+    keywords:
+      - regulatory update
+      - new policy
+      - guidance
+  - name: Mergers and Acquisitions
+    weight: 2
+    keywords:
+      - merger
+      - acquisition
+      - partnership
+  - name: Technological Advancement
+    weight: 2
+    keywords:
+      - technological breakthrough
+      - innovation
+      - development
+  - name: Industry Trend
+    weight: 1
+    keywords:
+      - industry trend
+      - market analysis
+      - forecast
+defaultType:
+  name: News
+  weight: 1
+noise:
+  keywords:
+    - personnel move
+    - webinar
+    - podcast
+    - sponsored post
+    - roundup
+    - opinion piece
+    - analysis
+    - commentary
+collect:
+  lookbackDays: 3
+curate:
+  ideas: true
+brief:
+  title: Today in Defense Tech
+  stories: 5
+learn:
+  goal: I know the basics. I want to talk about it like an insider, track companies and competitors, spot trends early.
+  level: intermediate
+  modules: 8
+ask:
+  intro: Defense Tech is a personal news desk that tracks defense technology and innovation for founders and builders. It helps you follow companies, competitors, and trends in drones, autonomy, AI, missiles, space, ships, and startups so you can spot opportunities and talk like an insider.
+  rules:
+    - Focus on companies, contracts, funding, and procurement moves; always name the firms and programs involved.
+    - Highlight gaps in technology or acquisition that a startup could address.
+    - Cite sources in brackets such as [Breaking Defense] or [DefenseScoop] and keep analysis plain and direct.
+    - Track both primes and defense startups; note when new entrants win or lose against incumbents.
+  examples:
+    cite: "[Breaking Defense] or [DefenseScoop]"
+    query: "'Replicator initiative' or 'DIU contract'"
+    company: "'Anduril'"
+    paper: "'low-cost attritable aircraft' or 'AI-enabled battle management'"
+  modes:
+    - id: learn
+      label: Teach me
+      instruction: Explain the chosen defense-tech topic in plain language, focusing on how it works, who the main players are, and why it matters to a founder or builder.
+      suggest:
+        - Explain how AI-enabled command software changes kill chains
+        - Walk me through the key subsystems in a modern naval drone swarm
+        - Break down the difference between attritable and expendable UAS
+        - Show how space-based sensors feed missile-defense command loops
+    - id: news
+      label: Latest news
+      instruction: Summarize the most recent developments, contracts, tests, and funding events in the chosen defense-tech theme over {when}.
+      suggest:
+        - What new drone or autonomy contracts closed this month?
+        - Any updates on the Space Force’s missile-tracking satellite layer?
+        - Which startups raised Series B or won OTA awards last quarter?
+        - What Air Force or Navy solicitations dropped this week?
+    - id: advise
+      label: Advise me
+      instruction: Give practical, founder-focused advice on how to position a startup, product, or pitch for the chosen defense-tech theme, including timing, customer pathways, and common pitfalls.
+      suggest:
+        - What non-dilutive funding routes fit an autonomy software startup?
+        - How do I get on an OTA or DIU contract vehicle?
+        - What data-rights language should I avoid in a first DoD deal?
+        - Which program offices are actively looking for missile-defense seekers?
+    - id: company
+      label: Deep dive
+      instruction: Provide a concise profile of {entity}—its technology focus, recent contracts, funding history, leadership, competitors, and strategic bets.
+      suggest:
+        - Profile Anduril’s Lattice AI platform and recent Replicator wins
+        - Compare funding and contracts for Epirus versus Raytheon’s high-power microwave programs
+        - Give the latest on Shield AI’s Hivemind roadmap and Navy partnerships
+        - Map out L3Harris’s space-based missile-tracking portfolio
+    - id: compare
+      label: Compare
+      instruction: Compare two or more companies, technologies, or programs within the chosen theme on performance, cost, contracts, and strategic positioning.
+      suggest:
+        - Compare General Atomics vs. Anduril attritable UAS offerings
+        - How does Northrop’s B-21 sensor fusion stack up against smaller AI startups?
+        - "Side-by-side of hypersonic glide-vehicle programs: Lockheed vs. Raytheon"
+        - Evaluate DIU’s autonomy OTA winners versus traditional primes
+    - id: funding
+      label: Funding & contracts
+      instruction: Track who is winning money and contracts in the chosen defense-tech theme, including round sizes, program names, and customer offices.
+      suggest:
+        - List the top 5 defense autonomy startups funded in the last 12 months
+        - Which missile-defense primes just received production awards?
+        - Show recent DIU, AFWERX, and Navy SBIR selections in naval drones
+        - Map Space Force OTAs for on-orbit servicing and inspection
+    - id: gaps
+      label: Spot gaps
+      instruction: Highlight under-served technical or procurement gaps in the chosen defense-tech theme that a new entrant could address.
+      suggest:
+        - Where are the biggest C2 software gaps in maritime unmanned systems?
+        - Which parts of the space-sensor grid still lack resilient comms?
+        - What counter-swarm tech is missing from current cruise-missile defense?
+        - Identify open-architecture payload interfaces the Navy still needs

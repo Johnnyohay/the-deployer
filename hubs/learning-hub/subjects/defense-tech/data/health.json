@@ -1,0 +1,83 @@
+{
+ "checkedAt": "2026-12-28T21:47:21.886Z",
+ "feeds": [
+  {
+   "name": "Breaking Defense",
+   "url": "https://breakingdefense.com/feed/",
+   "items": 15,
+   "recent": 15
+  },
+  {
+   "name": "DefenseScoop",
+   "url": "https://defensescoop.com/feed/",
+   "items": 10,
+   "recent": 9
+  },
+  {
+   "name": "The War Zone",
+   "url": "https://www.thedrive.com/the-war-zone/rss",
+   "items": 19,
+   "recent": 15
+  },
+  {
+   "name": "Air & Space Forces Magazine",
+   "url": "https://www.airandspaceforces.com/feed/",
+   "items": 9,
+   "recent": 9
+  },
+  {
+   "name": "GovConWire",
+   "url": "https://news.google.com/rss/search?q=site%3Agovconwire.com%20(%22drone%20swarm%22%20OR%20%22artificial%20intelligence%22%20OR%20%22hypersonic%20missile%22%20OR%20%22space%20force%22%20OR%20%22aircraft%20carrier%22%20OR%20%22defense%20startup%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 43,
+   "recent": 19
+  },
+  {
+   "name": "Google News: Drones and Autonomy",
+   "url": "https://news.google.com/rss/search?q=%22drone%20swarm%22%20OR%20%22unmanned%20aerial%20vehicle%22%20OR%20UAV%20OR%20%22autonomous%20system%22%20OR%20%22robotic%20warfare%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 95,
+   "recent": 95
+  },
+  {
+   "name": "Google News: AI and Command Software",
+   "url": "https://news.google.com/rss/search?q=%22artificial%20intelligence%22%20OR%20%22machine%20learning%22%20OR%20%22command%20and%20control%22%20OR%20%22C2%20software%22%20OR%20%22tactical%20network%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Missiles and Air Defense",
+   "url": "https://news.google.com/rss/search?q=%22hypersonic%20missile%22%20OR%20%22ballistic%20missile%20defense%22%20OR%20THAAD%20OR%20%22Patriot%20missile%22%20OR%20%22Aegis%20Combat%20System%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 62,
+   "recent": 62
+  },
+  {
+   "name": "Google News: Space Defense",
+   "url": "https://news.google.com/rss/search?q=%22space%20force%22%20OR%20%22satellite%20constellation%22%20OR%20%22space-based%20sensor%22%20OR%20%22missile%20warning%20system%22%20OR%20%22space%20situational%20awareness%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Naval Defense and Ships",
+   "url": "https://news.google.com/rss/search?q=%22aircraft%20carrier%22%20OR%20destroyer%20OR%20%22amphibious%20assault%20ship%22%20OR%20%22littoral%20combat%20ship%22%20OR%20%22unmanned%20surface%20vehicle%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Defense Startups and Funding",
+   "url": "https://news.google.com/rss/search?q=%22defense%20startup%22%20OR%20%22venture%20capital%22%20OR%20SBIR%20OR%20STTR%20OR%20%22defense%20innovation%20unit%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 65,
+   "recent": 65
+  },
+  {
+   "name": "Google News: Pentagon Procurement and Contracts",
+   "url": "https://news.google.com/rss/search?q=%22defense%20contract%22%20OR%20%22Pentagon%20budget%22%20OR%20%22acquisition%20reform%22%20OR%20FAR%20OR%20DFAR%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 100,
+   "recent": 100
+  },
+  {
+   "name": "Google News: Gaps in Defense Tech",
+   "url": "https://news.google.com/rss/search?q=%22capability%20gap%22%20OR%20%22technology%20gap%22%20OR%20%22defense%20modernization%22%20OR%20%22emerging%20threat%22%20OR%20%22innovation%20challenge%5D%2C%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "items": 56,
+   "recent": 56
+  }
+ ]
+}
