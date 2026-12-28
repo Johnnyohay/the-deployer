@@ -1,41 +1,17 @@
 # The numbers on the Data tab: public data series, refreshed daily
-# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
-# A mistake here stops the build with a message naming the line, so the site never breaks.
 
 series:
-  - id: defense-r-d-outlays
-    name: Defense R&D outlays
+  - id: us-defense-spending
+    name: US defense spending
     unit: $B
-    theme: pentagonprocurementandco
-    why: Tracks total federal spending on defense R&D, the primary funding pool for new defense tech.
+    theme: policy
+    why: "What the US government spends on national defense, at a yearly rate: the size of the market."
     better: up
-    source:
-      kind: fred
-      code: FDEFX
-  - id: aerospace-products-parts-shipments
-    name: Aerospace products & parts shipments
+    source: { kind: fred, code: FDEFX }
+  - id: new-orders-for-defense-capital-goods
+    name: New orders for defense capital goods
     unit: $M
-    theme: missilesandairdefense
-    why: Leading indicator of production volume for missiles, drones, and related systems.
+    theme: mfg
+    why: "Orders US factories booked for defense equipment this month: an early sign of demand."
     better: up
-    source:
-      kind: fred
-      code: A34SNO
-  - id: industrial-production-aerospace-defense
-    name: Industrial production, aerospace & defense
-    unit: index
-    theme: missilesandairdefense
-    why: Measures real-time output trends in the defense industrial base.
-    better: up
-    source:
-      kind: fred
-      code: IPB54100S
-  - id: import-price-index-aerospace
-    name: Import price index, aerospace
-    unit: index
-    theme: gapsindefensetech
-    why: Highlights cost pressures or supply-chain gaps when foreign components become pricier.
-    better: down
-    source:
-      kind: fred
-      code: IR14200
+    source: { kind: fred, code: ADEFNO }

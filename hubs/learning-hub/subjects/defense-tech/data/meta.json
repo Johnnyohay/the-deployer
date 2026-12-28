@@ -1,50 +1,11 @@
 {
   "createdAt": "2026-12-28T21:47:20.079Z",
   "request": "### What do you want to follow and learn about?\n\nDefense tech: drones and autonomy, AI and command software, missiles and air defense, space, ships, and defense startups. Who wins contracts and funding, how the Pentagon buys, and where there are gaps to build into.\n\n### Who is it for, and what do you want from it?\n\nI am a founder or builder.\n\n### What do you want to be able to do, and where are you starting from?\n\nI know the basics. I want to talk about it like an insider, track companies and competitors, spot trends early.\n\n### A name for this subject\n\nDefense Tech\n\n### Sources you already read or trust\n\nBreaking Defense, DefenseScoop, Defense News, The War Zone, Air & Space Forces Magazine, USNI News, SpaceNews, Defense One, GovConWire Prefer: news sites, expert analysis and newsletters, youtube explainers. Write it plain and simple.\n\n### YouTube channels you like\n\nPerun, CSIS, Task & Purpose, The War Zone, Anduril",
-  "collectedAt": "2026-12-28T21:47:21.886Z",
-  "week": "397 stories since 2026-12-14, led by pentagon procurement and contracts (93), ai and command software (69), naval defense and ships (62).",
+  "collectedAt": "2026-12-28T21:50:12.895Z",
+  "week": "440 stories since 2026-12-14, led by drones (97), space (74), budget and policy (54).",
   "weekAsOf": "2026-12-28",
   "feedHealth": {
-    "checkedAt": "2026-12-28T21:47:21.886Z",
+    "checkedAt": "2026-12-28T21:50:12.895Z",
     "flags": []
-  },
-  "headline": "Japan's $135M submarine-launched hypersonic missile program and US VC surge into Israeli defense tech mark the biggest defense tech moves of the past two weeks.",
-  "forces": [
-    {
-      "t": "Japan Submarine Hypersonic",
-      "b": "Japan allocated $135M for a submarine-launched hypersonic missile, with parallel US Navy reporting on the USS Pinckney as the first Arleigh Burke Flight IIA destroyer to receive the SPY-6(V)4 radar upgrade.",
-      "s": [
-        "missilesandairdefense",
-        "navaldefenseandships"
-      ]
-    },
-    {
-      "t": "US VC to Israeli Defense",
-      "b": "US venture capital is pouring into Israeli defense tech startups with the explicit target of selling into the American military market, while Accel led a $5M seed round into Indian defense startup Unmannd.",
-      "s": [
-        "defensestartupsandfundin",
-        "pentagonprocurementandco"
-      ]
-    },
-    {
-      "t": "ideaForge 1M Flights & 2027 Autonomy",
-      "b": "ideaForge crossed 1 million customer flights and outlined its 2027 autonomous UAV strategy, while Bangladesh is acquiring indigenous UAV capabilities alongside MRCA procurement.",
-      "s": [
-        "dronesandautonomy",
-        "gapsindefensetech"
-      ]
-    },
-    {
-      "t": "Air Force CDAO Contract Win",
-      "b": "Oasys won the Air Force Chief Data and Artificial Intelligence Office (CDAO) Support task on VETS 2, beating out six competitors, amid broader Pentagon procurement activity.",
-      "s": [
-        "aiandcommandsoftware",
-        "pentagonprocurementandco"
-      ]
-    }
-  ],
-  "pictureAt": "2026-12-28T21:48:12.967Z",
-  "glossaryAt": "2026-12-28T21:48:17.442Z",
-  "ideasAt": "2026-12-28T21:48:19.150Z",
-  "curatedAt": "2026-12-28T21:48:40.700Z"
+  }
 }

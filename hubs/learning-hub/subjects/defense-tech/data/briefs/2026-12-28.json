@@ -1,51 +1,52 @@
 {
   "date": "2026-12-28",
-  "title": "Today in Defense Tech",
-  "big": "397 new stories. The new stories are led by pentagon procurement and contracts; the top five are about ai and command software, defense startups and funding, missiles and air defense, naval defense and ships, space defense.",
+  "title": "Trump: precision strike 'successful' against cuban drone threat",
+  "big": "97 new stories. The new stories are led by drones; the top five are about AI and software, drones, counter-drone, cyber, missiles and munitions.",
   "stories": [
     {
-      "tag": "AI and Command Software",
-      "h": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
-      "what": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
-      "you": "A story in this theme matters because it reveals how AI and advanced software are enhancing or disrupting military command structures and decision-making processes.",
-      "ref": "u-20261225-spacex-is-reportedly-buying-250-billion-worth-of-a"
+      "tag": "Drones & air autonomy",
+      "h": "Trump: Precision Strike 'Successful' Against Cuban Drone Threat",
+      "what": "A precision strike early this morning at the Port of Havana successfully destroyed the \"mother lode\" of targets related to Cuba's uncrewed weapons program, President Donald J. Trump said.",
+      "you": "",
+      "ref": "u-20261228-trump-precision-strike-successful-against-cuban-dr"
     },
     {
-      "tag": "Space Defense",
-      "h": "Falcon 9 to Launch US Space Force Mission After Christmas as SpaceX Poised to Extend Gains and Challenge Previous $175 High",
-      "what": "Falcon 9 to Launch US Space Force Mission After Christmas as SpaceX Poised to Extend Gains and Challenge Previous $175 High.",
-      "you": "A story in this theme matters because it highlights the evolving role of space in military operations and the technologies being developed to support space defense.",
-      "ref": "u-20261225-falcon-9-to-launch-us-space-force-mission-after-ch"
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "Finnish F/A-18 Hornet Shot Down Unidentified Craft In First Air-To-Air Engagement Since World War II",
+      "what": "A Finnish Air Force F/A-18 shot down a still-unidentified object, likely a drone or missile, inside the country's airspace earlier today. It had crossed over the border from Russia, but its point of origin is unknown.",
+      "you": "",
+      "ref": "u-20261223-finnish-f-a-18-hornet-shot-down-unidentified-craft"
     },
     {
-      "tag": "Defense Startups and Funding",
-      "h": "General Dynamics leverages “COTS Approach to Information Security” SBIR Phase III to secure $50M Navy NAVAIR support task",
-      "what": "General Dynamics leverages COTS Approach to Information Security SBIR Phase III to secure $50M Navy NAVAIR support task.",
-      "you": "A story in this theme matters because it identifies new entrants and innovations in the defense sector, as well as funding opportunities for founders and builders.",
-      "ref": "u-20261222-general-dynamics-leverages-cots-approach-to-inform"
+      "tag": "Counter-drone & directed energy",
+      "h": "CX2 Secures Potential $100M Army Contract for Counter-Drone Capabilities",
+      "what": "CX2's Army counter-drone award drew 76 bids, with funding and work sites to be set as task orders are issued.",
+      "you": "",
+      "ref": "u-20261228-cx2-secures-potential-100m-army-contract-for-count"
     },
     {
-      "tag": "Missiles and Air Defense",
-      "h": "Japan Allocates $135M for Submarine-Launched Hypersonic Missile",
-      "what": "Japan Allocates $135M for Submarine-Launched Hypersonic Missile.",
-      "you": "A story in this theme matters because it affects the balance of power in air and missile defense, influencing the development and procurement of defense technologies.",
-      "ref": "u-20261228-japan-allocates-135m-for-submarine-launched-hypers"
+      "tag": "AI, software & command and control",
+      "h": "Amentum to Bring AI Predictive Maintenance to NGA Headquarters Under $630M NICS Contract",
+      "what": "The NGA Integrated Campus Support contract includes five ordering years and five one-year options for Amentum.",
+      "you": "",
+      "ref": "u-20261223-amentum-to-bring-ai-predictive-maintenance-to-nga-"
     },
     {
-      "tag": "Naval Defense and Ships",
-      "h": "HII Lays Keel Of Aircraft Carrier Doris Miller At Newport News Shipbuilding",
-      "what": "HII Lays Keel Of Aircraft Carrier Doris Miller At Newport News Shipbuilding.",
-      "you": "A story in this theme matters because it shows how naval technologies and shipbuilding strategies are adapting to emerging threats and operational requirements.",
-      "ref": "u-20261227-hii-lays-keel-of-aircraft-carrier-doris-miller-at-"
+      "tag": "Cyber & information",
+      "h": "Arcfield Books Potential $112M NRL Contract for High-Performance Computing R D",
+      "what": "Arcfield has won an NRL award covering network protocols, prototype testing, zero trust and training for a computing research center.",
+      "you": "",
+      "ref": "u-20261228-arcfield-books-potential-112m-nrl-contract-for-hig"
     }
   ],
   "watch": {
-    "h": "Nothing scheduled",
-    "why": ""
+    "h": "DoD ban on Chinese, Russian, Iranian and North Korean rare-earth magnets takes effect",
+    "why": "January 1. Suppliers without compliant magnets fall out of programs."
   },
   "idea": {
-    "h": "",
-    "why": ""
+    "h": "Bill-of-materials compliance and magnet sourcing",
+    "why": "Maps every part to its country of origin, flags NDAA, Blue UAS and the 2027 magnet ban, and finds compliant suppliers. The 1 Jan 2027 magnet ban and China's 10 Nov deadline hit hundreds of hardware vendors at once."
   },
+  "clips": [],
   "auto": true
 }

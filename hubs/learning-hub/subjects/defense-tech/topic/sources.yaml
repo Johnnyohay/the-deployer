@@ -1,53 +1,41 @@
-# Where the news comes from (RSS/Atom feeds and Google News searches)
-# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
-# A mistake here stops the build with a message naming the line, so the site never breaks.
+# News feeds (RSS or Atom) the daily collector reads, in this order. tier: primary | news | research | aggregator
+# wp: true reads a WordPress posts API (SpaceNews: its RSS lags the site by days).
 
 feeds:
-  - name: Breaking Defense
+  - name: "Breaking Defense"
     url: https://breakingdefense.com/feed/
     tier: news
-  - name: DefenseScoop
+  - name: "DefenseScoop"
     url: https://defensescoop.com/feed/
     tier: news
-  - name: The War Zone
-    url: https://www.thedrive.com/the-war-zone/rss
+  - name: "Defense News"
+    url: https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml
     tier: news
-  - name: Air & Space Forces Magazine
+  - name: "The War Zone"
+    url: https://www.twz.com/feed
+    tier: news
+  - name: "Air & Space Forces"
     url: https://www.airandspaceforces.com/feed/
     tier: news
-  - name: GovConWire
-    googleNews: site:govconwire.com ("drone swarm" OR "artificial intelligence" OR "hypersonic missile" OR "space force" OR "aircraft carrier" OR "defense startup")
+  - name: "USNI News"
+    url: https://news.usni.org/feed
     tier: news
-    lang: en-US
-  - name: "Google News: Drones and Autonomy"
-    googleNews: '"drone swarm" OR "unmanned aerial vehicle" OR UAV OR "autonomous system" OR "robotic warfare"'
+  - name: "SpaceNews"
+    url: https://spacenews.com/wp-json/wp/v2/posts?per_page=15&_fields=date,link,title,excerpt
     tier: news
-    lang: en-US
-  - name: "Google News: AI and Command Software"
-    googleNews: '"artificial intelligence" OR "machine learning" OR "command and control" OR "C2 software" OR "tactical network"'
+    wp: true
+  - name: "GovConWire"
+    url: https://feeds.feedburner.com/govconwire
     tier: news
-    lang: en-US
-  - name: "Google News: Missiles and Air Defense"
-    googleNews: '"hypersonic missile" OR "ballistic missile defense" OR THAAD OR "Patriot missile" OR "Aegis Combat System"'
+  - name: "Defense One"
+    url: https://www.defenseone.com/rss/all/
     tier: news
-    lang: en-US
-  - name: "Google News: Space Defense"
-    googleNews: '"space force" OR "satellite constellation" OR "space-based sensor" OR "missile warning system" OR "space situational awareness"'
+  - name: "U.S. Department of War"
+    url: https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=10
+    tier: primary
+  - name: "Defence Blog"
+    url: https://defence-blog.com/feed/
     tier: news
-    lang: en-US
-  - name: "Google News: Naval Defense and Ships"
-    googleNews: '"aircraft carrier" OR destroyer OR "amphibious assault ship" OR "littoral combat ship" OR "unmanned surface vehicle"'
+  - name: "ExecutiveGov"
+    url: https://www.executivegov.com/feed/
     tier: news
-    lang: en-US
-  - name: "Google News: Defense Startups and Funding"
-    googleNews: '"defense startup" OR "venture capital" OR SBIR OR STTR OR "defense innovation unit"'
-    tier: news
-    lang: en-US
-  - name: "Google News: Pentagon Procurement and Contracts"
-    googleNews: '"defense contract" OR "Pentagon budget" OR "acquisition reform" OR FAR OR DFAR'
-    tier: news
-    lang: en-US
-  - name: "Google News: Gaps in Defense Tech"
-    googleNews: '"capability gap" OR "technology gap" OR "defense modernization" OR "emerging threat" OR "innovation challenge],"'
-    tier: news
-    lang: en-US

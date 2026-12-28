@@ -1,130 +1,346 @@
 [
-  {
-    "term": "Unmanned Aerial Vehicle",
-    "aliases": [
-      "UAV"
-    ],
-    "topic": "main",
-    "short": "An aircraft that flies without a human pilot on board and is controlled remotely or by onboard computers.",
-    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
-    "at": "2026-12-28"
-  },
-  {
-    "term": "Autonomy",
-    "aliases": [],
-    "topic": "main",
-    "short": "The ability of a system to perform tasks and make decisions with little or no human input.",
-    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
-    "at": "2026-12-28"
-  },
-  {
-    "term": "Artificial Intelligence",
-    "aliases": [
-      "AI"
-    ],
-    "topic": "main",
-    "short": "Computer systems that can perform tasks normally requiring human intelligence such as learning and decision-making.",
-    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
-    "at": "2026-12-28"
-  },
-  {
-    "term": "Command and Control",
-    "aliases": [
-      "C2"
-    ],
-    "topic": "main",
-    "short": "The exercise of authority and direction by a properly designated commander over assigned forces.",
-    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
-    "at": "2026-12-28"
-  },
-  {
-    "term": "Missile Defense",
-    "aliases": [],
-    "topic": "main",
-    "short": "Systems and technologies designed to detect, track, intercept, and destroy incoming missiles.",
-    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
-    "at": "2026-12-28"
-  },
-  {
-    "term": "Space Domain Awareness",
-    "aliases": [
-      "SDA"
-    ],
-    "topic": "main",
-    "short": "The ability to detect, track, and characterize objects and activities in space.",
-    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
-    "at": "2026-12-28"
-  },
-  {
-    "term": "Naval Vessel",
-    "aliases": [],
-    "topic": "main",
-    "short": "A watercraft used by a navy for military operations, including surface ships and submarines.",
-    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
-    "at": "2026-12-28"
-  },
-  {
-    "term": "Defense Acquisition",
-    "aliases": [],
-    "topic": "main",
-    "short": "The process by which the Department of Defense obtains goods and services from industry.",
-    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
-    "at": "2026-12-28"
-  },
-  {
-    "term": "Venture Capital",
-    "aliases": [
-      "VC"
-    ],
-    "topic": "main",
-    "short": "Investment funding provided to early-stage companies with high growth potential.",
-    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
-    "at": "2026-12-28"
-  },
-  {
-    "term": "Capability Gap",
-    "aliases": [],
-    "topic": "main",
-    "short": "A shortfall between current military capabilities and those required to meet future threats.",
-    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
-    "at": "2026-12-28"
-  },
-  {
-    "term": "Hypersonic Weapon",
-    "aliases": [],
-    "topic": "main",
-    "short": "A weapon that travels at speeds greater than Mach 5 and can maneuver during flight.",
-    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
-    "at": "2026-12-28"
-  },
-  {
-    "term": "Electronic Warfare",
-    "aliases": [
-      "EW"
-    ],
-    "topic": "main",
-    "short": "Military actions involving the use of the electromagnetic spectrum to attack or protect forces.",
-    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
-    "at": "2026-12-28"
-  },
-  {
-    "term": "Directed Energy Weapon",
-    "aliases": [
-      "DEW"
-    ],
-    "topic": "main",
-    "short": "A weapon that emits concentrated energy to damage or destroy targets, such as lasers.",
-    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
-    "at": "2026-12-28"
-  },
-  {
-    "term": "Other Transaction Authority",
-    "aliases": [
-      "OTA"
-    ],
-    "topic": "main",
-    "short": "A flexible contracting mechanism used by the Department of Defense to acquire research and prototypes.",
-    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
-    "at": "2026-12-28"
-  }
+ {
+  "term": "CCA",
+  "aliases": [
+   "collaborative combat aircraft",
+   "Collaborative Combat Aircraft"
+  ],
+  "topic": "main",
+  "short": "Collaborative combat aircraft: a jet-powered drone built to fly alongside a crewed fighter and take on risky jobs.",
+  "long": "A collaborative combat aircraft (CCA) is a jet-powered drone designed to fly as a wingman to a crewed fighter like the F-35 or F-47. The pilot stays in the safer jet while the drone scouts ahead, jams enemy radar, carries extra missiles or acts as a decoy. CCAs cost a fraction of a fighter, so the Air Force can buy many and accept losing some. That changes the math of air combat from a few exquisite jets to many cheaper ones. Anduril's YFQ-44A and General Atomics' YFQ-42A were picked for the first round; later rounds decide which companies become long-term suppliers, which is why each award moves the industry."
+ },
+ {
+  "term": "FPV drone",
+  "aliases": [
+   "FPV",
+   "first-person view drone",
+   "FPV drones"
+  ],
+  "topic": "main",
+  "short": "First-person-view drone: a small, cheap drone flown through a live video feed, often used as a guided explosive.",
+  "long": "An FPV (first-person-view) drone is a small quadcopter the operator flies by watching a live camera feed through goggles or a screen. Built from hobby parts, many cost a few hundred dollars, and armies strap explosives to them to hit tanks, trenches and vehicles with precision that used to need a missile. Ukraine and Russia each use millions a year, which turned drone production volume, cost per unit and resistance to jamming into deciding factors. For investors, FPVs show why the money is moving toward cheap, mass-produced systems and the factories that make them."
+ },
+ {
+  "term": "UAS",
+  "aliases": [
+   "unmanned aircraft system",
+   "unmanned aerial system"
+  ],
+  "topic": "main",
+  "short": "Unmanned aircraft system: a drone plus its ground control station and data links."
+ },
+ {
+  "term": "USV",
+  "aliases": [
+   "unmanned surface vessel",
+   "uncrewed surface vessel",
+   "drone boat"
+  ],
+  "topic": "main",
+  "short": "Uncrewed surface vessel: a boat that operates without a crew, remotely or on its own.",
+  "long": "An uncrewed surface vessel (USV) is a boat with no one aboard. Some are small and fast, packed with explosives, like the sea drones Ukraine used to push Russia's Black Sea fleet back; others are long-endurance sailing or diesel craft that patrol, map the seabed or listen for submarines for months. Navies like them because a ship's crew is the most expensive and irreplaceable part. Companies such as Saildrone build these, and contracts for them are a growing share of naval spending."
+ },
+ {
+  "term": "UGV",
+  "aliases": [
+   "unmanned ground vehicle",
+   "ground robot",
+   "ground robots"
+  ],
+  "topic": "main",
+  "short": "Unmanned ground vehicle: a robot that drives on land to carry supplies, clear mines or fight."
+ },
+ {
+  "term": "loitering munition",
+  "aliases": [
+   "loitering munitions",
+   "kamikaze drone"
+  ],
+  "topic": "main",
+  "short": "A drone that circles over an area until it finds a target, then dives into it and explodes."
+ },
+ {
+  "term": "counter-drone",
+  "aliases": [
+   "counter-UAS",
+   "C-UAS",
+   "counter drone",
+   "anti-drone"
+  ],
+  "topic": "main",
+  "short": "Systems that detect and stop enemy drones: jammers, interceptor drones, guns and lasers.",
+  "long": "Counter-drone (or counter-UAS) means anything that finds and defeats hostile drones. It usually works in layers: radar and cameras to spot drones, jammers to cut their control link or GPS, and if that fails, something that physically stops them, such as guns, interceptor drones or lasers. The core problem is cost: shooting a $3,000 drone with a $1 million missile is a losing trade. That is why cheap interceptors and directed-energy weapons are among the fastest-growing areas of defense spending, and why Gulf states, Europe and US bases are all buying."
+ },
+ {
+  "term": "directed energy",
+  "aliases": [
+   "directed-energy",
+   "high-energy laser",
+   "high-power microwave",
+   "laser weapon",
+   "laser weapons"
+  ],
+  "topic": "main",
+  "short": "Weapons that use lasers or microwaves instead of bullets; each shot costs dollars, not millions."
+ },
+ {
+  "term": "hypersonic missile",
+  "aliases": [
+   "hypersonic",
+   "hypersonic missiles",
+   "hypersonics"
+  ],
+  "topic": "main",
+  "short": "A missile that flies at more than five times the speed of sound and can maneuver, making it hard to intercept.",
+  "long": "A hypersonic missile travels faster than Mach 5, about a mile per second, and unlike a ballistic missile it can steer during flight. That combination of speed and maneuvering leaves defenders only seconds to react and makes the missile's path hard to predict. China and Russia have fielded some; the US is catching up with programs across the services and a wave of startups such as Castelion and Hermeus. Building them depends on heat-resistant materials and solid rocket motors, which is why those supply chains get so much investment attention."
+ },
+ {
+  "term": "Golden Dome",
+  "aliases": [
+   "Golden Dome for America"
+  ],
+  "topic": "main",
+  "short": "The US plan for a nationwide missile-defense shield, with sensors and interceptors in space and on the ground.",
+  "long": "Golden Dome is the Trump administration's plan to defend the whole United States against ballistic, hypersonic and cruise missiles. It layers satellites that detect and track launches, space-based interceptors that could strike missiles early in flight, and ground-based defenses like the Patriot and THAAD systems. Official estimates are around $175 to $185 billion, and independent ones run far higher. For the industry it is one of the largest new pools of money in decades, especially for satellite makers, space-sensor companies and missile-defense contractors, so awards under it are closely watched."
+ },
+ {
+  "term": "Drone Dominance",
+  "aliases": [
+   "Drone Dominance program"
+  ],
+  "topic": "main",
+  "short": "A Pentagon program to buy hundreds of thousands of cheap small drones fast, from many suppliers."
+ },
+ {
+  "term": "SDA",
+  "aliases": [
+   "Space Development Agency"
+  ],
+  "topic": "main",
+  "short": "Space Development Agency: the Pentagon office buying large constellations of small military satellites in yearly batches (tranches)."
+ },
+ {
+  "term": "DIU",
+  "aliases": [
+   "Defense Innovation Unit"
+  ],
+  "topic": "main",
+  "short": "Defense Innovation Unit: the Pentagon office that helps commercial tech companies win military contracts quickly."
+ },
+ {
+  "term": "DARPA",
+  "aliases": [
+   "Defense Advanced Research Projects Agency"
+  ],
+  "topic": "main",
+  "short": "The Pentagon's research agency that funds high-risk technology bets; it helped create the internet and GPS."
+ },
+ {
+  "term": "NDAA",
+  "aliases": [
+   "National Defense Authorization Act"
+  ],
+  "topic": "main",
+  "short": "National Defense Authorization Act: the yearly law that sets US defense policy and spending limits (the money itself comes from appropriations)."
+ },
+ {
+  "term": "continuing resolution",
+  "aliases": [
+   "CR",
+   "stopgap",
+   "stopgap funding"
+  ],
+  "topic": "main",
+  "short": "A temporary law that keeps the government funded at last year's levels when Congress hasn't passed a budget; new programs usually can't start.",
+  "long": "A continuing resolution (CR) is a stopgap law Congress passes when it hasn't agreed on the year's spending bills. It keeps agencies running at roughly last year's funding, but generally forbids starting new programs or increasing production. For defense companies that means planned contracts slip, sometimes for months. When the news says funding 'expires' on a date, it means the CR runs out and Congress must pass another one, pass full appropriations, or risk a shutdown. That's why CR deadlines show up on the calendar."
+ },
+ {
+  "term": "appropriations",
+  "aliases": [
+   "appropriation",
+   "appropriations bill"
+  ],
+  "topic": "main",
+  "short": "The laws that actually give agencies money to spend each year, separate from the laws that authorize programs."
+ },
+ {
+  "term": "FMS",
+  "aliases": [
+   "foreign military sales",
+   "Foreign Military Sales"
+  ],
+  "topic": "main",
+  "short": "Foreign military sales: the US government process for selling American weapons to allied governments."
+ },
+ {
+  "term": "IDIQ",
+  "aliases": [
+   "indefinite delivery, indefinite quantity"
+  ],
+  "topic": "main",
+  "short": "A contract that sets a ceiling (say $500M) and lets the government order as needed; the headline number is a maximum, not money spent.",
+  "long": "An IDIQ (indefinite delivery, indefinite quantity) contract is a framework deal. The government picks one or several companies and sets a maximum value and time period, then places individual orders as needs arise. So when a headline says a company won a '$500 million contract', it is often an IDIQ ceiling; the company may receive much less, and several companies may share the same ceiling. The real signal is in the first orders placed and how fast they follow. Reading awards this way keeps you from overestimating a win."
+ },
+ {
+  "term": "OTA",
+  "aliases": [
+   "other transaction authority",
+   "Other Transaction Authority"
+  ],
+  "topic": "main",
+  "short": "Other transaction authority: a faster way for the Pentagon to buy prototypes, outside normal procurement rules."
+ },
+ {
+  "term": "primes",
+  "aliases": [
+   "prime contractor",
+   "prime contractors",
+   "incumbent primes"
+  ],
+  "topic": "main",
+  "short": "The biggest defense contractors (Lockheed Martin, RTX, Northrop Grumman, General Dynamics, Boeing) that lead major programs."
+ },
+ {
+  "term": "AUKUS",
+  "aliases": [],
+  "topic": "main",
+  "short": "The security pact between Australia, the UK and the US, covering nuclear submarines for Australia and shared advanced tech."
+ },
+ {
+  "term": "ISR",
+  "aliases": [
+   "intelligence, surveillance and reconnaissance"
+  ],
+  "topic": "main",
+  "short": "Intelligence, surveillance and reconnaissance: everything that collects information on an enemy, from satellites to drones."
+ },
+ {
+  "term": "C2",
+  "aliases": [
+   "command and control",
+   "command-and-control"
+  ],
+  "topic": "main",
+  "short": "Command and control: the software and networks commanders use to see the battlefield and direct forces.",
+  "long": "Command and control (C2) is how a military turns information into decisions and orders. Today it is mostly software: systems that fuse data from satellites, drones, radars and troops into one picture, suggest targets and push orders back out. Whoever builds that layer becomes hard to replace, because every sensor and weapon has to plug into it. That's why Palantir's Maven and similar platforms are among the most valuable positions in defense tech, and why rules about open standards and data rights matter so much to investors."
+ },
+ {
+  "term": "EW",
+  "aliases": [
+   "electronic warfare"
+  ],
+  "topic": "main",
+  "short": "Electronic warfare: jamming, spoofing and listening to radio signals to blind or confuse an enemy's radars, drones and communications."
+ },
+ {
+  "term": "Patriot",
+  "aliases": [
+   "PAC-3",
+   "Patriot missile",
+   "Patriot system"
+  ],
+  "topic": "main",
+  "short": "The main US ground-based air and missile defense system; each PAC-3 interceptor costs several million dollars."
+ },
+ {
+  "term": "F-35",
+  "aliases": [
+   "F-35A",
+   "F-35B",
+   "F-35C"
+  ],
+  "topic": "main",
+  "short": "Lockheed Martin's stealth fighter, flown by the US and many allies; the largest weapons program in history."
+ },
+ {
+  "term": "Department of War",
+  "aliases": [
+   "DOW",
+   "Department of War (DOW)"
+  ],
+  "topic": "main",
+  "short": "The name the administration gave the Department of Defense in 2025 as a second title; news now uses both, and 'DOW' means the Pentagon."
+ },
+ {
+  "term": "Office of Strategic Capital",
+  "aliases": [
+   "OSC"
+  ],
+  "topic": "main",
+  "short": "The Pentagon office that lends money to companies building critical technology and supply chains in the US."
+ },
+ {
+  "term": "conditional loan",
+  "aliases": [
+   "conditional commitment"
+  ],
+  "topic": "main",
+  "short": "A government loan promise that becomes final only after the company meets set conditions, such as raising matching private money."
+ },
+ {
+  "term": "Series B",
+  "aliases": [
+   "Series A",
+   "Series C",
+   "Series D",
+   "Series E"
+  ],
+  "topic": "main",
+  "short": "Venture funding rounds in order: Series A funds early growth, later letters fund scaling; each usually raises more at a higher valuation."
+ },
+ {
+  "term": "SPAC",
+  "aliases": [
+   "special purpose acquisition company"
+  ],
+  "topic": "main",
+  "short": "A shell company listed on a stock exchange that merges with a private company to take it public without a traditional IPO."
+ },
+ {
+  "term": "backlog",
+  "aliases": [
+   "order backlog"
+  ],
+  "topic": "main",
+  "short": "Orders a company has signed but not yet delivered; a large backlog means years of revenue already booked."
+ },
+ {
+  "term": "sole-source",
+  "aliases": [
+   "sole source",
+   "sole-source contract"
+  ],
+  "topic": "main",
+  "short": "A contract awarded to one company without competition, usually because only it can do the work."
+ },
+ {
+  "term": "rare earths",
+  "aliases": [
+   "rare earth",
+   "rare-earth",
+   "rare earth magnets",
+   "rare-earth magnets"
+  ],
+  "topic": "main",
+  "short": "Metals used to make strong magnets for motors, missiles and drones; China dominates their mining and processing."
+ },
+ {
+  "term": "solid rocket motor",
+  "aliases": [
+   "solid rocket motors",
+   "SRM"
+  ],
+  "topic": "main",
+  "short": "The engine in most missiles; only a few US makers exist, so shortages limit how fast missiles can be built."
+ },
+ {
+  "term": "SAR satellite",
+  "aliases": [
+   "synthetic aperture radar",
+   "radar satellite",
+   "radar satellites"
+  ],
+  "topic": "main",
+  "short": "A satellite that watches the ground; radar (SAR) versions can see through clouds and at night."
+ }
 ]

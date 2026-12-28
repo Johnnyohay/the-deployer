@@ -1,20 +1,12 @@
 # YouTube channels for the Watch tab (topic = a theme id)
-# Written by `deployer init` from your description; edit freely or ask for a change in plain words.
-# A mistake here stops the build with a message naming the line, so the site never breaks.
 
-keepDays: 60
+keepDays: 90
 maxVideos: 400
 channels:
-  - name: CSIS
-    id: UCr5jq6MC_VCe1c5ciIZtk_w
-    topic: dronesandautonomy
-  - name: Task & Purpose
-    id: UCSq3p5NKEtyp5Rjd4ctiEbg
-    topic: dronesandautonomy
-  - name: The War Zone
-    id: UCIUg-gNzeWPEvt-GXQwPBdg
-    topic: dronesandautonomy
-  - name: Anduril
-    id: UC2vBJ4InzgqlrLEpfZFMXaA
-    topic: dronesandautonomy
+  - { name: "The War Zone", id: UCIUg-gNzeWPEvt-GXQwPBdg, topic: defense }
+  - { name: "CSIS", id: UCr5jq6MC_VCe1c5ciIZtk_w, topic: defense }
+  - { name: "Perun", id: UCC3ehuUksTyQ7bbjGntmx3Q, topic: defense }
+  - { name: "Task & Purpose", id: UCSq3p5NKEtyp5Rjd4ctiEbg, topic: defense }
+  - { name: "Anduril", id: UC2vBJ4InzgqlrLEpfZFMXaA, topic: defense }
+  - { name: "DefenseScoop", id: UChXJlThGhEf_Xc81yN48GwA, topic: defense }
 match: {}
