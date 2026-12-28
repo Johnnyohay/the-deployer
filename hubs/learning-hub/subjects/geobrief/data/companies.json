@@ -16,7 +16,7 @@
       "US",
       "USA"
     ],
-    "latest": "2026-12-27: Cuba and the Prospect of a United States Military Intervention"
+    "latest": "2026-12-28: United States attack against Cuba violates international law and the United Nations Charter"
   },
   {
     "id": "china",
@@ -33,7 +33,7 @@
     "aliases": [
       "PRC"
     ],
-    "latest": "2026-12-27: China's oil, gas output sets record, underpinning energy security"
+    "latest": "2026-12-28: China calls for ‘international cooperation’ in new all-encompassing 81-article law — draft guardrails have been in development since 2017"
   },
   {
     "id": "russia",
@@ -49,7 +49,7 @@
     ],
     "about": "Russia is a nuclear-armed energy exporter whose actions in Ukraine and hybrid warfare tactics drive Western sanctions and NATO posture.",
     "aliases": [],
-    "latest": "2026-12-26: Russia warns US against ‘military intervention’ in Iran"
+    "latest": "2026-12-28: Russia accuses the United States of violating international law in a strike on Cuba"
   },
   {
     "id": "european-union",
@@ -81,7 +81,7 @@
     "aliases": [
       "UN"
     ],
-    "latest": "2026-12-24: Signing of the United Nations Convention against Cybercrime; Strengthening International Cooperation for Combating Certain Crimes Committed by Means of Information and Communications Technology Systems and for the Sharing of Evidence in Electronic"
+    "latest": "2026-12-28: United States attack against Cuba violates international law and the United Nations Charter"
   },
   {
     "id": "nato",
@@ -156,7 +156,7 @@
     ],
     "about": "As UN Secretary-General, Guterres brokers cease-fires, coordinates humanitarian relief, and advocates for Security Council reform.",
     "aliases": [],
-    "latest": "2026-12-22: A Caretaker Secretary-General Won’t End the UN Leadership Deadlock"
+    "latest": "2026-12-28: NBC 6. . UN chief condemns U.S. strikes on Cuba as violation of international law United Nations Secretary-General António Guterres condemned U.S. military strikes on Cuba on Dec. 28, calling them a violation of international law and urging both countries to avoid further escalation and pursue diplomacy."
   },
   {
     "id": "iran",
@@ -171,7 +171,7 @@
     ],
     "about": "Iran is a regional power whose nuclear program, proxy networks, and oil exports keep it at the center of Middle East sanctions and security debates.",
     "aliases": [],
-    "latest": "2026-12-27: Iran Condemns Israeli Terrorist Attack in Southern Beirut"
+    "latest": "2026-12-28: Oil Price Today (December 28): Brent below $90 as Trump focuses on economic pressure on Iran. What are exp"
   },
   {
     "id": "north-korea",
@@ -316,5 +316,33 @@
     "aliases": [],
     "latest": "",
     "addedAt": "2026-12-27T22:41:52.822Z"
+  },
+  {
+    "id": "homeland-security",
+    "name": "Homeland Security",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "terrorismandsecurity",
+      "migrationandrefugeecrisi"
+    ],
+    "about": "U.S. Department of Homeland Security, responsible for border security, immigration, and domestic security investigations.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-28T21:16:30.470Z"
+  },
+  {
+    "id": "brent",
+    "name": "Brent",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "energyandresourcegeopoli",
+      "economicsanctions"
+    ],
+    "about": "Brent crude oil benchmark, central to global energy pricing and sanctions policy.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-28T21:16:30.470Z"
   }
 ]
