@@ -44,6 +44,17 @@
     "ref": "u-20261226-which-movies-made-the-2027-oscars-shortlist"
   },
   {
+    "id": "c-20270115-sundance-film-festival",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Sundance Film Festival",
+    "why": "Boulder Flipside is preparing art installations for the upcoming Sundance Film Festival.",
+    "sectors": [
+      "filmfestivals"
+    ],
+    "ref": "u-20261228-boulder-flipside-brings-art-to-vacant-spaces-for-u"
+  },
+  {
     "id": "c-20270515-62nd-annual-cannes-film-festival",
     "d": "2027-05-15",
     "approx": true,

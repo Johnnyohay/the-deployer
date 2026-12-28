@@ -64,7 +64,7 @@
     ],
     "about": "High-budget genre that consistently drives global box-office revenue.",
     "aliases": [],
-    "latest": "2026-12-22: Near-Perfect Action Fantasy Film Poised to Sweep Awards as Oscars Shortlists Are Revealed"
+    "latest": "2026-12-28: New Movie Trailers: From Action, Romance, Sci Fi, Animation And More."
   },
   {
     "id": "academy-awards",
@@ -79,7 +79,7 @@
     "aliases": [
       "Oscars"
     ],
-    "latest": "2026-12-27: Best Animated Feature Film Oscars Predictions (December)"
+    "latest": "2026-12-28: The Oscars Have Strict Rules in the Music Categories. Here’s How They Are Impacting the 2027 Races"
   },
   {
     "id": "cannes-film-festival",
@@ -131,7 +131,7 @@
     ],
     "about": "Disney’s direct-to-consumer streaming platform that carries its film library and new releases.",
     "aliases": [],
-    "latest": "2026-12-27: ‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office"
+    "latest": "2026-12-28: Disney crosses $6bn global box office milestone for 2026"
   },
   {
     "id": "industrial-light-magic",
@@ -236,5 +236,20 @@
     "about": "Pre-sound period that established fundamental narrative techniques still used in today’s industry.",
     "aliases": [],
     "latest": ""
+  },
+  {
+    "id": "disney",
+    "name": "Disney",
+    "kind": "studio",
+    "type": "Studio",
+    "sectors": [
+      "movieproduction",
+      "boxofficetrends",
+      "movieawards"
+    ],
+    "about": "Major Hollywood studio behind Avengers: Doomsday and multiple 2026 box-office hits",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-28T21:16:29.293Z"
   }
 ]

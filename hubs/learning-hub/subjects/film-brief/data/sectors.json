@@ -2,38 +2,38 @@
   {
     "id": "movieproduction",
     "heat": 5,
-    "state": "Film cameras dominate the Oscars 2027 shortlist for Best Cinematography. Brad Bird’s passion project Ray Gunn is the latest screenplay in Deadline’s Read the Screenplay series. Mumbai-set Getar Hero and the Ladakh talent program Waves Bazaar both made Oscar shortlists.",
-    "money": "A new $15 million film studio opened in Maryland. Production crews are fighting to keep work in California and Hollywood. Dunesday is expected to set box-office records.",
+    "state": "Film cameras dominate the Oscars 2027 shortlist for Best Cinematography. Brad Bird’s passion project Ray Gunn is the latest screenplay in Deadline’s Read the Screenplay series. Mumbai-set Getar Hero and the Ladakh talent program Waves Bazaar both made Oscar shortlists. A new $15 million film studio opened in Maryland. Production crews are fighting to keep work in California and Hollywood. Hollywood moves towards accepting AI in filmmaking while Andrew Garfield takes a swipe at AI filmmaking.",
+    "money": "Dunesday is expected to set box-office records. A Q&A on how a film crew's experience affects box office success or failure was published.",
     "watch": "Ray Gunn screenplay release and the final Oscar 2027 shortlists for cinematography and screenplay.",
-    "briefedAt": "2026-12-23T18:50:13.009Z"
+    "briefedAt": "2026-12-28T21:16:28.358Z"
   },
   {
     "id": "boxofficetrends",
     "heat": 5,
-    "state": "Avengers: Doomsday has reached $1.54 billion worldwide after two weekends, including $118 million domestic over Christmas. Disney became the first studio in 2026 to cross $6 billion globally. Dune 3 has passed $400 million worldwide. Jumanji: Open World opened to $56 million domestically, and Werwulf earned $20 million.",
-    "money": "The Christmas weekend reached an estimated $273 million, up 59% from 2025. Avengers: Doomsday led with $118 million over the holiday frame. Jumanji: Open World posted the second-best opening in the franchise at $56 million.",
-    "watch": "Horror titles like Werwulf and upcoming 2027 releases will test counter-programming against Avengers: Doomsday. Dune 3 continues its run as the final film in the trilogy.",
-    "briefedAt": "2026-12-27T22:41:55.653Z"
+    "state": "Avengers: Doomsday has reached $1.54 billion worldwide after two weekends, including $118 million domestic over Christmas. Disney became the first studio in 2026 to cross $6 billion globally. Dune 3 has passed $400 million worldwide. Jumanji: Open World opened to $56 million domestically, and Werwulf earned $20 million. The Christmas weekend reached an estimated $273 million, up 59% from 2025.",
+    "money": "Avengers: Doomsday led with $118 million over the holiday frame. Jumanji: Open World posted the second-best opening in the franchise at $56 million. Horror titles like Werwulf and upcoming 2027 releases will test counter-programming against Avengers: Doomsday.",
+    "watch": "Dune 3 continues its run as the final film in the trilogy. Horror titles like Werwulf and upcoming 2027 releases will test counter-programming against Avengers: Doomsday.",
+    "briefedAt": "2026-12-28T21:16:28.130Z"
   },
   {
     "id": "movieawards",
     "heat": 5,
-    "state": "Film cameras dominate the Oscars shortlist for Best Cinematography. Clint Eastwood, who won four Oscars for Unforgiven and Million Dollar Baby, died at 96. Fifteen tracks are shortlisted for Best Original Song at the 2027 Oscars, and five Animayo award winners made the Oscars animation shortlist. Two Gaza war documentaries made the Oscars shortlist.",
+    "state": "Film cameras dominate the Oscars shortlist for Best Cinematography. Clint Eastwood, who won four Oscars for Unforgiven and Million Dollar Baby, died at 96. Fifteen tracks are shortlisted for Best Original Song at the 2027 Oscars, and five Animayo award winners made the Oscars animation shortlist. Two Gaza war documentaries made the Oscars shortlist. The 2027 Oscars shortlists for Best Cinematography, Best Original Song, and Best Animated Short Film are now public.",
     "money": "Box Office data not provided in the stories.",
     "watch": "The 2027 Oscars shortlists for Best Cinematography, Best Original Song, and Best Animated Short Film are now public.",
-    "briefedAt": "2026-12-27T22:41:54.457Z"
+    "briefedAt": "2026-12-28T21:16:28.138Z"
   },
   {
     "id": "filmfestivals",
     "heat": 5,
-    "state": "Sundance Film Festival 2027 will be held in Boulder, Colorado, with free shuttles connecting Denver hotels. Tilda Cobham-Hervey’s feature directorial debut and the documentary about Floodlight are set to premiere in competition. Sharifah Sakinah’s film “Sitora” is also heading to the festival. 'The Storyteller' by Palestinian director Bisan Owda will premiere at Sundance. 'Zed Ain't Dead' and 'Scorn' starring Adria Arjona are also set to premiere at the 2027 festival.",
-    "money": "No ticket prices or revenue figures are mentioned. Transportation and logistics planning for the 2027 Sundance Film Festival in Boulder is underway. Changes to downtown Boulder parking are expected during the festival.",
+    "state": "Sundance Film Festival 2027 will be held in Boulder, Colorado, with free shuttles connecting Denver hotels. Tilda Cobham-Hervey’s feature directorial debut and the documentary about Floodlight are set to premiere in competition. Sharifah Sakinah’s film “Sitora” is also heading to the festival. 'The Storyteller' by Palestinian director Bisan Owda will premiere at Sundance. 'Zed Ain't Dead' and 'Scorn' starring Adria Arjona are also set to premiere at the 2027 festival. Transportation and logistics planning for the 2027 Sundance Film Festival in Boulder is underway. Changes to downtown Boulder parking are expected during the festival. Boulder Flipside is bringing art to vacant spaces for the upcoming Sundance Film Festival.",
+    "money": "No ticket prices or revenue figures are mentioned.",
     "watch": "'The Storyteller', 'Zed Ain't Dead', and 'Scorn' are the next films scheduled to premiere at Sundance 2027.",
-    "briefedAt": "2026-12-27T22:41:54.909Z"
+    "briefedAt": "2026-12-28T21:16:29.923Z"
   },
   {
     "id": "moviestreaming",
-    "heat": 5,
+    "heat": 4,
     "state": "Netflix is releasing three new original titles: the thriller anthology '8 Netflix Thriller Shows That Are Better Than Most Hollywood Thrillers' (Collider, 2026-12-21), the Sundance closer 'Saturn Return' starring Rachel Brosnahan, Charles Melton and Will Poulter (The Hollywood Reporter, 2026-12-17), and the Jhumpa Lahiri adaptation 'Unaccustomed Earth' (Variety, 2026-12-17).",
     "money": "Box Office: No ticket or revenue figures are reported in the stories.",
     "watch": "Upcoming Releases: 'Saturn Return' will close Sundance; 'Unaccustomed Earth' is in production.",
@@ -42,18 +42,18 @@
   {
     "id": "specialeffects",
     "heat": 5,
-    "state": "The Best VFX Oscar shortlist is being assessed for 2026 contenders. Five Animayo award winners have made the Oscars animation shortlist, a festival record.",
-    "money": "Box Office figures are not provided in the stories.",
-    "watch": "The Oscars animation shortlist and Best VFX Oscar shortlist will be the next developments to watch.",
-    "briefedAt": "2026-12-23T18:50:14.360Z"
+    "state": "The Best VFX Oscar shortlist is being assessed for 2026 contenders. Five Animayo award winners have made the Oscars animation shortlist, a festival record. 'Godzilla Minus Zero' VFX team is highlighted for its work on the Oscar-winning franchise. Former Hollywood VFX artist is now focusing on actual visual conditions.",
+    "money": "Animation had no releases at the biggest Christmas box office in a decade. Box Office figures are not provided in the stories.",
+    "watch": "Best VFX Oscar shortlist and Oscars animation shortlist will be the next developments to watch.",
+    "briefedAt": "2026-12-28T21:16:27.647Z"
   },
   {
     "id": "moviemarketing",
     "heat": 5,
-    "state": "Ashvin Borad from Gujarat has entered the Hollywood film marketing space. Trailers for The Legend of Zelda, Anything But Ghosts, The Exorcist: Martyrs, Asareeri, King, and Not Alone were released between December 22 and December 25, 2026.",
+    "state": "Ashvin Borad from Gujarat has entered the Hollywood film marketing space. Trailers for The Legend of Zelda, Anything But Ghosts, The Exorcist: Martyrs, Asareeri, King, and Not Alone were released between December 22 and December 25, 2026. The Exorcist: Martyrs and Not Alone trailers were released on December 22, 2026.",
     "money": "Box Office data is not provided in the stories.",
-    "watch": "The Exorcist: Martyrs and Not Alone trailers were released on December 22, 2026.",
-    "briefedAt": "2026-12-27T22:41:54.591Z"
+    "watch": "The next things that will move it are the new movie trailers from action, romance, sci-fi, animation, and more, as well as discussions on whether movie trailers give away the ending.",
+    "briefedAt": "2026-12-28T21:16:29.366Z"
   },
   {
     "id": "filmhistory",
