@@ -1,0 +1,130 @@
+[
+  {
+    "term": "Unmanned Aerial Vehicle",
+    "aliases": [
+      "UAV"
+    ],
+    "topic": "main",
+    "short": "An aircraft that flies without a human pilot on board and is controlled remotely or by onboard computers.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-28"
+  },
+  {
+    "term": "Autonomy",
+    "aliases": [],
+    "topic": "main",
+    "short": "The ability of a system to perform tasks and make decisions with little or no human input.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-28"
+  },
+  {
+    "term": "Artificial Intelligence",
+    "aliases": [
+      "AI"
+    ],
+    "topic": "main",
+    "short": "Computer systems that can perform tasks normally requiring human intelligence such as learning and decision-making.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-28"
+  },
+  {
+    "term": "Command and Control",
+    "aliases": [
+      "C2"
+    ],
+    "topic": "main",
+    "short": "The exercise of authority and direction by a properly designated commander over assigned forces.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-28"
+  },
+  {
+    "term": "Missile Defense",
+    "aliases": [],
+    "topic": "main",
+    "short": "Systems and technologies designed to detect, track, intercept, and destroy incoming missiles.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-28"
+  },
+  {
+    "term": "Space Domain Awareness",
+    "aliases": [
+      "SDA"
+    ],
+    "topic": "main",
+    "short": "The ability to detect, track, and characterize objects and activities in space.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-28"
+  },
+  {
+    "term": "Naval Vessel",
+    "aliases": [],
+    "topic": "main",
+    "short": "A watercraft used by a navy for military operations, including surface ships and submarines.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-28"
+  },
+  {
+    "term": "Defense Acquisition",
+    "aliases": [],
+    "topic": "main",
+    "short": "The process by which the Department of Defense obtains goods and services from industry.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-28"
+  },
+  {
+    "term": "Venture Capital",
+    "aliases": [
+      "VC"
+    ],
+    "topic": "main",
+    "short": "Investment funding provided to early-stage companies with high growth potential.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-28"
+  },
+  {
+    "term": "Capability Gap",
+    "aliases": [],
+    "topic": "main",
+    "short": "A shortfall between current military capabilities and those required to meet future threats.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-28"
+  },
+  {
+    "term": "Hypersonic Weapon",
+    "aliases": [],
+    "topic": "main",
+    "short": "A weapon that travels at speeds greater than Mach 5 and can maneuver during flight.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-28"
+  },
+  {
+    "term": "Electronic Warfare",
+    "aliases": [
+      "EW"
+    ],
+    "topic": "main",
+    "short": "Military actions involving the use of the electromagnetic spectrum to attack or protect forces.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-28"
+  },
+  {
+    "term": "Directed Energy Weapon",
+    "aliases": [
+      "DEW"
+    ],
+    "topic": "main",
+    "short": "A weapon that emits concentrated energy to damage or destroy targets, such as lasers.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-28"
+  },
+  {
+    "term": "Other Transaction Authority",
+    "aliases": [
+      "OTA"
+    ],
+    "topic": "main",
+    "short": "A flexible contracting mechanism used by the Department of Defense to acquire research and prototypes.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-28"
+  }
+]

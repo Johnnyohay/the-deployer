@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "c-20270115-ideaforge-2027-autonomous-uav-strategy",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "ideaForge 2027 Autonomous UAV Strategy",
+    "why": "Outlines the company’s next-generation autonomous UAV roadmap and milestones.",
+    "sectors": [
+      "dronesandautonomy"
+    ],
+    "ref": "u-20261228-ideaforge-crosses-1-million-customer-flights-outli"
+  },
+  {
+    "id": "c-20270115-innodata-vs-nebius-ai-stock-decision-for-2027",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Innodata vs. Nebius AI Stock Decision for 2027",
+    "why": "Investors must decide which AI stock to hold or buy for 2027 performance.",
+    "sectors": [
+      "aiandcommandsoftware"
+    ],
+    "ref": "u-20261228-innodata-vs-nebius-choosing-which-artificial-intel"
+  },
+  {
+    "id": "c-20270115-micron-ai-stock-outlook-for-2027",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Micron AI Stock Outlook for 2027",
+    "why": "Buy-or-sell decision for Micron hinges on its 2027 AI-driven revenue prospects.",
+    "sectors": [
+      "aiandcommandsoftware"
+    ],
+    "ref": "u-20261228-micron-is-falling-today-is-the-artificial-intellig"
+  }
+]

@@ -7,5 +7,44 @@
   "feedHealth": {
     "checkedAt": "2026-12-28T21:47:21.886Z",
     "flags": []
-  }
+  },
+  "headline": "Japan's $135M submarine-launched hypersonic missile program and US VC surge into Israeli defense tech mark the biggest defense tech moves of the past two weeks.",
+  "forces": [
+    {
+      "t": "Japan Submarine Hypersonic",
+      "b": "Japan allocated $135M for a submarine-launched hypersonic missile, with parallel US Navy reporting on the USS Pinckney as the first Arleigh Burke Flight IIA destroyer to receive the SPY-6(V)4 radar upgrade.",
+      "s": [
+        "missilesandairdefense",
+        "navaldefenseandships"
+      ]
+    },
+    {
+      "t": "US VC to Israeli Defense",
+      "b": "US venture capital is pouring into Israeli defense tech startups with the explicit target of selling into the American military market, while Accel led a $5M seed round into Indian defense startup Unmannd.",
+      "s": [
+        "defensestartupsandfundin",
+        "pentagonprocurementandco"
+      ]
+    },
+    {
+      "t": "ideaForge 1M Flights & 2027 Autonomy",
+      "b": "ideaForge crossed 1 million customer flights and outlined its 2027 autonomous UAV strategy, while Bangladesh is acquiring indigenous UAV capabilities alongside MRCA procurement.",
+      "s": [
+        "dronesandautonomy",
+        "gapsindefensetech"
+      ]
+    },
+    {
+      "t": "Air Force CDAO Contract Win",
+      "b": "Oasys won the Air Force Chief Data and Artificial Intelligence Office (CDAO) Support task on VETS 2, beating out six competitors, amid broader Pentagon procurement activity.",
+      "s": [
+        "aiandcommandsoftware",
+        "pentagonprocurementandco"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-28T21:48:12.967Z",
+  "glossaryAt": "2026-12-28T21:48:17.442Z",
+  "ideasAt": "2026-12-28T21:48:19.150Z",
+  "curatedAt": "2026-12-28T21:48:40.700Z"
 }

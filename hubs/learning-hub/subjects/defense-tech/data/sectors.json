@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "dronesandautonomy",
+    "heat": 5,
+    "state": "ideaForge passed 1 million customer flights and set a 2027 autonomous UAV roadmap. China’s Type 076 amphibious assault ship completed two years of service and finished shipborne takeoff/landing tests with the GJ-21 stealth UAV. Digital Power Corporation launched a new line of UAV platforms. A Ukrainian firm reached the finals of a U.S. counter-UAV development program.",
+    "money": "No dollar figures or contract awards are reported in the stories. Poland and Bangladesh are acquiring UAVs and related systems, but specific funding amounts are not disclosed.",
+    "watch": "ideaForge’s 2027 autonomy milestones and the Ukrainian finalist’s next phase in the U.S. counter-UAV program are the near-term markers to track.",
+    "briefedAt": "2026-12-28T21:48:09.442Z"
+  },
+  {
+    "id": "aiandcommandsoftware",
+    "heat": 5,
+    "state": "Oasys won the Air Force Chief Data and Artificial Intelligence Office (CDAO) Support task on VETS 2, beating out six other bidders. The contract covers support for the Air Force CDAO. No other defense-specific AI command software contracts or deployments appear in the stories.",
+    "money": "Oasys secured the Air Force CDAO Support task on VETS 2. No dollar values or additional funding figures are disclosed in the stories.",
+    "watch": "Next steps will be the award details and task order rollout for Oasys under the VETS 2 vehicle supporting the Air Force CDAO.",
+    "briefedAt": "2026-12-28T21:48:09.153Z"
+  },
+  {
+    "id": "missilesandairdefense",
+    "heat": 5
+  },
+  {
+    "id": "spacedefense",
+    "heat": 5,
+    "state": "U.S. Space Force delayed its $800M–$900M maneuverable GEO satellite services competition again. Geely completed the first phase of its global satellite constellation. Russia’s Rassvet constellation has 46 satellites in orbit and targets global coverage by 2028. NASA chief stated the Space Force must protect astronauts and a planned lunar base as space becomes less peaceful.",
+    "money": "SpaceX won a $1.6 billion Space Force order for 18 Falcon 9 launches. The U.S. State Department approved a possible $12 billion sale of a space-based missile warning system to Saudi Arabia. The Space Force is weighing a multibillion-dollar data integration plan.",
+    "watch": "Space Force and industry expect an upswing in orbital maneuvering activity in 2027. The service issued an RFI for autonomous tactical fabric.",
+    "briefedAt": "2026-12-28T21:48:11.654Z"
+  },
+  {
+    "id": "navaldefenseandships",
+    "heat": 5,
+    "state": "USS Higgins completed a 316-day deployment and logged 75,000 nautical miles across two fleets. USS Pinckney will be the first Arleigh Burke Flight IIA destroyer to receive the SPY-6(V)4 radar. HII laid the keel for the aircraft carrier Doris Miller at Newport News Shipbuilding. China’s Type 076 amphibious assault ship Sichuan marked its second launch anniversary while the carrier Shandong completed its longest deep modernization and returned to sea.",
+    "money": "Funding and Contracts: No new contract values or funding announcements were reported in the provided stories.",
+    "watch": "What's Next: SPY-6(V)4 radar installation on USS Pinckney and continued carrier operations for USS Doris Miller and China’s Shandong are the next milestones to track.",
+    "briefedAt": "2026-12-28T21:48:09.497Z"
+  },
+  {
+    "id": "defensestartupsandfundin",
+    "heat": 5,
+    "state": "Accel led a $5 million seed round into Indian defense startup Unmannd. US venture capital is flowing into Israeli defense tech firms targeting the American military market. Neros Technologies, a U.S. defense startup, claims it produces 1,200 FPV strike drones per week and has 14,000 drones on order, all built without Chinese components.",
+    "money": "Accel led a $5 million seed round into Unmannd. US venture capital is pouring into Israeli defense tech companies. Neros Technologies has 14,000 drones on order.",
+    "watch": "Unmannd's next funding milestones and Neros Technologies' production scale-up will be key indicators.",
+    "briefedAt": "2026-12-28T21:48:10.273Z"
+  },
+  {
+    "id": "pentagonprocurementandco",
+    "heat": 5,
+    "state": "No stories in the provided list address Pentagon procurement or contracts. All items cover unrelated topics such as Cuba, far-right politics, sports, and housing.",
+    "money": "No funding or contract figures are reported.",
+    "watch": "No procurement-related developments are mentioned.",
+    "briefedAt": "2026-12-28T21:48:08.443Z"
+  },
+  {
+    "id": "gapsindefensetech",
+    "heat": 5
+  }
+]

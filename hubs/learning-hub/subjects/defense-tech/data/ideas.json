@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "id": "i-20261228-ai-native-c2-stack-for-contested-airspace",
+    "t": "AI-native C2 stack for contested airspace",
+    "what": "Build a lightweight, containerized command-and-control layer that fuses drone telemetry, SIGINT, and open-source imagery into a single pane for forward units. Package it as a SOCOM-ready micro-service that runs on a laptop or a MIL-STD-1553 bus and offers plug-ins for third-party autonomy modules.",
+    "why": "ideaForge’s 1 M autonomous flights and the USAF CDAO’s new $ contract to Oasys show that the services are moving from bespoke platforms to software-defined orchestration; Japan’s $135 M submarine-launched hypersonic program further signals that every domain needs AI glue to coordinate fast, mixed-asset salvos.",
+    "sectors": [
+      "aiandcommandsoftware",
+      "dronesandautonomy"
+    ],
+    "at": "2026-12-28"
+  },
+  {
+    "id": "i-20261228-edge-autonomy-retrofit-kit-for-legacy-naval-hulls",
+    "t": "Edge autonomy retrofit kit for legacy naval hulls",
+    "what": "Design a bolt-on autonomy suite—LiDAR, phased-array comms, and a rugged Jetson-based flight computer—that turns any patrol boat or UUV into a collaborative node in a larger swarm. Offer a subscription model that bundles over-the-air mission libraries and sovereign-data enclaves.",
+    "why": "Bangladesh’s push for indigenous UAVs and the unexplained UAV that washed ashore in Turkey highlight the proliferation risk of low-cost maritime drones; navies want to upgrade existing hulls rather than buy new ones, and the $5 M Accel seed in Unmannd proves early capital is flowing to precisely this retrofit niche.",
+    "sectors": [
+      "navaldefenseandships",
+      "dronesandautonomy",
+      "defensestartupsandfundin"
+    ],
+    "at": "2026-12-28"
+  },
+  {
+    "id": "i-20261228-regulatory-as-a-service-for-export-controlled-auto",
+    "t": "Regulatory-as-a-Service for export-controlled autonomy software",
+    "what": "Create a DevOps pipeline that automatically tags, encrypts, and logs every line of autonomy code against ITAR/EAR and the forthcoming EU AI Act, then generates the exact artifacts DoD and foreign partners require for co-development. Bundle legal playbooks and a red-team audit dashboard.",
+    "why": "China’s draft AI law plus the CRS report on AI regulation show that compliance, not just capability, is becoming the gating factor for cross-border programs; primes are desperate for a turnkey way to stay on the right side of new rules while still moving fast on hypersonic and counter-UAS code.",
+    "sectors": [
+      "aiandcommandsoftware",
+      "defensestartupsandfundin",
+      "pentagonprocurementandco"
+    ],
+    "at": "2026-12-28"
+  }
+]
