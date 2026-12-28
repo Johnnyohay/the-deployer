@@ -1,26 +1,5 @@
 [
   {
-    "id": "c-pltr-q3",
-    "d": "2026-11-03",
-    "approx": true,
-    "title": "Palantir Q3 2026 earnings",
-    "sectors": [
-      "ai",
-      "capital"
-    ],
-    "why": "Whether US commercial growth keeps outpacing government revenue."
-  },
-  {
-    "id": "c-china-magnets",
-    "d": "2026-11-10",
-    "title": "China's rare-earth magnet export deadline",
-    "sectors": [
-      "minerals",
-      "adversary"
-    ],
-    "why": "Could squeeze drone, motor and munitions supply weeks before the DoD ban."
-  },
-  {
     "id": "c-cr",
     "d": "2026-12-11",
     "title": "Stopgap funding expires: FY27 appropriations or another CR",
@@ -50,6 +29,46 @@
       "mfg"
     ],
     "why": "Suppliers without compliant magnets fall out of programs."
+  },
+  {
+    "id": "c-20270115-middle-east-conflicts-potential-f-35-deals-and-def",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview",
+    "why": "The region is expected to test US commitment to deliver air defense, missiles and drone platforms deals to the Arab Gulf States.",
+    "sectors": [
+      "air",
+      "strike",
+      "cuas",
+      "policy",
+      "global"
+    ],
+    "ref": "u-20261228-middle-east-conflicts-potential-f-35-deals-and-def"
+  },
+  {
+    "id": "c-20270115-from-congressional-investigations-to-a-new-drone-c",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "From congressional investigations to a new drone command: 2027 preview",
+    "why": "The Department of Defense will weigh options for a new homeland base in 2027.",
+    "sectors": [
+      "cuas",
+      "policy"
+    ],
+    "ref": "u-20261228-from-congressional-investigations-to-a-new-drone-c"
+  },
+  {
+    "id": "c-20270115-army-leadership-changes-autonomous-warfare-and-the",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Army leadership changes, autonomous warfare and the XM30: 2027 preview",
+    "why": "Questions remain on who will lead the Army, how the service will operate its new command, and who will win the XM30 competition.",
+    "sectors": [
+      "ground",
+      "policy",
+      "primes"
+    ],
+    "ref": "u-20261228-army-leadership-changes-autonomous-warfare-and-the"
   },
   {
     "id": "c-meridian",

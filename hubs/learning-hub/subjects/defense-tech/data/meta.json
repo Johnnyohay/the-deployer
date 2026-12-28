@@ -7,5 +7,48 @@
   "feedHealth": {
     "checkedAt": "2026-12-28T21:50:12.895Z",
     "flags": []
-  }
+  },
+  "headline": "U.S. F-35 strikes on Cuba’s drone facilities mark the first direct military clash since the Cuban missile crisis, spotlighting the urgent need for low-cost counter-drone and directed-energy weapons.",
+  "forces": [
+    {
+      "t": "Counter-drone & directed-energy surge",
+      "b": "CX2 won a potential $100M Army counter-drone contract amid 76 bids, while South Korea ordered $124M more Cheongwang laser cannons that destroy drones for $1.50 per shot. The Pentagon is offering $300K prizes for interceptors that can kill jet-powered drones.",
+      "s": [
+        "cuas",
+        "strike",
+        "policy"
+      ]
+    },
+    {
+      "t": "Precision strike on Cuba drone site",
+      "b": "Four F-35As dropped 32 small glide bombs on Havana’s weapons facility, destroying what officials called the “mother lode” of Cuba’s uncrewed weapons program. The strike used refueling, ISR and stealth aircraft in a coordinated overnight raid.",
+      "s": [
+        "strike",
+        "air",
+        "adversary"
+      ]
+    },
+    {
+      "t": "Space-based missile warning deals",
+      "b": "Saudi Arabia received U.S. approval for a potential $12B purchase of its own missile-warning satellites, reducing reliance on U.S. assets. China closed 2026 with a record 99 orbital launches, underscoring the accelerating space race.",
+      "s": [
+        "space",
+        "missiledef",
+        "global"
+      ]
+    },
+    {
+      "t": "Hypersonics and cyber expansion",
+      "b": "The Department of War is funding multiple Army, Navy and Air Force hypersonic programs, while its new cyber strategy formally expands private-sector roles in offensive cyber operations under DoD oversight.",
+      "s": [
+        "strike",
+        "cyber",
+        "policy"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-28T21:51:08.391Z",
+  "ideasAt": "2026-12-28T21:51:12.633Z",
+  "glossaryAt": "2026-12-28T21:51:18.397Z",
+  "curatedAt": "2026-12-28T21:51:36.493Z"
 }

@@ -1,0 +1,475 @@
+{
+ "builtAt": "2026-12-28T21:51:28.058Z",
+ "basis": "a6513de6bb85",
+ "goal": "I know the basics. I want to talk about it like an insider, track companies and competitors, spot trends early.",
+ "level": "intermediate",
+ "intro": "This eight-module path moves from the vocabulary and mechanics of defense technology to the live market signals that founders need to spot opportunities. Each module builds directly on the last, ending with the budget, capital and policy moves that decide which programs will receive real money this year.",
+ "modules": [
+  {
+   "id": "core-vocabulary-budget-flow",
+   "title": "Core Vocabulary & Budget Flow",
+   "level": "basics",
+   "goal": "Explain the main contract vehicles, budget stages and program offices that turn requirements into funded programs.",
+   "themes": [
+    "policy"
+   ],
+   "terms": [
+    "NDAA",
+    "appropriations",
+    "continuing resolution",
+    "OTA",
+    "IDIQ"
+   ],
+   "searches": [
+    "FY25 defense appropriations bill",
+    "OTA vs IDIQ examples"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Senate Appropriators Constrain USAF’s Fighter Plans",
+     "date": "2026-11-18",
+     "source": "Air & Space Forces",
+     "url": "https://www.airandspaceforces.com/senate-appropriators-constrain-usaf-fighter-plans/"
+    },
+    {
+     "kind": "story",
+     "title": "Senate Panel Releases $1.1T FY 2027 Defense Spending Bill",
+     "date": "2026-11-17",
+     "source": "ExecutiveGov",
+     "url": "https://www.executivegov.com/articles/senate-1-trillion-fy-2027-defense-appropriations-bill"
+    },
+    {
+     "kind": "story",
+     "title": "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
+     "date": "2026-12-21",
+     "source": "Defense News",
+     "url": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/"
+    },
+    {
+     "kind": "story",
+     "title": "Army Issues Draft Solicitation for $1.6B 3D Mapping Contract",
+     "date": "2026-12-28",
+     "source": "GovConWire",
+     "url": "https://www.govconwire.com/articles/army-geospatial-center-3d-mapping-idiq-draft-solicitation"
+    }
+   ],
+   "lesson": "The NDAA is the yearly law that sets defense policy and spending limits. It does not give money. Appropriations are the separate laws that actually give agencies cash each year.\n\nWhen Congress misses the deadline, it passes a continuing resolution. This keeps the government open at last year’s levels. New programs cannot start under a continuing resolution.\n\nAn IDIQ is a contract with a spending ceiling, for example $500 million. The government can place orders up to that ceiling, but the ceiling itself is not money spent.\n\nAn OTA lets the Pentagon buy prototypes faster by skipping normal procurement rules.\n\nThe Senate’s $1.1 trillion FY 2027 defense bill shows appropriations in action. The stalled defense bill shows how a continuing resolution can delay new starts. The Army’s draft $1.6 billion 3D mapping solicitation is an example of an IDIQ ceiling being opened for competition.",
+   "check": [
+    {
+     "q": "What is the difference between the NDAA and appropriations?",
+     "a": "The NDAA sets policy and spending limits; appropriations actually give the money."
+    },
+    {
+     "q": "Why can new programs not start under a continuing resolution?",
+     "a": "A continuing resolution only funds existing programs at last year’s levels."
+    },
+    {
+     "q": "What does the ceiling number on an IDIQ represent?",
+     "a": "It is the maximum the government may order, not money already spent."
+    }
+   ],
+   "ask": [
+    "Which program offices inside the Army manage 3D mapping IDIQs?",
+    "How long can a continuing resolution last before it blocks new starts?",
+    "What data rights does an OTA typically give the government?"
+   ],
+   "writtenAt": "2026-12-28T21:51:34.078Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "sensing-isr-autonomy-stack",
+   "title": "Sensing, ISR & Autonomy Stack",
+   "level": "core",
+   "goal": "Describe how sensors, data links and autonomy software combine to create an ISR-to-strike kill chain.",
+   "themes": [
+    "sensing",
+    "ai"
+   ],
+   "terms": [
+    "ISR",
+    "C2",
+    "SAR satellite",
+    "MQ"
+   ],
+   "searches": [
+    "DARPA sensor fusion programs",
+    "SDA Proliferated Warfighter Space Architecture"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "DARPA to map out U.S. military’s scattered, multi-tiered supply chain with AI",
+     "date": "2026-12-21",
+     "source": "DefenseScoop",
+     "url": "https://defensescoop.com/2026/12/21/darpa-military-supply-chain-mapping-ai/"
+    },
+    {
+     "kind": "story",
+     "title": "GreyNoise Earns Awardable Status on Tradewinds Marketplace",
+     "date": "2026-12-15",
+     "source": "GovConWire",
+     "url": "https://www.govconwire.com/articles/greynoise-tradewinds-solutions-marketplace-awardable"
+    },
+    {
+     "kind": "story",
+     "title": "Air Force Wants New Portable Air Traffic Control Hub Called TACOS",
+     "date": "2026-12-14",
+     "source": "Air & Space Forces",
+     "url": "https://www.airandspaceforces.com/air-force-air-traffic-command-hub-tacos/"
+    },
+    {
+     "kind": "story",
+     "title": "France starts AI flight tests on modified Mirage 2000Ds",
+     "date": "2026-12-10",
+     "source": "Defence Blog",
+     "url": "https://defence-blog.com/france-starts-ai-flight-tests-on-modified-mirage-2000ds/"
+    }
+   ],
+   "lesson": "Sensors, data links and autonomy software form the ISR-to-strike kill chain.\n\nISR stands for intelligence, surveillance and reconnaissance. It gathers data on an enemy from satellites to drones.\n\nC2 stands for command and control. It is the software and networks commanders use to see the battlefield and direct forces.\n\nA SAR satellite is a satellite that watches the ground. Radar versions can see through clouds and at night.\n\nMQ is a U.S. military naming code that marks an unmanned aircraft designed for multi-role missions.\n\nThe chain starts when a SAR satellite detects a target. It sends the image over a data link to a ground station.\n\nThe ground station feeds the image into C2 software. The software tags the target and assigns it to an MQ aircraft.\n\nThe MQ flies to the target using autonomy software. Autonomy software lets the aircraft adjust its route without constant human input.\n\nWhen the MQ reaches the target, the pilot in the C2 loop gives final approval to strike.\n\nThe same loop can be used for supply-chain tracking. DARPA plans to use AI to map scattered parts flows, turning ISR data into logistics decisions [DefenseScoop].",
+   "check": [
+    {
+     "q": "What does ISR stand for and what does it do?",
+     "a": "ISR stands for intelligence, surveillance and reconnaissance. It gathers data on an enemy from satellites to drones."
+    },
+    {
+     "q": "How does a SAR satellite help the kill chain?",
+     "a": "A SAR satellite detects targets through clouds or at night and sends images to C2 software."
+    },
+    {
+     "q": "What role does autonomy software play on an MQ aircraft?",
+     "a": "Autonomy software lets the MQ adjust its route without constant human input."
+    }
+   ],
+   "ask": [
+    "Which part of the ISR-to-strike chain is still mostly human today?",
+    "How could DARPA’s supply-chain AI project feed back into targeting decisions?",
+    "What new sensor on an MQ would shorten the time from detection to strike?"
+   ],
+   "writtenAt": "2026-12-28T21:51:34.924Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "uncrewed-air-cca",
+   "title": "Uncrewed Air & CCA",
+   "level": "core",
+   "goal": "Explain the CCA concept, its cost targets and how it changes the fighter-to-drone ratio in an air wing.",
+   "themes": [
+    "air",
+    "strike"
+   ],
+   "terms": [
+    "CCA",
+    "UAS",
+    "FPV drone",
+    "loitering munition"
+   ],
+   "searches": [
+    "Collaborative Combat Aircraft increment 1",
+    "Replicator initiative"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "F-15 tasks Anduril CCA drone with missile live fire in program first",
+     "date": "2026-12-14",
+     "source": "DefenseScoop",
+     "url": "https://defensescoop.com/2026/12/14/f-15-tasks-anduril-cca-drone-missile-live-fire-program-first/"
+    },
+    {
+     "kind": "story",
+     "title": "F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program",
+     "date": "2026-12-14",
+     "source": "The War Zone",
+     "url": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program"
+    },
+    {
+     "kind": "story",
+     "title": "Here’s What Collaborative Combat Aircraft Did at Emerald Flag Exercise",
+     "date": "2026-12-14",
+     "source": "Air & Space Forces",
+     "url": "https://www.airandspaceforces.com/heres-what-collaborative-combat-aircraft-did-at-emerald-flag-exercise-and-how-air-force-chief-wilsbach-played-a-part/"
+    },
+    {
+     "kind": "story",
+     "title": "Kratos Secures $200M in Additional Funding for Hypersonic National Security Work",
+     "date": "2026-12-15",
+     "source": "GovConWire",
+     "url": "https://www.govconwire.com/articles/kratos-secures-additional-hypersonic-funding"
+    }
+   ],
+   "lesson": "CCA stands for Collaborative Combat Aircraft. It is a jet-powered drone that flies beside a crewed fighter and handles risky tasks such as scouting or firing first.\n\nUAS means Unmanned Aircraft System. It includes the drone, its ground station, and the data links that connect them.\n\nFPV drone is a First-Person-View drone. A small, low-cost aircraft flown by a pilot watching a live video feed. It is often used as a guided explosive.\n\nA loitering munition is a drone that circles over an area until it spots a target, then dives and explodes.\n\nThe U.S. Air Force wants CCA drones to cost about one-quarter the price of a crewed fighter. This lower cost lets planners change the fighter-to-drone ratio inside an air wing. Instead of one fighter flying alone, a single fighter can now lead several CCAs. The fighter pilot stays safe while the drones take on the most dangerous missions.\n\nIn December 2026 an F-15EX ordered its CCA, called FQ-44, to fire an AIM-120 missile at a live target. This was the first time a CCA performed a weapons launch under fighter control. The same month, the same CCA flew in the Emerald Flag exercise, showing how the new ratio works in practice. [DefenseScoop] [The War Zone] [Air & Space Forces]",
+   "check": [
+    {
+     "q": "What does CCA stand for and what is its main job?",
+     "a": "CCA stands for Collaborative Combat Aircraft. Its main job is to fly beside a crewed fighter and take on risky tasks."
+    },
+    {
+     "q": "How does the target cost of a CCA change the fighter-to-drone ratio?",
+     "a": "A CCA costs about one-quarter of a fighter, so one fighter can now lead several CCAs instead of flying alone."
+    },
+    {
+     "q": "What recent test showed a CCA firing a missile under fighter control?",
+     "a": "In December 2026 an F-15EX ordered its CCA, FQ-44, to fire an AIM-120 at a live target."
+    }
+   ],
+   "ask": [
+    "What other missions could a CCA take on that a fighter pilot would rather avoid?",
+    "How might the lower cost of CCAs affect the total number of air wings the Air Force can afford?",
+    "Which sensors or weapons on a CCA would give the biggest payoff for the added risk?"
+   ],
+   "writtenAt": "2026-12-28T21:51:36.493Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
+  },
+  {
+   "id": "maritime-ground-autonomy",
+   "title": "Maritime & Ground Autonomy",
+   "level": "core",
+   "goal": "Compare the mission sets and acquisition paths for USVs and UGVs and name the first programs moving from prototype to low-rate production.",
+   "themes": [
+    "sea",
+    "ground"
+   ],
+   "terms": [
+    "USV",
+    "UGV"
+   ],
+   "searches": [
+    "Medium USV program of record",
+    "Army robotic combat vehicle RCV-L"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
+     "date": "2026-12-15",
+     "source": "The War Zone",
+     "url": "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims"
+    },
+    {
+     "kind": "story",
+     "title": "Lithuania seeks 936 Patria 6x6s to replace aging M113 carriers",
+     "date": "2026-12-22",
+     "source": "Defence Blog",
+     "url": "https://defence-blog.com/lithuania-seeks-936-patria-6x6s-to-replace-aging-m113-carriers/"
+    },
+    {
+     "kind": "story",
+     "title": "GAO Report on Navy Submarine Construction",
+     "date": "2026-12-22",
+     "source": "USNI News",
+     "url": "https://news.usni.org/2026/12/22/gao-report-on-navy-submarine-construction"
+    },
+    {
+     "kind": "story",
+     "title": "Poland builds new combat vehicles faster than planned",
+     "date": "2026-12-17",
+     "source": "Defence Blog",
+     "url": "https://defence-blog.com/poland-builds-new-combat-vehicles-faster-than-planned/"
+    }
+   ]
+  },
+  {
+   "id": "missile-defense-golden-dome",
+   "title": "Missile Defense & Golden Dome",
+   "level": "deeper",
+   "goal": "Outline the layered missile-defense architecture, its sensor and command gaps, and the new software/sensor openings for non-traditional suppliers.",
+   "themes": [
+    "missiledef"
+   ],
+   "terms": [
+    "Golden Dome",
+    "Patriot"
+   ],
+   "searches": [
+    "Missile Defense Agency FY25 budget request",
+    "Golden Dome architecture diagram"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Appropriators slash Trump’s $17B Golden Dome request in draft bill",
+     "date": "2026-11-19",
+     "source": "Defense One",
+     "url": "https://www.defenseone.com/policy/2026/11/appropriators-slash-trumps-17b-golden-dome-request-draft-bill/417326/"
+    },
+    {
+     "kind": "story",
+     "title": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
+     "date": "2026-12-11",
+     "source": "Defense News",
+     "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/"
+    },
+    {
+     "kind": "story",
+     "title": "Lithuania signs deal for Polish Piorun air defense missiles",
+     "date": "2026-12-04",
+     "source": "Defence Blog",
+     "url": "https://defence-blog.com/lithuania-signs-deal-for-polish-piorun-air-defense-missiles/"
+    },
+    {
+     "kind": "story",
+     "title": "The second Sputnik moment: China’s space interceptor test and the case for Golden Dome",
+     "date": "2026-12-17",
+     "source": "SpaceNews",
+     "url": "https://spacenews.com/the-second-sputnik-moment-chinas-space-interceptor-test-and-the-case-for-golden-dome/"
+    }
+   ]
+  },
+  {
+   "id": "munitions-hypersonics-stockpile-surge",
+   "title": "Munitions, Hypersonics & Stockpile Surge",
+   "level": "deeper",
+   "goal": "Quantify the current shortfalls in 155 mm shells, solid rocket motors and hypersonic glide bodies, and identify which primes and startups are adding production lines.",
+   "themes": [
+    "strike",
+    "mfg"
+   ],
+   "terms": [
+    "hypersonic missile",
+    "solid rocket motor",
+    "ICBM"
+   ],
+   "searches": [
+    "155 mm artillery production ramp",
+    "Raytheon hypersonic motor facility"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building",
+     "date": "2026-11-30",
+     "source": "The War Zone",
+     "url": "https://www.twz.com/air/pentagon-needs-billions-for-munitions-storage-bunkers-for-all-the-new-weapons-its-building"
+    },
+    {
+     "kind": "story",
+     "title": "Argentina to get Israeli ATMOS truck-mounted artillery",
+     "date": "2026-11-28",
+     "source": "Defence Blog",
+     "url": "https://defence-blog.com/argentina-to-get-israeli-atmos-truck-mounted-artillery/"
+    },
+    {
+     "kind": "story",
+     "title": "U.S. Army backs new way to make long-range artillery shell motors",
+     "date": "2026-11-21",
+     "source": "Defence Blog",
+     "url": "https://defence-blog.com/u-s-army-backs-new-way-to-make-long-range-artillery-shell-motors/"
+    },
+    {
+     "kind": "story",
+     "title": "Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test",
+     "date": "2026-12-16",
+     "source": "The War Zone",
+     "url": "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test"
+    }
+   ]
+  },
+  {
+   "id": "counter-uas-directed-energy",
+   "title": "Counter-UAS & Directed Energy",
+   "level": "deeper",
+   "goal": "Compare the cost-exchange ratios of kinetic C-UAS versus high-energy lasers and microwaves and list the first fielded DE systems.",
+   "themes": [
+    "cuas",
+    "ew"
+   ],
+   "terms": [
+    "counter-drone",
+    "directed energy"
+   ],
+   "searches": [
+    "HELWS laser C-UAS deployment",
+    "Army IFPC-HPM program"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "South Korea orders more Cheongwang laser cannons",
+     "date": "2026-12-28",
+     "source": "Defence Blog",
+     "url": "https://defence-blog.com/south-korea-orders-more-cheongwang-laser-cannons/"
+    },
+    {
+     "kind": "story",
+     "title": "DZYNE to Supply Army Counter-UAS Capabilities Under $500M Contract",
+     "date": "2026-12-18",
+     "source": "GovConWire",
+     "url": "https://www.govconwire.com/articles/dzyne-technologies-army-counter-uas-idiq-jiatf-401"
+    },
+    {
+     "kind": "story",
+     "title": "Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment",
+     "date": "2026-12-18",
+     "source": "The War Zone",
+     "url": "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment"
+    },
+    {
+     "kind": "story",
+     "title": "Army to test aerial jammer at Fort Bragg this spring",
+     "date": "2026-12-09",
+     "source": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/army-to-test-aerial-jammer-at-fort-bragg-this-spring/"
+    },
+    {
+     "kind": "video",
+     "title": "SAIC's Reconfigurable Air Defense (RAD) counter-drone turret",
+     "url": "https://www.youtube.com/watch?v=8bFrz11lo94",
+     "source": "The War Zone"
+    }
+   ]
+  },
+  {
+   "id": "capital-policy-this-month-s-signals",
+   "title": "Capital, Policy & This Month’s Signals",
+   "level": "now",
+   "goal": "Track the latest VC rounds, DIU OTAs, FMS cases and policy language that indicate which sub-sectors will receive non-dilutive capital or accelerated production decisions in the next 12 months.",
+   "themes": [
+    "capital",
+    "policy",
+    "global"
+   ],
+   "terms": [
+    "DIU",
+    "FMS",
+    "Office of Strategic Capital",
+    "conditional loan",
+    "Series B"
+   ],
+   "searches": [
+    "DIU OTA awards last 30 days",
+    "Office of Strategic Capital term sheet"
+   ],
+   "readings": [
+    {
+     "kind": "story",
+     "title": "DIU awards Hermeus $921 million for high-speed aircraft work",
+     "date": "2026-12-15",
+     "source": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/diu-awards-hermeus-921-million-for-high-speed-aircraft-work/"
+    },
+    {
+     "kind": "story",
+     "title": "Army Awards L3Harris $6B Radio Contract Modification for Foreign Partners",
+     "date": "2026-12-10",
+     "source": "GovConWire",
+     "url": "https://www.govconwire.com/articles/l3harris-army-6b-radio-contract-modification-foreign-partners"
+    },
+    {
+     "kind": "story",
+     "title": "Air Force, DIU usher MMA competition along with 7 new awards",
+     "date": "2026-12-07",
+     "source": "DefenseScoop",
+     "url": "https://defensescoop.com/2026/12/07/air-force-diu-mma-competition-7-new-awards/"
+    },
+    {
+     "kind": "story",
+     "title": "Russia confirms Ukrainian ballistic missile attack on Moscow",
+     "date": "2026-12-20",
+     "source": "Defence Blog",
+     "url": "https://defence-blog.com/russia-confirms-ukrainian-ballistic-missile-attack-on-moscow/"
+    }
+   ]
+  }
+ ]
+}
