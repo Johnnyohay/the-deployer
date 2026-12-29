@@ -1,38 +1,17 @@
 {
-  "updatedAt": "2026-12-28T21:15:44.607Z",
+  "updatedAt": "2026-12-29T18:25:31.029Z",
   "feeds": {
-    "Deadline": {
-      "url": "https://deadline.com/feed/",
-      "runs": [
-        {
-          "date": "2026-12-28",
-          "fetched": 12,
-          "inWindow": 12,
-          "added": 0,
-          "duplicates": 0,
-          "newest": "2026-12-28"
-        },
-        {
-          "date": "2026-12-27",
-          "fetched": 12,
-          "inWindow": 12,
-          "added": 5,
-          "duplicates": 0,
-          "newest": "2026-12-27"
-        },
-        {
-          "date": "2026-12-23",
-          "fetched": 12,
-          "inWindow": 12,
-          "added": 1,
-          "duplicates": 0,
-          "newest": "2026-12-23"
-        }
-      ]
-    },
     "IndieWire": {
       "url": "https://www.indiewire.com/feed/",
       "runs": [
+        {
+          "date": "2026-12-29",
+          "fetched": 12,
+          "inWindow": 12,
+          "added": 0,
+          "duplicates": 3,
+          "newest": "2026-12-29"
+        },
         {
           "date": "2026-12-28",
           "fetched": 12,
@@ -59,9 +38,54 @@
         }
       ]
     },
+    "Deadline": {
+      "url": "https://deadline.com/feed/",
+      "runs": [
+        {
+          "date": "2026-12-29",
+          "fetched": 12,
+          "inWindow": 12,
+          "added": 3,
+          "duplicates": 0,
+          "newest": "2026-12-29"
+        },
+        {
+          "date": "2026-12-28",
+          "fetched": 12,
+          "inWindow": 12,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-28"
+        },
+        {
+          "date": "2026-12-27",
+          "fetched": 12,
+          "inWindow": 12,
+          "added": 5,
+          "duplicates": 0,
+          "newest": "2026-12-27"
+        },
+        {
+          "date": "2026-12-23",
+          "fetched": 12,
+          "inWindow": 12,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
     "The Wrap": {
       "url": "https://www.thewrap.com/feed/",
       "runs": [
+        {
+          "date": "2026-12-29",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-29"
+        },
         {
           "date": "2026-12-28",
           "fetched": 10,
@@ -92,6 +116,14 @@
       "url": "https://news.google.com/rss/search?q=site%3Ascreendaily.com%20(%22film%20production%22%20OR%20%22box%20office%22%20OR%20Oscars%20OR%20%22Sundance%20Film%20Festival%22%20OR%20Netflix%20OR%20%22visual%20effects%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
         {
+          "date": "2026-12-29",
+          "fetched": 41,
+          "inWindow": 19,
+          "added": 0,
+          "duplicates": 2,
+          "newest": "2026-12-29"
+        },
+        {
           "date": "2026-12-28",
           "fetched": 49,
           "inWindow": 12,
@@ -117,96 +149,17 @@
         }
       ]
     },
-    "Google News: Box Office Trends": {
-      "url": "https://news.google.com/rss/search?q=%22box%20office%22%20OR%20%22movie%20tickets%22%20OR%20%22film%20revenue%22%20OR%20%22ticket%20sales%22%20OR%20%22movie%20ratings%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-28",
-          "fetched": 100,
-          "inWindow": 59,
-          "added": 28,
-          "duplicates": 23,
-          "newest": "2026-12-28"
-        },
-        {
-          "date": "2026-12-27",
-          "fetched": 100,
-          "inWindow": 75,
-          "added": 44,
-          "duplicates": 23,
-          "newest": "2026-12-27"
-        },
-        {
-          "date": "2026-12-23",
-          "fetched": 100,
-          "inWindow": 100,
-          "added": 83,
-          "duplicates": 4,
-          "newest": "2026-12-23"
-        }
-      ]
-    },
-    "Google News: Movie Marketing": {
-      "url": "https://news.google.com/rss/search?q=%22movie%20trailers%22%20OR%20%22film%20marketing%22%20OR%20%22movie%20posters%22%20OR%20%22advertising%20campaigns%22%20OR%20%22promotional%20strategies%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-28",
-          "fetched": 89,
-          "inWindow": 50,
-          "added": 3,
-          "duplicates": 3,
-          "newest": "2026-12-28"
-        },
-        {
-          "date": "2026-12-27",
-          "fetched": 89,
-          "inWindow": 82,
-          "added": 5,
-          "duplicates": 1,
-          "newest": "2026-12-27"
-        },
-        {
-          "date": "2026-12-23",
-          "fetched": 84,
-          "inWindow": 84,
-          "added": 1,
-          "duplicates": 0,
-          "newest": "2026-12-23"
-        }
-      ]
-    },
-    "Box Office Mojo": {
-      "url": "https://news.google.com/rss/search?q=site%3Aboxofficemojo.com%20(%22film%20production%22%20OR%20%22box%20office%22%20OR%20Oscars%20OR%20%22Sundance%20Film%20Festival%22%20OR%20Netflix%20OR%20%22visual%20effects%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-28",
-          "fetched": 100,
-          "inWindow": 61,
-          "added": 0,
-          "duplicates": 2,
-          "newest": "2026-12-27"
-        },
-        {
-          "date": "2026-12-27",
-          "fetched": 100,
-          "inWindow": 95,
-          "added": 6,
-          "duplicates": 0,
-          "newest": "2026-12-27"
-        },
-        {
-          "date": "2026-12-23",
-          "fetched": 100,
-          "inWindow": 100,
-          "added": 4,
-          "duplicates": 0,
-          "newest": "2026-12-22"
-        }
-      ]
-    },
     "Google News: Film Festivals": {
       "url": "https://news.google.com/rss/search?q=%22Sundance%20Film%20Festival%22%20OR%20%22Cannes%20Film%20Festival%22%20OR%20%22Toronto%20Film%20Festival%22%20OR%20%22film%20festivals%22%20OR%20%22movie%20premieres%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-29",
+          "fetched": 51,
+          "inWindow": 28,
+          "added": 11,
+          "duplicates": 6,
+          "newest": "2026-12-29"
+        },
         {
           "date": "2026-12-28",
           "fetched": 60,
@@ -233,68 +186,128 @@
         }
       ]
     },
-    "Google News: Film History": {
-      "url": "https://news.google.com/rss/search?q=%22classic%20movies%22%20OR%20%22old%20films%22%20OR%20%22movie%20history%22%20OR%20%22film%20preservation%22%20OR%20restoration%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+    "Google News: Movie Marketing": {
+      "url": "https://news.google.com/rss/search?q=%22movie%20trailers%22%20OR%20%22film%20marketing%22%20OR%20%22movie%20posters%22%20OR%20%22advertising%20campaigns%22%20OR%20%22promotional%20strategies%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
         {
+          "date": "2026-12-29",
+          "fetched": 95,
+          "inWindow": 60,
+          "added": 2,
+          "duplicates": 4,
+          "newest": "2026-12-29"
+        },
+        {
           "date": "2026-12-28",
-          "fetched": 100,
-          "inWindow": 69,
-          "added": 0,
-          "duplicates": 0,
+          "fetched": 89,
+          "inWindow": 50,
+          "added": 3,
+          "duplicates": 3,
           "newest": "2026-12-28"
         },
         {
           "date": "2026-12-27",
-          "fetched": 100,
-          "inWindow": 92,
-          "added": 0,
-          "duplicates": 0,
+          "fetched": 89,
+          "inWindow": 82,
+          "added": 5,
+          "duplicates": 1,
           "newest": "2026-12-27"
         },
         {
           "date": "2026-12-23",
-          "fetched": 100,
-          "inWindow": 100,
-          "added": 0,
+          "fetched": 84,
+          "inWindow": 84,
+          "added": 1,
           "duplicates": 0,
           "newest": "2026-12-23"
         }
-      ],
-      "flag": "fresh items were dropped by the filter for 3 straight runs"
+      ]
     },
-    "Google News: Special Effects": {
-      "url": "https://news.google.com/rss/search?q=%22visual%20effects%22%20OR%20VFX%20OR%20CGI%20OR%20animation%20OR%20%22special%20effects%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+    "Google News: Movie Production": {
+      "url": "https://news.google.com/rss/search?q=%22film%20production%22%20OR%20%22movie%20studios%22%20OR%20cinematography%20OR%20screenplay%20OR%20filmmaking%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-29",
+          "fetched": 100,
+          "inWindow": 51,
+          "added": 5,
+          "duplicates": 2,
+          "newest": "2026-12-29"
+        },
         {
           "date": "2026-12-28",
           "fetched": 100,
-          "inWindow": 49,
+          "inWindow": 36,
           "added": 2,
-          "duplicates": 2,
+          "duplicates": 0,
           "newest": "2026-12-28"
         },
         {
           "date": "2026-12-27",
           "fetched": 100,
-          "inWindow": 78,
+          "inWindow": 90,
           "added": 1,
-          "duplicates": 2,
+          "duplicates": 8,
           "newest": "2026-12-27"
         },
         {
           "date": "2026-12-23",
           "fetched": 100,
           "inWindow": 100,
-          "added": 1,
-          "duplicates": 1,
+          "added": 15,
+          "duplicates": 3,
           "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Box Office Mojo": {
+      "url": "https://news.google.com/rss/search?q=site%3Aboxofficemojo.com%20(%22film%20production%22%20OR%20%22box%20office%22%20OR%20Oscars%20OR%20%22Sundance%20Film%20Festival%22%20OR%20Netflix%20OR%20%22visual%20effects%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-29",
+          "fetched": 100,
+          "inWindow": 37,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-29"
+        },
+        {
+          "date": "2026-12-28",
+          "fetched": 100,
+          "inWindow": 61,
+          "added": 0,
+          "duplicates": 2,
+          "newest": "2026-12-27"
+        },
+        {
+          "date": "2026-12-27",
+          "fetched": 100,
+          "inWindow": 95,
+          "added": 6,
+          "duplicates": 0,
+          "newest": "2026-12-27"
+        },
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 4,
+          "duplicates": 0,
+          "newest": "2026-12-22"
         }
       ]
     },
     "Google News: Movie Awards": {
       "url": "https://news.google.com/rss/search?q=Oscars%20OR%20%22Golden%20Globes%22%20OR%20BAFTAs%20OR%20%22film%20awards%22%20OR%20%22movie%20nominations%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-29",
+          "fetched": 100,
+          "inWindow": 57,
+          "added": 22,
+          "duplicates": 12,
+          "newest": "2026-12-29"
+        },
         {
           "date": "2026-12-28",
           "fetched": 100,
@@ -321,9 +334,129 @@
         }
       ]
     },
+    "Google News: Box Office Trends": {
+      "url": "https://news.google.com/rss/search?q=%22box%20office%22%20OR%20%22movie%20tickets%22%20OR%20%22film%20revenue%22%20OR%20%22ticket%20sales%22%20OR%20%22movie%20ratings%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-29",
+          "fetched": 100,
+          "inWindow": 63,
+          "added": 16,
+          "duplicates": 34,
+          "newest": "2026-12-29"
+        },
+        {
+          "date": "2026-12-28",
+          "fetched": 100,
+          "inWindow": 59,
+          "added": 28,
+          "duplicates": 23,
+          "newest": "2026-12-28"
+        },
+        {
+          "date": "2026-12-27",
+          "fetched": 100,
+          "inWindow": 75,
+          "added": 44,
+          "duplicates": 23,
+          "newest": "2026-12-27"
+        },
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 83,
+          "duplicates": 4,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
+    "Google News: Film History": {
+      "url": "https://news.google.com/rss/search?q=%22classic%20movies%22%20OR%20%22old%20films%22%20OR%20%22movie%20history%22%20OR%20%22film%20preservation%22%20OR%20restoration%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-29",
+          "fetched": 100,
+          "inWindow": 71,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-29"
+        },
+        {
+          "date": "2026-12-28",
+          "fetched": 100,
+          "inWindow": 69,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-28"
+        },
+        {
+          "date": "2026-12-27",
+          "fetched": 100,
+          "inWindow": 92,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-27"
+        },
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        }
+      ],
+      "flag": "fresh items were dropped by the filter for 4 straight runs"
+    },
+    "Google News: Special Effects": {
+      "url": "https://news.google.com/rss/search?q=%22visual%20effects%22%20OR%20VFX%20OR%20CGI%20OR%20animation%20OR%20%22special%20effects%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-29",
+          "fetched": 100,
+          "inWindow": 51,
+          "added": 0,
+          "duplicates": 4,
+          "newest": "2026-12-29"
+        },
+        {
+          "date": "2026-12-28",
+          "fetched": 100,
+          "inWindow": 49,
+          "added": 2,
+          "duplicates": 2,
+          "newest": "2026-12-28"
+        },
+        {
+          "date": "2026-12-27",
+          "fetched": 100,
+          "inWindow": 78,
+          "added": 1,
+          "duplicates": 2,
+          "newest": "2026-12-27"
+        },
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 100,
+          "added": 1,
+          "duplicates": 1,
+          "newest": "2026-12-23"
+        }
+      ]
+    },
     "Google News: Movie Streaming": {
       "url": "https://news.google.com/rss/search?q=Netflix%20OR%20%22Amazon%20Prime%22%20OR%20Hulu%20OR%20%22movie%20streaming%22%20OR%20%22online%20movies%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-29",
+          "fetched": 100,
+          "inWindow": 33,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-29"
+        },
         {
           "date": "2026-12-28",
           "fetched": 100,
@@ -346,35 +479,6 @@
           "inWindow": 100,
           "added": 3,
           "duplicates": 0,
-          "newest": "2026-12-23"
-        }
-      ]
-    },
-    "Google News: Movie Production": {
-      "url": "https://news.google.com/rss/search?q=%22film%20production%22%20OR%20%22movie%20studios%22%20OR%20cinematography%20OR%20screenplay%20OR%20filmmaking%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-28",
-          "fetched": 100,
-          "inWindow": 36,
-          "added": 2,
-          "duplicates": 0,
-          "newest": "2026-12-28"
-        },
-        {
-          "date": "2026-12-27",
-          "fetched": 100,
-          "inWindow": 90,
-          "added": 1,
-          "duplicates": 8,
-          "newest": "2026-12-27"
-        },
-        {
-          "date": "2026-12-23",
-          "fetched": 100,
-          "inWindow": 100,
-          "added": 15,
-          "duplicates": 3,
           "newest": "2026-12-23"
         }
       ]
