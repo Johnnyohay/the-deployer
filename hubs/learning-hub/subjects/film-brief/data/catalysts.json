@@ -11,6 +11,17 @@
     "ref": "u-20261223-doomsday-dune-3-jumanji-open-world-could-propel-ch"
   },
   {
+    "id": "c-20270106-astra-film-awards",
+    "d": "2027-01-06",
+    "approx": false,
+    "title": "Astra Film Awards",
+    "why": "Brad Bird, Andy Garcia and Marlon Wayans are among the honorees at the Hollywood Creative Alliance’s Astra Film Awards.",
+    "sectors": [
+      "movieawards"
+    ],
+    "ref": "u-20261229-brad-bird-andy-garcia-and-marlon-wayans-among-astr"
+  },
+  {
     "id": "c-20270115-sundance-film-festival-2027",
     "d": "2027-01-15",
     "approx": true,
@@ -53,6 +64,17 @@
       "filmfestivals"
     ],
     "ref": "u-20261228-boulder-flipside-brings-art-to-vacant-spaces-for-u"
+  },
+  {
+    "id": "c-20270115-lionsgate-play-january-2027-premieres",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Lionsgate Play January 2027 premieres",
+    "why": "Lionsgate Play will premiere four new movies on its streaming platform.",
+    "sectors": [
+      "moviestreaming"
+    ],
+    "ref": "u-20261229-lionsgate-play-unveils-january-2027-line-up-featur"
   },
   {
     "id": "c-20270515-62nd-annual-cannes-film-festival",
