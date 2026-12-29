@@ -4,9 +4,10 @@
     "order": 1,
     "name": "AI, software & command and control",
     "heat": 2,
-    "state": "Command-and-control and decision software is the most valuable layer in defense. Palantir's Maven is moving to a DoD-wide program of record, and NATO also uses it. CDAO has raised Scale AI's deal to $500M and given frontier-model contracts (up to $200M each) to Anthropic, OpenAI, Google and xAI for classified use. Delivery tooling for air-gapped networks is also getting funded: Defense Unicorns won up to $350M.",
-    "money": "CDAO enterprise deals; Army Enterprise Agreement ($10B Palantir); a share of DAWG for autonomy software",
-    "watch": "Open-architecture and data-rights rules that could commoditize the layer; agentic AI moving onto IL6/IL7 networks; Palantir Q3 results (early Nov)."
+    "state": "Palantir Maven is now a DoD-wide program of record and NATO uses it; CDAO has raised Scale AI to $500M and awarded frontier-model contracts up to $200M each to Anthropic, OpenAI, Google and xAI for classified work. Lockheed Martin won a $100M F-35 maintenance software modernization deal and a $90M contract as deployment manager for Army Next Generation Command and Control. The Air Force is seeking AI agents to unify air and missile defense data for AOCs and wants to split emergency ops from its larger C2 network.",
+    "money": "Where the money is: CDAO enterprise deals, the $10B Army Enterprise Agreement with Palantir, and the $350M ceiling for Defense Unicorns air-gapped delivery tooling remain the largest pools. New awards include Lockheed’s $100M F-35 and $90M C2 deals, plus Amentum’s $630M NGA Integrated Campus Support contract that includes AI predictive maintenance.",
+    "watch": "What to watch: Palantir Q3 results (early Nov), DARPA’s Altana AI supply-chain mapping, and the Air Force’s AI-agent solicitation for AOC data unification.",
+    "briefedAt": "2026-12-29T18:26:00.686Z"
   },
   {
     "id": "air",
@@ -23,15 +24,16 @@
     "order": 3,
     "name": "Maritime & undersea autonomy",
     "heat": 2,
-    "state": "Cheap autonomous surface vessels and large undersea drones are the Navy's answer to its shipbuilding crisis. Saronic ($9.25B) and Blue Water Autonomy are building their own yards. HavocAI is in Navy MUSV at-sea testing and partnered with Hanwha. Blue Water and Saildrone are suing the Navy over the MUSV rejection. Anduril's Arsenal-2 brings startups into Virginia-class submarine parts.",
-    "money": "MUSV (~$6B production ambition); submarine industrial base money; Taiwan's 1,000-USV plan",
-    "watch": "MUSV litigation; first Blue Water hull launch; Taiwan coastal-denial buys."
+    "state": "Navy leaders say 2027 will be pivotal for integrating unmanned systems with the fleet. EU is funding continental development for corvettes and unmanned surface vessels. Saildrone and six other firms were selected by NOAA to collect ocean data with uncrewed maritime systems.",
+    "money": "AE Industrial launched Pelion Defense with six facilities after acquiring Lake Shore Systems to add Navy shipbuilding capacity. American Rheinmetall and Port Tampa Bay unveiled a frigate shipyard partnership.",
+    "watch": "EU-funded corvette and USV development programs; Pelion Defense's next shipyard acquisitions.",
+    "briefedAt": "2026-12-29T18:25:58.768Z"
   },
   {
     "id": "ground",
     "order": 4,
     "name": "Ground robotics",
-    "heat": 2,
+    "heat": 1,
     "state": "Ukraine runs about 10,000 robot logistics missions a month and plans 25,000 ground robots. The US is slower and still years from large-scale autonomous ground operations, but contracts are flowing: Overland AI ($24.5M with Rangers, $20M autonomous breaching), Forterra and Scout AI, and six vendors in Infantry Last Tactical Mile.",
     "money": "Army Transformation Initiative; small OTAs; ATI/APFIT",
     "watch": "Whether the Army turns prototypes into a program of record by 2028."
@@ -51,9 +53,10 @@
     "order": 6,
     "name": "Missile defense & Golden Dome",
     "heat": 2,
-    "state": "Golden Dome is the decade's biggest new program: $185B official estimate through 2035, $1.2T over 20 years per CBO. Twelve firms are prototyping space-based interceptors for a 2028 demonstration. Anduril and Palantir reportedly lead the command software. Gen. Guetlein warns FY27 funding uncertainty could put it at risk. Lockheed's $35B THAAD multiyear shows the primes still own the interceptors.",
-    "money": "$24.4B from the 2025 reconciliation law plus annual appropriations",
-    "watch": "FY27 appropriations by 11 Dec; formal C2 awards; first SBI tests."
+    "state": "Golden Dome remains the largest new program at $185B through 2035 and $1.2T over 20 years. Twelve firms are still prototyping space-based interceptors for a 2028 demo, with Anduril and Palantir leading command software. Gen. Guetlein’s FY27 funding warning is now reality: the stopgap bill funds the Pentagon only through March 19 and leaves Space Force investments unresolved. Lockheed’s $35B THAAD multiyear and Raytheon’s $1.9B German Patriot deal show primes still dominate interceptors.",
+    "money": "Where the money is: Raytheon won $1.9B for German truck-mounted Patriots and a $2.67B NATO order for GEM-T missiles for Germany, Netherlands, Spain, and Sweden. Raytheon also expanded its Andover plant with $53M to build more LTAMDS. Lockheed is testing the PAC-3 Edge seeker for faster, more maneuverable threats.",
+    "watch": "What to watch: CBO’s space-interceptor cost model faces Pentagon pushback; China’s December space-weapon test is cited as a new justification for Golden Dome; Air Force AI-agent solicitation for unified air-missile defense data.",
+    "briefedAt": "2026-12-29T18:26:00.209Z"
   },
   {
     "id": "strike",
@@ -70,9 +73,10 @@
     "order": 8,
     "name": "Counter-drone & directed energy",
     "heat": 2,
-    "state": "The mirror image of the drone boom, with $14.4B requested for FY27. AeroVironment won the first-ever US production contract for a high-energy laser ($464.8M, LOCUST, under $5 a shot). Epirus's microwave weapon beat a fiber-optic drone and is the only one in DoD's base-defense pilot. Interceptor drones are spreading from Ukraine to Japan and the Gulf. CHAOS ($4.5B) is building the radar.",
-    "money": "FY27 counter-UAS ($14.4B); Replicator 2; base-defense pilot",
-    "watch": "Domestic counter-drone legal authority; interceptor-drone programs of record; Israel Iron Beam fielding."
+    "state": "Aeon fired its Zeus counter-drone missile from a Lyntris uncrewed boat weeks after contract award. South Korea ordered more Cheongwang lasers at ~$1.50 per shot under a $124 million contract. The U.S. Army awarded DZYNE a $500 million IDIQ for Dronebuster systems, D-Fend a $200 million IDIQ for RF cyber-takeover, and L3Harris a $500 million IDIQ for WESCAM sensors. Lockheed delivered a 300 kW Valkyrie laser prototype to the Army and won one of four $1 million post-test contracts. Epirus’s Leonidas HPM defeated 29 drones in Indiana. CX2 won a potential $100 million Army award from 76 bidders. The EU earmarked €1 billion for 2027 railgun, laser, and swarm projects.",
+    "money": "Where the money is: $500 million Army IDIQs to DZYNE and L3Harris, $200 million to D-Fend, and a $124 million South Korean laser order. BAE Systems received a $145 million IDIQ for dual-mode APKWS. Lockheed and three rivals each secured $1 million after Utah laser tests. The EU defense R&D fund will allocate €1 billion in 2027.",
+    "watch": "What to watch: Epirus’s first U.S. base deployment of its swarm-zapping HPM and the Army’s new counter-drone handbook that flags unsolved problems.",
+    "briefedAt": "2026-12-29T18:26:02.865Z"
   },
   {
     "id": "ew",
@@ -106,9 +110,10 @@
     "order": 12,
     "name": "Manufacturing & industrial base",
     "heat": 2,
-    "state": "Factories are now a venture category. Hadrian raised $1.37B at $7.87B, Divergent builds additively, and Firestorm makes drones in hours. Anduril has Arsenal-1 (Fury) and Arsenal-2 ($6.6B submarine yard). Neros targets 1M drones a year by 2028. The Office of Strategic Capital is lending to domestic supply chains.",
-    "money": "OSC loans; Defense Production Act Title III; Navy submarine industrial base funds",
-    "watch": "Factory output against promises; labor; OSC deal flow."
+    "state": "New entrants to the U.S. defense industrial base are rising again after a decade-long drop. L3Harris broke ground on a $1B solid-rocket-motor campus in Virginia; GE Aerospace will spend ~$350M on a new Ohio engine plant; General Atomics is investing $600M to restart MQ-9 Reaper production in San Diego. Kraken Technology Group opened a 65-acre drone-boat factory in Florida; Babcock will build Patria 6×6 vehicles at Devonport dockyard; Spirit Electronics partnered with ForwardEdge ASIC to expand domestic semiconductors.",
+    "money": "Where the money is: L3Harris $1B, GE Aerospace $350M, General Atomics $600M, Kraken $50M, and Italy’s Space Industries €20M ($21.4M) are all new factory spend. Germany’s $4.9B Israeli-missile deal includes a production line; South Korea’s $280M K2 tank and $124M laser-cannon orders add foreign cash to allied factories.",
+    "watch": "What to watch: DARPA’s Altana AI scan of the multi-tier supply chain and the Office of Strategic Capital’s next loan announcements will steer capital toward the next domestic capacity gaps.",
+    "briefedAt": "2026-12-29T18:26:04.648Z"
   },
   {
     "id": "minerals",
@@ -151,7 +156,7 @@
     "id": "capital",
     "order": 17,
     "name": "Capital: VC, M&A & IPOs",
-    "heat": 2,
+    "heat": 1,
     "state": "Record $40.8B of VC in H1 2026 (PitchBook) and $69.5B over the last 12 months. Money is a barbell: mega-rounds and seed rounds, with mid-stage squeezed. 2026 megarounds include Anduril $5B, Helsing, Shield AI $1.5B, Hadrian $1.37B, Saronic $1.75B and Quantum Systems €1B. Exits are reopening: York Space IPO, Ursa Major SPAC, Karman roll-ups.",
     "money": "Growth equity, private credit (Blackstone), bank strategic funds (JPMorgan)",
     "watch": "Anduril S-1; down rounds for gauntlet losers; primes buying startups."
@@ -161,9 +166,10 @@
     "order": 18,
     "name": "Incumbent primes",
     "heat": 2,
-    "state": "The primes are not losing. They post record backlogs (Lockheed $230B, RTX $289B) and raised guidance on missiles and missile defense (PAC-3, THAAD, PrSM). Their strategy is to partner (Lockheed with Q-CTRL, GA in CCA), build CCA variants (Northrop YFQ-48A), and buy companies. Their soft spots are software, speed and cheap mass.",
-    "money": "Multiyear munitions; missile defense; F-35/B-21 sustainment",
-    "watch": "Prime acquisitions of startups; who loses share in CCA Inc 2 and Golden Dome C2."
+    "state": "Lockheed won a $100M Navy IDIQ to keep maturing the F-35 ODIN maintenance system and a $90M Army contract as deployment manager for Next Generation Command and Control. Raytheon booked a $1.9B German order for truck-mounted Patriot fire units and a $692M Egyptian NASAMS deal; COMLOG won a €2.42B ($2.6B) European Patriot interceptor order. L3Harris broke ground on a $1B solid-rocket-motor campus; BAE Systems secured a spot on the $500M DMEA Rapid Assured Access semiconductor vehicle.",
+    "money": "Where the money is: sustainment and modernization of F-35 fleets (Lockheed $100M ODIN), missile-defense recapitalization (Raytheon $1.9B German Patriots, $2.6B European interceptors), and munitions production capacity (L3Harris $1B rocket-motor expansion).",
+    "watch": "What to watch: the Army’s Next Generation C2 deployment contracts and the outcome of the stalled defense bill that could delay multiyear munitions buys.",
+    "briefedAt": "2026-12-29T18:26:00.280Z"
   },
   {
     "id": "global",

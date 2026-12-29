@@ -248,17 +248,17 @@
     },
     {
      "kind": "story",
+     "title": "Navy gears up to advance MUSV integration with rest of the fleet: 2027 preview",
+     "date": "2026-12-29",
+     "source": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/navy-gears-up-to-advance-musv-integration-with-rest-of-the-fleet-2027-preview/"
+    },
+    {
+     "kind": "story",
      "title": "Lithuania seeks 936 Patria 6x6s to replace aging M113 carriers",
      "date": "2026-12-22",
      "source": "Defence Blog",
      "url": "https://defence-blog.com/lithuania-seeks-936-patria-6x6s-to-replace-aging-m113-carriers/"
-    },
-    {
-     "kind": "story",
-     "title": "GAO Report on Navy Submarine Construction",
-     "date": "2026-12-22",
-     "source": "USNI News",
-     "url": "https://news.usni.org/2026/12/22/gao-report-on-navy-submarine-construction"
     },
     {
      "kind": "story",
@@ -267,7 +267,29 @@
      "source": "Defence Blog",
      "url": "https://defence-blog.com/poland-builds-new-combat-vehicles-faster-than-planned/"
     }
-   ]
+   ],
+   "lesson": "USV means uncrewed surface vessel. It is a boat that runs without sailors. UGV means unmanned ground vehicle. It is a robot that drives on land.\n\nUSVs and UGVs share the same goal: move sensors or weapons where crews are at risk. They differ in mission and path to production.\n\nUSV missions focus on sea control. Medium USVs can patrol sea lanes or lay mines. The Navy plans to use them for an Iran blockade by 2026. The first program moving to low-rate production is the Medium USV. Integration tests with crewed ships start in 2027.\n\nUGV missions focus on land mobility and protection. They carry troops, clear mines, or fight. Lithuania will buy 936 Patria 6x6 vehicles to replace old M113 carriers. Poland is already building new combat UGVs ahead of schedule.\n\nAcquisition paths also differ. USVs move through the Navy’s unmanned surface program office. UGVs move through Army or foreign ground programs. Both are shifting from prototypes to small production runs in the next two years.",
+   "check": [
+    {
+     "q": "What does USV stand for and what is its main mission area?",
+     "a": "USV stands for uncrewed surface vessel; its main mission area is sea control tasks such as patrol and mine-laying."
+    },
+    {
+     "q": "Which UGV program is moving fastest from prototype to production and where?",
+     "a": "Poland’s new combat vehicles are already in accelerated production; Lithuania’s 936-vehicle buy is the next large order."
+    },
+    {
+     "q": "What is the first USV program entering low-rate production and when do fleet tests start?",
+     "a": "The Medium USV enters low-rate production; fleet integration tests begin in 2027."
+    }
+   ],
+   "ask": [
+    "Which sea-control mission for USVs has the clearest near-term budget line?",
+    "How do foreign ground-vehicle buys, like Lithuania’s, affect U.S. UGV standards?",
+    "What risk is highest when a USV program moves from prototype to low-rate production?"
+   ],
+   "writtenAt": "2026-12-29T18:26:15.840Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
   },
   {
    "id": "missile-defense-golden-dome",
@@ -314,7 +336,29 @@
      "source": "SpaceNews",
      "url": "https://spacenews.com/the-second-sputnik-moment-chinas-space-interceptor-test-and-the-case-for-golden-dome/"
     }
-   ]
+   ],
+   "lesson": "Golden Dome is the US plan for a nationwide missile-defense shield. It combines sensors and interceptors in space and on the ground.\n\nPatriot is the main US ground-based air and missile defense system. Each PAC-3 interceptor costs several million dollars.\n\nThe architecture is layered. Ground radars and satellites detect launches. Command nodes decide which interceptor to fire. Ground batteries like Patriot then engage.\n\nCurrent gaps exist. Coverage is incomplete over the homeland. Sensors cannot track every low-flying or maneuvering threat. Command links can be jammed.\n\nRecent budget action shows limits. Appropriators cut Trump’s $17B Golden Dome request in the draft bill [Defense One].\n\nAllied spending reveals demand. Germany approved €3 billion for Patriot missiles [Defense News]. Lithuania bought Polish Piorun missiles [Defence Blog].\n\nChina’s space interceptor test adds urgency. The test is called a second Sputnik moment [SpaceNews].\n\nNew openings appear for non-traditional suppliers. Software can fuse data from many sensors faster. Small satellites can fill coverage gaps. Low-cost ground radars can plug holes in existing grids.\n\nFounders can target these gaps. They can build software that links existing radars to new satellites. They can offer cheaper sensors that plug into the same command network.",
+   "check": [
+    {
+     "q": "What is Golden Dome?",
+     "a": "The US plan for a nationwide missile-defense shield using sensors and interceptors in space and on the ground."
+    },
+    {
+     "q": "Name one budget or policy gap shown in the stories.",
+     "a": "Appropriators slashed Trump’s $17B Golden Dome request in the draft bill [Defense One]."
+    },
+    {
+     "q": "What new technical openings exist for non-traditional suppliers?",
+     "a": "Software that fuses data from many sensors, small satellites for coverage gaps, and low-cost ground radars that plug into existing command networks."
+    }
+   ],
+   "ask": [
+    "Which sensor or command gap seems easiest for a small team to address first?",
+    "How might a software-only solution integrate with current Patriot batteries?",
+    "What data rights or export rules would affect selling a new sensor into this architecture?"
+   ],
+   "writtenAt": "2026-12-29T18:26:17.309Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
   },
   {
    "id": "munitions-hypersonics-stockpile-surge",
@@ -363,7 +407,29 @@
      "source": "The War Zone",
      "url": "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test"
     }
-   ]
+   ],
+   "lesson": "The U.S. defense industry faces three linked shortages: 155 mm artillery shells, solid rocket motors, and hypersonic glide bodies.\n\n155 mm shells are the standard round for howitzers. Current U.S. output is far below the 100,000 rounds per month needed for sustained combat. New lines are being added by General Dynamics and BAE Systems, but full capacity will take years.\n\nSolid rocket motors power most missiles. Only three U.S. firms make them at scale: Aerojet Rocketdyne, Northrop Grumman, and L3Harris. The Army is funding a new production method that uses additive manufacturing to speed output. [Defence Blog]\n\nHypersonic glide bodies ride on a rocket then glide at more than five times the speed of sound while maneuvering. Ursa Major, a startup, is flight-testing a $3 million hypersonic missile design that could lower cost and raise volume. [The War Zone]\n\nThe Pentagon also needs new storage bunkers for the weapons it is ordering. [The War Zone] Argentina’s purchase of Israeli ATMOS howitzers shows that allies are turning elsewhere when U.S. supply is slow. [Defence Blog]\n\nFounders should map which primes control motor lines and which startups can insert new manufacturing methods.",
+   "check": [
+    {
+     "q": "Why are solid rocket motors a bottleneck?",
+     "a": "Only three U.S. firms make them at scale, so any delay limits missile output."
+    },
+    {
+     "q": "What is a hypersonic glide body?",
+     "a": "A maneuverable payload that rides a rocket then glides above Mach 5."
+    },
+    {
+     "q": "Which startup is testing a low-cost hypersonic missile?",
+     "a": "Ursa Major."
+    }
+   ],
+   "ask": [
+    "Which primes control existing solid rocket motor lines?",
+    "How long does it take to qualify a new motor production method?",
+    "What export controls affect hypersonic glide body sales?"
+   ],
+   "writtenAt": "2026-12-29T18:26:16.847Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
   },
   {
    "id": "counter-uas-directed-energy",

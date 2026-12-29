@@ -181,7 +181,7 @@
     "hq": "US",
     "status": "NASDAQ: KTOS",
     "edge": "Low-cost jet drones (Valkyrie), target drones, hypersonic test",
-    "latest": "2026-12-15: Kratos Secures $200M in Additional Funding for Hypersonic National Security Work",
+    "latest": "2026-12-29: U.S. Air Force extends production of BQM-167A target drones",
     "src": "https://defensescoop.com/2026/07/30/air-force-cca-drone-program-increment-2-downselect/"
   },
   {
@@ -566,7 +566,7 @@
     "hq": "US",
     "status": "NYSE: LMT · backlog $230B",
     "edge": "PAC-3, THAAD, PrSM, F-35; Navy CCA control system",
-    "latest": "2026-12-19: Singapore’s first F-35B stealth jet rolls out in Texas",
+    "latest": "2026-12-29: Lockheed wins $100M deal to modernize F-35 maintenance software",
     "src": "https://www.govconwire.com/articles/lockheed-martin-q2-2026-earnings-guidance"
   },
   {
@@ -697,7 +697,7 @@
     ],
     "about": "Commercial space launch and satellite services provider with major U.S. military contracts for satellite networks and launch services.",
     "aliases": [],
-    "latest": "2026-12-24: SpaceX cites ‘extraordinary efforts’ to accelerate Pentagon satellite network",
+    "latest": "2026-12-29: SpaceX planning 605-satellite lunar network",
     "addedAt": "2026-12-28T21:51:06.570Z"
   },
   {
@@ -715,5 +715,47 @@
     "aliases": [],
     "latest": "2026-11-14: U.S. Navy switches next Growler jammer batch to extended-range version",
     "addedAt": "2026-12-28T21:51:06.570Z"
+  },
+  {
+    "id": "ae-industrial",
+    "name": "AE Industrial",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "sea",
+      "mfg"
+    ],
+    "about": "Acquired Lake Shore Systems to expand U.S. Navy shipbuilding capacity.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-29T18:26:03.148Z"
+  },
+  {
+    "id": "hii-newport-news-shipbuilding",
+    "name": "HII Newport News Shipbuilding",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "sea",
+      "mfg"
+    ],
+    "about": "Delivered Virginia-class attack submarine Arkansas to the U.S. Navy.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-29T18:26:03.148Z"
+  },
+  {
+    "id": "voyager-space",
+    "name": "Voyager Space",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "space",
+      "mfg"
+    ],
+    "about": "Awarded $160M NASA contract for lunar payload delivery under Moon Base program.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-29T18:26:03.148Z"
   }
 ]

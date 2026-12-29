@@ -71,6 +71,90 @@
     "ref": "u-20261228-army-leadership-changes-autonomous-warfare-and-the"
   },
   {
+    "id": "c-20270115-submit-2027-wash100-nominations",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Submit 2027 Wash100 nominations",
+    "why": "Nominations for the Wash100 award close, recognizing top defense and government contractors.",
+    "sectors": [
+      "capital",
+      "primes"
+    ],
+    "ref": "u-20261229-govcon-veteran-roger-krone-shares-what-the-wash100"
+  },
+  {
+    "id": "c-20270115-neuralsat-first-satellite-launch",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "NeuralSat first satellite launch",
+    "why": "EnduroSat-built spacecraft for European space computing startup is scheduled to launch.",
+    "sectors": [
+      "space"
+    ],
+    "ref": "u-20261229-neuralsat-orders-first-satellite-from-endurosat"
+  },
+  {
+    "id": "c-20270115-european-navies-advance-drone-fleet-integration",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "European navies advance drone fleet integration",
+    "why": "2027 preview outlines hybrid manned-uncrewed naval strategies across European fleets.",
+    "sectors": [
+      "sea",
+      "cuas"
+    ],
+    "ref": "u-20261229-european-navies-expand-drone-fleets-and-autonomous"
+  },
+  {
+    "id": "c-20270115-navy-advances-musv-integration-with-fleet",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Navy advances MUSV integration with fleet",
+    "why": "2027 preview highlights pivotal year for integrating unmanned surface vessels with the fleet.",
+    "sectors": [
+      "sea",
+      "cuas"
+    ],
+    "ref": "u-20261229-navy-gears-up-to-advance-musv-integration-with-res"
+  },
+  {
+    "id": "c-20270115-space-exploration-and-mars-developments-in-2027",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Space exploration and Mars developments in 2027",
+    "why": "SpaceNews Magazine outlines key inflection points for NASA and Mars exploration in 2027.",
+    "sectors": [
+      "space"
+    ],
+    "ref": "u-20261229-things-to-come-space-exploration-and-mars-in-2027"
+  },
+  {
+    "id": "c-20270115-middle-east-defense-deals-and-expos-in-2027",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Middle East defense deals and expos in 2027",
+    "why": "2027 preview covers expected F-35 deals, air defense, missile, and drone platform deliveries to Gulf states.",
+    "sectors": [
+      "air",
+      "strike",
+      "missiledef",
+      "global"
+    ],
+    "ref": "u-20261228-middle-east-conflicts-potential-f-35-deals-and-def"
+  },
+  {
+    "id": "c-20270115-congressional-investigations-and-new-drone-command",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Congressional investigations and new drone command in 2027",
+    "why": "2027 preview includes DoD options for a new homeland base and drone command structure.",
+    "sectors": [
+      "cuas",
+      "policy"
+    ],
+    "ref": "u-20261228-from-congressional-investigations-to-a-new-drone-c"
+  },
+  {
     "id": "c-meridian",
     "d": "2027-01-31",
     "approx": true,
