@@ -1,12 +1,21 @@
 {
   "createdAt": "2026-12-23T18:21:42.077Z",
   "request": "### What do you want to follow and learn about?\n\ngeopolitics\n\n### Who is it for, and what do you want from it?\n\nI am just curious.\n\n### What do you want to be able to do, and where are you starting from?\n\nI'm new to it. I want to understand the basics, talk about it like an insider, spot trends early.\n\n### A name for this subject\n\n_No response_\n\n### Sources you already read or trust\n\nPrefer: news sites, expert analysis and newsletters, youtube explainers. Write it plain and simple.\n\n### YouTube channels you like\n\n_No response_",
-  "collectedAt": "2026-12-28T21:15:44.295Z",
-  "week": "1093 stories since 2026-12-14, led by global governance (149), global conflicts (142), cybersecurity and espionage (136).",
-  "weekAsOf": "2026-12-28",
+  "collectedAt": "2026-12-29T18:25:22.354Z",
+  "week": "1278 stories since 2026-12-15, led by global governance (178), cybersecurity and espionage (167), global conflicts (159).",
+  "weekAsOf": "2026-12-29",
   "feedHealth": {
-    "checkedAt": "2026-12-28T21:15:44.295Z",
-    "flags": []
+    "checkedAt": "2026-12-29T18:25:22.354Z",
+    "flags": [
+      {
+        "name": "The Economist",
+        "flag": "fresh items were dropped by the filter for 3 straight runs"
+      },
+      {
+        "name": "Council on Foreign Relations",
+        "flag": "fresh items were dropped by the filter for 3 straight runs"
+      }
+    ]
   },
   "headline": "US-China tensions over AI chip export restrictions dominate global headlines as Trump warns of a potential large-scale trade war.",
   "forces": [
