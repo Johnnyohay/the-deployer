@@ -33,7 +33,7 @@
     "aliases": [
       "PRC"
     ],
-    "latest": "2026-12-28: China calls for ‘international cooperation’ in new all-encompassing 81-article law — draft guardrails have been in development since 2017"
+    "latest": "2026-12-29: Oman’s Foreign Policy Activism and Sultan Haitham’s Visit to China"
   },
   {
     "id": "russia",
@@ -95,7 +95,7 @@
     ],
     "about": "NATO is the 32-member transatlantic military alliance whose collective-defense clause anchors European security and U.S. global engagement.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-29: Trump’s Imperial Overstretch Could Be the Last Straw for NATO"
   },
   {
     "id": "joe-biden",
@@ -171,7 +171,7 @@
     ],
     "about": "Iran is a regional power whose nuclear program, proxy networks, and oil exports keep it at the center of Middle East sanctions and security debates.",
     "aliases": [],
-    "latest": "2026-12-28: Oil Price Today (December 28): Brent below $90 as Trump focuses on economic pressure on Iran. What are exp"
+    "latest": "2026-12-29: Eisenkot refocuses on Iran’s nuclear program over regime change"
   },
   {
     "id": "north-korea",
@@ -314,7 +314,7 @@
     ],
     "about": "United Nations General Assembly, the main deliberative, policymaking and representative organ of the United Nations",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-28: UN General Assembly condemns US strikes on Cuba by...?",
     "addedAt": "2026-12-27T22:41:52.822Z"
   },
   {
@@ -328,7 +328,7 @@
     ],
     "about": "U.S. Department of Homeland Security, responsible for border security, immigration, and domestic security investigations.",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-29: Homeland Security provides tips on keeping kids safe while gaming online",
     "addedAt": "2026-12-28T21:16:30.470Z"
   },
   {
@@ -342,7 +342,49 @@
     ],
     "about": "Brent crude oil benchmark, central to global energy pricing and sanctions policy.",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-29: Oil Price Today (December 29): Brent above $91 as attacks rise amid no breakthrough on talks. What are exp",
     "addedAt": "2026-12-28T21:16:30.470Z"
+  },
+  {
+    "id": "cuba",
+    "name": "Cuba",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "globalconflicts",
+      "internationalrelations"
+    ],
+    "about": "Country facing US regime change discussions and military action",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-29T18:26:03.555Z"
+  },
+  {
+    "id": "serbia",
+    "name": "Serbia",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "regionalpolitics",
+      "globalgovernance"
+    ],
+    "about": "Country with recent presidential election victory by opposition-backed candidate",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-29T18:26:03.555Z"
+  },
+  {
+    "id": "asean",
+    "name": "ASEAN",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "energyandresourcegeopoli",
+      "regionalpolitics"
+    ],
+    "about": "Regional organization focusing on energy security through subsea power links",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-29T18:26:03.555Z"
   }
 ]

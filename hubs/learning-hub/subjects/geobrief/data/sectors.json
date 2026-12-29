@@ -2,18 +2,18 @@
   {
     "id": "globalconflicts",
     "heat": 5,
-    "state": "US officials continue to weigh military intervention in Cuba; a US warship has been sighted off the coast and the Pentagon has discussed plans. Bipartisan congressional opposition is growing, with lawmakers including Cassidy, Gallego, Kim, Menendez, and Ocasio-Cortez warning against intervention and citing risks of greater suffering. Mexico, Brazil, and China have reiterated their opposition, calling for respect of Cuba’s sovereignty.",
+    "state": "US military strikes on Cuba have occurred; Cuban-Americans celebrated while protests erupted in Britain, Grand Rapids, and San Marino. Argentina’s Milei offered help to “free Cuba,” Colombia’s De La Espriella applauded the action, and France’s Macron condemned it. World leaders remain split; US law still labels its Cuba policy an embargo, not a blockade.",
     "money": "Key Players: US President Donald Trump and Ambassador Mike Waltz retain decision authority; Republican and Democratic members of Congress are pushing back; Mexico’s President Claudia Sheinbaum and Brazil lead diplomatic opposition; China publicly warns against action.",
-    "watch": "Next moves: Trump’s final call on Cuba, any new US weapons claims, and the 48-hour congressional notification rule if intervention is ordered.",
-    "briefedAt": "2026-12-27T22:41:52.138Z"
+    "watch": "Trump’s final call on Cuba, any new US weapons claims, and the 48-hour congressional notification rule if intervention is ordered.",
+    "briefedAt": "2026-12-29T18:25:59.476Z"
   },
   {
     "id": "internationalrelations",
     "heat": 5,
-    "state": "Wang Yi told the EU foreign policy chief that China is Europe’s partner, not a rival. Sergey Lavrov met Egypt’s Badr Abdelatty and Libya’s El-Taher El-Baour. Putin said strengthening CIS cooperation remains Russia’s foreign policy priority. Kazakhstan signed $60 billion in deals tying foreign policy to domestic development.",
-    "money": "Key Players: Wang Yi, Sergey Lavrov, Vladimir Putin, Badr Abdelatty, El-Taher El-Baour, and Kazakhstan’s government.",
-    "watch": "Trends to Watch: Russia’s shadow fleet sabotage attempts and U.S. congressional backing for the East Med as a foreign-policy priority.",
-    "briefedAt": "2026-12-28T21:16:28.171Z"
+    "state": "China outlined its 2027 foreign-policy priorities. Oman’s Sultan Haitham visited China. Canada released a new foreign-policy framework focused on trade and investment. The United States struck a Cuban shipyard; Ghana condemned the action. Iran’s Araghchi called Iraq’s stability a foreign-policy priority.",
+    "money": "Key Players: China’s foreign ministry, Oman’s Sultan Haitham, Canada’s government, U.S. administration, Iran’s Araghchi.",
+    "watch": "Trends to Watch: U.S. follow-up actions after the Cuba strike; Canada’s trade deals under the new policy; China’s 2027 priority implementation.",
+    "briefedAt": "2026-12-29T18:26:02.696Z"
   },
   {
     "id": "economicsanctions",
@@ -34,10 +34,10 @@
   {
     "id": "globalgovernance",
     "heat": 5,
-    "state": "On Dec. 28, 2026, the United States carried out military strikes on Cuba’s Havana port. UN Secretary-General António Guterres, UN human-rights chief, France’s President Macron, Germany, Britain, Norway, Mexico, Russia and China all condemned the strikes as a violation of international law and the UN Charter. Cuban officials and the Cuban Foreign Ministry called the attack a breach of sovereignty.",
-    "money": "Key Players: United States (strikes on Cuba), Cuba (target and complainant), UN Secretary-General António Guterres and UN human-rights chief (condemnations), Russia, China, France, Germany, Britain, Norway and Mexico (public statements against the strikes).",
+    "state": "On Dec. 28, 2026, the United States carried out military strikes on Cuba’s Havana port. UN Secretary-General António Guterres, UN human-rights chief, France’s President Macron, Germany, Britain, Norway, Mexico, Russia, China, Italy, Romania and the Presiding Bishop all condemned the strikes as a violation of international law and the UN Charter. Cuban officials, the Cuban Foreign Ministry and ANAP called the attack a breach of sovereignty; Cuba severed diplomatic ties with the United States. Over 100 U.S.-based international law experts stated the attack is manifestly unlawful.",
+    "money": "Key Players: United States (strikes on Cuba), Cuba (target and severed ties), UN Secretary-General António Guterres and UN human-rights chief (condemnations), Russia, China, France, Germany, Britain, Norway, Mexico, Italy and Romania (public statements against the strikes).",
     "watch": "Trends to Watch: next diplomatic moves by the UN Security Council or General Assembly on the Cuba strikes; possible further U.S. military action or Cuban response.",
-    "briefedAt": "2026-12-28T21:16:29.181Z"
+    "briefedAt": "2026-12-29T18:25:59.527Z"
   },
   {
     "id": "regionalpolitics",
@@ -45,23 +45,23 @@
     "state": "Radomir Saicic, backed by Serbia’s student-led protest movement, has declared victory in the presidential election, ending 14 years of rule by Aleksandar Vucic’s Serbian Progressive Party. The U.S. has struck a drone warehouse in Cuba; President Trump says the strikes serve U.S. national interest and has not ruled out regime change. Turkey condemns the strikes and rejects any regime-change goal.",
     "money": "Key Players: Serbia’s student-led protest movement and its candidate Radomir Saicic; U.S. President Trump; Cuban authorities; U.S. Secretary Marco Rubio; Turkey’s government.",
     "watch": "Next moves include any further U.S. strikes on Cuba and whether Trump escalates toward regime change; Serbia’s new government’s stance on ties with Israel.",
-    "briefedAt": "2026-12-28T21:16:29.168Z"
+    "briefedAt": "2026-12-29T18:26:01.352Z"
   },
   {
     "id": "energyandresourcegeopoli",
     "heat": 5,
-    "state": "China’s oil and gas output hit a record high in 2026, while Brent crude rose 48% for the year before slipping to $90.14 on 24 Dec. Iran’s 2027 budget assumes $85/bbl oil, and Hormuz tanker traffic fell 41%. The EU proposed a new Energy Security Package and South Korea froze its oil-price cap while adding 1 trillion won to refiners.",
-    "money": "Key Players: China (record output), Iran (budget tied to $85 oil), EU Commission (new security package), South Korea (price-cap freeze and 1 trillion won support), Japan (stockpiling deals).",
-    "watch": "Trends to Watch: Brent and WTI forecasts for 2027 range from $77 to $94.90; ASEAN subsea power links and Gulf energy-security shifts could alter trade flows.",
-    "briefedAt": "2026-12-27T22:41:50.294Z"
+    "state": "Brent crude traded above $91 on 29 Dec 2026 after attacks rose with no breakthrough on Iran talks; WTI forecasts range $79.59-$85 and Brent $89.58-$94. China’s oil and gas output set a record in 2026, underpinning energy security. US strikes on Cuba are tied to Gulf Coast energy security, while Hormuz tanker traffic remains down 41%.",
+    "money": "Key Players: China (record oil and gas output), US (strikes on Cuba and economic pressure on Iran), Iran (talks stalled, Hormuz attacks), EU Commission (new Energy Security Package), South Korea (price-cap freeze and 1 trillion won support), India (US energy-security partnership).",
+    "watch": "Trends to Watch: Third global gas crisis possible by 2030; ASEAN subsea power links and Gulf energy-security shifts could alter trade flows.",
+    "briefedAt": "2026-12-29T18:25:59.777Z"
   },
   {
     "id": "cybersecurityandespionag",
     "heat": 5,
-    "state": "Vodafone, the UK's largest mobile network, reported a cyber attack exposing banking details of nearly 25,000 customers. Rogers warned of a data breach affecting internet and TV customers. Get Covered Illinois suffered a data breach and extended enrollment. Korea Customs Service reported a breach impacting 860,000 individuals, with AI use suspected. Mutual of Omaha disclosed a breach affecting more than 23,000 South Carolinians. Nexi confirmed a breach involving payment card details and some CVVs. Swiss railway subsidiary and KLM also reported breaches affecting 31,000 customers and employees' personal information, respectively. Two alleged ShinyHunters members were charged with a ransom plot.",
-    "money": "Vodafone faces exposure of banking details for nearly 25,000 UK customers. Nexi confirmed a breach involving payment card details and CVVs. Rogers warned of a data breach impacting internet and TV customers. Korea Customs Service breach puts 860,000 at risk. Mutual of Omaha disclosed a breach affecting over 23,000 South Carolinians.",
-    "watch": "ShinyHunters ransom plot charges and suspected AI use in the Korea Customs Service breach may signal evolving attack methods and enforcement focus.",
-    "briefedAt": "2026-12-27T22:41:53.371Z"
+    "state": "Vodafone Group (LSE:VOD) confirmed a cyber attack exposed customer data, including bank details for nearly 25,000 UK customers. Nexi reported a breach exposing card details from 42,000 transactions. Rogers disclosed a data breach affecting internet and TV customers, while Korea Customs Service breach impacted 860,000 individuals with suspected AI use.",
+    "money": "Key Players: New York AG Letitia James secured $7M in a healthcare data breach settlement. Yale New Haven Health agreed to pay $7M to settle a multistate investigation over a 2024 breach. New York will receive $1.4 million after a breach affected 595,372 residents.",
+    "watch": "Trends to Watch: Google reported attackers stole code from two Gemini AI models; ShinyHunters members face charges for ransom plots; suspected AI use in Korea Customs Service breach signals evolving attack methods.",
+    "briefedAt": "2026-12-29T18:25:59.355Z"
   },
   {
     "id": "migrationandrefugeecrisi",
