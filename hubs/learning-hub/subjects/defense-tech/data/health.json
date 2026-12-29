@@ -1,17 +1,17 @@
 {
- "checkedAt": "2026-12-28T21:50:12.895Z",
+ "checkedAt": "2026-12-29T18:25:17.756Z",
  "feeds": [
   {
    "name": "Breaking Defense",
    "url": "https://breakingdefense.com/feed/",
    "items": 15,
-   "recent": 15
+   "recent": 7
   },
   {
    "name": "DefenseScoop",
    "url": "https://defensescoop.com/feed/",
    "items": 10,
-   "recent": 9
+   "recent": 2
   },
   {
    "name": "Defense News",
@@ -22,26 +22,26 @@
   {
    "name": "The War Zone",
    "url": "https://www.twz.com/feed",
-   "items": 19,
-   "recent": 15
+   "items": 17,
+   "recent": 3
   },
   {
    "name": "Air & Space Forces",
    "url": "https://www.airandspaceforces.com/feed/",
    "items": 9,
-   "recent": 9
+   "recent": 2
   },
   {
    "name": "USNI News",
    "url": "https://news.usni.org/feed",
    "items": 30,
-   "recent": 15
+   "recent": 4
   },
   {
    "name": "SpaceNews",
    "url": "https://spacenews.com/wp-json/wp/v2/posts?per_page=15&_fields=date,link,title,excerpt",
    "items": 15,
-   "recent": 15
+   "recent": 11
   },
   {
    "name": "GovConWire",
@@ -53,13 +53,13 @@
    "name": "Defense One",
    "url": "https://www.defenseone.com/rss/all/",
    "items": 23,
-   "recent": 12
+   "recent": 6
   },
   {
    "name": "U.S. Department of War",
    "url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=10",
    "items": 10,
-   "recent": 10
+   "recent": 4
   },
   {
    "name": "Defence Blog",

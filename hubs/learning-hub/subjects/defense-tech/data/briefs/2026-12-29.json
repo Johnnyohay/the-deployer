@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-29",
+  "title": "Lockheed wins $100M deal to modernize F-35 maintenance software",
+  "big": "26 new stories. The new stories are led by drones; the top five are about drones, allies, missile defense, budget and policy, space.",
+  "stories": [
+    {
+      "tag": "Drones & air autonomy",
+      "h": "Lockheed wins $100M deal to modernize F-35 maintenance software",
+      "what": "Lockheed Martin has won a contract worth up to $100 million to keep developing the computer network that maintenance crews use to keep F-35 stealth fighters flying, according to a U.S. Department of War contract announcement published Monday.",
+      "you": "Lockheed Martin has $100 million on F-35. A rival has to unseat that incumbent to win the next lot.",
+      "ref": "u-20261229-lockheed-wins-100m-deal-to-modernize-f-35-maintena"
+    },
+    {
+      "tag": "Allies & theaters",
+      "h": "South Korea buys K2 tanks for its Marines in $280M deal",
+      "what": "South Korea's Marine Corps will receive K2 Black Panther tanks for the first time under a contract worth about 372.9 billion won ($280 million), with the vehicles modified so they can be tied down securely aboard ships, manufacturer Hyundai Rotem said on…",
+      "you": "",
+      "ref": "u-20261229-south-korea-buys-k2-tanks-for-its-marines-in-280m-"
+    },
+    {
+      "tag": "Budget, policy & acquisition reform",
+      "h": "Pentagon awards $1.4B contract to support new weapons technology",
+      "what": "The Pentagon has picked six companies to share up to $1.4 billion in engineering and technical work supporting its research and weapons development efforts, including one that had been thrown out of the competition only months earlier.",
+      "you": "",
+      "ref": "u-20261229-pentagon-awards-1-4b-contract-to-support-new-weapo"
+    },
+    {
+      "tag": "Space",
+      "h": "SpaceX planning 605-satellite lunar network",
+      "what": "ATLANTA – SpaceX shared plans with regulators for a constellation called Lunarlink that would provide connectivity on the moon and in cislunar space.",
+      "you": "",
+      "ref": "u-20261229-spacex-planning-605-satellite-lunar-network"
+    },
+    {
+      "tag": "Missile defense & Golden Dome",
+      "h": "China’s space weapon test revives history of U.S. missile defense experiments",
+      "what": "New research revisits a once-controversial Pentagon project that Congress curtailed nearly two decades ago.",
+      "you": "",
+      "ref": "u-20261229-china-s-space-weapon-test-revives-history-of-u-s-m"
+    }
+  ],
+  "watch": {
+    "h": "DoD ban on Chinese, Russian, Iranian and North Korean rare-earth magnets takes effect",
+    "why": "January 1. Suppliers without compliant magnets fall out of programs."
+  },
+  "idea": {
+    "h": "Contract intelligence and capture agent for small vendors",
+    "why": "An LLM agent that watches SAM.gov, DIU, OTA consortia, budget documents and portfolio acquisition executives, matches openings to a product, and drafts responses. Thousands of new vendors are navigating DAWG and the new acquisition rules; turning valuations into orders is the stated test."
+  },
+  "clips": [],
+  "auto": true
+}

@@ -1,5 +1,560 @@
 [
   {
+    "id": "u-20261229-lockheed-wins-100m-deal-to-modernize-f-35-maintena",
+    "d": "2026-12-29",
+    "title": "Lockheed wins $100M deal to modernize F-35 maintenance software",
+    "body": "Lockheed Martin has won a contract worth up to $100 million to keep developing the computer network that maintenance crews use to keep F-35 stealth fighters flying, according to a U.S. Department of War contract announcement published Monday.",
+    "why": "Lockheed Martin has $100 million on F-35. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "air",
+      "primes",
+      "ai"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/lockheed-wins-100m-deal-to-modernize-f-35-maintenance-software/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "Lockheed Martin",
+      "U.S. Department of War"
+    ]
+  },
+  {
+    "id": "u-20261229-lockheed-martin-lands-up-to-100m-navy-deal-for-f-3",
+    "d": "2026-12-29",
+    "title": "Lockheed Martin Lands Up to $100M Navy Deal for F-35 ODIN Upgrades",
+    "body": "Lockheed Martin will keep maturing the F-35's ODIN maintenance information system under a Navy IDIQ contract worth up to $100 million.",
+    "why": "The Navy has $100 million on F-35. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "air",
+      "primes",
+      "sea"
+    ],
+    "type": "",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/lockheed-martin-navy-contract-f35-odin-modernization",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "Lockheed Martin"
+    ]
+  },
+  {
+    "id": "u-20261229-south-korea-buys-k2-tanks-for-its-marines-in-280m-",
+    "d": "2026-12-29",
+    "title": "South Korea buys K2 tanks for its Marines in $280M deal",
+    "body": "South Korea's Marine Corps will receive K2 Black Panther tanks for the first time under a contract worth about 372.9 billion won ($280 million), with the vehicles modified so they can be tied down securely aboard ships, manufacturer Hyundai Rotem said on…",
+    "why": "",
+    "sectors": [
+      "global",
+      "sea",
+      "mfg"
+    ],
+    "type": "",
+    "companies": [
+      "Hyundai Rotem"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/south-korea-buys-k2-tanks-for-its-marines-in-279m-deal/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "Marines",
+      "Marine Corps",
+      "Hyundai Rotem"
+    ]
+  },
+  {
+    "id": "u-20261229-pentagon-awards-1-4b-contract-to-support-new-weapo",
+    "d": "2026-12-29",
+    "title": "Pentagon awards $1.4B contract to support new weapons technology",
+    "body": "The Pentagon has picked six companies to share up to $1.4 billion in engineering and technical work supporting its research and weapons development efforts, including one that had been thrown out of the competition only months earlier.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/pentagon-awards-1-4b-contract-to-support-new-weapons-technology/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261229-u-s-air-force-extends-production-of-bqm-167a-targe",
+    "d": "2026-12-29",
+    "title": "U.S. Air Force extends production of BQM-167A target drones",
+    "body": "The U.S. Air Force has raised the ceiling on a contract with Kratos by $84.6 million, allowing the company to keep building the BQM-167A, a jet-powered drone that serves as a live target when American pilots and engineers test air-to-air missiles.",
+    "why": "The Air Force has $84.6 million on BQM-167A. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "air",
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "Kratos"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-air-force-extends-production-of-bqm-167a-target-drones/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Air Force",
+      "Kratos"
+    ]
+  },
+  {
+    "id": "u-20261229-report-to-congress-on-u-s-north-korea-relations",
+    "d": "2026-12-29",
+    "title": "Report to Congress on U.S.-North Korea Relations",
+    "body": "The following is the Dec. 9, 2026, Congressional Research Service report, U.S.-North Korea Relations.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [
+      "Congressional Research Service"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/29/report-to-congress-on-u-s-north-korea-relations-3",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "Congressional Research Service"
+    ]
+  },
+  {
+    "id": "u-20261229-bangladesh-turns-to-china-for-fighter-jets-to-mode",
+    "d": "2026-12-29",
+    "title": "Bangladesh turns to China for fighter jets to modernize its Air Force",
+    "body": "NEW DELHI — Bangladesh has signed an agreement with China to buy Chengdu Aircraft Corporation's J-10 CE fighter jets, becoming the third country to procure the single-engine multirole aircraft after Pakistan and Uzbekistan.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "Chengdu Aircraft Corporation"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "Air Force",
+      "Chengdu Aircraft Corporation"
+    ]
+  },
+  {
+    "id": "u-20261229-spacex-planning-605-satellite-lunar-network",
+    "d": "2026-12-29",
+    "title": "SpaceX planning 605-satellite lunar network",
+    "body": "ATLANTA – SpaceX shared plans with regulators for a constellation called Lunarlink that would provide connectivity on the moon and in cislunar space.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "SpaceX"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/spacex-planning-605-satellite-lunar-network/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "SpaceX",
+      "ATLANTA"
+    ]
+  },
+  {
+    "id": "u-20261229-neuralsat-orders-first-satellite-from-endurosat",
+    "d": "2026-12-29",
+    "title": "NeuralSat orders first satellite from EnduroSat",
+    "body": "NeuralSat, a European space computing startup, has selected EnduroSat to build its first spacecraft for launch in 2027.",
+    "why": "",
+    "sectors": [
+      "space",
+      "global"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/neuralsat-orders-first-satellite-from-endurosat/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "NeuralSat"
+    ]
+  },
+  {
+    "id": "u-20261229-european-navies-expand-drone-fleets-and-autonomous",
+    "d": "2026-12-29",
+    "title": "European navies expand drone fleets and autonomous units: 2027 preview",
+    "body": "Throughout 2026, many European Navies outlined a hybrid strategy to pair uncrewed assets with traditional manned warships, with naval drones seen as a force multiplier, not a replacement.",
+    "why": "",
+    "sectors": [
+      "air",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261229-trump-says-cuban-drones-had-a-lot-of-bite-experts-",
+    "d": "2026-12-29",
+    "title": "Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.",
+    "body": "Cuba's tattered military lacks the means to mount a retaliatory strike against the United States for the bombing of warehouses in the port of Havana, Cuban President Miguel Diaz-Canel said Monday.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261229-china-s-space-weapon-test-revives-history-of-u-s-m",
+    "d": "2026-12-29",
+    "title": "China’s space weapon test revives history of U.S. missile defense experiments",
+    "body": "New research revisits a once-controversial Pentagon project that Congress curtailed nearly two decades ago.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "strike",
+      "space",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/chinas-space-weapon-test-revives-history-of-u-s-missile-defense-experiments/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "Pentagon",
+      "Congress"
+    ]
+  },
+  {
+    "id": "u-20261229-things-to-come-space-exploration-and-mars-in-2027",
+    "d": "2026-12-29",
+    "title": "Things to come: space exploration and Mars in 2027",
+    "body": "A year ago, we declared in SpaceNews Magazine that NASA was at an inflection point with leadership, funding, vision and priorities called into question.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/things-to-come-space-exploration-and-mars-in-2027/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "SpaceNews Magazine",
+      "NASA"
+    ]
+  },
+  {
+    "id": "u-20261229-govcon-veteran-roger-krone-shares-what-the-wash100",
+    "d": "2026-12-29",
+    "title": "GovCon Veteran Roger Krone Shares What the Wash100 Award Means to Him",
+    "body": "Former Leidos CEO Roger Krone explains why the honor is \"a big deal in the Beltway.\" Submit your 2027 Wash100 nominations by Jan. 8.",
+    "why": "",
+    "sectors": [
+      "primes"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/roger-krone-leidos-wash100-award-2027-nominations",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "Leidos"
+    ]
+  },
+  {
+    "id": "u-20261229-can-trump-bomb-away-cuba-s-drone-ambitions",
+    "d": "2026-12-29",
+    "title": "Can Trump bomb away Cuba’s drone ambitions?",
+    "body": "President Donald Trump sent F-35s to bomb Cuba on Monday over a drone threat his administration has yet to substantiate publicly .",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261229-aeon-says-its-zeus-missile-was-fired-from-an-uncre",
+    "d": "2026-12-29",
+    "title": "Aeon says its Zeus missile was fired from an uncrewed boat",
+    "body": "U.S. missile maker Aeon has fitted counter-drone missiles to an uncrewed boat built by Lyntris, taking the project from contract to firing in just weeks under a U.S. Department of War contract, the company said on Monday.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "cuas"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/aeon-says-its-zeus-missile-was-fired-from-an-uncrewed-boat/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "Aeon",
+      "Lyntris",
+      "Department of War"
+    ]
+  },
+  {
+    "id": "u-20261229-u-s-space-force-advances-peregrine-research-progra",
+    "d": "2026-12-29",
+    "title": "U.S. Space Force advances PEREGRINE research program",
+    "body": "The U.S. Space Force is asking companies to build a prototype of the ground software that would help turn data from its future missile-tracking satellites into warnings for American forces. The project is called PEREGRINE Sentry, and companies have until Jan.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-space-force-advances-peregrine-research-program/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Space Force"
+    ]
+  },
+  {
+    "id": "u-20261229-bangladesh-buys-six-turkish-t129-atak-attack-helic",
+    "d": "2026-12-29",
+    "title": "Bangladesh buys six Turkish T129 ATAK attack helicopters",
+    "body": "Bangladesh has signed a contract to buy six T129 ATAK attack helicopters from Türkiye, giving its air force the first aircraft of this kind in its history.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "Conflict & allies",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/bangladesh-buys-six-turkish-t129-atak-attack-helicopters/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261229-navy-gears-up-to-advance-musv-integration-with-res",
+    "d": "2026-12-29",
+    "title": "Navy gears up to advance MUSV integration with rest of the fleet: 2027 preview",
+    "body": "Navy leaders are predicting that 2027 will prove pivotal in integrating unmanned systems with the rest of the fleet.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/navy-gears-up-to-advance-musv-integration-with-rest-of-the-fleet-2027-preview/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "Navy"
+    ]
+  },
+  {
+    "id": "u-20261229-army-issues-solicitation-for-drone-killing-m-shora",
+    "d": "2026-12-29",
+    "title": "Army issues solicitation for drone-killing M-SHORAD Increment 4 capability",
+    "body": "The Army has issued a solicitation for its Maneuver-Short Range Air Defense Increment 4 program that seeks technologies that can shoot down enemy drones and other aircraft.",
+    "why": "",
+    "sectors": [
+      "air",
+      "missiledef",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/29/army-solicitation-mshorad-increment-4-air-defense-system/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261229-the-south-china-sea-cauldron-threatens-to-boil-ove",
+    "d": "2026-12-29",
+    "title": "The South China Sea cauldron threatens to boil over",
+    "body": "Amid a fragile U.S.-China détente orchestrated by an unprecedented four presidential meetings during 2026, dangerous fractures in this relationship remain, extending well beyond the trade in microchips.",
+    "why": "",
+    "sectors": [
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261229-experts-divided-on-risk-of-escalation-following-u-",
+    "d": "2026-12-29",
+    "title": "Experts Divided on Risk of Escalation Following U.S. Cuba Strike",
+    "body": "Following the U.S. bombing of a Cuban naval base early Monday morning, what happens next largely depends on whether Havana retaliates.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/experts-divided-on-risk-of-escalation-following-u-s-cuba-strike/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261229-top-2026-usni-news-stories",
+    "d": "2026-12-29",
+    "title": "Top 2026 USNI News Stories",
+    "body": "From the South China Sea to the Caribbean, from the U.S. offensive against Iran to North Korea's naval advancements, from confirmation hearings to command reliefs – USNI News published more than 900 stories in 2026.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/29/top-2026-usni-news-stories",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "USNI News"
+    ]
+  },
+  {
+    "id": "u-20261229-russia-gets-new-su-35s-jets-but-keeps-the-number-s",
+    "d": "2026-12-29",
+    "title": "Russia gets new Su-35S jets but keeps the number secret",
+    "body": "Russia has received its fourth and final batch of new Su-35S fighter jets this year, state defense company Rostec said Tuesday, closing out 2026 with fewer announced deliveries than the year before.",
+    "why": "",
+    "sectors": [
+      "adversary",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/russia-gets-new-su-35s-jets-but-keeps-the-number-secret/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261228-trump-precision-strike-successful-against-cuban-dr",
     "d": "2026-12-28",
     "title": "Trump: Precision Strike 'Successful' Against Cuban Drone Threat",
@@ -786,6 +1341,49 @@
     },
     "addedAt": "2026-12-28T21:50:12.895Z",
     "auto": true
+  },
+  {
+    "id": "u-20261228-were-cuba-s-drones-really-a-threat",
+    "d": "2026-12-28",
+    "title": "Were Cuba’s Drones Really A Threat?",
+    "body": "U.S. President Donald Trump and other senior American officials have now briefed the public on the strikes on Cuba earlier this morning.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261228-usni-news-fleet-and-marine-tracker-dec-28-2026",
+    "d": "2026-12-28",
+    "title": "USNI News Fleet and Marine Tracker: Dec. 28, 2026",
+    "body": "These are the approximate positions of the U.S. Navy's deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 28, 2026, based on Navy and public data.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026",
+      "q": "news"
+    },
+    "addedAt": "2026-12-29T18:25:17.756Z",
+    "auto": true,
+    "orgs": [
+      "USNI News",
+      "Navy"
+    ]
   },
   {
     "id": "u-20261227-rocket-lab-wraps-up-2026-with-electron-launch-for-",
