@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-30",
+  "title": "European Commission awards $26.7 million contract for quantum communications satellite",
+  "big": "32 new stories. The new stories are led by drones; the top five are about ground robots, budget and policy, the primes, sensors, space.",
+  "stories": [
+    {
+      "tag": "Space",
+      "h": "European Commission awards $26.7 million contract for quantum communications satellite",
+      "what": "JOHANNESBURG — The European Commission has awarded a 25 million euro ($26.7 million) contract for the development, launch and operation of a quantum communications demonstrator as part of the European Union's IRIS² secure connectivity program.",
+      "you": "",
+      "ref": "u-20261229-european-commission-awards-26-7-million-contract-f"
+    },
+    {
+      "tag": "Sensing, ISR & quantum",
+      "h": "Navy Issues RFP for $20.8B SPY-6 Radar Production IDIQ MAC",
+      "what": "Proposals are due Feb. 12. The Navy will not evaluate costs in deciding who receives a contract.",
+      "you": "The Navy has $20.8B on SPY-6. A rival has to unseat that incumbent to win the next lot.",
+      "ref": "u-20261230-navy-issues-rfp-for-20-8b-spy-6-radar-production-i"
+    },
+    {
+      "tag": "Incumbent primes",
+      "h": "Northrop Grumman’s E-2D Advanced Hawkeye Program: 2026 Navy Contracts, Block II Upgrades Global Demand",
+      "what": "Northrop Grumman won a U.S. Navy contract worth up to $1.196 billion in July 2026 to build three E-2D Advanced Hawkeye Block II aircraft. The award covers production, delivery and associated support, with work expected to be completed in December 2031.",
+      "you": "The Navy has $1.196B on E-2D. A rival has to unseat that incumbent to win the next lot.",
+      "ref": "u-20261229-northrop-grumman-s-e-2d-advanced-hawkeye-program-2"
+    },
+    {
+      "tag": "Budget, policy & acquisition reform",
+      "h": "Japanese Cabinet Approves Record $82 Billion Defense Budget Proposal",
+      "what": "Japan's Cabinet approved a record 13.39 trillion yen ($82.2 billion) defense budget proposal for Fiscal Year 2027, which in Japan runs from Apr. 1 to Mar. 31, on Friday.",
+      "you": "",
+      "ref": "u-20261229-japanese-cabinet-approves-record-82-billion-defens"
+    },
+    {
+      "tag": "Ground robotics",
+      "h": "This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army (Updated)",
+      "what": "The U.S. Army has received a new early prototype M1E3 main battle tank, which is the first to come directly from prime contractor General Dynamics Land Systems (GDLS).",
+      "you": "",
+      "ref": "u-20261230-this-is-the-new-m1e3-abrams-next-gen-tank-prototyp"
+    }
+  ],
+  "watch": {
+    "h": "DoD ban on Chinese, Russian, Iranian and North Korean rare-earth magnets takes effect",
+    "why": "January 1. Suppliers without compliant magnets fall out of programs."
+  },
+  "idea": {
+    "h": "Rare-earth-free drone motors",
+    "why": "Motors using ferrite or reluctance designs, or recycled magnets, for small drones and actuators. China controls heavy rare earths. A compliant motor is a chokepoint product every drone maker needs."
+  },
+  "clips": [],
+  "auto": true
+}

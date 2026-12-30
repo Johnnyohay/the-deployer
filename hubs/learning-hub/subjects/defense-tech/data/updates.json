@@ -1,5 +1,521 @@
 [
   {
+    "id": "u-20261230-navy-issues-rfp-for-20-8b-spy-6-radar-production-i",
+    "d": "2026-12-30",
+    "title": "Navy Issues RFP for $20.8B SPY-6 Radar Production IDIQ MAC",
+    "body": "Proposals are due Feb. 12. The Navy will not evaluate costs in deciding who receives a contract.",
+    "why": "The Navy has $20.8B on SPY-6. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "sensing",
+      "sea"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/navy-spy-6-radar-production-idiq-mac-solicitation",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Navy"
+    ]
+  },
+  {
+    "id": "u-20261230-this-is-the-new-m1e3-abrams-next-gen-tank-prototyp",
+    "d": "2026-12-30",
+    "title": "This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army (Updated)",
+    "body": "The U.S. Army has received a new early prototype M1E3 main battle tank, which is the first to come directly from prime contractor General Dynamics Land Systems (GDLS).",
+    "why": "",
+    "sectors": [
+      "ground",
+      "policy",
+      "primes"
+    ],
+    "type": "Tech milestone",
+    "companies": [
+      "General Dynamics Land Systems"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Army",
+      "General Dynamics Land Systems",
+      "GDLS"
+    ]
+  },
+  {
+    "id": "u-20261230-europe-s-2026-defense-winners-include-bae-saab-ice",
+    "d": "2026-12-30",
+    "title": "Europe’s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses",
+    "body": "PARIS — As Europe continued to spend record amounts on rearmament in 2026, the continent's defense industry benefited, led by major primes such as the United Kingdom's BAE Systems, Italy's Leonardo and Sweden's Saab, and relative newcomers including Finland's…",
+    "why": "",
+    "sectors": [
+      "global",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "BAE Systems"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Saab",
+      "ICEYE",
+      "FCAS",
+      "BAE Systems",
+      "Leonardo"
+    ]
+  },
+  {
+    "id": "u-20261230-general-dynamics-delivers-its-first-m1e3-abrams-to",
+    "d": "2026-12-30",
+    "title": "General Dynamics delivers its first M1E3 Abrams to U.S. Army",
+    "body": "The U.S. Army has accepted the first M1E3 Abrams prototype delivered by General Dynamics Land Systems, receiving an early version of its next main battle tank about a year before the full prototype vehicles are due.",
+    "why": "",
+    "sectors": [
+      "ground",
+      "primes",
+      "policy"
+    ],
+    "type": "",
+    "companies": [
+      "General Dynamics Land Systems"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/general-dynamics-delivers-its-first-m1e3-abrams-to-u-s-army/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Army",
+      "General Dynamics Land Systems"
+    ]
+  },
+  {
+    "id": "u-20261230-china-s-military-muscle-japan-s-currency-crunch-an",
+    "d": "2026-12-30",
+    "title": "China’s military muscle, Japan’s currency crunch and Russia’s Asian outreach: 2027 preview",
+    "body": "Next year we could see China announce its fourth aircraft carrier, while Russia is likely to continue to seek to influence regional affairs.",
+    "why": "",
+    "sectors": [
+      "global",
+      "sea",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/chinas-military-muscle-japans-currency-crunch-and-russias-asian-outreach-2027-preview/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261230-turkey-says-russian-s-400s-have-left-the-country-p",
+    "d": "2026-12-30",
+    "title": "Turkey says Russian S-400s have left the country, paving the way for F-35?",
+    "body": "US President Donald Trump previously told reporters that Ankara had agreed to do what is necessary to get [the F-35], which is the S-400.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261230-a-critical-year-for-air-force-pilot-training-2027-",
+    "d": "2026-12-30",
+    "title": "A critical year for Air Force pilot training: 2027 preview",
+    "body": "After a years-long pilot shortage, 2027 will show whether officials can keep up a pace for graduating new pilots, and whether a new training jet those airmen need will be ready.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/a-critical-year-for-air-force-pilot-training-2027-preview/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261230-turkey-confirms-departure-of-russian-air-defense-s",
+    "d": "2026-12-30",
+    "title": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
+    "body": "ISTANBUL — The Turkish Ministry of National Defence (MND) announced on Wednesday that the S-400 long-range air defense system acquired from Russia had departed from Turkey, with a notification to that end sent to U.S. Defense Secretary Pete Hegseth.",
+    "why": "",
+    "sectors": [
+      "air",
+      "missiledef",
+      "policy",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "of National Defence",
+      "MND"
+    ]
+  },
+  {
+    "id": "u-20261230-pentagon-details-china-s-advances-in-orbital-maneu",
+    "d": "2026-12-30",
+    "title": "Pentagon details China’s advances in orbital maneuvering and space networks",
+    "body": "Annual assessment confirms a successful satellite refueling operation that U.S. officials had previously described in less definitive terms.",
+    "why": "",
+    "sectors": [
+      "space",
+      "adversary",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/pentagon-details-chinas-advances-in-orbital-maneuvering-and-military-space-networks/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261230-the-next-space-race-is-to-keep-satellites-working-",
+    "d": "2026-12-30",
+    "title": "The next space race is to keep satellites working as ‘immortal’ spacecraft",
+    "body": "In December 2027, the Space Force plans to demonstrate a refueling spacecraft and an orbital tug as part of its USSF-23 mission set.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/the-next-space-race-is-to-keep-satellites-working-as-immortal-spacecraft/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261230-the-2026-executive-orders-that-reshaped-government",
+    "d": "2026-12-30",
+    "title": "The 2026 Executive Orders That Reshaped Government Contracting",
+    "body": "From fixed-price defaults to critical minerals and AI, here are the 2026 executive orders with the biggest impact on contractors.",
+    "why": "",
+    "sectors": [
+      "minerals",
+      "ai"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/2026-executive-orders-government-contracting",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Contracting"
+    ]
+  },
+  {
+    "id": "u-20261230-white-house-issues-national-space-security-strateg",
+    "d": "2026-12-30",
+    "title": "White House Issues National Space Security Strategy",
+    "body": "The White House space security strategy has eight lines of effort and calls for more launch sites and an AI-enabled military network.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/national-space-security-strategy-white-house-cislunar",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261230-the-2026-department-of-war-cyber-strategy-integrat",
+    "d": "2026-12-30",
+    "title": "The 2026 Department of War Cyber Strategy: Integrating Cyber as Decisive National Power in the Superintelligence Quantum Era",
+    "body": "Brooks Consulting President Chuck Brooks, a GovCon Expert, examines the Department of War's 2026 Cyber Strategy and its AI focus.",
+    "why": "",
+    "sectors": [
+      "cyber",
+      "ai",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/chuck-brooks-govcon-expert-dow-2026-cyber-strategy-ai-quantum-cybercom-resilience",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Brooks",
+      "Department of War"
+    ]
+  },
+  {
+    "id": "u-20261230-how-govcon-companies-are-expanding-ai-capabilities",
+    "d": "2026-12-30",
+    "title": "How GovCon Companies Are Expanding AI Capabilities Through Mergers and Acquisitions",
+    "body": "Explore how GovCon companies are expanding AI, data analytics and defense technology capabilities through mergers and acquisitions.",
+    "why": "",
+    "sectors": [
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/ai-mergers-acquisitions-government-contracting",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261230-t-7a-red-hawk-links-simulators-jets-with-shared-so",
+    "d": "2026-12-30",
+    "title": "T-7A Red Hawk Links Simulators, Jets With Shared Software",
+    "body": "At Joint Base San Antonio, the Air Force is testing a system that runs the same flight software in the T-7A Red Hawk and its ground simulators, allowing pilots on the ground and in the air to train together in real time.",
+    "why": "",
+    "sectors": [
+      "air",
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4687460/t-7a-red-hawk-links-simulators-jets-with-shared-software/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Red",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261230-inside-the-navy-s-new-expeditionary-forces-command",
+    "d": "2026-12-30",
+    "title": "Inside the Navy’s New Expeditionary Forces Command",
+    "body": "Inside the Navy's New Expeditionary Forces Command.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/30/inside-the-navys-new-expeditionary-forces-command",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Navy",
+      "New Expeditionary Forces Command"
+    ]
+  },
+  {
+    "id": "u-20261230-pentagon-annual-report-on-chinese-military-and-sec",
+    "d": "2026-12-30",
+    "title": "Pentagon Annual Report on Chinese Military and Security Developments",
+    "body": "The following is the Dec. 29, 2026, Report to Congress on Military and Security Developments Involving the People's Republic of China 2026.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/30/pentagon-annual-report-on-chinese-military-and-security-developments-3",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Pentagon",
+      "Chinese Military",
+      "Security Developments",
+      "Congress",
+      "and Security"
+    ]
+  },
+  {
+    "id": "u-20261230-spacewalking-astronauts-complete-iss-pump-replacem",
+    "d": "2026-12-30",
+    "title": "Spacewalking astronauts complete ISS pump replacement",
+    "body": "Astronauts performed three spacewalks in six days to replace a pump on the International Space Station, restoring the station's coolant loops to full operation.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/spacewalking-astronauts-complete-iss-pump-replacement/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261230-new-chinese-launch-startups-pursue-spaceplanes-ful",
+    "d": "2026-12-30",
+    "title": "New Chinese launch startups pursue spaceplanes, full reuse and advanced engines",
+    "body": "HELSINKI — A new crop of launch startups has emerged in China, with plans spanning spaceplanes, fully reusable rockets and advanced engines in an increasingly crowded market.",
+    "why": "",
+    "sectors": [
+      "adversary",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/new-chinese-launch-startups-pursue-spaceplanes-full-reuse-and-advanced-engines/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261230-2026-in-review-marine-corps",
+    "d": "2026-12-30",
+    "title": "2026 in review: Marine Corps",
+    "body": "Here are some of the most compelling Marine Corps stories of the past year. Find the rest of our 2026 in review lists here: Policy | Business | Tech | Army | Navy | Air Force | Space Force | Defense Systems | Ideas | Threats.",
+    "why": "",
+    "sectors": [
+      "space",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/policy/2026/12/2026-review-marine-corps/417994/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Marine Corps",
+      "Army",
+      "Navy",
+      "Air Force",
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261230-new-c-130j-super-hercules-planes-to-get-crashworth",
+    "d": "2026-12-30",
+    "title": "New C-130J Super Hercules planes to get crashworthy crew seats",
+    "body": "The U.S. Air Force plans to buy 86 kits to fit crash-resistant loadmaster seats in C-130J Super Hercules transport aircraft, with a request for proposals expected on January 1, according to documents posted Tuesday on the federal government's contracting…",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/new-c-130j-super-hercules-planes-to-get-crashworthy-crew-seats/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Air Force"
+    ]
+  },
+  {
+    "id": "u-20261230-two-taiwanese-f-16s-collide-and-catch-fire-in-ariz",
+    "d": "2026-12-30",
+    "title": "Two Taiwanese F-16s collide and catch fire in Arizona",
+    "body": "Two Taiwanese F-16 fighter jets collided and caught fire on the ground in Arizona on Tuesday after one ran into the tail of the other while they were taxiing for a training flight, according to U.S. and Taiwanese officials. The pilots got out safely.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/two-taiwanese-f-16s-collide-and-catch-fire-in-arizona/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261229-lockheed-wins-100m-deal-to-modernize-f-35-maintena",
     "d": "2026-12-29",
     "title": "Lockheed wins $100M deal to modernize F-35 maintenance software",
@@ -553,6 +1069,250 @@
     "addedAt": "2026-12-29T18:25:17.756Z",
     "auto": true,
     "orgs": []
+  },
+  {
+    "id": "u-20261229-european-commission-awards-26-7-million-contract-f",
+    "d": "2026-12-29",
+    "title": "European Commission awards $26.7 million contract for quantum communications satellite",
+    "body": "JOHANNESBURG — The European Commission has awarded a 25 million euro ($26.7 million) contract for the development, launch and operation of a quantum communications demonstrator as part of the European Union's IRIS² secure connectivity program.",
+    "why": "",
+    "sectors": [
+      "space",
+      "global"
+    ],
+    "type": "Contract",
+    "companies": [
+      "European Commission",
+      "European Union"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/european-commission-awards-26-7-million-contract-for-quantum-communications-satellite/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "European Commission",
+      "European Union"
+    ]
+  },
+  {
+    "id": "u-20261229-northrop-grumman-s-e-2d-advanced-hawkeye-program-2",
+    "d": "2026-12-29",
+    "title": "Northrop Grumman’s E-2D Advanced Hawkeye Program: 2026 Navy Contracts, Block II Upgrades Global Demand",
+    "body": "Northrop Grumman won a U.S. Navy contract worth up to $1.196 billion in July 2026 to build three E-2D Advanced Hawkeye Block II aircraft. The award covers production, delivery and associated support, with work expected to be completed in December 2031.",
+    "why": "The Navy has $1.196B on E-2D. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "primes",
+      "sea"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Northrop Grumman"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/northrop-secures-1-5b-navy-contract-modification-for-e-2d-advanced-hawkeye-aircraft",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Northrop Grumman",
+      "U.S. Navy"
+    ]
+  },
+  {
+    "id": "u-20261229-japanese-cabinet-approves-record-82-billion-defens",
+    "d": "2026-12-29",
+    "title": "Japanese Cabinet Approves Record $82 Billion Defense Budget Proposal",
+    "body": "Japan's Cabinet approved a record 13.39 trillion yen ($82.2 billion) defense budget proposal for Fiscal Year 2027, which in Japan runs from Apr. 1 to Mar. 31, on Friday.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "global"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Cabinet"
+    ]
+  },
+  {
+    "id": "u-20261229-when-the-army-s-next-generation-c2-will-go-big-202",
+    "d": "2026-12-29",
+    "title": "When the Army’s Next Generation C2 will go big: 2027 preview",
+    "body": "The Army will be looking to baseline more units as it begins to scale NGC2 across I Corps.",
+    "why": "",
+    "sectors": [
+      "ai",
+      "policy"
+    ],
+    "type": "",
+    "companies": [
+      "I Corps"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Army",
+      "I Corps"
+    ]
+  },
+  {
+    "id": "u-20261229-anduril-s-fury-fighter-drone-spotted-flying-with-u",
+    "d": "2026-12-29",
+    "title": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
+    "body": "For months, YFQ-44A Fury Collaborative Combat Aircraft (CCA) have been flying sorties carrying AIM-120 Advanced Medium Range Air-to-Air Missiles (AMRAAM).",
+    "why": "",
+    "sectors": [
+      "air",
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "Anduril"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "CCA"
+    ]
+  },
+  {
+    "id": "u-20261229-space-forge-claims-partial-victory-with-stuck-heat",
+    "d": "2026-12-29",
+    "title": "Space Forge claims partial victory with stuck heat shield, plans second demo",
+    "body": "ATLANTA – Space Forge, a startup planning to manufacture semiconductors in space, has begun opening the heat shield on a demonstration satellite after a redundant system failed to detach.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Space Forge"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/space-forge-claims-partial-victory-with-stuck-heat-shield-plans-second-demo/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Space Forge",
+      "ATLANTA"
+    ]
+  },
+  {
+    "id": "u-20261229-dod-wants-swarms-of-x-ray-drones-to-detect-nuclear",
+    "d": "2026-12-29",
+    "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+    "body": "To detect nuclear bombs and other weapons of mass destruction, the Pentagon is turning to X-ray vision from the sky.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "DoD",
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261229-cuban-shipyard-before-and-after-32-small-diameter-",
+    "d": "2026-12-29",
+    "title": "Cuban Shipyard Before And After 32 Small Diameter Bombs Hit It",
+    "body": "The day after the U.S. executed an unprecedented strike on Cuba that the White House says was aimed at taking out the country's weaponized drone capabilities, we are seeing what was actually targeted and the damage inflicted on those targets.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261229-white-house-calls-for-ai-military-network-and-u-s-",
+    "d": "2026-12-29",
+    "title": "White House calls for AI military network and U.S. presence near moon",
+    "body": "New space security strategy directs agencies to integrate commercial capabilities more closely into military operations.",
+    "why": "",
+    "sectors": [
+      "ai",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/white-house-calls-for-ai-military-network-and-u-s-presence-near-moon/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261229-2026-in-review-air-force",
+    "d": "2026-12-29",
+    "title": "2026 in review: Air Force",
+    "body": "Here are some of the most compelling Air Force stories of the past year. Find the rest of our 2026 in review lists here: Policy | Business | Tech | Army | Navy | Marine Corps | Space Force | Defense Systems | Ideas | Threats.",
+    "why": "",
+    "sectors": [
+      "air",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/policy/2026/12/2026-review-air-force/417993/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-30T18:11:20.762Z",
+    "auto": true,
+    "orgs": [
+      "Air Force",
+      "Army",
+      "Navy",
+      "Marine Corps",
+      "Space Force"
+    ]
   },
   {
     "id": "u-20261228-trump-precision-strike-successful-against-cuban-dr",
