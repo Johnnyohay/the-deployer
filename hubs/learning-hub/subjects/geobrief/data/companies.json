@@ -16,7 +16,7 @@
       "US",
       "USA"
     ],
-    "latest": "2026-12-28: United States attack against Cuba violates international law and the United Nations Charter"
+    "latest": "2026-12-29: US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war"
   },
   {
     "id": "china",
@@ -33,7 +33,7 @@
     "aliases": [
       "PRC"
     ],
-    "latest": "2026-12-29: Oman’s Foreign Policy Activism and Sultan Haitham’s Visit to China"
+    "latest": "2026-12-30: From Taiwan to Ukraine: China’s foreign policy agenda for 2027"
   },
   {
     "id": "russia",
@@ -65,7 +65,7 @@
     "aliases": [
       "EU"
     ],
-    "latest": "2026-12-23: Some Implications of the European Union’s Deforestation-Free Regulation for the US Forest Sector"
+    "latest": "2026-12-30: European Union enforces regulation against deforestation"
   },
   {
     "id": "united-nations",
@@ -81,7 +81,7 @@
     "aliases": [
       "UN"
     ],
-    "latest": "2026-12-28: United States attack against Cuba violates international law and the United Nations Charter"
+    "latest": "2026-12-29: WATCH: U.S. and Cuban diplomats spar at emergency United Nations Security Council meeting"
   },
   {
     "id": "nato",
@@ -171,7 +171,7 @@
     ],
     "about": "Iran is a regional power whose nuclear program, proxy networks, and oil exports keep it at the center of Middle East sanctions and security debates.",
     "aliases": [],
-    "latest": "2026-12-29: Eisenkot refocuses on Iran’s nuclear program over regime change"
+    "latest": "2026-12-30: Iran’s Behran Oil posts record $48mn month as engine oil price controls lift"
   },
   {
     "id": "north-korea",
@@ -188,7 +188,7 @@
     "aliases": [
       "DPRK"
     ],
-    "latest": "2026-12-17: UN adopts resolution on North Korea human rights without US support, a first"
+    "latest": "2026-12-28: North Korea human rights groups say they can no longer rely on Seoul, Washington"
   },
   {
     "id": "world-trade-organization",
@@ -217,7 +217,7 @@
     ],
     "about": "Macron’s France pushes European strategic autonomy and diplomatic initiatives on Ukraine and Iran, influencing EU foreign policy debates.",
     "aliases": [],
-    "latest": ""
+    "latest": "2026-12-30: French President Emmanuel Macron mocked with reminders of D-Day after claiming ‘military intervention never brings’ wanted change"
   },
   {
     "id": "opec",
@@ -258,7 +258,7 @@
     "aliases": [
       "IEA"
     ],
-    "latest": ""
+    "latest": "2026-12-27: Trade war threatens oil demand growth: IEA"
   },
   {
     "id": "green-climate-fund",
@@ -286,7 +286,7 @@
     ],
     "about": "United States Congress, the bicameral legislature of the federal government",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-29: Congress' role in military intervention abroad has eroded. Cuba is the latest example",
     "addedAt": "2026-12-27T22:41:52.822Z"
   },
   {
@@ -314,7 +314,7 @@
     ],
     "about": "United Nations General Assembly, the main deliberative, policymaking and representative organ of the United Nations",
     "aliases": [],
-    "latest": "2026-12-28: UN General Assembly condemns US strikes on Cuba by...?",
+    "latest": "2026-12-30: CAIR Calls on UN General Assembly to Block Israel’s Participation on UNICEF Executive Board",
     "addedAt": "2026-12-27T22:41:52.822Z"
   },
   {
@@ -342,7 +342,7 @@
     ],
     "about": "Brent crude oil benchmark, central to global energy pricing and sanctions policy.",
     "aliases": [],
-    "latest": "2026-12-29: Oil Price Today (December 29): Brent above $91 as attacks rise amid no breakthrough on talks. What are exp",
+    "latest": "2026-12-30: Oil Price Today (December 30): Brent below $90 as rising inventories offset fresh attacks; experts decode",
     "addedAt": "2026-12-28T21:16:30.470Z"
   },
   {
@@ -356,7 +356,7 @@
     ],
     "about": "Country facing US regime change discussions and military action",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-30: Italy opposes military intervention in Cuba, calls for end to communist rule",
     "addedAt": "2026-12-29T18:26:03.555Z"
   },
   {
@@ -386,5 +386,35 @@
     "aliases": [],
     "latest": "",
     "addedAt": "2026-12-29T18:26:03.555Z"
+  },
+  {
+    "id": "gcc",
+    "name": "GCC",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "economicsanctions",
+      "energyandresourcegeopoli",
+      "regionalpolitics"
+    ],
+    "about": "Gulf Cooperation Council, a regional political and economic union of Arab states bordering the Persian Gulf",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-30T18:11:58.707Z"
+  },
+  {
+    "id": "un-security-council",
+    "name": "UN Security Council",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "globalgovernance",
+      "internationalrelations",
+      "globalconflicts"
+    ],
+    "about": "The United Nations Security Council, the principal organ of the UN responsible for maintaining international peace and security",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-30T18:11:58.707Z"
   }
 ]

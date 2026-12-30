@@ -17,42 +17,43 @@
       }
     ]
   },
-  "headline": "US-China tensions over AI chip export restrictions dominate global headlines as Trump warns of a potential large-scale trade war.",
+  "headline": "US military strikes on Cuba and escalating trade tensions dominate two weeks of global geopolitics.",
   "forces": [
     {
-      "t": "US-China Tech Trade War",
-      "b": "Trump warns that a bipartisan bill restricting AI chip exports to China could trigger a large-scale trade war, with China reportedly considering retaliatory rare-earth export bans. Stocks of Nvidia, AMD, and Micron tumble as investors react to the escalating tech restrictions.",
+      "t": "US-Cuba Strikes",
+      "b": "Trump officials defend strikes on Cuba despite UN condemnation for violating international law. Italy and Global South voices reject military intervention while calling for an end to communist rule.",
       "s": [
-        "economicsanctions",
+        "globalconflicts",
         "internationalrelations"
       ]
     },
     {
-      "t": "Russia-Ukraine Conflict Logistics",
-      "b": "Russia is strengthening protection shields and expanding spare parts depots near the Ukraine war zone to sustain military operations. The move signals continued Russian commitment to prolonged conflict logistics.",
+      "t": "Trade War & Sanctions",
+      "b": "Canada continues to suffer from Trump-era trade war fallout as experts warn of $7.5 billion in US trade at risk from new EU deforestation rules. Pakistan advances GCC free trade talks while Thai brands lose Cambodian market share amid border disputes.",
       "s": [
-        "globalconflicts"
+        "economicsanctions",
+        "regionalpolitics"
       ]
     },
     {
-      "t": "Iran Policy Debates",
-      "b": "Israeli officials including Eisenkot argue against regime change in Iran, calling it a strategic mistake, while oil prices fall after Trump signals no immediate plans for strikes. Debates continue over long-term goals regarding Iran's government.",
+      "t": "Energy & Cyber Incidents",
+      "b": "Brent crude stays below $90 as inventories rise despite fresh attacks, while Iran's Behran Oil posts record $48 million month after price controls lift. Google reports AI code theft in Christmas cyber attack and multiple US health systems suffer data breaches.",
       "s": [
-        "regionalpolitics",
-        "energyandresourcegeopoli"
+        "energyandresourcegeopoli",
+        "cybersecurityandespionag"
       ]
     },
     {
-      "t": "Global Governance & Diplomacy",
-      "b": "China's Wang Yi tells the EU that China is Europe's partner, not a rival, while urging Cambodia and Thailand to resolve border disputes through dialogue. These moves highlight China's diplomatic engagement across multiple regions.",
+      "t": "Global Governance Shifts",
+      "b": "CAIR urges UN to block Israel's UNICEF board participation as China outlines 2027 foreign policy agenda spanning Taiwan and Ukraine. EU deforestation regulation takes effect affecting seven commodities globally.",
       "s": [
         "globalgovernance",
         "internationalrelations"
       ]
     }
   ],
-  "pictureAt": "2026-12-23T18:22:47.849Z",
-  "ideasAt": "2026-12-23T18:22:49.663Z",
-  "glossaryAt": "2026-12-23T18:22:55.956Z",
-  "curatedAt": "2026-12-29T18:26:03.680Z"
+  "pictureAt": "2026-12-30T18:11:59.598Z",
+  "ideasAt": "2026-12-30T18:12:01.906Z",
+  "glossaryAt": "2026-12-30T18:12:04.633Z",
+  "curatedAt": "2026-12-30T18:12:04.791Z"
 }

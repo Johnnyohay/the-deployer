@@ -21,5 +21,41 @@
       "internationalrelations"
     ],
     "ref": "u-20261229-china-to-introduce-new-border-control-stamps-on-ja"
+  },
+  {
+    "id": "c-20270101-eu-deforestation-regulation-takes-effect",
+    "d": "2027-01-01",
+    "approx": false,
+    "title": "EU Deforestation Regulation takes effect",
+    "why": "New EU rules on seven commodities will reshape global supply chains and trade worth billions.",
+    "sectors": [
+      "environmentalgeopolitics",
+      "economicsanctions"
+    ],
+    "ref": "u-20261230-eu-deforestation-regulation-takes-effect-implicati"
+  },
+  {
+    "id": "c-20270101-eu-deforestation-regulation-2026-seven-commodities",
+    "d": "2027-01-01",
+    "approx": false,
+    "title": "EU Deforestation Regulation 2026: Seven Commodities Face New Rules",
+    "why": "Regulation enforcement begins, affecting global commodity markets and environmental policy.",
+    "sectors": [
+      "environmentalgeopolitics",
+      "economicsanctions"
+    ],
+    "ref": "u-20261230-eu-deforestation-regulation-2026-seven-commodities"
+  },
+  {
+    "id": "c-20270101-european-union-enforces-regulation-against-defores",
+    "d": "2027-01-01",
+    "approx": false,
+    "title": "European Union enforces regulation against deforestation",
+    "why": "Immediate enforcement impacts international trade and environmental governance.",
+    "sectors": [
+      "environmentalgeopolitics",
+      "economicsanctions"
+    ],
+    "ref": "u-20261230-european-union-enforces-regulation-against-defores"
   }
 ]

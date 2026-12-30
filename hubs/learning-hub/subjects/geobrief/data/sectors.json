@@ -18,26 +18,26 @@
   {
     "id": "economicsanctions",
     "heat": 5,
-    "state": "Trump said he will sign the AI chip export bill despite earlier warnings it could trigger a large-scale trade war. China warned of global economic chaos and is still considering a sweeping rare-earth export ban. US and China extended their trade truce by six months to July 2027, while Nvidia, AMD, and Micron shares fell and the yuan weakened on the news.",
-    "money": "Key Players: President Trump, Congress (both parties), Nvidia, AMD, Micron, and China’s rare-earth export regulators.",
-    "watch": "Trends to Watch: Final status of the chip-export bill, China’s decision on rare-earth curbs, and any new U.S. or Chinese tariff or licensing moves.",
-    "briefedAt": "2026-12-28T21:16:29.646Z"
+    "state": "US-China chip-export curbs are still in place and Trump has said he will sign the bill; China has warned of global economic chaos and is weighing a rare-earth export ban. US and China extended their trade truce to July 2027, Nvidia, AMD and Micron shares fell, and the yuan weakened. US rare-earth stocks jumped after the latest escalation.",
+    "money": "Key Players: President Trump, Congress (both parties), Nvidia, AMD, Micron, MP Materials, USA Rare Earth, and China’s rare-earth export regulators.",
+    "watch": "Trends to Watch: final status of the chip-export bill, China’s decision on rare-earth curbs, and any new U.S. or Chinese tariff or licensing moves.",
+    "briefedAt": "2026-12-30T18:11:56.350Z"
   },
   {
     "id": "terrorismandsecurity",
     "heat": 5,
-    "state": "Iran condemned an Israeli strike in southern Beirut. Saudi Arabia, Egypt, Algeria and the OIC condemned a terrorist attack on a Chadian army patrol in the Lake Chad region. A separate attack at a funeral in northwestern Pakistan killed at least 27 people; Iran and the OIC also condemned that incident.",
-    "money": "Key Players: Iraq’s counterterrorism agency deployed forces nationwide after Kataib Hezbollah warnings and arrested two suspects in Baghdad. The US Homeland Security Secretary visited Puerto Rico while a court blocked DHS border-wall construction on Tohono O’odham land.",
+    "state": "US forces struck Cuba; Cuba called an emergency UN Security Council meeting and members sparred over the strike and international law. Iran condemned an Israeli strike in southern Beirut. Saudi Arabia, Egypt, Algeria, the OIC and India condemned a terrorist attack on a Chadian army patrol in the Lake Chad region. A separate attack at a funeral in northwestern Pakistan killed at least 27 people; Iran and the OIC also condemned that incident. Iraqi forces arrested 135 suspects in a nationwide counterterrorism operation.",
+    "money": "Key Players: Iraq’s counterterrorism agency deployed forces nationwide after Kataib Hezbollah warnings and arrested two suspects in Baghdad. The US Homeland Security Secretary visited Puerto Rico while a court blocked DHS border-wall construction on Tohono O’odham land. US Ambassador to the UN Mike Waltz told the Security Council four conditions Cuba must meet to lift the embargo.",
     "watch": "Trends to Watch: Iraq’s nationwide deployment and Kataib Hezbollah tensions; next moves by Sudan at the UN Security Council over alleged Ethiopian intervention.",
-    "briefedAt": "2026-12-27T22:41:50.440Z"
+    "briefedAt": "2026-12-30T18:11:57.300Z"
   },
   {
     "id": "globalgovernance",
     "heat": 5,
-    "state": "On Dec. 28, 2026, the United States carried out military strikes on Cuba’s Havana port. UN Secretary-General António Guterres, UN human-rights chief, France’s President Macron, Germany, Britain, Norway, Mexico, Russia, China, Italy, Romania and the Presiding Bishop all condemned the strikes as a violation of international law and the UN Charter. Cuban officials, the Cuban Foreign Ministry and ANAP called the attack a breach of sovereignty; Cuba severed diplomatic ties with the United States. Over 100 U.S.-based international law experts stated the attack is manifestly unlawful.",
-    "money": "Key Players: United States (strikes on Cuba), Cuba (target and severed ties), UN Secretary-General António Guterres and UN human-rights chief (condemnations), Russia, China, France, Germany, Britain, Norway, Mexico, Italy and Romania (public statements against the strikes).",
+    "state": "On Dec. 28, 2026, the United States struck Cuba’s Havana port; Cuba severed diplomatic ties. UN Secretary-General António Guterres, UN human-rights chief, France, Germany, Britain, Norway, Mexico, Italy, Romania, Russia, China, and over 100 U.S.-based international law experts condemned the strikes as a violation of international law and the UN Charter. Trump officials continue to defend the action.",
+    "money": "Key Players: United States (strikes and defense), Cuba (target and severed ties), UN Secretary-General António Guterres and UN human-rights chief (condemnations), China’s Wang Yi, Russia, France, Germany, Britain, Norway, Mexico, Italy, Romania (public statements against the strikes).",
     "watch": "Trends to Watch: next diplomatic moves by the UN Security Council or General Assembly on the Cuba strikes; possible further U.S. military action or Cuban response.",
-    "briefedAt": "2026-12-29T18:25:59.527Z"
+    "briefedAt": "2026-12-30T18:11:54.730Z"
   },
   {
     "id": "regionalpolitics",
@@ -59,24 +59,24 @@
     "id": "cybersecurityandespionag",
     "heat": 5,
     "state": "Vodafone Group (LSE:VOD) confirmed a cyber attack exposed customer data, including bank details for nearly 25,000 UK customers. Nexi reported a breach exposing card details from 42,000 transactions. Rogers disclosed a data breach affecting internet and TV customers, while Korea Customs Service breach impacted 860,000 individuals with suspected AI use.",
-    "money": "Key Players: New York AG Letitia James secured $7M in a healthcare data breach settlement. Yale New Haven Health agreed to pay $7M to settle a multistate investigation over a 2024 breach. New York will receive $1.4 million after a breach affected 595,372 residents.",
-    "watch": "Trends to Watch: Google reported attackers stole code from two Gemini AI models; ShinyHunters members face charges for ransom plots; suspected AI use in Korea Customs Service breach signals evolving attack methods.",
-    "briefedAt": "2026-12-29T18:25:59.355Z"
+    "money": "New York AG Letitia James secured $7M in a healthcare data breach settlement. Yale New Haven Health agreed to pay $7M to settle a multistate investigation over a 2024 breach. New York will receive $1.4 million after a breach affected 595,372 residents.",
+    "watch": "Google reported attackers stole code from two Gemini AI models; ShinyHunters members face charges for ransom plots; suspected AI use in Korea Customs Service breach signals evolving attack methods.",
+    "briefedAt": "2026-12-30T18:11:54.521Z"
   },
   {
     "id": "migrationandrefugeecrisi",
     "heat": 5,
-    "state": "U.S. authorities charged a NorCal man with trafficking five victims including minors; Stockton man’s bail set at $1.8 million. FBI and Shelby County Sheriff arrested eight in Alabama; Johnston County deputies arrested two in North Carolina. Thailand arrested five of 14 suspects in a Rohingya trafficking case in Krabi and seized a second boat; a Chinese national was convicted in the Philippines.",
-    "money": "Key Players: DV8 Kitchen and Natalie’s Sisters are running a leggings drive in Kentucky; Stillwater Regional Airport is lighting blue for awareness. Thailand’s Anutin vows to investigate links and tighten Andaman coastal security; Gyeongju city officials remain detained in Cambodia.",
-    "watch": "Trends to Watch: January 9 awareness walk in Vista, CA and January 26 events in Missouri; Germany prepares talks on sharing police data that includes asylum seekers.",
-    "briefedAt": "2026-12-28T21:16:28.541Z"
+    "state": "U.S. authorities charged a NorCal man with trafficking five victims including minors; Stockton man’s bail set at $1.8 million. FBI and Shelby County Sheriff arrested eight in Alabama; Johnston County deputies arrested two in North Carolina. Thailand arrested five of 14 suspects in a Rohingya trafficking case in Krabi and seized a second boat; a Chinese national was convicted in the Philippines. A Gheens woman accused of human trafficking cut off her ankle monitor and is wanted. A Lafourche Parish suspect also cut off his ankle monitor and disappeared. A sixth suspect was arrested in the Krabi case, eight remain at large. A human trafficking operation in San Diego County recovered 13 victims in two days. A Uwharrie Kush owner was charged with human trafficking. A woman convicted of human trafficking faces her fifth probation violation hearing. A man is suspected in a human trafficking and sham marriage case in Latvia. A German court found asylum seekers’ rights violated after months stranded at Frankfurt Airport. France removed Georgia from its list of safe countries. Concerns persist over adult asylum seekers claiming to be minors entering children’s care systems. The UK ministry confirmed a graphic warning to asylum seekers against child theft is fake. Reform Council forced the Home Office to reverse plans to house more asylum seekers.",
+    "money": "DV8 Kitchen and Natalie’s Sisters are running a leggings drive in Kentucky; Stillwater Regional Airport is lighting blue for awareness. Cadillac is hosting an event on child abuse and human trafficking prevention. Corning is holding an event targeting local misconceptions. Missouri will require human trafficking training under new 2027 laws. Massachusetts Senate passed a bill to combat trafficking at hotels and transportation hubs. Trump signed a bill protecting trafficking and online exploitation victims. New state laws affecting tattoo artists aim to help prevent trafficking.",
+    "watch": "January 9 awareness walk in Vista, CA and January 26 events in Missouri; Germany prepares talks on sharing police data that includes asylum seekers. China will introduce new border control stamps on January 1, 2027.",
+    "briefedAt": "2026-12-30T18:11:57.104Z"
   },
   {
     "id": "environmentalgeopolitics",
     "heat": 5,
-    "state": "The EU Deforestation Regulation (EUDR) enters into application on 30 December 2026, banning products linked to post-2020 forest loss. Indonesia states it is ready to meet the new EU rules for exports. The Cerrado region recorded its lowest deforestation level since 2001. EU deforestation rules threaten $2.9bn Indian exports. Adidas, Zara and other major fashion brands are linked to Indonesian deforestation through popular textile fabric. Deforestation in the Colombian Amazon increases by 8,896 hectares in 2026.",
-    "money": "Key Players: EU institutions enforcing the EUDR, small farmers in producer countries concerned about compliance costs, Indonesian exporters preparing for the new standards, and European importers stockpiling soy ahead of the deadline. Sri Trang is ready for the EU Deforestation Regulation. Colombian coffee producers assess readiness for the EU’s new deforestation rules.",
-    "watch": "Trends to Watch: Malaysian court rulings on deforestation cases and the impact of simplified rules for small businesses starting 30 December 2026. EU deforestation rules may exclude tropical smallholders.",
-    "briefedAt": "2026-12-28T21:16:30.438Z"
+    "state": "The EU Deforestation Regulation (EUDR) entered into force on 30 December 2026, banning imports of seven commodities—cocoa, coffee, soy, palm oil, rubber, timber and cattle—linked to post-2020 deforestation. Large and medium-sized companies must now prove traceability; small businesses gain a simplified regime from the same date. Deforestation in Brazil’s Amazon and Cerrado reached record lows in 2026, while Colombian Amazon loss rose by 8,896 hectares.",
+    "money": "Key Players: EU institutions enforcing the EUDR, West African cocoa and coffee producers facing traceability costs, Indonesian and Malaysian exporters preparing for audits, US exporters warning of $7.5 billion in at-risk trade, and European importers stockpiling commodities ahead of enforcement.",
+    "watch": "Trends to Watch: Malaysian court rulings on deforestation cases and the impact of simplified rules for small businesses starting 30 December 2026; possible price rises in coffee and chocolate if supply chains fail traceability tests.",
+    "briefedAt": "2026-12-30T18:11:55.667Z"
   }
 ]

@@ -1,5 +1,41 @@
 [
   {
+    "id": "i-20261230-eu-deforestation-regulation-takes-effect",
+    "t": "EU Deforestation Regulation Takes Effect",
+    "what": "The EU’s new deforestation rules are now active, requiring companies to prove that seven key commodities are not linked to deforestation. This creates immediate compliance costs and supply-chain shifts for pulp, paper, and hygiene industries worldwide.",
+    "why": "Stories today highlight the regulation’s launch and the U.S. warning that $7.5 billion in trade could be at risk, underscoring the policy’s global reach and the urgency for firms to adapt sourcing practices.",
+    "sectors": [
+      "environmentalgeopolitics",
+      "economicsanctions",
+      "internationalrelations"
+    ],
+    "at": "2026-12-30"
+  },
+  {
+    "id": "i-20261230-pakistan-gcc-free-trade-agreement-nears-completion",
+    "t": "Pakistan-GCC Free Trade Agreement Nears Completion",
+    "what": "Saudi Arabia’s cabinet has authorized the signing of a long-awaited free-trade deal with Pakistan, opening new market access for Pakistani exports and Gulf investment. The agreement signals a strategic pivot by both sides to diversify trade partnerships amid shifting global supply chains.",
+    "why": "Multiple reports today detail the Saudi approval and Pakistan’s enthusiastic response, showing that the deal is moving from negotiation to implementation and could reshape regional economic alignments.",
+    "sectors": [
+      "economicsanctions",
+      "regionalpolitics",
+      "energyandresourcegeopoli"
+    ],
+    "at": "2026-12-30"
+  },
+  {
+    "id": "i-20261230-china-s-2027-foreign-policy-focus-taiwan-and-ukrai",
+    "t": "China’s 2027 Foreign-Policy Focus: Taiwan and Ukraine",
+    "what": "Beijing is expected to intensify diplomatic and economic pressure on Taiwan while continuing to shape narratives around Ukraine, aiming to test Western resolve and expand its influence. Observers see these two flashpoints as the core of China’s agenda for the coming year.",
+    "why": "A story today outlines China’s foreign-policy priorities for 2027, linking the Taiwan and Ukraine theaters and highlighting how Beijing’s moves could affect global stability and alliance structures.",
+    "sectors": [
+      "globalconflicts",
+      "internationalrelations",
+      "cybersecurityandespionag"
+    ],
+    "at": "2026-12-30"
+  },
+  {
     "id": "i-20261223-us-china-tech-decoupling-accelerates",
     "t": "US-China Tech Decoupling Accelerates",
     "what": "The US Congress has passed a bill to tighten AI chip export controls to China, but President Trump warns this could trigger a large-scale trade war and is considering a veto. China is reportedly weighing retaliatory bans on rare-earth mineral exports, causing rare-earth stocks to surge.",

@@ -76,5 +76,32 @@
     "long": "Energy security links pipelines, shipping lanes, and supplier relationships to national stability. Countries worry when too much oil or gas comes from one place or crosses risky territory. Beginners see the topic in price spikes, new terminals, or contract disputes. Tracking energy routes helps explain alliances, sanctions on producers, and infrastructure investments reported in the news.",
     "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
     "at": "2026-12-23"
+  },
+  {
+    "term": "WTI",
+    "aliases": [],
+    "topic": "main",
+    "short": "WTI is a standard grade of crude oil used as a global price benchmark.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-30",
+    "long": "West Texas Intermediate (WTI) is a light, sweet crude oil grade produced mainly in the U.S. and used as a global price benchmark. Concrete example: when WTI trades at $80 per barrel, it signals the price for many U.S. oil contracts. It matters because WTI prices affect gasoline costs, inflation, and investment decisions worldwide."
+  },
+  {
+    "term": "EUDR",
+    "aliases": [],
+    "topic": "main",
+    "short": "EUDR is an EU rule that bans imports of goods linked to deforestation after a set date.",
+    "long": "The EU Deforestation Regulation requires companies to prove that seven farm and forest products they sell in Europe did not come from land cleared after 2020. Firms must trace each batch back to its farm or plot and keep records for five years. The law starts on 30 December 2026 for large companies and six months later for smaller ones. It raises costs for traders, pushes producer countries to map farms, and can shift trade toward nations with strong land records. For consumers it means labels and prices may change as supply chains adjust.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-30"
+  },
+  {
+    "term": "TWRA",
+    "aliases": [],
+    "topic": "main",
+    "short": "TWRA is a U.S. state agency that manages fishing, hunting, and boating licenses.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-30",
+    "long": "The Tennessee Wildlife Resources Agency (TWRA) is a U.S. state agency that manages fishing, hunting, and boating licenses. Concrete example: anglers in Tennessee must buy a TWRA fishing license to fish legally. It matters because state-level resource management shapes local economies, conservation, and outdoor recreation access."
   }
 ]
