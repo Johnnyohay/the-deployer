@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-30",
+  "title": "Today in Geopolitics",
+  "big": "184 new stories. The new stories are led by environmental geopolitics; the top five are about cybersecurity and espionage, economic sanctions, energy and resource geopolitics, global governance, international relations.",
+  "stories": [
+    {
+      "tag": "Economic Sanctions",
+      "h": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
+      "what": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war.",
+      "you": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+      "ref": "u-20261229-us-markets-today-usa-rare-earth-mp-materials-and-o"
+    },
+    {
+      "tag": "Energy and Resource Geopolitics",
+      "h": "Iran’s Behran Oil posts record $48mn month as engine oil price controls lift",
+      "what": "Iran's Behran Oil posts record $48mn month as engine oil price controls lift.",
+      "you": "Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.",
+      "ref": "u-20261230-iran-s-behran-oil-posts-record-48mn-month-as-engin"
+    },
+    {
+      "tag": "Cybersecurity and Espionage",
+      "h": "Shields Health to Pay $500,000 to Settle Massachusetts AG Data Breach Investigation",
+      "what": "Shields Health to Pay $500,000 to Settle Massachusetts AG Data Breach Investigation.",
+      "you": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+      "ref": "u-20261229-shields-health-to-pay-500-000-to-settle-massachuse"
+    },
+    {
+      "tag": "International Relations",
+      "h": "US Senator Coons seeks Rubio's testimony on Jan 27 over Cuba strikes, Iran war, broader foreign policy concerns",
+      "what": "US Senator Coons seeks Rubio's testimony on Jan 27 over Cuba strikes, Iran war, broader foreign policy concerns.",
+      "you": "International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.",
+      "ref": "u-20261228-us-senator-coons-seeks-rubio-s-testimony-on-jan-27"
+    },
+    {
+      "tag": "Global Governance",
+      "h": "CAIR Calls on UN General Assembly to Block Israel’s Participation on UNICEF Executive Board",
+      "what": "CAIR Calls on UN General Assembly to Block Israel's Participation on UNICEF Executive Board.",
+      "you": "Global governance structures and agreements influence international cooperation and the ability to address global challenges.",
+      "ref": "u-20261230-cair-calls-on-un-general-assembly-to-block-israel-"
+    }
+  ],
+  "watch": {
+    "h": "China to introduce new border control stamps",
+    "why": "January 1. New border control stamps will affect travel and immigration procedures between China and other countries."
+  },
+  "idea": {
+    "h": "US-China Tech Decoupling Accelerates",
+    "why": "The US Congress has passed a bill to tighten AI chip export controls to China, but President Trump warns this could trigger a large-scale trade war and is considering a veto. China is reportedly weighing retaliatory bans on rare-earth mineral exports, causing rare-earth stocks to surge. The unanimous passage of the chip export bill and Trump’s public warnings, alongside China’s potential rare-earth export ban, signal an escalation in the tech rivalry between the two superpowers."
+  },
+  "auto": true
+}
