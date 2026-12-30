@@ -71,5 +71,23 @@
     "long": "Modern movies rely on visual-effects teams to build digital environments, creatures, and action sequences. Work is divided into specialized departments that model, texture, animate, and composite elements into each frame. Budgets allocate separate line items for VFX, and release schedules include time for multiple review cycles. Industry outlets report on major effects houses and the number of shots they deliver, giving context for why certain films have lengthy post-production periods. Awareness of VFX terminology helps readers follow both technical achievements and cost discussions reported in the trade press.",
     "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
     "at": "2026-12-23"
+  },
+  {
+    "term": "OSCARS",
+    "aliases": [],
+    "topic": "main",
+    "short": "The Oscars are annual awards given to the best films and filmmakers each year.",
+    "long": "The Oscars, formally called the Academy Awards, are held every year to honor the best movies, actors, directors, and other film professionals. They are decided by members of the Academy of Motion Picture Arts and Sciences, a large group of industry professionals. Winning an Oscar can greatly increase a film’s audience and earnings, and it often becomes a key achievement in a filmmaker’s career. The ceremony is widely watched and discussed, making it one of the most important events in the movie calendar.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-30"
+  },
+  {
+    "term": "FILE PHOTO",
+    "aliases": [],
+    "topic": "main",
+    "short": "A file photo is an older picture kept on file and reused in later news stories.",
+    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)",
+    "at": "2026-12-30",
+    "long": "A file photo is an archived image retained by a news outlet or studio for future use. For example, a studio may reuse a 2019 red-carpet portrait of an actor when announcing their new film in 2024. It matters because it lets readers instantly recognize the subject without new photography, speeds up editorial workflows, and keeps visual continuity across coverage, though it can sometimes present outdated appearances or contexts."
   }
 ]

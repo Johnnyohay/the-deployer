@@ -17,41 +17,42 @@
       }
     ]
   },
-  "headline": "North American box office crossed $10 billion for the first time since 2019, driven by the record-breaking runs of 'Avengers: Doomsday' and 'Dune 3'.",
+  "headline": "Disney/Marvel’s Avengers: Doomsday surges past $1.6 billion worldwide, driving Disney’s global box-office haul above $6 billion for the year.",
   "forces": [
     {
-      "t": "Historic Box-Office Milestone",
-      "b": "Domestic ticket sales topped $10 billion for the first time since 2019, with 'Avengers: Doomsday' and 'Dune 3' cited as the primary catalysts. Industry groups such as Cinema United hailed the rebound as proof of the theatrical sector’s post-pandemic strength.",
+      "t": "Doomsday Dominates Global Box Office",
+      "b": "Disney/Marvel’s Avengers: Doomsday crossed $1.6 billion worldwide and $700 million domestically within two weeks of release, outpacing Spider-Man: Brand New Day in multiple markets. The film also led the Australian and Latin-American charts over the holiday frame.",
       "s": [
-        "boxofficetrends"
+        "boxofficetrends",
+        "moviemarketing"
       ]
     },
     {
-      "t": "Marvel’s Record-Shattering Run",
-      "b": "'Avengers: Doomsday' crossed $1 billion globally in just six days and posted the best Monday ever with $47.2 million, outpacing previous franchise benchmarks. The Russo brothers’ film is expected to dominate the Christmas frame alongside 'Dune 3' and 'Jumanji: Open World'.",
+      "t": "Dune 3 Outruns Predecessor",
+      "b": "Denis Villeneuve’s Dune: Part Three passed $400 million globally less than two weeks after opening, surpassing the first sequel’s early pace and setting new franchise benchmarks for sci-fi sequels.",
       "s": [
         "boxofficetrends",
         "movieproduction"
       ]
     },
     {
-      "t": "Oscars Shortlists Spotlight Craft",
-      "b": "Film cameras dominate the Best Cinematography shortlist, while 15 original songs and several VFX entries were unveiled for the 2027 Academy Awards. Indian talent from Waves Bazaar also advanced from Ladakh to the Oscars conversation.",
+      "t": "French Market Posts Post-Pandemic High",
+      "b": "French admissions rose 18.9 percent to 189.8 million, generating roughly €1.4 billion, with Spider-Man: Brand New Day and The Odyssey topping charts and signaling a robust rebound for European exhibition.",
       "s": [
-        "movieawards",
-        "specialeffects"
+        "boxofficetrends",
+        "filmfestivals"
       ]
     },
     {
-      "t": "Festival & Legacy Notes",
-      "b": "Tilda Cobham-Hervey’s directorial debut and the horror title 'Zed Ain’t Dead' are set to premiere at Sundance 2027, while tributes marked the passing of Clint Eastwood, who won four Oscars across a 70-film career.",
+      "t": "Awards Season Kicks Off",
+      "b": "The Odyssey launches its Oscars campaign at the Critics Choice Awards this weekend, while Universal ramps up its awards push and the Hollywood Creative Alliance unveils Astra Film Award honorees.",
       "s": [
-        "filmfestivals",
-        "filmhistory"
+        "movieawards",
+        "moviemarketing"
       ]
     }
   ],
-  "pictureAt": "2026-12-23T18:50:16.864Z",
-  "glossaryAt": "2026-12-23T18:50:33.456Z",
-  "curatedAt": "2026-12-29T18:26:04.752Z"
+  "pictureAt": "2026-12-30T18:11:59.406Z",
+  "glossaryAt": "2026-12-30T18:12:00.896Z",
+  "curatedAt": "2026-12-30T18:12:00.976Z"
 }
