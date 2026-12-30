@@ -28,7 +28,7 @@
     "hq": "US",
     "status": "$61B (May 2026)",
     "edge": "Lattice software plus its own hardware and factories; builds before the contract",
-    "latest": "2026-12-19: Anduril founder accuses Europe of holding Ukraine back",
+    "latest": "2026-12-29: Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
     "src": "https://www.anduril.com/news/anduril-u-s-navy-invest-usd6-6-billion-to-expand-america-s-submarine-industrial-base"
   },
   {
@@ -596,7 +596,7 @@
     "hq": "US",
     "status": "NYSE: NOC",
     "edge": "B-21, space, solid rocket motors; YFQ-48A CCA",
-    "latest": "2026-12-22: Voyager Books $160M NASA Order for Moon Base Payload Delivery; Three Firms to Design Lunar Base Connectors",
+    "latest": "2026-12-29: Northrop Grumman’s E-2D Advanced Hawkeye Program: 2026 Navy Contracts, Block II Upgrades Global Demand",
     "src": "https://www.airandspaceforces.com/air-force-designates-northrop-new-cca-yfq-48a/"
   },
   {
@@ -757,5 +757,19 @@
     "aliases": [],
     "latest": "",
     "addedAt": "2026-12-29T18:26:03.148Z"
+  },
+  {
+    "id": "general-dynamics-land-systems",
+    "name": "General Dynamics Land Systems",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "ground",
+      "primes"
+    ],
+    "about": "Prime contractor delivering the M1E3 Abrams next-generation tank prototype to the U.S. Army.",
+    "aliases": [],
+    "latest": "2026-12-30: This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army (Updated)",
+    "addedAt": "2026-12-30T18:11:59.904Z"
   }
 ]

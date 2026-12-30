@@ -167,6 +167,19 @@
     "why": "A preview of the Pentagon's next technology bets, written by Musk, Luckey and Gingrich."
   },
   {
+    "id": "c-20270212-spy-6-radar-production-proposals-due",
+    "d": "2027-02-12",
+    "approx": false,
+    "title": "SPY-6 Radar Production Proposals Due",
+    "why": "Navy will award a $20.8B IDIQ MAC for SPY-6 radar production based on proposals due this date.",
+    "sectors": [
+      "sea",
+      "sensing",
+      "primes"
+    ],
+    "ref": "u-20261230-navy-issues-rfp-for-20-8b-spy-6-radar-production-i"
+  },
+  {
     "id": "c-cca2",
     "d": "2027-04-30",
     "approx": true,
@@ -188,6 +201,18 @@
       "sea"
     ],
     "why": "A single buyer for drones and robots."
+  },
+  {
+    "id": "c-20271215-space-force-ussf-23-refueling-tug-demo",
+    "d": "2027-12-15",
+    "approx": true,
+    "title": "Space Force USSF-23 Refueling & Tug Demo",
+    "why": "Demonstration of on-orbit refueling spacecraft and orbital tug to extend satellite life.",
+    "sectors": [
+      "space",
+      "energy"
+    ],
+    "ref": "u-20261230-the-next-space-race-is-to-keep-satellites-working-"
   },
   {
     "id": "c-dd-2027",

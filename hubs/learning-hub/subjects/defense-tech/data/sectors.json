@@ -14,10 +14,10 @@
     "order": 2,
     "name": "Drones & air autonomy",
     "heat": 2,
-    "state": "U.S. F-35As struck a Havana drone facility with 32 small glide bombs in a single early-morning raid, destroying Cuba’s alleged drone-production site. South Korea placed a $124 million follow-on order for Cheongwang laser cannons that kill drones at roughly $1.50 per shot. The Pentagon opened a $300,000-per-kill prize contest for low-cost interceptors able to defeat jet-powered drones flying faster than current FPV threats.",
-    "money": "Where the money is: South Korea’s $124 million Cheongwang order shows recurring revenue for directed-energy drone defense. The $300,000 prize purse is a near-term, low-friction funding path for counter-UAS interceptors. Existing Army FPV IDIQ and Navy CCA Increment 1 lines remain the largest procurement vehicles for both attritable drones and their countermeasures.",
-    "watch": "What to watch: Prize-winner selection and any follow-on production contracts for jet-drone interceptors; South Korea’s next laser-cannon tranche and possible U.S. or Gulf state orders.",
-    "briefedAt": "2026-12-28T21:51:01.418Z"
+    "state": "U.S. F-35As struck a Havana drone facility with 32 small glide bombs, destroying Cuba’s alleged drone-production site. South Korea placed a $124 million follow-on order for Cheongwang laser cannons that kill drones at roughly $1.50 per shot. The Pentagon opened a $300,000-per-kill prize contest for low-cost interceptors able to defeat jet-powered drones flying faster than current FPV threats. The Army issued a solicitation for M-SHORAD Increment 4 drone-killing capability. Anduril’s YFQ-44A Fury CCA has been spotted flying with AIM-120 AMRAAMs.",
+    "money": "South Korea’s $124 million Cheongwang order shows recurring revenue for directed-energy drone defense. The $300,000 prize purse is a near-term, low-friction funding path for counter-UAS interceptors. Existing Army FPV IDIQ and Navy CCA Increment 1 lines remain the largest procurement vehicles for both attritable drones and their countermeasures.",
+    "watch": "Prize-winner selection and any follow-on production contracts for jet-drone interceptors; South Korea’s next laser-cannon tranche and possible U.S. or Gulf state orders.",
+    "briefedAt": "2026-12-30T18:11:58.890Z"
   },
   {
     "id": "sea",
@@ -33,10 +33,11 @@
     "id": "ground",
     "order": 4,
     "name": "Ground robotics",
-    "heat": 1,
-    "state": "Ukraine runs about 10,000 robot logistics missions a month and plans 25,000 ground robots. The US is slower and still years from large-scale autonomous ground operations, but contracts are flowing: Overland AI ($24.5M with Rangers, $20M autonomous breaching), Forterra and Scout AI, and six vendors in Infantry Last Tactical Mile.",
-    "money": "Army Transformation Initiative; small OTAs; ATI/APFIT",
-    "watch": "Whether the Army turns prototypes into a program of record by 2028."
+    "heat": 2,
+    "state": "Ukraine runs about 10,000 robot logistics missions a month and plans 25,000 ground robots. The US is slower and still years from large-scale autonomous ground operations, but contracts are flowing: Overland AI ($24.5M with Rangers, $20M autonomous breaching), Forterra and Scout AI, and six vendors in Infantry Last Tactical Mile. Army Transformation Initiative; small OTAs; ATI/APFIT. Whether the Army turns prototypes into a program of record by 2028. Ukrainian brigade towed an M119 howitzer with a UGV. Ukraine cleared Triton amphibious UGV for frontline use. Movex Innovation launched a modular tracked UGV in electric and hybrid versions.",
+    "money": "Where the money is: $5.35 billion US Army contract to General Dynamics for a decade of M1A2 SEPv3 Abrams production. Lithuania signed $42.7M deal for a new tank range. Hanwha rolled out seven new armored vehicle prototypes. Germany, Austria and four others agreed to jointly buy CBRN drone and ground-robot systems.",
+    "watch": "What to watch: Army decision on turning M1E3 Abrams and other ground-robot prototypes into a program of record by 2028. Six-nation European CBRN ground-robot purchase and Lithuania’s 936 Patria 6x6 order.",
+    "briefedAt": "2026-12-30T18:11:56.626Z"
   },
   {
     "id": "space",
@@ -83,27 +84,30 @@
     "order": 9,
     "name": "Electronic warfare & spectrum",
     "heat": 2,
-    "state": "Software-defined EW and spectrum sensing are being bought fast. The Army made its first production awards under an EW call for solutions: Heaviside $99M (MOTH) and Research Innovations $96.9M (Dragonfly). Fiber-optic drones bypass jamming, so the sector is shifting toward sensing and attribution. L3Harris holds the large legacy jammer programs.",
-    "money": "Army EW call for solutions; FY27 Army EW boost",
-    "watch": "EW for small units; anti-jam datalinks for swarms."
+    "state": "Army awarded D-Fend up to $200M for RF cyber takeover counter-drone tech; over 20 firms demoed EW manpacks in rolling evaluations. Navy is installing SPY-6 radar on USS Pinckney to pair with its Super EW suite; EA-18G Growler now carries AIM-9X. Air Force is testing AI tool “Anubis” to cut EW update time in half and plans spring flight tests of Long-Range Airborne EW pod at Fort Bragg.",
+    "money": "Where the money is: D-Fend’s $200M Army IDIQ, $110M Air Force C2SET training contract to Full Spectrum Operations, and Poland’s M-code GPS buys driven by Baltic jamming. Legacy programs remain with L3Harris; new dollars flow to software-defined sensing, attribution, and small-unit EW.",
+    "watch": "What to watch: Pentagon ExCom kill-chain analysis, Army aerial jammer tests, and Air Force in-flight Mission Data File uploads.",
+    "briefedAt": "2026-12-30T18:11:59.683Z"
   },
   {
     "id": "cyber",
     "order": 10,
     "name": "Cyber & information",
     "heat": 3,
-    "state": "Chinese state actors (Salt Typhoon) remain inside telecom and government networks, per the FBI. Offensive cyber startups raise early rounds (RemoteThreat, $7M pre-seed). Defense cyber gets less venture money than hardware, a possible gap. Air-gapped software delivery (Defense Unicorns) shows that 'cyber' increasingly means secure deployment.",
-    "money": "CYBERCOM budgets; CDAO; service cyber lines",
-    "watch": "New Salt Typhoon disclosures; offensive cyber authorities."
+    "state": "The Pentagon released its 2026 Cyber Strategy, shifting from defense-centric to offensive posture and explicitly calling for hiring private firms to conduct cyber operations under DoD oversight. Salt Typhoon remains inside telecom and government networks; foreign hackers, possibly using AI tools, targeted U.S. Cyber Command. The National Academies report rejected a separate Cyber Force, while the Air Force reports severe cyber-operator manning shortfalls. CISA deployed partially untested tools to 96 agencies; a radio astronomy observatory disconnected from the internet for up to 10 weeks over cyber concerns.",
+    "money": "The Army awarded D-Fend up to $200 million for RF cyber drone-hijacking defense. Arcfield is in line for a potential $112 million NRL high-performance computing contract covering zero-trust and network R&D. A continuing-resolution bill added $27 billion to the Defense Department topline, with CYBERCOM and service cyber lines competing for portions of that increase.",
+    "watch": "Watch how the new strategy’s industry-operations clauses translate into contract vehicles and classification guidance, and whether NSA’s AI-lab collaboration yields early commercial products or additional funding flows.",
+    "briefedAt": "2026-12-30T18:11:57.545Z"
   },
   {
     "id": "sensing",
     "order": 11,
     "name": "Sensing, ISR & quantum",
     "heat": 2,
-    "state": "GPS-denied navigation is the most funded use of quantum sensing. Q-CTRL has DARPA RoQS awards (~US$24M) and a DIU contract with Lockheed. SandboxAQ's AQNav is in DIU's quantum-sensing transition program. DARPA moved more firms into Stage C of its Quantum Benchmarking Initiative. DIU is running a prize fly-off for low-cost ISR.",
-    "money": "DIU TQS; DARPA RoQS and QBI",
-    "watch": "First quantum navigation programs of record; low-cost ISR fly-off winners."
+    "state": "GPS-denied navigation remains the most funded quantum-sensing application. Q-CTRL holds DARPA RoQS awards (~US$24M) and a DIU contract with Lockheed; SandboxAQ’s AQNav is in DIU’s transition program. DARPA has moved additional firms into Stage C of its Quantum Benchmarking Initiative. DIU is running a low-cost ISR prize fly-off.",
+    "money": "Where the money is: Navy issued a $20.8B SPY-6 radar production IDIQ; Raytheon completed a $53M plant expansion to build more LTAMDS; Leidos won a $95M Army contract for mobile ALPS surveillance prototypes; Denmark ordered Saab Arthur radars for SEK 700M (~$66.5M).",
+    "watch": "What to watch: DIU low-cost ISR fly-off winners and first quantum navigation programs of record; USMC decision on up to 250 new radars for MADIS counter-drone vehicles.",
+    "briefedAt": "2026-12-30T18:11:56.168Z"
   },
   {
     "id": "mfg",
@@ -119,7 +123,7 @@
     "id": "minerals",
     "order": 13,
     "name": "Critical minerals & supply chain",
-    "heat": 1,
+    "heat": 4,
     "state": "China refines about 91% of rare earths and controls almost all heavy rare-earth processing. In June 2026 Beijing put MP Materials and USA Rare Earth on its export-control list. DoD holds a stake in MP, with a 10-year offtake deal and a $110/kg price floor. DoD bans Chinese, Russian, Iranian and North Korean magnets from 1 Jan 2027, and dysprosium and terbium remain the gap.",
     "money": "DoD equity and offtake deals; DPA Title III; OSC",
     "watch": "China's 10 Nov magnet deadline; heavy rare-earth separation outside China; drone motors that use no magnets."
@@ -157,9 +161,10 @@
     "order": 17,
     "name": "Capital: VC, M&A & IPOs",
     "heat": 1,
-    "state": "Record $40.8B of VC in H1 2026 (PitchBook) and $69.5B over the last 12 months. Money is a barbell: mega-rounds and seed rounds, with mid-stage squeezed. 2026 megarounds include Anduril $5B, Helsing, Shield AI $1.5B, Hadrian $1.37B, Saronic $1.75B and Quantum Systems €1B. Exits are reopening: York Space IPO, Ursa Major SPAC, Karman roll-ups.",
-    "money": "Growth equity, private credit (Blackstone), bank strategic funds (JPMorgan)",
-    "watch": "Anduril S-1; down rounds for gauntlet losers; primes buying startups."
+    "state": "Record $40.8B VC in H1 2026 and $69.5B over the last 12 months. 2026 megarounds include Anduril $5B, Helsing, Shield AI $1.5B, Hadrian $1.37B, Saronic $1.75B and Quantum Systems €1B. Exits reopened with York Space IPO, Ursa Major SPAC, Karman roll-ups. Godspeed Capital raised $1.4B for Fund IV; AE Industrial raised $330M for Venture Fund III under DOW-SBA Critical Tech Initiative. Blue Origin raised >$10B at $140B valuation. Rocket Lab's $8B Iridium acquisition cleared FCC. Global arms-industry revenue hit record in 2025 per SIPRI. Atom Computing raised $355M Series D; Antares raised $465M for nuclear reactors.",
+    "money": "Where the money is: Godspeed Capital $1.4B Fund IV targets founder-owned defense and government companies. AE Industrial $330M Fund III backs early-stage national security and critical tech under SBICCT. Blue Origin's $10B round drew Amazon, NVIDIA, OpenAI. Antares $465M funds space and terrestrial nuclear reactors. Atom Computing $355M Series D expands quantum manufacturing for government and enterprise.",
+    "watch": "What to watch: SpaceX IPO timing after Deal of the Year win. Leonardo DRS-Raft merger closing for integrated military systems demand. Vantor 2027 tipping point for non-Earth imaging. D-Wave's Davidson Technologies acquisition closing Q1 2027.",
+    "briefedAt": "2026-12-30T18:11:57.124Z"
   },
   {
     "id": "primes",

@@ -41,10 +41,10 @@
     },
     {
      "kind": "story",
-     "title": "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
-     "date": "2026-12-21",
-     "source": "Defense News",
-     "url": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/"
+     "title": "Japanese Cabinet Approves Record $82 Billion Defense Budget Proposal",
+     "date": "2026-12-29",
+     "source": "USNI News",
+     "url": "https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal"
     },
     {
      "kind": "story",
@@ -171,6 +171,13 @@
    "readings": [
     {
      "kind": "story",
+     "title": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
+     "date": "2026-12-29",
+     "source": "The War Zone",
+     "url": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing"
+    },
+    {
+     "kind": "story",
      "title": "F-15 tasks Anduril CCA drone with missile live fire in program first",
      "date": "2026-12-14",
      "source": "DefenseScoop",
@@ -182,13 +189,6 @@
      "date": "2026-12-14",
      "source": "The War Zone",
      "url": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program"
-    },
-    {
-     "kind": "story",
-     "title": "Here’s What Collaborative Combat Aircraft Did at Emerald Flag Exercise",
-     "date": "2026-12-14",
-     "source": "Air & Space Forces",
-     "url": "https://www.airandspaceforces.com/heres-what-collaborative-combat-aircraft-did-at-emerald-flag-exercise-and-how-air-force-chief-wilsbach-played-a-part/"
     },
     {
      "kind": "story",
@@ -483,7 +483,29 @@
      "url": "https://www.youtube.com/watch?v=8bFrz11lo94",
      "source": "The War Zone"
     }
-   ]
+   ],
+   "lesson": "Counter-drone systems stop enemy drones. They use jammers, interceptor drones, guns, or lasers.\n\nDirected energy weapons fire lasers or microwaves. Each shot costs dollars, not millions.\n\nKinetic systems fire missiles or bullets. A single missile can cost hundreds of thousands of dollars. One drone may cost only a few thousand.\n\nHigh-energy lasers and microwaves change the ratio. A laser shot costs about ten dollars. A microwave burst costs about the same. The weapon can fire many times before it needs new parts.\n\nThe U.S. Army will test an aerial jammer at Fort Bragg this spring [Breaking Defense]. DZYNE won a $500 million contract to supply counter-drone gear [GovConWire]. The first swarm-zapping microwave weapon will deploy at a U.S. base soon [The War Zone]. South Korea ordered more Cheongwang laser cannons [Defence Blog].\n\nThese early systems show the shift. The goal is to defeat cheap drones without spending a fortune on each shot.",
+   "check": [
+    {
+     "q": "What is a counter-drone system?",
+     "a": "A system that detects and stops enemy drones using jammers, interceptors, guns, or lasers."
+    },
+    {
+     "q": "Why do directed energy weapons change the cost-exchange ratio?",
+     "a": "Each laser or microwave shot costs only dollars, not hundreds of thousands like a missile."
+    },
+    {
+     "q": "Name two directed energy systems now entering service.",
+     "a": "The U.S. swarm-zapping microwave weapon and South Korea’s Cheongwang laser cannons."
+    }
+   ],
+   "ask": [
+    "Which kinetic interceptors are still cheaper than lasers for very small drones?",
+    "How does power supply limit laser and microwave use in the field?",
+    "What export rules apply to directed energy weapons today?"
+   ],
+   "writtenAt": "2026-12-30T18:12:04.604Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
   },
   {
    "id": "capital-policy-this-month-s-signals",
@@ -535,7 +557,29 @@
      "source": "Defence Blog",
      "url": "https://defence-blog.com/russia-confirms-ukrainian-ballistic-missile-attack-on-moscow/"
     }
-   ]
+   ],
+   "lesson": "This month, three signals point to where non-dilutive capital and fast production decisions will land.\n\nDIU gave Hermeus a $921 million award for high-speed aircraft work [Breaking Defense]. The money is an Other Transaction Authority (OTA) contract, not equity, so it adds cash without dilution.\n\nThe Army modified a $6 billion radio contract with L3Harris to include foreign partners [GovConWire]. The change routes the work through Foreign Military Sales (FMS), letting allies buy the radios with US government help.\n\nThe Air Force and DIU opened the MMA competition and handed out seven new awards [DefenseScoop]. MMA stands for Modular Missile Architecture, a program to build missiles faster and cheaper.\n\nThe Office of Strategic Capital is also active. It offers conditional loans that turn into cash only after a firm raises matching private money. Series B investors watch these loans because they reduce risk and can lift valuations.\n\nTaken together, the awards show money flowing to hypersonic aircraft, secure radios for export, and modular missiles. Founders should map their tech to one of these three lanes if they want fast, non-dilutive capital in the next year.",
+   "check": [
+    {
+     "q": "What does DIU stand for and what does it do?",
+     "a": "Defense Innovation Unit; it helps commercial firms win Pentagon contracts quickly through OTAs."
+    },
+    {
+     "q": "How does an FMS case help a US company?",
+     "a": "It lets allies buy the company’s gear through the US government, creating a large, government-backed order."
+    },
+    {
+     "q": "What must a firm do before a conditional loan from the Office of Strategic Capital becomes real cash?",
+     "a": "It must meet set conditions, such as raising matching private capital like a Series B round."
+    }
+   ],
+   "ask": [
+    "Which of the three lanes—hypersonics, radios for export, or modular missiles—matches your product roadmap?",
+    "Do you have a plan to pair a future Series B with an Office of Strategic Capital conditional loan?",
+    "What data would you need to show DIU that your tech solves one of the current award problems?"
+   ],
+   "writtenAt": "2026-12-30T18:12:06.225Z",
+   "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
   }
  ]
 }
