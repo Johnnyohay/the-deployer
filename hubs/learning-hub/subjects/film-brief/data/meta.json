@@ -1,15 +1,19 @@
 {
   "createdAt": "2026-12-23T18:49:33.400Z",
   "request": "### What do you want to follow and learn about?\n\nthe movie industry\n\n### Who is it for, and what do you want from it?\n\nI am just curious.\n\n### What do you want to be able to do, and where are you starting from?\n\nI'm new to it. I want to understand the basics.\n\n### A name for this subject\n\n_No response_\n\n### Sources you already read or trust\n\nPrefer: news sites, expert analysis and newsletters, youtube explainers. Write it plain and simple.\n\n### YouTube channels you like\n\n_No response_",
-  "collectedAt": "2026-12-29T18:25:31.029Z",
-  "week": "314 stories since 2026-12-15, led by box office trends (157), movie awards (61), film festivals (56).",
-  "weekAsOf": "2026-12-29",
+  "collectedAt": "2026-12-30T18:11:18.635Z",
+  "week": "358 stories since 2026-12-16, led by box office trends (184), movie awards (68), film festivals (63).",
+  "weekAsOf": "2026-12-30",
   "feedHealth": {
-    "checkedAt": "2026-12-29T18:25:31.029Z",
+    "checkedAt": "2026-12-30T18:11:18.635Z",
     "flags": [
       {
+        "name": "Box Office Mojo",
+        "flag": "fresh items were dropped by the filter for 3 straight runs"
+      },
+      {
         "name": "Google News: Film History",
-        "flag": "fresh items were dropped by the filter for 4 straight runs"
+        "flag": "fresh items were dropped by the filter for 5 straight runs"
       }
     ]
   },
