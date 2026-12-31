@@ -77,6 +77,39 @@
     "ref": "u-20261229-lionsgate-play-unveils-january-2027-line-up-featur"
   },
   {
+    "id": "c-20270115-academy-awards-nominations",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Academy Awards nominations",
+    "why": "The Odyssey leads the 2027 awards race and dominates Oscars shortlists, making the nominations a key milestone for the film.",
+    "sectors": [
+      "movieawards"
+    ],
+    "ref": "u-20261231-academy-awards-and-golden-globes-the-odyssey-leads"
+  },
+  {
+    "id": "c-20270115-golden-globes-nominations",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Golden Globes nominations",
+    "why": "The Odyssey leads Hollywood’s 2027 awards race, so Golden Globes nominations will be a major indicator for the film.",
+    "sectors": [
+      "movieawards"
+    ],
+    "ref": "u-20261231-academy-awards-and-golden-globes-the-odyssey-leads"
+  },
+  {
+    "id": "c-20270115-critics-choice-awards",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Critics Choice Awards",
+    "why": "The Odyssey begins its Oscars journey this weekend with the Critics Choice Awards, marking the start of its awards campaign.",
+    "sectors": [
+      "movieawards"
+    ],
+    "ref": "u-20261230-the-odyssey-begins-its-oscars-journey-this-weekend"
+  },
+  {
     "id": "c-20270515-62nd-annual-cannes-film-festival",
     "d": "2027-05-15",
     "approx": true,

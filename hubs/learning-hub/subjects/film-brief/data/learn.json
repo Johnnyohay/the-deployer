@@ -23,26 +23,26 @@
     "how a film is made timeline"
    ],
    "readings": [],
-   "lesson": "A movie is a motion picture. It is a story told with moving images and sound.\n\nThe process starts with an idea. A writer turns the idea into a script.\n\nNext comes the production budget. This is the estimated amount of money spent to make a finished film before marketing costs.\n\nAfter the script is ready, the film is shot. Crews record scenes on cameras.\n\nOnce shooting ends, editors cut the footage together. Sound and music are added.\n\nThe finished movie reaches theaters. A wide release means the film opens in thousands of theaters on the same day across a country.\n\nThe first three days matter most. Opening weekend is the period from Friday to Sunday when a new movie first plays in theaters.\n\nStudios watch these numbers closely. Strong results can lead to more screens and bigger profits.",
+   "lesson": "A movie is a motion picture. It is a story told with moving images and sound.\n\nThe process has four main stages. First comes the idea. A writer turns the idea into a script. Next comes pre-production. The team plans the shoot. Then comes production. The crew films the scenes. Finally comes post-production. Editors and sound teams finish the film.\n\nA production budget is the estimated amount of money spent to make a finished film before marketing costs. [site]\n\nAfter the film is ready, it reaches viewers through release. A wide release is when a movie opens in thousands of theaters on the same day across a country. [site]\n\nThe first chance to measure success is the opening weekend. Opening weekend is the three-day period from Friday to Sunday when a new movie first plays in theaters. [site]\n\nThese steps and terms give a simple map from idea to screen.",
    "check": [
     {
      "q": "What is a production budget?",
      "a": "The estimated amount of money spent to make a finished film before marketing costs."
     },
     {
-     "q": "What does wide release mean?",
+     "q": "What does a wide release mean?",
      "a": "A movie opening in thousands of theaters on the same day across a country."
     },
     {
-     "q": "What is opening weekend?",
+     "q": "What is the opening weekend?",
      "a": "The three-day period from Friday to Sunday when a new movie first plays in theaters."
     }
    ],
    "ask": [
-    "How does a wide release affect a film's chance of success?",
-    "Why do studios focus so much on opening weekend numbers?"
+    "How does a wide release affect a movie’s opening weekend numbers?",
+    "Why might a studio choose a limited release instead of a wide release?"
    ],
-   "writtenAt": "2026-12-23T18:50:45.943Z",
+   "writtenAt": "2026-12-31T18:20:41.076Z",
    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
   },
   {
@@ -80,10 +80,10 @@
     },
     {
      "kind": "story",
-     "title": "Oscar Volley: Is Best Adapted Screenplay as predictable as it seems?",
-     "date": "2026-12-29",
-     "source": "The Film Experience",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWmFHdmI1YTcyUTY4TkJnXzVoVU1SMm9WVlNyMl9SVE9SaUhWVjdGNXU5elUwcWhRaHBmTDhDMi1kUDZKcUV2Yks2c05mcUJDODJxcjM2bWp0azRhSzlVYzBwSXdhSkR5RWxjLVdzaU5KOUVnTWZ5enZfYWQ4dl8wSEkxeHZFNGtISl8tZXh1dmZ2X2xMdWtvZUZnaXo1QWxZRl92UUttczJscnFkWWlv?oc=5"
+     "title": "‘Hoppers’: Read The Screenplay Behind Pixar’s Box Office Hit That Finds Humor And Heart In Environmental Activism",
+     "date": "2026-12-30",
+     "source": "Deadline",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeWZqb0NIbHFfaHY1dHo2ZlNvREY3U3VYQ19FVTZvMmpUUGdZUzBMaUxaVVAyeHZRUkk1VjR3RS1FclV4UnVZaTNTZGNKQ2VqcGJwMGVGbFFTY2dRMmNPRFd1SzE2b1VqM0tjbXlKNmJFemVrNlViQXRDVFNjNWdheWZ3WFBabHdhSndQVk1Wb04?oc=5"
     },
     {
      "kind": "story",
@@ -142,6 +142,20 @@
    "readings": [
     {
      "kind": "story",
+     "title": "‘Hoppers’: Read The Screenplay Behind Pixar’s Box Office Hit That Finds Humor And Heart In Environmental Activism",
+     "date": "2026-12-30",
+     "source": "Deadline",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeWZqb0NIbHFfaHY1dHo2ZlNvREY3U3VYQ19FVTZvMmpUUGdZUzBMaUxaVVAyeHZRUkk1VjR3RS1FclV4UnVZaTNTZGNKQ2VqcGJwMGVGbFFTY2dRMmNPRFd1SzE2b1VqM0tjbXlKNmJFemVrNlViQXRDVFNjNWdheWZ3WFBabHdhSndQVk1Wb04?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "IndieWire Future of Filmmaking 2026: Five Students Win Cannes and SXSW Scholarships",
+     "date": "2026-12-30",
+     "source": "PTTL.gr",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNGdQT2VpcVRZcmN6MG92Ulowd3Q4N1MzaV9IVXpnNUxvZlhDbHFNSDJFbFd5Q2NkbzN6U09pM0loYjlhZEtyS1JPbjVWQ1NzbE5XdXNvVjlzMUtDdnBpRWxTS3RfTXNlSmQ4OVYydzZaaG12RHNBOTh3Y2lESVNsNUY3Mm9Eb1F1?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Oscar Volley: Is Best Adapted Screenplay as predictable as it seems?",
      "date": "2026-12-29",
      "source": "The Film Experience",
@@ -149,24 +163,10 @@
     },
     {
      "kind": "story",
-     "title": "Best Adapted and Original Screenplay Oscars Predictions (December)",
-     "date": "2026-12-29",
-     "source": "Filmotomy",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdmQ3WmphUVlBQld0UTZZVXRESGZvenQ5dDZoM284RlQydVBFYXN1NHo2N2MxdHU5dm5RZkw2VE1GMnVtc0VJZHRNR1ptOG9FUFVNcWNHY3RpSV93dWZUU01OZVZEaW8yUVk5aWlVcWZlLVM2ZWJic21YSUhYTUFBcGV1OHFKMUM1cXYydXpUY0xZekXSAZgBQVVfeXFMTU12TmcwblVEbFJ0cmxxUE42am5KWklCMFBHNXY0MVBHTndJNk12SHdEREpBM3ZDNTlpZWVUZlhyUk9rZl9MdEFhV3hkMHVzTTJFcER6MllQckduQmNpRS1jaU9uQUNuaHppNjJ0cUw2MUJIQjZQNmEzc2xEMEtZZFFnY0wzUXVxNjVqa3d0SENkTnRmc3hiTHA?oc=5"
-    },
-    {
-     "kind": "story",
      "title": "AI-generated actors: How AI could reshape Hollywood filmmaking in 2027",
      "date": "2026-12-29",
      "source": "Euronews.com",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3hLVXRFOWsteHNpZTVGR2FyWTRsWFZLSkdGQWxQa05sTFprQWptd2pQM1VhRFl5UURxQ3c5ZnBFYXRrWlNFOG5rWVlVT1NqY0xxVXNweVVYRlZiampqdVZMRlpUUWZlT1NjUklYQmZUaVFEQXRSTXMyMGZ2ck5hc2tNajZtNWxWa0J2Y0NhblB1NW81R3NyWHZlY1BXQzVRMWRRcElLYXlXUFN4SHU0TGc3Q0xLeTFsbWZIMnJKcXh4azI0?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "IndieWire Announces Future of Filmmaking Video Contest Results — Watch the Winners",
-     "date": "2026-12-29",
-     "source": "IndieWire",
-     "url": "https://www.indiewire.com/news/events/indiewire-future-of-filmmaking-video-contest-winners-1235239777/"
     }
    ],
    "lesson": "A production budget is the estimated amount of money spent to make a finished film before marketing costs.\n\nStudios and streamers often pay this budget themselves. They use money from past hits or from their parent companies.\n\nInvestors can also supply cash. They give money now and hope to earn it back later from ticket sales or streaming rights.\n\nTax incentives lower the cost. A government returns part of the money spent in its region. This makes the final bill smaller.\n\nPre-sales bring money before shooting starts. A distributor pays for the right to show the film in one country. The payment arrives early and helps cover the negative cost, which is the total spent to finish the film.\n\nBrad Bird’s new project, Ray Gunn, shows how long-term passion projects still need these funding steps [Facebook].",
@@ -221,17 +221,17 @@
     },
     {
      "kind": "story",
-     "title": "‘Doomsday’ At $1.6B WW Is Third-Highest YTD; ‘Dune 3’ Hits $400M+ Worldwide Ahead Of ‘Dune 2’ – Box Office Update",
-     "date": "2026-12-30",
+     "title": "‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days",
+     "date": "2026-12-31",
      "source": "Deadline",
-     "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-global-milestone-1237260145/"
+     "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/"
     },
     {
      "kind": "story",
-     "title": "Disney Just Crossed $6 Billion at the Global Box Office and Wall Street Has Another Reason to Pay Attention",
-     "date": "2026-12-30",
-     "source": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc29kcHFZV0Y1c3E5VXhwaHRQX3VZcV8teHJJc090Y2N2M3h2RWFYb2JnNXczMXljOExFaENQcDNaT2RqQWZKNmlPUlo2RGtBdkFWcmE0Tm8yeGJUNTdBWmpRTk5zWjdyd08yOFd4X0NqWlVFUWNhTlh3MVRzbmVtNEJsMXJmZVMwTFVxYTRvSV9GRVVnSk53ZktrLU1zZV9nV19SVWhJYW1YRW9obzBlQVNmR2N6QmVVSGtQNHVIaVNoY2lMXzgyTjRfMlBhSHNSLTc5cEdwS3RHUkNSTWx3Zjhkek4?oc=5"
+     "title": "‘The Odyssey’ and ‘Buen Camino’ Power Italy’s 2026 Box Office to $696 Million, Best Since 2016",
+     "date": "2026-12-31",
+     "source": "Variety",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODUtcDAtcXJZOHpIRXJyTDA1QlI2SzZPbDZYOUZzcEFNckt1OUpXdDhnN3UwUmVhQ1dOMHdMaWNUREtIRm5MTjRGSnpsZTllQ3U0Y3doRXNvZ2RQbi1rbVVncjlvMkZBUlBSNEJFbW1KVndNMXJYTVhDWTFIV0tTcUJBMTFDZnE2TEF6NGFDLWE5bk8wR0hNSEcxV2U4NUoxLTgxT0ZB?oc=5"
     },
     {
      "kind": "story",
@@ -285,31 +285,31 @@
    "readings": [
     {
      "kind": "story",
-     "title": "‘Doomsday’ At $1.6B WW Is Third-Highest YTD; ‘Dune 3’ Hits $400M+ Worldwide Ahead Of ‘Dune 2’ – Box Office Update",
+     "title": "‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days",
+     "date": "2026-12-31",
+     "source": "Deadline",
+     "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/"
+    },
+    {
+     "kind": "story",
+     "title": "‘The Odyssey’ and ‘Buen Camino’ Power Italy’s 2026 Box Office to $696 Million, Best Since 2016",
+     "date": "2026-12-31",
+     "source": "Variety",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODUtcDAtcXJZOHpIRXJyTDA1QlI2SzZPbDZYOUZzcEFNckt1OUpXdDhnN3UwUmVhQ1dOMHdMaWNUREtIRm5MTjRGSnpsZTllQ3U0Y3doRXNvZ2RQbi1rbVVncjlvMkZBUlBSNEJFbW1KVndNMXJYTVhDWTFIV0tTcUJBMTFDZnE2TEF6NGFDLWE5bk8wR0hNSEcxV2U4NUoxLTgxT0ZB?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "The 5 Biggest Takeaways From a Resurgent, $10.5 Billion 2026 Box Office",
+     "date": "2026-12-31",
+     "source": "The Wrap",
+     "url": "https://www.thewrap.com/creative-content/movies/2026-box-office-year-in-review/"
+    },
+    {
+     "kind": "story",
+     "title": "‘Hoppers’: Read The Screenplay Behind Pixar’s Box Office Hit That Finds Humor And Heart In Environmental Activism",
      "date": "2026-12-30",
      "source": "Deadline",
-     "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-global-milestone-1237260145/"
-    },
-    {
-     "kind": "story",
-     "title": "Disney Just Crossed $6 Billion at the Global Box Office and Wall Street Has Another Reason to Pay Attention",
-     "date": "2026-12-30",
-     "source": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc29kcHFZV0Y1c3E5VXhwaHRQX3VZcV8teHJJc090Y2N2M3h2RWFYb2JnNXczMXljOExFaENQcDNaT2RqQWZKNmlPUlo2RGtBdkFWcmE0Tm8yeGJUNTdBWmpRTk5zWjdyd08yOFd4X0NqWlVFUWNhTlh3MVRzbmVtNEJsMXJmZVMwTFVxYTRvSV9GRVVnSk53ZktrLU1zZV9nV19SVWhJYW1YRW9obzBlQVNmR2N6QmVVSGtQNHVIaVNoY2lMXzgyTjRfMlBhSHNSLTc5cEdwS3RHUkNSTWx3Zjhkek4?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "‘Dune: Part Three’ Crosses $400 Million Global Box Office, Outpacing First Sequel",
-     "date": "2026-12-30",
-     "source": "The Wrap",
-     "url": "https://www.thewrap.com/creative-content/movies/dune-part-three-worldwide-box-office-beat-dune-part-two/"
-    },
-    {
-     "kind": "story",
-     "title": "How Does WERWULF’s Box Office Compare To NOSFERATU?",
-     "date": "2026-12-28",
-     "source": "Fangoria",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Fcm42cWFYSlp0dW9RREtJZGFISzhZby1RY1dTVUdHTE1XUFFzZUtQTGtTU0lxY2NKRF9sZ2I0SEswRzVqRVlwNkpudnBDVkY5RVE1QUtTdG90dDRrc0ZaNDRjYThrQ19QV3lkbXFtSFV5d3BO?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeWZqb0NIbHFfaHY1dHo2ZlNvREY3U3VYQ19FVTZvMmpUUGdZUzBMaUxaVVAyeHZRUkk1VjR3RS1FclV4UnVZaTNTZGNKQ2VqcGJwMGVGbFFTY2dRMmNPRFd1SzE2b1VqM0tjbXlKNmJFemVrNlViQXRDVFNjNWdheWZ3WFBabHdhSndQVk1Wb04?oc=5"
     }
    ],
    "lesson": "Box office is the total money a movie earns from ticket sales in theaters.\n\nOpening weekend is the three-day period from Friday to Sunday when a new movie first plays in theaters.\n\nLegs is a number that shows how long a film keeps earning money. It is found by dividing total box office by opening-weekend box office.\n\nMultiplier is another name for legs.\n\nLook at the recent stories. ‘Avengers: Doomsday’ reached $1.5 billion worldwide [Deadline]. Its opening weekend was large, yet it kept selling tickets for many weeks. That means its legs were long.\n\n‘Dune 3’ neared $400 million and ‘Jumanji: Open World’ opened to $114 million [Deadline]. If ‘Jumanji’ later earns $300 million total, its legs equal 300 divided by 114, or about 2.6. A legs number above 3 is seen as strong.\n\nDisney crossed $6 billion in global box office in 2026 [Deadline]. This total comes from many films added together.\n\nA high opening weekend shows strong first interest. Long legs show the film kept that interest. Both numbers help predict how much a movie will finally earn.",
@@ -428,6 +428,13 @@
    "readings": [
     {
      "kind": "story",
+     "title": "The 2027 Sundance Film Festival Showcases A Powerful Lineup Of Black-Led Stories",
+     "date": "2026-12-30",
+     "source": "Forbes",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNDEtUFc1VDA3dFZ6UmgwS1daQVZyT0M0UGgzaWJ3cXpzUml4aGpwaFdsM2NyckNWMC0xTVFNYVdZNDlvUlczdnEwNVNyZkpDbHFFMkpMaHhDQVk4dXBHVHJUa3YtWXhQem5ac2R5REFvcE5PbG80OTJOUTRpN2R6TmJFZW9aSjFVTGpLaUdMcW9YTnI5RnVKeW5hR2NKSEYzV1ZialU2Y1l6dFBhdXFELXlXWGNQWjFLcVdnTzZzZE5IMm93dWV6dFlGdzFIcm1nZ2VV?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Things to do in and around Boulder, Colorado during the Sundance Film Festival — and all year long",
      "date": "2026-12-29",
      "source": "UCHealth",
@@ -442,17 +449,10 @@
     },
     {
      "kind": "story",
-     "title": "Sundance Film Festival: London 2017: Features Lineup",
-     "date": "2026-12-29",
-     "source": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hVU9rVkhXNzhjVVM3c1F1c0hhT24yLVZWdjBVWENROXh1VmJ6V0swdG9sRFVMeEZoTnNrZmJ6V0lFSmgxWEhkWVJ1eTFCTWdMR1JfdmItTnI4WjdKVzZtS0NCOGtfM2lPbWNOZExCaC1FbFFk?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "\"The Odyssey\" Begins Its Oscars Journey This Weekend with Critics Choice Awards, Full Court Press from Universal with Amped Up Campaign",
-     "date": "2026-12-30",
-     "source": "Showbiz411",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVFROcFpqdFJaeEVFUDJGTjJKcU5qNng4ZjJoTEktemN0NzJZZk0yZGdfT1JBMlROOGUzblYyR2RMNHJIWEc5ZTcyWTRtb0pkSXJQSWgzVXVZaUtOM1FtREFmLUxlRkFkX0ZfN3h1ZnE2SzgtNi1oajZ6RzNzUEMtLVNhSUZuRVdEZkdtckVHYTl3a2pCbGtaQnFPejRlLWFhRzRTVDZQQjJIMmFpNzVKcC1XelBRLS1xZktvQmpFeVBTZ0U4UDFsVTBxR1p4UGVyWGlFMmtYX0RsQUhlQ05sYWpPYTNfcjVPNmo3aUwyblBacHl0bmxPN1lSYnRibE0?oc=5"
+     "title": "Academy Awards and Golden Globes: ‘The Odyssey’ Leads Hollywood’s 2027 Awards Race as Oscar Contenders Emerge",
+     "date": "2026-12-31",
+     "source": "USA Herald",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZDk3bWxWREREdjRkV0hOd1lWQlpFYWxDazlRX1RIbkxpY2ZLLUJwWnhvVmhZSGZmT0dCTFZudmdNN1Rfc2tqSnFrNXV4R3NKV2RJMmM5bGJRbnJiOGxTRlNSWVItLW9lS0MtYjE5bXBOYzVxdGNfRWhtMkpqa2lpTXBCNFRKMXUwMUtKbFZWZEJjckhBMm5QN3hvdlBEZF9hdTZIRTdpVXFNWFhpbHQxZmJJVjVOUjFneUVxTVcxdkFSMmhUWkNR?oc=5"
     }
    ],
    "lesson": "A film festival is an organized event where new movies are screened and often compete for awards. Sundance is one famous example.\n\nFestivals can change a film’s path. A strong screening may lead to an acquisition deal. In an acquisition deal, a larger company buys the rights to release the film.\n\nAfter the deal, the film often gets a limited release. A limited release means the movie opens in only a few theaters first. This builds buzz before a wider release.\n\nAwards can raise a film’s status. An Oscar campaign is the effort to win Academy Awards. The campaign includes screenings, ads, and events for voters.\n\nSundance films have gone on to win Oscars. The path from festival to awards can lift both sales and cultural standing.\n\nRules also matter. The Oscars have strict rules in the music categories. These rules shape which films can compete each year.",
@@ -507,17 +507,17 @@
     },
     {
      "kind": "story",
+     "title": "Netflix's New Star-Studded War Epic Officially Makes History at the Box Office",
+     "date": "2026-12-30",
+     "source": "MovieWeb",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tUzVyRmRYWmMzZmtvVEtPTkZfZi1wSUtHd0ZoRnZCVG0xT2EyNkNsNEg5QUtsb1Q5c3kzekk3bDQxd3RNNlMyRERlNm1KemlHcG9Ob0x0Y3hJNjFPZTVMRTl3?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Everything We Know About Netflix’s ‘The Corrections’ Adaptation So Far",
      "date": "2026-12-29",
      "source": "Deadline",
      "url": "https://deadline.com/feature/the-corrections-series-adaptation-netflix-news-updates-1237259473/"
-    },
-    {
-     "kind": "story",
-     "title": "New Movie Trailers: From Action, Romance, Sci Fi, Animation And More.",
-     "date": "2026-12-28",
-     "source": "Scenes In Color",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcGFkbTduNFRfYi1GMEpaZzN2WmVHVzVtRGljTjNvY0xPLUZHT3hOUmpadlNYcWtoS0ZvMnZLX2I2SWVVZEl3MWVYNHdxblVpR1pFbnZaQ0h6MVk0Z3lDZVptRWZKTGNIMjNvSGNhSGRJNFU4SV9IWXFjZGR5aGNSZA?oc=5"
     },
     {
      "kind": "story",
