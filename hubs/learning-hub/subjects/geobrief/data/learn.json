@@ -47,10 +47,10 @@
     },
     {
      "kind": "story",
-     "title": "Dreams on a Pillow: \"Publishers and investors often see Palestine as a war zone with multiple risks\"",
+     "title": "Our Favorite Foreign Policy Charts and Maps of 2026",
      "date": "2026-12-30",
-     "source": "Pocket Gamer.biz",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLTR1S3dYQlQxWXhVSU9RYWpxRTJFeHNOSkw4MS0tR21JVnB5bGZIOS1EWGExRTNza1NVeUZTMWJUMGpLdnlVR2tLRWhEcWVIRU1uRW9HdHNJczVHTXNFakZ2d1Fjdk56RW14aENmdXRRTms3VW5rQW44RVdDdXhpeGs5WTJXOVBWc3lQYUJVSFN1Y3Q5VUEyNlV3aG1QZUdRQVhudm55SWFDWGdHSGlJMFJHOXdiSWN0ZTViMFVmWkZZTXh5Mi1tRURRRVF6WEEwOHNYLTRsVFRlaEc0?oc=5"
+     "source": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/articles/our-favorite-foreign-policy-charts-and-maps-of-2026"
     }
    ],
    "lesson": "States are the main actors on the world map. A state is a political unit that controls a defined area of land and the people inside it.\n\nSovereignty means a state has full control over its land and decisions without outside interference. When a state loses sovereignty, another actor can tell it what to do.\n\nTerritory is the land a state claims as its own. Borders mark where one state’s territory ends and another’s begins.\n\nA sphere of influence is a region where a powerful state expects to have the main say in political or economic matters. Other states usually accept this role.\n\nResources inside a state’s territory shape its interests. Oil, minerals, or farmland can make a state richer or more important to others.\n\nRecent stories show these ideas in action. The United States helps its citizens leave a war zone, showing it still protects its people abroad [ABC News]. Russia builds supply depots near Ukraine, protecting its sphere of influence [Laodong.vn]. Cuba’s government warns against outside military moves, defending its sovereignty [Left Voice].",
@@ -117,28 +117,33 @@
     },
     {
      "kind": "story",
-     "title": "The 7 best foreign policy books of 2026",
-     "date": "2026-12-30",
-     "source": "Responsible Statecraft",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QdTNXd0I1a180cnQ0UjJXdGxYOXdfVm05TzBhLVR4bFEydjUwYVVUWFQ3RmlXVW1iZmw1WDdxVmJsc0lKUlVweEJXcms3ZXN6UHpac2Y0ZUdaX2xsX0RyRWdObmFYNkp2NjYtcmROWEdTb1E?oc=5"
+     "title": "Italy’s 2027 election will test the resilience of its foreign policy",
+     "date": "2026-12-31",
+     "source": "Decode39",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVI0M2VnNWxyN0REYTRCcEMzS3ZWbHItcEl4QlpJVGlqVllUSThrdlV1QzNBU2tPcWEyMF9tZ0w5clpNaTZJeHZEZHFaREJhZGl0bTRYNTdHMXdRakNQbEMtSi13bXNzWkt3UzhYazFaZkswX2hxdnBBN2I5emlwM1M1R0daemQ0RWEwUnBXb3Q2QzJVbzJ0a0xBdw?oc=5"
     }
    ],
-   "lesson": "States cooperate and compete at the same time. A treaty is a formal written deal that sets rules both sides agree to follow. An alliance is a stronger promise: countries agree to help each other, especially if one is attacked.\n\nThe balance of power is the idea that states try to keep any single country from becoming too strong. They do this by making friends or by building their own strength.\n\nLook at Russia’s recent meetings. On 23 December 2026, Foreign Minister Lavrov met Egypt’s foreign minister [Министерство иностранных дел России]. The two sides discussed trade and security. These talks can lead to a treaty that sets new trade rules. On the same day, Lavrov met Libya’s acting foreign minister [Министерство иностранных дел России]. Both meetings show Russia trying to keep friends in North Africa.\n\nItaly’s new cybersecurity plan puts international cooperation first [Decode39]. Italy wants to share rules and tools with other states so no single actor can harm its networks. This is a soft form of balancing: Italy gains safety by working with others.\n\nThe AI race shows another side of balance. As states and cities gain power through technology, weaker actors may form new alliances to keep up [The National Interest]. In short, treaties and alliances are tools states use to shape the balance of power.",
+   "lesson": "A treaty is a formal written deal between countries that sets rules they agree to follow. An alliance is an agreement where countries promise to support each other, especially in defense. States use both tools to cooperate and to compete.\n\nStates cooperate when they sign treaties that solve shared problems. The Global Alliance Human Rights Forum shows many countries meeting to discuss rules on human rights [ohchr]. They are trying to set common standards.\n\nStates also form alliances for security. NATO is a defense alliance. A recent article warns that U.S. actions could strain this alliance and test its future [Foreign Policy].\n\nThe balance of power is the idea that states watch each other’s strength and try to keep any one state from becoming too strong. When South Korea changes its foreign policy team, it is adjusting its ties with Washington to keep its security options open [The Diplomat].\n\nItaly’s coming election will show how much its foreign policy can shift while still staying inside its alliances [Decode39]. The vote may change how Italy weighs cooperation against national interests.\n\nIn short, treaties and alliances let states work together, yet each state still watches the balance of power and may pull back if it feels another state is gaining too much control.",
    "check": [
     {
-     "q": "What is the difference between a treaty and an alliance?",
-     "a": "A treaty sets rules both countries agree to follow; an alliance adds a promise to help each other, especially in defense."
+     "q": "What is a treaty?",
+     "a": "A formal written deal between countries that sets rules they agree to follow."
     },
     {
-     "q": "How does Italy’s cybersecurity plan show the balance of power?",
-     "a": "Italy shares tools and rules with other states so no single actor can harm its networks, keeping power more even."
+     "q": "What is an alliance?",
+     "a": "An agreement where countries promise to support each other, especially in defense."
+    },
+    {
+     "q": "How does the balance of power affect alliances like NATO?",
+     "a": "States watch each other’s strength; if one seems too strong or too unreliable, others may rethink their commitments, as seen in concerns about U.S. policy and NATO."
     }
    ],
    "ask": [
-    "Which recent treaty or alliance has changed the balance of power in your region?",
-    "How might AI technology push states to form new alliances?"
+    "Which recent treaty or alliance has changed how two states relate to each other?",
+    "How might Italy’s election affect its place in existing alliances?",
+    "What signs show that the balance of power is shifting in East Asia?"
    ],
-   "writtenAt": "2026-12-23T18:23:11.139Z",
+   "writtenAt": "2026-12-31T18:20:27.659Z",
    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
   },
   {
@@ -162,31 +167,31 @@
    "readings": [
     {
      "kind": "story",
-     "title": "This year in photos: A new $20, a strike, and a trade war",
-     "date": "2026-12-30",
-     "source": "The Hill Times",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbS1aaGc3U2VzM3otTDF1bEhXcHpBc0NNYlRoYUpNbll3a0lSaTBvMHJvM0hBS2VGQmNUOFZtbFVXUnpNRFVlblVjdmEyaHA0R09rQk1TU0dlZHNZNkgxLUdrei1FdnFsV1o1RWJDRXdUUlRxSUFnRzFoM0xXQnE0SnhiWVRONmxmU1NFTTlWRUNHY1NncVVUQlBxS0hCMTg?oc=5"
+     "title": "🚨 TRUMP AND CHINA COULD START 2027 WITH ANOTHER TRADE WAR.",
+     "date": "2026-12-31",
+     "source": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZjZzOGtkcF8ycjVwNmtqV3I2ejZMZ01RVnB1Z2FVdnJxZjZBQmRNMXN0YlctZHh3Z001RjJUR0tvZFRPNEJkS2ZMSGhIQkpSVkZheGZQeTJzQ3ZabHdRQ0ExcUdpaUlpbVBWQXd3bGowcXhhTDdLTWxtM0tDOFgySnJjS0pBanhxWElDYUFuS2xXOTdnb3RROW1PTktTQWp5RkNBeFhyUnF3RWNteWc?oc=5"
     },
     {
      "kind": "story",
-     "title": "Pakistan-GCC Free Trade Agreement: Timeline Explained – The Pakistan Daily",
-     "date": "2026-12-30",
-     "source": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TbUhxODZHR2lpMXNqbHl2bFc2cGxrcVEtcUNlUTRHZ2VsU3ZFMFNKVnZTc3F2RkdWY3BR?oc=5"
+     "title": "The trade war between Canada and the United States escalates in 2026",
+     "date": "2026-12-31",
+     "source": "arabcanadanews.ca",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbHREUWEwTTZjUTZwS2tacERqd2tIeUlOTEJOU2FyV3hFM09QU0trU0xQX2MtLUNnSlFoeklENDRTcWxqNWdPYVlGXzhXaWhQdl84NElCdEhRaDdzTVlIazFwc01EcDd6bThsUmloQ294T2pJUkFpcG1ZaWwtaFNOZDFLbThNSnEtNXlTdklFX3dfdThGM2tiTl9GODRNUWc4WUZaUUhsSUk?oc=5"
     },
     {
      "kind": "story",
-     "title": "Opinion | Canada is still paying the price for a Trump trade war that has failed to deliver",
-     "date": "2026-12-30",
-     "source": "Toronto Star",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONEFjejJhY0daRHlfVDJiLVVOR0s5MnRyRElhaWJHWUFDLVJMZ2ltMmx0ZDBFUUtnbUVYcXhhNkRFdE4wczZKQ0wtck91Zks2MnZTa0NGY0ZHdy00Vlc0VGFEVTlfd2tWV0dhMlNjMkFpNjlhbURma05tSnVGMENtU2lULU84SEM4RFRaSnNSa1NvekU1UjlRNWUzYk53TEEwRzNNRzF3QkpYSWVXcUM5ZVh3ZUFjMmozYXRrRXJneDZOU0U0V0F3d2ZYSl95bV9pOFdWNzNQT1Rad1JhWWE3NWNrZFdVWmJJTDZlUnA0cmwyR095WUk5RjNTc2ZmckpOR0ctTGRUMA?oc=5"
+     "title": "Some Republican lawmakers skewer Trump's beef imports, slam Canada trade war",
+     "date": "2026-12-31",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUYyS05relNIU1VLMUdYajFkcHROQTh3Q3hudTF6S0VNeDJ6bGpqRWxlckpPYmRVUXQtVC1GaEdUOWItZk9XY0ZkbFQyZm9LbklPaXh0U2hYb0xCa3hVNFYtbE5jYUIwX3M1dEpEd2ZVYllIekw3eGFrR3Z5ZnZGOU1zV3FLS09IbC11YUdjUG15UXhobkR6Nm12c19tMjd2aHF3WXpMVXBReGvSAbABQVVfeXFMUDRCRU5IcDVoTU9UMm1sTmNwZnd1cTdYQ2I3V1hiLW1pUDZTUDY1djFpU1ExeHF3TjlGMUVlMlhTRjdQXzhQU25HcUpDN0VEdHRYblQxZ042OTVpaWV6UkVXT2tWaDh3QWRPZDRLZTN1Wk9oOGdyRURRN1ZVOHg2cld4X003TC1ZZnlROVNEeU1NbkZUZjNyZzNBNUppZUd6bi1MUUI0STlfVVltUVpUMWk?oc=5"
     },
     {
      "kind": "story",
-     "title": "2026: The Year Energy Security Displaced The Climate Narrative",
-     "date": "2026-12-30",
-     "source": "Forbes",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcmJUaUZwTkxLOU9YYmlxc282RnliYnJ1SG91Yk9ONGdEQWhyYVRqb094NGhmRDg1aWJMODlNRmNxbDU4T2hDUWR5Nm05WG1KaVJwVTY3WldVMkswdG5sSjRfT0ZHa1BFNDd6blMxRm9mZlkyOE9xTVVJZTFuRXVWU1hpaWktUGw1UTFpT24xdDQwZzY0THB5dGc0M0xpb05yZkczRDNnbkdSUWE3dXpGTUdlRjRnaFE?oc=5"
+     "title": "Has Energy Security Replaced Climate Action as the Driving Force Behind the Energy Transition?",
+     "date": "2026-12-31",
+     "source": "Modern Diplomacy",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOanJkM2NRcmdJcU8xaXV3THBZVVZTZkRpMTMzWVRmbUFQQW9Bb21UcWlrY0dxSVVmd1VZSV9QX2VhZVNzQ2NRUGVhaDNOeENEYnpNQktFS0wwWFZfUjBFdnF0b1BhTXE0OTFnTUR3SHp4SVB4UmxoMW5sa3JqdzNJY0RQMG8tbk43UHVPdTc0UEhGdXUzU2JSVWN4QTRQLUl2ZHZCaUtoeGIzYmxsZzI2dC1WV3U2aHlRZDNySkFHclZFN01xcWhaeHdSZkI?oc=5"
     }
    ],
    "lesson": "States use money and trade to change other states’ choices.\n\nSanctions are rules that block trade, money, or travel. They aim to make a government change its policy.\n\nA tariff is a tax on imports. It raises the price of foreign goods and protects local firms.\n\nEnergy security means a country can get fuel and power at steady prices without risky dependence on one supplier.\n\nSupply chain is the path a product takes from raw material to finished good.\n\nIn late 2026, the United States considered a bill to limit chip exports to China. President Trump warned the bill could start a trade war and lower stock prices [WSJ].\n\nThe same story appeared in Axios and Seeking Alpha, showing how one policy move can shake markets.\n\nSoutheast Asian states are trying to build their own energy security by using solar and wind power [Dialogue Earth]. This reduces their need to import fuel from far away.\n\nThese cases show how trade rules and energy choices become tools of power.",
@@ -233,31 +238,31 @@
    "readings": [
     {
      "kind": "story",
-     "title": "Dreams on a Pillow: \"Publishers and investors often see Palestine as a war zone with multiple risks\"",
-     "date": "2026-12-30",
-     "source": "Pocket Gamer.biz",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLTR1S3dYQlQxWXhVSU9RYWpxRTJFeHNOSkw4MS0tR21JVnB5bGZIOS1EWGExRTNza1NVeUZTMWJUMGpLdnlVR2tLRWhEcWVIRU1uRW9HdHNJczVHTXNFakZ2d1Fjdk56RW14aENmdXRRTms3VW5rQW44RVdDdXhpeGs5WTJXOVBWc3lQYUJVSFN1Y3Q5VUEyNlV3aG1QZUdRQVhudm55SWFDWGdHSGlJMFJHOXdiSWN0ZTViMFVmWkZZTXh5Mi1tRURRRVF6WEEwOHNYLTRsVFRlaEc0?oc=5"
+     "title": "China is preparing for a possible war over Taiwan, taking into account U.S. military intervention – Pentagon",
+     "date": "2026-12-31",
+     "source": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa0JxM2pRb2FrQTZaeXhDZ3JKVmhrVTk4dTEwYUliZklPbU5DOElvX3pLbS1xQXBGd1FBLVhfZVd5WjA2RHZYSFJBLUxnR21laTE1T2l6TngybFA2bGNQNGxvLS1yVFQ2T3JMb2FhclFzbEVjUnp5YVp6SGZTUnFtcWhJYy1BOXdDVEdXbFRxRXVEcmR5TmV5Uzl0bXkzV1JIVGhFRkU2dzhZOTBpbHhvZ2M4MmtkT2NBRTB5UlVpbmY1UnhI0gHDAUFVX3lxTE5nWHk3OUVfVGJaVnpMMVdra1MtSWlqYXNSaVhLM3pydERsUVAyY3lidFBfU2UzN1kxZ1B1UFBSa2dJM012Ym9OdFFtYXg5RVhxa3UwNVgyc21VamI0Zi1TR2o4S2xuTkdENVRldjVYb2ZPWXBSbTU4cUZXZG5PcVgxalA2N1JVR1RKdWV3OXV0WFBKVXgzeFVHX1hyXzBFQ1E2OUd0RTRiZ054OTIzb0JsU0UzV2xVd0E5WU03Nkk0SHdxYw?oc=5"
     },
     {
      "kind": "story",
-     "title": "TWRA warns license holders about data breach",
-     "date": "2026-12-30",
-     "source": "SuperTalk 92.9",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU1h3aFo1bHF1TnZMWWNpVlplLW9OdGVwVUhoVUR5V1F3TlRXaTF0Z1V4cDlTTVFERmlwenVpbUJGaG9XTmswSVdCRUdEb0ttOWdNVzdMaExkY3h2VzQ2OTBnckN5X01oUUpJVnd4NWFiMUpOdmx1ekpOU2c3bmN3dDBsdjZIVV8tWUN0dzZR?oc=5"
+     "title": "Homicide Investigation Underway After Deadly Stabbing in War Zone",
+     "date": "2026-12-31",
+     "source": "ABQ RAW",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaUxISXdNMko5M2xUaGFzTzE2a216ZkM3ZXlNcG5NN0tudm9GQ19fWlRkQmtPTU1RWFM4MVpCMWN6eDZYZVBjUTBRTE1DTUluenBHcTRfcWZvZWY4R2ZiYnZNY2JueU1zZzZnV2tha2pjTERZQi1iTWlWTkh0aklWQkNuVnc5eXRCc296MkpKTUhlaXdL?oc=5"
     },
     {
      "kind": "story",
-     "title": "Protesters from Britain's Stop the War Coalition demonstrate against US military intervention in Cuba",
-     "date": "2026-12-29",
-     "source": "The Lufkin Daily News",
-     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQODE1b3cxTU1nM0tjNVQtUG9HUy1GLXZSSEtmYjRLZTFHdFQ5NHcweVdIcUhoc29nWnFkNHJXd2c5bmJ0OFEtRjgtN00wSktIaEg1RmhIZUhDNnVXbWpoSmtqZUFfdnlfUGpxUXBTaENEdDh1a2o0NzdQREU3SmFKaDdUZnZFUFRkUV9jcWs3NExmVGdrZ1EyUHhBTEtvVHZKU29hLVVQZFNnTWRRblV3VlVVd1lrd2JVbEF6WGp5YVJJenRMbVlFMXF4dkNXa0pIb19GM0t5bEVuWVV0T3JLR01MWk43b1RwZG1LN09KOHZzTmN5YTFWZFdVR1pINHk0dXBBUUpSUGhNTk9IZVgzWFpFdUJ3cTNzMW9VaTc5WkhiS0t3?oc=5"
+     "title": "Single cyber attack could disrupt global supplies of essential medicines, expert warns",
+     "date": "2026-12-31",
+     "source": "National Security News",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcUZpOEdzazQyNW5HVHpualRiNGVydExENDBNa2p4NnJ3ZGtGOVd0dnNlOEpOZTB0OHVXejRaZTFKdHN2ejNBTWdwRDVqUy1fQ2FSZ1lkY3A1QTlmQUI3MUdIT29sQWsxQXB3RlRUQTlRTGx6eDBjV2hzSWRDcm04aVZaR2RGWkwtYkxmY2luaU1jeXhwYTVOUUoxZS1ic2g5QW82NnhFdnFPN0pEUDNkXzVhNXM5OFBiaDVfdk1DSkVpcEtFSmc?oc=5"
     },
     {
      "kind": "story",
-     "title": "Google says AI code stolen in Christmas cyber attack",
-     "date": "2026-12-30",
-     "source": "WORLD News Group",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbXZhWHh6aUFfVUtIemlfQ2Rsa2ZVVW1Oc2E2cWtnTy1oZkpYQl9VZXgxM3FPNlFjbnVzNTJsaXRZMkVUZE10VmxRbXF6U05xRUZncHBmZkUybzUxaWtEOVVmbVhEZkItbktUaFJDRUVXcm1valNBSlRMaXBJLVU5ZnozNDE5ZXNqLVRBZQ?oc=5"
+     "title": "Zoho was hit by a data breach after attackers compromised two employees' accounts through a social engineering attack. The copied information may include customers' names, job titles, email addresses, phone numbers, company details, subscription and re",
+     "date": "2026-12-31",
+     "source": "Instagram",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81ZlNKSVRPMndPblhrZU9YYkE2MDJra3RxVFdHb2RCMXNYbzJUUGg5Nk51ZTJFMTg5WTZlMldyLWJPaWhoZmo5bHdMWFJtbG1jVmc?oc=5"
     }
    ],
    "lesson": "States fight each other directly in interstate wars. They also face threats from non-state actors.\n\nA cyber attack is a deliberate digital action that disrupts, spies on, or damages another country's networks or data. The recent Vodafone incident shows how one strike can hit millions of phones and services.\n\nA refugee is a person who flees their country because of war, persecution, or disaster and seeks safety elsewhere. Large refugee flows can strain neighboring states and become a security issue.\n\nA proxy war occurs when a state supports fighters inside another country instead of sending its own troops. Outsiders supply weapons, money, or training.\n\nStates respond with defense, diplomacy, and rules. They build cyber units, share intelligence, and sometimes sanction attackers. They also manage borders and aid to handle refugees. Finally, they try to stop outside powers from fueling proxy wars.\n\nThe Cuba debate shows states arguing over military action. Brazil and Mexico oppose intervention, fearing more refugees and regional unrest. The Tel Aviv riots remind us that internal violence can spill across borders and create sudden refugee needs.",
@@ -304,31 +309,31 @@
    "readings": [
     {
      "kind": "story",
-     "title": "Eisenkot refocuses on Iran’s nuclear program over regime change",
-     "date": "2026-12-29",
-     "source": "Jewish Insider",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMDI1SnNOQ0kzYXo4ckZsREN4MEVQQU9PaFJqWERmc0cyUmtxSm9EYUZHb0xjQVVGR3QtNFpNRm1HcklZWEJNV3ZseWNOSGo1MDRtM2Vza18xWllxZ3IzbDZRT0FvQUhkNGFIVWFaSXZJUzRvRFZEU3dKNlUtMkQ2akkxdWxRdlhIb01GYlRLcXJnRGZPNGJFU2tDUQ?oc=5"
+     "title": "Year end: Western Slope election results highlighted by Hurd withstanding Blue Wave",
+     "date": "2026-12-31",
+     "source": "The Grand Junction Daily Sentinel",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNa05EUkxhQ0haOFlaa0xjSUpwMThWbkhQZ1ZYYXhiSFF5TnhpT2o1dERkcFowYTJtaG8xcE9wX0VqaUpoRVMyZkJjRUpBdmxKTjU5eDRlY29xRWY1a3RZRmtTengxZ3dDWVhRZTJKczVTQU1XZ0JxVGdmeDBlSE9HdXpiOXAwcmRna29Wc1JwRVpPb0tPYUNrQ0N1S2ZVNHFLVXN5blVHUm11cTJreXVwLTduNjlsZENZU3hwOW03LWR2UnZKNjlpcTZkdUtHZWRiXzVOQWI2dWdieXJNSV9LMmpPMEJFUXRGOEdMZ21tWk51cmVoUnd4TkNnRG9BTGRrQjBBYmlGdmpJZHN6ZkHSAZMCQVVfeXFMT2tzTDVHdUF5VlprVHljcUVKdlQ5bTJDVk1QRHExaGc0aTFwMzN5RkpHeWdBTzByNzBfaWlkVzUyWTNEbjVaSHdacE9NZjhJQXc2OHB4dzlrWF9lNVVvaGNvV29SNmlQNjBPcFh0WTFLTDNkVnphbEs3ZlFSNDZQUjFCdU5aZldIRk93TTlpMHgzbFhUd05pYlpQS0h0ZnVIbVpkZTA4blk2NmZpaWV1dGxId2RETzhXVFNuV01zX0stcFVnM1pqOXJ5LUtsSnlOSFV1S0lfcmlXSWtmYlRhT05iZUJJYjJ3RnRuMVJaSnRjbzJiVkJpYXlURXdrVy1YUHFHOWZvMTBmWm5TbjVCbzJiTHM?oc=5"
     },
     {
      "kind": "story",
-     "title": "Watch Gordon Chang: US goals in Cuba require 'regime change' - Fox & Friends First",
-     "date": "2026-12-29",
-     "source": "FOX One",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHQxeEhiajU4TGpoNzJUVHZod3ZCU1o4eE9vTUI3U0tiRFFwRDBrdC05VGF1TXZPQ19oeDZyTWIzZU1SSlNRbll0VHVfQWhmTHMyY1E1NU1TZm1ZOU5tODJQYWk0VFBsTmI5eXV5X0lxdjFFc1JmRndTRDJabFd5dEI3S3paZE5vOFdnS1FUdUp0bmxOWG9qUHlCVmdPZGNjZk9XR3ZB?oc=5"
+     "title": "Top news searches of 2026: election results, hantavirus and Iran lead the list",
+     "date": "2026-12-31",
+     "source": "WZTV",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQT3J3S0c1TThORDJLYUJhLXVFbDZmZ3RZR1lWb3ctZmUwR2h6QzVNeHZIS2dMZ2FVYVRqUjZ2d3hKcDBjMEpfX1RmVjB2aG1wNEJGNTNzaFA4R0tOWEFuVFl5Z0ZvMVY0WC1JMHk0V1BBdThXcHRBRUVuTDdyMVJGVUs4Wkp0MG1PUW9lN0hiUjRwS3g3akg5SW1Za0V0YndMNmdHM2F3cG1iWTVqMUI2Yko1YnJlVzk3V1pBcF80b1oxd3pMYmlXR0NVTGVPT2lBOURWdXU2bGI5QmFTeWhNZG1mVkJVYnNpcDN6RHp4RlpDazZmMlpyaGxYaVZCVWdpYnR3TEhoNW5BbDA?oc=5"
     },
     {
      "kind": "story",
-     "title": "Online Conference Examines Prospects for Iran’s Next Uprising and Democratic Regime Change",
-     "date": "2026-12-29",
-     "source": "National Council of Resistance of Iran - NCRI",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYXB4SW9QZE1wdzFPd1NwTTV6MEJDMHZhM3JhMEhzZDRtcGl0dEdVMG5Zb0NKQkdrWXMxM05jcXZQUHVpODVDVWJkTmNpalJ3QUZKVUhhQ2I0S2Q3dm1GQlVLdmFHcFpMMUlOaDk1aENrNzdnNVZZWUp1a0FObEhoT3BZQjFWM0trRF84MG1Gc2RJaURjcXcyLUZPbUlIbjg3d0l4alBYdUZRRkFCRl9kQ1A3RXpFaVVTUkRmaGhzT09kU0tJTHNGZzdaTHpQNjAwbVJNZ21n?oc=5"
+     "title": "95% Failure Rate: Why U.S.-Backed Regime Change Will Leave Cuba Worse Off",
+     "date": "2026-12-31",
+     "source": "Emerald Book",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TSWdKOVNtZEtwSldqNVVlWnpOSGhhUTBqT2lGMS02RTZ1aEg5eVlieFlaSFNxMUZQeHNsRTBPZXoxSlNKVlp5dmZ1QUV4bVltTmc?oc=5"
     },
     {
      "kind": "story",
-     "title": "Gheens woman accused of human trafficking wanted, allegedly cut off ankle monitor",
-     "date": "2026-12-30",
-     "source": "WDSU",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYTdiV2NEcFUwemlMQWZjbVZhaDMtaTlZekJtS3M1azdFdjUwd3h3aFZ1Y0xSWFNzZUNwMF9zTGNGaGlZT0g4WGtZVmU1a1BNc1BlZEkyTEdnTGJzZEhrT1dJNXdIVVBGNkN4Z2hMZ3RodUxrVEVHTDA4bno0OVhfZ0tRYXBSYVlJUmlR?oc=5"
+     "title": "UN warns of growing human trafficking risks targeting refugees",
+     "date": "2026-12-31",
+     "source": "Jurist.org",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT3VJSklmWkpKWDEwZTJ2T3owdG5YVXZ5Y1hyN19jMFMxd3ZzTV9ycUFURDd5dzhTQWlqel9wZElpTVkxNW9BbzZGbTJNcjZnRHdQYkJnQUZwVWxQRVZITV9oWmE1bGZTUEFmNURvTkNobVJWOXpuNkJJOG43SHdmelZ6dmZ4cjlWTGhFSV9pcFNqb3N3MnlpOHo0M3k0Zm1T?oc=5"
     }
    ],
    "lesson": "Regions shape global politics because events in one place affect many others.\n\nA regional security complex is a group of states whose security problems are so linked that one cannot be solved alone. The Balkans form one such complex. Serbia’s coming election shows how protests inside one country can draw in neighbors and outside powers.\n\nA buffer state lies between two stronger rivals and reduces direct clashes. Cuba has long played this role between the United States and any rival power. The recent sighting of a U.S. warship off its coast reminds us that buffer zones can quickly become flashpoints.\n\nA chokepoint is a narrow passage that controls movement of goods or forces. The Caribbean Sea has several such passages. Control of these routes can give one state leverage over trade and military reach.\n\nLocal politics become global when they touch security complexes, buffer zones, or chokepoints. Serbia’s protests could shift Balkan alignments. A change in Cuba could alter U.S. security calculations. Both cases show why outsiders watch these regions closely.",
@@ -389,10 +394,10 @@
     },
     {
      "kind": "story",
-     "title": "Sudan govt to face UN Human Rights Council review",
-     "date": "2026-12-25",
-     "source": "Dabanga Radio TV Online",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdnNXT0dsQUZZNDRWVEMwc3RDaVZDbWdJRTg5UHExLUdoSEw1WnJSOFFlNFlDSUpBSjZPRF9sT2RzRXJlWWM3MGFnTnROWmluQ3FGSDJkdXNmRlVzZzZ0eHdJbUczcnB1NV90QURFTG54cDl5dUJhdlFoaHJ4T21jWHJzNW5yT1JiZW5oRC1rbFBfaVcxd2hUYWlEYmNsMWc?oc=5"
+     "title": "National security or trade war? Trump signs US ban on Chinese cars until 2042",
+     "date": "2026-12-31",
+     "source": "Firstpost",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORFoyLWhYWGhIZWo2VjdRZ1ZYZm5rTllzUGFqZHJtdEFUVXBZanAzN0JIYVVNWHdtWnZaVVlOcW9ncV9XSk5RRW1oS0hDd3dEeC1HWXJ4bHZub0FsVkduUjhmQzlZZW1lc043RUd6VVVnOE4tRFdJXzMzV1N1cFFkZmg2N3I3RjJyNVJrUGJKUXNQXzFSTi1ZOG9acTZiZXVKNkVJOGpPOXN1TmfSAbABQVVfeXFMTjZEVDRLS1JFOUtfRDdGQnNFbTZSeVZXQ2VIa0IzUEVSV0JwOGNkb0Z5RzBHVEJUMlRkRkQwVmF3ZGQ2Tm93OGRVT2NmaG5IQXROd1ZmeUdWbXJ6VWVMc284blY1elZWcDh2N2pqN193MVNEYWM1VWh0NmlGU21DVy02NEV3WHBkR2VOQWpWT0NwV2tiM29RTlRQX19wdXJPTlgtZXJZMHRpTDExWHZRZG0?oc=5"
     },
     {
      "kind": "story",
@@ -445,6 +450,13 @@
    "readings": [
     {
      "kind": "story",
+     "title": "Crude Oil Price Rises Over 5% on Last Trading Day of 2026 as Trump Weighs Fresh Military Strikes on Iran",
+     "date": "2026-12-31",
+     "source": "Kotak Neo",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORTFESEVrVVZQSFlTU185bVpRNjNleGpydW91ZUJIYXlBaWVqeVhjdHBXdk15Tmd2c09SVUdZS2RLWVlPMldVUmR6STM0X05qSmdDQlN4OW1zaHd1VG8xNkxBUXN5SklVRGxQemlYNlZrUEJxVHF0bXNoQlpfZkN6VkZHYkpxRWxyTjRTaGpnN1dUYVVnamdUM2hwYkRQZWdTZmhENE1uWjBOREdTNnIweDVsR1RvWEJteHVhTk1fRi11VEh0VFdCaHVUZmNxVkZ2bkZRYWxNWEJOMzhfdl9xcVNWdVA5UnhPVnc?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "New Databases Launched to Help Traders Prepare for EU Deforestation Rules",
      "date": "2026-12-17",
      "source": "HKTDC Research",
@@ -452,24 +464,17 @@
     },
     {
      "kind": "story",
-     "title": "Oil Price Forecast: WTI +0.1% at $79.98, Brent -0.1% at $90.07; $86.70 and $95 Targets on Hormuz Risk",
-     "date": "2026-12-29",
+     "title": "Oil Price Forecast — WTI ($81.12) $85 and Brent ($89.46) $92 Upside Targets on Iran Strike Risk",
+     "date": "2026-12-31",
      "source": "TradingNEWS",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS18yNW5WclNoREhlU3N3elg2bmdZWkVzaXQyUnFqdE82TjJjWDlMN2ZtdFJMMjBfWFNucnljajZXT25lOEVPb1RST3BrRkk1SGQ3MXhDcEpGVktlQzRrOFBiQ1NRX1MtN1Q4RUV2OUNEWllXeWt4YzFaYXc0alpGNThMbFNDR0xZaDZvRTU0akxpZjVHOXQtYlBYU1ByNUljU1BWV18telNJUWMtcklR?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVE1TY29rckJhSml3SWJVZ3pBZy1mZ1RkNjZrXzl3WS10MTE4V2xyeWNiVjc2U2g3clBJR19ieXN5ZjJ4Rm1XYzQzNG4zY2E4MVVSSzNnQ2Jpc28zQ2tCUXhOSDc5YWJfaElKVjBRRmM3QkJwZmZsNEFaLW1BcHRrb0VDTFF3eGw5b01OcXZIS0pwMUhHTWJ1T2pJbGE1RXQ3RnQzRHNPbWhTQWFDaGdrVw?oc=5"
     },
     {
      "kind": "story",
-     "title": "Oil Price Forecast: Crude Rebounds as Hormuz Attacks Fuel Supply Fears",
-     "date": "2026-12-29",
-     "source": "FXEmpire",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUzRrY3RtVEtxYU41UGp0b2tQT2U2WjRpUHJOVGNobFBXVzZhZnE0REVoUXByTVBCQ1NNMTZCeW85aVR5c1Bhb25NZy1EZ2FPMlQyS0RyRjZNNk9jeVRnVnFtM2Z0bkhWTUVqajBlVzZUM2V4U183Sm8zYmdLblRXaWpqNW5KQi1XTWZpMVAtaG1TZHpVVEtNU1ZGQXVLWTV4UmJfRlhaTUpwV013SUZTZHFBUFY4WEYzYy1zeg?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Geology, minerals sector helps ensure raw material, energy security",
-     "date": "2026-12-28",
-     "source": "vietnamnews.vn",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbjRVdjhubnE1S2xpYmVsR013bGZkc3NoWXJkVmwxUUxLZFFYUWdRX091UXdXRDRldXZfTlJaWGhiOWkwWDN6VnpOaVMyRFY4TnNlcWowUjZBUXkybkJURHVlaEpnUUZrU0RWa1VTVjBnakd0UGUtdll4RjBPaEJzMzQxLTVoWTZnd2hER1lUSDd6R3hUTHIxN3F1WHFUdXp4bnh4cS1oc0h4eFJNVEE?oc=5"
+     "title": "Oil Price Risk Puts EOG Resources Stock And Energy Peers Back In Focus",
+     "date": "2026-12-31",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMjlIUnNabW0wbzU0dzhRVlFhOWxVNTNIZ3N4N2ZPaWgtWFM1WF9wWmw1SFFKSHhEdk5xZnhHazdIQjNQeVBwbk1Pc0dWVm5DVWxVbHlJQU5icUpDNGM4Q1pEaGRQd19mVFlDdFFrN1FnTDhfRV9jM2o1V3BGRVZtOFJEWlZlbU0?oc=5"
     }
    ],
    "lesson": "Numbers help test claims about power. Polarity describes how many strong states shape the system. One pole is unipolar. Two poles is bipolar. Three or more is multipolar.\n\nDecoupling means two economies reduce shared supply chains. Rare earth dependency means one country needs another for metals used in phones, cars, and weapons.\n\nLook at military spending. The United States spends more than the next nine states combined. China is second. This gap shows continued U.S. advantage, yet China’s fast rise narrows the distance.\n\nTrade-to-GDP measures how much a country buys and sells abroad compared with its total economy. High numbers mean tight links. Low numbers suggest decoupling has begun.\n\nEmissions data show who produces most carbon. China leads, followed by the United States and India. These figures matter when states set climate rules or energy sanctions.\n\nRecent stories test these ideas. EU deforestation rules require traders to prove supply chains are legal [HKTDC Research]. Firms that cannot prove this may lose European markets, pushing some suppliers to decouple from EU rules.\n\nOil price reports warn that Hormuz attacks could cut supply [FXEmpire]. If tankers avoid the strait, importers seek new routes, showing how one narrow waterway affects global energy.\n\nSolar projects in the Western Balkans aim to cut reliance on imported gas [pv magazine Global]. Local panels and batteries reduce rare earth dependency on outside suppliers.\n\nUse these datasets early. Compare yearly military budgets, trade shares, and emissions. Sudden jumps or drops often signal emerging risks before headlines appear.",
@@ -531,17 +536,17 @@
     },
     {
      "kind": "story",
-     "title": "Amb. Lincoln Bloomfield Urges Information Campaign on Iran, Rejects Military Intervention and Monarchist Claims",
-     "date": "2026-12-30",
-     "source": "National Council of Resistance of Iran - NCRI",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUHdlSVQ0OHdQZzhwTHQ5X2FfSlNEeVY2bU4zZ2pzSU02Y2VsS1YwUFlyYmJ2Ujg4Tkc3YTNxQXg4T3g3cEcyX2RpMlZDeUxSUFlQZUhuYmtGN1kwUEJXLXlLR0tkOGhxdnpTUWZWTEVEV0k4Y1hPamUyNWZSa0dKc3RKbnpZVzJqbW55LWlQV3RfaGRUWHpJRGtld2Z3cGM2RTZkTzFZMUh5WFh3b3drZlFEdDhFRmFNTUlNZjF0OEVzZEhrT0hYbkppS2JBcWxmcnFLSG54SHh3WHoyWWNxY2d3UUlOcUQxbmtkQjZ6YUg?oc=5"
+     "title": "China is preparing for a possible war over Taiwan, taking into account U.S. military intervention – Pentagon",
+     "date": "2026-12-31",
+     "source": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa0JxM2pRb2FrQTZaeXhDZ3JKVmhrVTk4dTEwYUliZklPbU5DOElvX3pLbS1xQXBGd1FBLVhfZVd5WjA2RHZYSFJBLUxnR21laTE1T2l6TngybFA2bGNQNGxvLS1yVFQ2T3JMb2FhclFzbEVjUnp5YVp6SGZTUnFtcWhJYy1BOXdDVEdXbFRxRXVEcmR5TmV5Uzl0bXkzV1JIVGhFRkU2dzhZOTBpbHhvZ2M4MmtkT2NBRTB5UlVpbmY1UnhI0gHDAUFVX3lxTE5nWHk3OUVfVGJaVnpMMVdra1MtSWlqYXNSaVhLM3pydERsUVAyY3lidFBfU2UzN1kxZ1B1UFBSa2dJM012Ym9OdFFtYXg5RVhxa3UwNVgyc21VamI0Zi1TR2o4S2xuTkdENVRldjVYb2ZPWXBSbTU4cUZXZG5PcVgxalA2N1JVR1RKdWV3OXV0WFBKVXgzeFVHX1hyXzBFQ1E2OUd0RTRiZ054OTIzb0JsU0UzV2xVd0E5WU03Nkk0SHdxYw?oc=5"
     },
     {
      "kind": "story",
-     "title": "Congress' role in military intervention abroad has eroded. Cuba is the latest example",
-     "date": "2026-12-29",
-     "source": "NPR",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU2VNUVJuZVRIb05CbVJZakNFQ1F6NTV3VElPTEZrQldWU1JONHZ4eDBXQ1BISzBWQmZsWHRaVF9Qdl9hVUxDMEtMY2ItbzlGb0dlYjJ1bmVXXzgyRWg3SmI4VVZKanVQenpLWXZmTERkdG5EQWdkV3VGWnhFbjVLX0RmcTRnQkhtUkxENDktdVdEYm8zWVJnY1FqcUJhNmxwTlpMN3RTWjVZR1l0NnJaQ1VQYmVnSk9KNjIxTWZyZTJNTVI1SGk4?oc=5"
+     "title": "Top news searches of 2026: election results, hantavirus and Iran lead the list",
+     "date": "2026-12-31",
+     "source": "WZTV",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQT3J3S0c1TThORDJLYUJhLXVFbDZmZ3RZR1lWb3ctZmUwR2h6QzVNeHZIS2dMZ2FVYVRqUjZ2d3hKcDBjMEpfX1RmVjB2aG1wNEJGNTNzaFA4R0tOWEFuVFl5Z0ZvMVY0WC1JMHk0V1BBdThXcHRBRUVuTDdyMVJGVUs4Wkp0MG1PUW9lN0hiUjRwS3g3akg5SW1Za0V0YndMNmdHM2F3cG1iWTVqMUI2Yko1YnJlVzk3V1pBcF80b1oxd3pMYmlXR0NVTGVPT2lBOURWdXU2bGI5QmFTeWhNZG1mVkJVYnNpcDN6RHp4RlpDazZmMlpyaGxYaVZCVWdpYnR3TEhoNW5BbDA?oc=5"
     }
    ],
    "lesson": "This month’s headlines show three trends worth watching.\n\nFirst, gray-zone tactics. These are moves that stay below open war. Iran’s demand that the United States lift sanctions and end a naval blockade before talks can start is an example. [Reuters] The blockade itself is a gray-zone tool: it pressures Iran without a formal declaration of war.\n\nSecond, tech export controls. The United States is again linking economic tools to security goals. Reports that President Trump has not ruled out regime change in Cuba suggest that export bans on advanced chips and software could tighten further. [Forbes] Such controls limit what Cuba can buy and slow its tech sector.\n\nThird, the climate-security nexus. Extreme weather can spark unrest that then affects elections and borders. In Serbia, months of student protests linked to heat waves and power cuts helped end fourteen years of one-party rule. [Facebook] The new president, Radomir Saicic, now faces the task of linking energy reform to political stability.\n\nThese signals point to the next quarter: more quiet blockades, tighter chip rules, and climate protests that could flip governments.",

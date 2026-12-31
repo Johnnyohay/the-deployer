@@ -57,5 +57,41 @@
       "economicsanctions"
     ],
     "ref": "u-20261230-european-union-enforces-regulation-against-defores"
+  },
+  {
+    "id": "c-20270101-possible-us-china-trade-war-restart",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Possible US-China trade war restart",
+    "why": "Analysts warn renewed tariffs and trade restrictions could begin at the start of 2027.",
+    "sectors": [
+      "economicsanctions",
+      "internationalrelations"
+    ],
+    "ref": "u-20261231-trump-and-china-could-start-2027-with-another-trad"
+  },
+  {
+    "id": "c-20270101-canada-us-trade-war-navigation-in-2027",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Canada-US trade war navigation in 2027",
+    "why": "Canada faces ongoing trade tensions with the US entering the new year.",
+    "sectors": [
+      "economicsanctions",
+      "internationalrelations"
+    ],
+    "ref": "u-20261231-how-will-canada-navigate-the-u-s-trade-war-in-2027"
+  },
+  {
+    "id": "c-20270101-manitoba-monitors-international-trade-war-resoluti",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Manitoba monitors international trade war resolutions",
+    "why": "Canadian province expects trade war developments as a key issue for 2027.",
+    "sectors": [
+      "economicsanctions",
+      "internationalrelations"
+    ],
+    "ref": "u-20261231-hope-for-international-trade-war-resolutions-among"
   }
 ]

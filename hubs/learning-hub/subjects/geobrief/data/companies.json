@@ -16,7 +16,7 @@
       "US",
       "USA"
     ],
-    "latest": "2026-12-29: US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war"
+    "latest": "2026-12-31: The trade war between Canada and the United States escalates in 2026"
   },
   {
     "id": "china",
@@ -33,7 +33,7 @@
     "aliases": [
       "PRC"
     ],
-    "latest": "2026-12-30: From Taiwan to Ukraine: China’s foreign policy agenda for 2027"
+    "latest": "2026-12-31: China is preparing for a possible war over Taiwan, taking into account U.S. military intervention – Pentagon"
   },
   {
     "id": "russia",
@@ -49,7 +49,7 @@
     ],
     "about": "Russia is a nuclear-armed energy exporter whose actions in Ukraine and hybrid warfare tactics drive Western sanctions and NATO posture.",
     "aliases": [],
-    "latest": "2026-12-28: Russia accuses the United States of violating international law in a strike on Cuba"
+    "latest": "2026-12-31: Analysis: China, Russia, Israel renew attacks on UN’s human rights budget"
   },
   {
     "id": "european-union",
@@ -171,7 +171,7 @@
     ],
     "about": "Iran is a regional power whose nuclear program, proxy networks, and oil exports keep it at the center of Middle East sanctions and security debates.",
     "aliases": [],
-    "latest": "2026-12-30: Iran’s Behran Oil posts record $48mn month as engine oil price controls lift"
+    "latest": "2026-12-31: Oil Price Forecast — WTI ($81.12) $85 and Brent ($89.46) $92 Upside Targets on Iran Strike Risk"
   },
   {
     "id": "north-korea",
@@ -286,7 +286,7 @@
     ],
     "about": "United States Congress, the bicameral legislature of the federal government",
     "aliases": [],
-    "latest": "2026-12-29: Congress' role in military intervention abroad has eroded. Cuba is the latest example",
+    "latest": "2026-12-31: Former U.S. ambassador on Trump's foreign policy positions and the new Congress",
     "addedAt": "2026-12-27T22:41:52.822Z"
   },
   {
@@ -328,7 +328,7 @@
     ],
     "about": "U.S. Department of Homeland Security, responsible for border security, immigration, and domestic security investigations.",
     "aliases": [],
-    "latest": "2026-12-29: Homeland Security provides tips on keeping kids safe while gaming online",
+    "latest": "2026-12-31: Dalton man charged over Homeland Security vehicles",
     "addedAt": "2026-12-28T21:16:30.470Z"
   },
   {
@@ -342,7 +342,7 @@
     ],
     "about": "Brent crude oil benchmark, central to global energy pricing and sanctions policy.",
     "aliases": [],
-    "latest": "2026-12-30: Oil Price Today (December 30): Brent below $90 as rising inventories offset fresh attacks; experts decode",
+    "latest": "2026-12-31: Oil Price Forecast — WTI ($81.12) $85 and Brent ($89.46) $92 Upside Targets on Iran Strike Risk",
     "addedAt": "2026-12-28T21:16:30.470Z"
   },
   {
@@ -356,7 +356,7 @@
     ],
     "about": "Country facing US regime change discussions and military action",
     "aliases": [],
-    "latest": "2026-12-30: Italy opposes military intervention in Cuba, calls for end to communist rule",
+    "latest": "2026-12-31: Lowcountry organizers protest strikes on Cuba, advocate for end to US military intervention",
     "addedAt": "2026-12-29T18:26:03.555Z"
   },
   {
@@ -370,7 +370,7 @@
     ],
     "about": "Country with recent presidential election victory by opposition-backed candidate",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-30: Serbia’s student movement calls for dismantling intelligence agency",
     "addedAt": "2026-12-29T18:26:03.555Z"
   },
   {
@@ -384,7 +384,7 @@
     ],
     "about": "Regional organization focusing on energy security through subsea power links",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-28: Trade war in focus at ASEAN Summit ahead of Trump arrival",
     "addedAt": "2026-12-29T18:26:03.555Z"
   },
   {
@@ -399,7 +399,7 @@
     ],
     "about": "Gulf Cooperation Council, a regional political and economic union of Arab states bordering the Persian Gulf",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-30: PM Shehbaz thanks Saudi crown prince after signing of Pakistan-GCC free trade agreement",
     "addedAt": "2026-12-30T18:11:58.707Z"
   },
   {
@@ -416,5 +416,72 @@
     "aliases": [],
     "latest": "",
     "addedAt": "2026-12-30T18:11:58.707Z"
+  },
+  {
+    "id": "wti",
+    "name": "WTI",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "energyandresourcegeopoli"
+    ],
+    "about": "West Texas Intermediate, a major global oil benchmark and energy market reference",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-31T18:20:19.632Z"
+  },
+  {
+    "id": "department-of-homeland-security",
+    "name": "Department of Homeland Security",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "terrorismandsecurity",
+      "cybersecurityandespionag"
+    ],
+    "about": "United States federal agency responsible for public security and border control",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-31T18:20:19.632Z"
+  },
+  {
+    "id": "senate",
+    "name": "Senate",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "internationalrelations",
+      "globalgovernance"
+    ],
+    "about": "Upper chamber of the United States Congress handling legislation and foreign policy oversight",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-31T18:20:19.632Z"
+  },
+  {
+    "id": "foreign-ministry",
+    "name": "Foreign Ministry",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "internationalrelations"
+    ],
+    "about": "Government body responsible for a country's foreign affairs and diplomatic relations",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-31T18:20:19.632Z"
+  },
+  {
+    "id": "google",
+    "name": "Google",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "about": "Major technology company involved in AI development and cybersecurity incidents",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-31T18:20:19.632Z"
   }
 ]
