@@ -1,5 +1,499 @@
 [
   {
+    "id": "u-20261231-u-s-navy-orders-new-growler-jamming-pods-in-548m-r",
+    "d": "2026-12-31",
+    "title": "U.S. Navy orders new Growler jamming pods in $548M Raytheon deal",
+    "body": "The U.S. Navy has awarded Raytheon a $548.5 million contract to build 12 shipsets of an extended-frequency version of its newest radar-jamming pod for the EA-18G Growler, with two of the sets going to Australia, the U.S. Department of War said on Wednesday.",
+    "why": "The Navy has $548 million on EA-18G. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "ew",
+      "primes",
+      "sea",
+      "global"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Raytheon"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-navy-orders-new-growler-jamming-pods-in-548m-raytheon-deal/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Navy",
+      "Raytheon",
+      "U.S. Department of War"
+    ]
+  },
+  {
+    "id": "u-20261231-u-s-army-sets-up-150m-for-wwii-era-ammunition-plan",
+    "d": "2026-12-31",
+    "title": "U.S. Army sets up $150M for WWII-era ammunition plant in Virginia",
+    "body": "The U.S. Army has awarded BAE Systems a contract worth up to $150 million for services and upgrades at the Radford Army Ammunition Plant in Virginia, the site that makes propellant for much of the American military's ammunition.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "BAE Systems"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-army-sets-up-150m-for-wwii-era-ammunition-plant-in-virginia/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Army",
+      "BAE Systems"
+    ]
+  },
+  {
+    "id": "u-20261231-report-to-congress-on-china-s-presence-in-the-arct",
+    "d": "2026-12-31",
+    "title": "Report to Congress on China’s Presence in the Arctic and Antarctica",
+    "body": "The following is the Dec. 17, 2026, Congressional Research Service report, China Primer: The Arctic and Antarctica.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "adversary"
+    ],
+    "type": "Policy & budget",
+    "companies": [
+      "Congressional Research Service"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/31/report-to-congress-on-chinas-presence-in-the-arctic-and-antarctica",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "Congressional Research Service"
+    ]
+  },
+  {
+    "id": "u-20261231-u-s-air-force-buys-more-rescue-helicopters-used-in",
+    "d": "2026-12-31",
+    "title": "U.S. Air Force buys more rescue helicopters used in Iran mission",
+    "body": "The U.S. Air Force has ordered six more HH-60W Jolly Green II combat rescue helicopters from Sikorsky under a $293.2 million contract change, adding to a fleet that flew into Iran this year to recover a downed American pilot. The U.S.",
+    "why": "The Air Force has $293.2 million on HH-60W. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-air-force-buys-more-rescue-helicopters-used-in-iran-mission/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Air Force",
+      "Sikorsky"
+    ]
+  },
+  {
+    "id": "u-20261231-slowed-by-spacex-jammed-by-russia-ukraine-and-alli",
+    "d": "2026-12-31",
+    "title": "Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast",
+    "body": "KYIV, Ukraine — Russia has begun using new electronic warfare systems that cut the satellite links Ukrainian drones rely on, Ukrainian officials said this week, adding another reason for Kyiv and its European partners to speed up development of an alternative…",
+    "why": "",
+    "sectors": [
+      "space",
+      "global",
+      "ew",
+      "air"
+    ],
+    "type": "",
+    "companies": [
+      "SpaceX"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "SpaceX",
+      "Starlink"
+    ]
+  },
+  {
+    "id": "u-20261231-lockheed-martin-tests-ramjet-missile-for-army-mari",
+    "d": "2026-12-31",
+    "title": "Lockheed Martin Tests Ramjet Missile For Army Maritime Strike Program",
+    "body": "Lockheed Martin launching a PrSM Increment 2 during an August of 2026 flight test. US Army photo.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "sea",
+      "primes",
+      "policy"
+    ],
+    "type": "",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/31/lockheed-martin-tests-ramjet-missile-for-army-maritime-strike-program",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "Lockheed Martin",
+      "US Army"
+    ]
+  },
+  {
+    "id": "u-20261231-military-police-hone-emergency-response-tactics-in",
+    "d": "2026-12-31",
+    "title": "Military Police Hone Emergency Response Tactics in Germany",
+    "body": "More than two dozen military police earned their annual, national emergency response certifications following an intensive five-day joint training exercise alongside civilian emergency personnel in Germany.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4687900/military-police-hone-emergency-response-tactics-in-germany/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-will-europe-s-cca-push-instill-industry-confidence",
+    "d": "2026-12-31",
+    "title": "Will Europe’s CCA push instill industry confidence? 2027 preview",
+    "body": "Like the US, European nations are gearing up for the great drone wingman race.",
+    "why": "",
+    "sectors": [
+      "air",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/will-europes-cca-push-instill-industry-confidence-2027-preview/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "CCA"
+    ]
+  },
+  {
+    "id": "u-20261231-space-force-braces-for-congressional-scrutiny-and-",
+    "d": "2026-12-31",
+    "title": "Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview",
+    "body": "Space Force leaders would be wise to buckle up, as next year is going to be a bumpy ride.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261231-us-strike-on-cuba-gives-russia-justification-for-w",
+    "d": "2026-12-31",
+    "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
+    "body": "KYIV, Ukraine — The U.S. strike on Cuba this week has handed Russia a fresh justification for its war in Ukraine, a former American ambassador told Military Times, even as Russian President Vladimir Putin publicly condemns Washington for attacking a longtime…",
+    "why": "",
+    "sectors": [
+      "global",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "Military Times"
+    ]
+  },
+  {
+    "id": "u-20261231-fcc-approves-starcloud-s-orbital-data-center-const",
+    "d": "2026-12-31",
+    "title": "FCC approves Starcloud’s orbital data center constellation",
+    "body": "The Federal Communications Commission has approved a proposed constellation of 88,000 orbital data center satellites by startup Starcloud, the second such constellation the FCC has authorized.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/fcc-approves-starclouds-orbital-data-center-constellation/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "FCC",
+      "Starcloud",
+      "Federal Communications Commission"
+    ]
+  },
+  {
+    "id": "u-20261231-china-s-shiyan-32-spacecraft-rendezvous-in-orbit-a",
+    "d": "2026-12-31",
+    "title": "China’s Shiyan-32 spacecraft rendezvous in orbit, appear to release subsatellite",
+    "body": "HELSINKI — Two of China's experimental Shiyan-32 spacecraft have been conducting rendezvous and proximity operations and appear to have deployed a satellite, according to analysts.",
+    "why": "",
+    "sectors": [
+      "space",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/chinas-shiyan-32-spacecraft-rendezvous-in-orbit-appear-to-release-subsatellite/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-in-2027-the-space-force-will-need-agile-and-dynami",
+    "d": "2026-12-31",
+    "title": "In 2027, the Space Force will need agile and dynamic ground capacity",
+    "body": "Over the past few decades, we've gotten awfully good at building satellites and launching them into orbit. But we are now facing the consequences of our success.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/in-2027-the-space-force-will-need-agile-and-dynamic-ground-capacity/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261231-satellite-images-confirm-ukrainian-strike-on-su-34",
+    "d": "2026-12-31",
+    "title": "Satellite images confirm Ukrainian strike on Su-34 base",
+    "body": "Satellite images show damage at Russia's Khanskaya air base after a Ukrainian strike on December 30 that probably destroyed a Su-34 fighter-bomber, according to AviVector, a Ukrainian channel that monitors Russian military airfields.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/satellite-images-confirm-ukrainian-strike-on-su-34-base/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-u-s-sub-hunter-spends-nearly-7-hours-on-taiwan-fli",
+    "d": "2026-12-31",
+    "title": "U.S. sub hunter spends nearly 7 hours on Taiwan flight",
+    "body": "A U.S. Navy P-8A Poseidon flew a mission toward Taiwan on Thursday, but the route recorded by public flight trackers cannot fully match where the submarine-hunting jet actually was.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-sub-hunter-spends-nearly-7-hours-on-taiwan-flight/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Navy"
+    ]
+  },
+  {
+    "id": "u-20261231-israel-uses-war-lessons-to-sharpen-iron-dome-in-ne",
+    "d": "2026-12-31",
+    "title": "Israel uses war lessons to sharpen Iron Dome in new test",
+    "body": "Israel has tested its Iron Dome air defense system against scenarios simulating rockets, cruise missiles and drones, using the trial to try out new technology and changes drawn from the war, the country's Defense Ministry said Thursday.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "global",
+      "strike",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/israel-uses-war-lessons-to-sharpen-iron-dome-in-new-test/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "Defense Ministry"
+    ]
+  },
+  {
+    "id": "u-20261231-ukraine-says-it-won-back-1-200-square-km-from-russ",
+    "d": "2026-12-31",
+    "title": "Ukraine says it won back 1,200 square km from Russia in 2026",
+    "body": "Ukrainian forces regained control of more land in 2026 than over the three previous years, the country's commander-in-chief, Lt. Gen. Mykhailo Drapatyi, said in a New Year's address that also told troops to expect a hard winter.",
+    "why": "",
+    "sectors": [
+      "global",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/ukraine-says-it-won-back-1200-square-km-from-russia-in-2026/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-darpa-explores-mining-asteroids-for-rocket-propell",
+    "d": "2026-12-31",
+    "title": "DARPA explores mining asteroids for rocket propellant",
+    "body": "DARPA wants ideas for producing storable propellant from material mined from asteroids in near-Earth space, a process that could make space travel significantly more practical.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "DARPA"
+    ]
+  },
+  {
+    "id": "u-20261231-china-pursues-launch-on-warning-nuclear-posture-ne",
+    "d": "2026-12-31",
+    "title": "China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says",
+    "body": "China may be pursuing a hair-trigger strategy for using nuclear weapons, the Pentagon warned in a new report to Congress.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "Pentagon",
+      "Congress"
+    ]
+  },
+  {
+    "id": "u-20261231-china-s-nuclear-warhead-production-has-slowed-and-",
+    "d": "2026-12-31",
+    "title": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
+    "body": "China has tripled the size of its nuclear stockpile since 2020, but warhead production has slowed in recent years, according to the Pentagon. The U.S.",
+    "why": "",
+    "sectors": [
+      "adversary",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261231-u-s-navy-p-8-flies-from-sicily-to-riyadh-on-unusua",
+    "d": "2026-12-31",
+    "title": "U.S. Navy P-8 flies from Sicily to Riyadh on unusual mission",
+    "body": "A U.S. Navy P-8A Poseidon, a jet built to hunt submarines and watch ships, flew from Sicily to Saudi Arabia overnight, spent several hours in Riyadh and headed back Thursday morning, according to the flight-tracking group ItaMilRadar.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-navy-p-8-flies-from-sicily-to-riyadh-on-unusual-mission/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Navy"
+    ]
+  },
+  {
     "id": "u-20261230-navy-issues-rfp-for-20-8b-spy-6-radar-production-i",
     "d": "2026-12-30",
     "title": "Navy Issues RFP for $20.8B SPY-6 Radar Production IDIQ MAC",
@@ -514,6 +1008,250 @@
     "addedAt": "2026-12-30T18:11:20.762Z",
     "auto": true,
     "orgs": []
+  },
+  {
+    "id": "u-20261230-us-army-accepts-first-m1e3-abrams-prototype",
+    "d": "2026-12-30",
+    "title": "US Army accepts first M1E3 Abrams prototype",
+    "body": "The U.S. Army has officially accepted the first M1E3 Abrams prototype from General Dynamics Land Systems, the service announced this week.",
+    "why": "",
+    "sectors": [
+      "ground",
+      "policy",
+      "primes"
+    ],
+    "type": "Tech milestone",
+    "companies": [
+      "General Dynamics Land Systems"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "US Army",
+      "U.S. Army",
+      "General Dynamics Land Systems"
+    ]
+  },
+  {
+    "id": "u-20261230-trump-s-national-space-security-strategy-aims-to-p",
+    "d": "2026-12-30",
+    "title": "Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond",
+    "body": "Some former US government officials and outside experts expressed concerns about the document's assertion of US manifest destiny in space and rhetoric that seems to be extending President Donald Trump's America First mantra to the heavens.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "America First"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "America First"
+    ]
+  },
+  {
+    "id": "u-20261230-getting-ai-agents-under-control-hopefully-2027-pre",
+    "d": "2026-12-30",
+    "title": "Getting AI agents under control (hopefully): 2027 preview",
+    "body": "AI probably won't kill us all. But thousand-strong swarms of AI agents can do unprecedented damage to the digital world that we depend on.",
+    "why": "",
+    "sectors": [
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/getting-ai-agents-under-control-hopefully-2027-preview/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261230-pentagon-report-lays-out-chinese-advancements-in-m",
+    "d": "2026-12-30",
+    "title": "Pentagon report lays out Chinese advancements in military aircraft and space systems",
+    "body": "China in 2025 expanded capabilities across air and space programs that rival U.S. military efforts as the People's Liberation Army plugs away at modernization timelines, according to the Pentagon's latest annual report on Beijing's military power.",
+    "why": "",
+    "sectors": [
+      "space",
+      "adversary",
+      "air",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/30/2026-china-military-power-report/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "Pentagon",
+      "People's Liberation Army"
+    ]
+  },
+  {
+    "id": "u-20261230-socom-marines-get-autonomous-drone-killer-that-can",
+    "d": "2026-12-30",
+    "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+    "body": "Another weapon has arrived in the Pentagon's autonomous arsenal: a drone-killing drone that can reach speeds of nearly 200 miles per hour.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261230-china-eying-sixth-generation-naval-fighter-pentago",
+    "d": "2026-12-30",
+    "title": "China Eying Sixth-Generation Naval Fighter: Pentagon Report",
+    "body": "The Chinese People's Liberation Army Navy (PLAN) is exploring the feasibility of a naval sixth-generation fighter based on an existing design, according to a new Pentagon report.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "Pentagon",
+      "Chinese People's Liberation Army Navy",
+      "PLAN"
+    ]
+  },
+  {
+    "id": "u-20261230-china-studying-6th-generation-carrier-fighter-says",
+    "d": "2026-12-30",
+    "title": "China Studying 6th Generation Carrier Fighter, Says Pentagon",
+    "body": "The Chinese Navy is looking to field sixth-generation fighters from its aircraft carriers, according to the Pentagon's annual report on Beijing's military power.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "air",
+      "adversary",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/30/china-studying-6th-generation-carrier-fighter-says-pentagon",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "Chinese Navy",
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261230-china-poised-to-overtake-russia-in-arms-exports-as",
+    "d": "2026-12-30",
+    "title": "China poised to ‘overtake’ Russia in arms exports, as Moscow bleeds customers abroad: Pentagon",
+    "body": "The new Defense Department report also says Chinese military exercises have focused on integrating joint warfighting and putting pressure on Taiwan.",
+    "why": "",
+    "sectors": [
+      "adversary",
+      "policy",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "Pentagon",
+      "Defense Department"
+    ]
+  },
+  {
+    "id": "u-20261230-u-s-navy-expeditionary-sea-base-near-cuba-gives-pe",
+    "d": "2026-12-30",
+    "title": "U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options",
+    "body": "The U.S. State Department told us on Tuesday that Cuba has yet to set a deadline for American diplomats to leave Havana, but that Washington is prepared to get them out if needed.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Navy Expeditionary Sea",
+      "U.S. State Department"
+    ]
+  },
+  {
+    "id": "u-20261230-defense-business-brief-pentagon-investments-2026-r",
+    "d": "2026-12-30",
+    "title": "Defense Business Brief: Pentagon investments + 2026 recap",
+    "body": "'Tis the season for reflection and preparation. But before I start cutting up my old Vogue magazines for my personal vision board, I couldn't help but wonder what defense industry themes from this year would likely carry on into 2027.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-31T18:19:36.042Z",
+    "auto": true,
+    "orgs": [
+      "Pentagon",
+      "Vogue"
+    ]
   },
   {
     "id": "u-20261229-lockheed-wins-100m-deal-to-modernize-f-35-maintena",

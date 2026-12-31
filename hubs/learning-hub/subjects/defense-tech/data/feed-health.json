@@ -1,9 +1,17 @@
 {
-  "updatedAt": "2026-12-30T18:11:20.762Z",
+  "updatedAt": "2026-12-31T18:19:36.042Z",
   "feeds": {
     "DefenseScoop": {
       "url": "https://defensescoop.com/feed/",
       "runs": [
+        {
+          "date": "2026-12-31",
+          "fetched": 10,
+          "inWindow": 3,
+          "added": 1,
+          "duplicates": 2,
+          "newest": "2026-12-30"
+        },
         {
           "date": "2026-12-30",
           "fetched": 10,
@@ -34,6 +42,14 @@
       "url": "https://breakingdefense.com/feed/",
       "runs": [
         {
+          "date": "2026-12-31",
+          "fetched": 15,
+          "inWindow": 15,
+          "added": 5,
+          "duplicates": 10,
+          "newest": "2026-12-31"
+        },
+        {
           "date": "2026-12-30",
           "fetched": 15,
           "inWindow": 11,
@@ -59,38 +75,17 @@
         }
       ]
     },
-    "The War Zone": {
-      "url": "https://www.twz.com/feed",
-      "runs": [
-        {
-          "date": "2026-12-30",
-          "fetched": 20,
-          "inWindow": 6,
-          "added": 3,
-          "duplicates": 3,
-          "newest": "2026-12-30"
-        },
-        {
-          "date": "2026-12-29",
-          "fetched": 17,
-          "inWindow": 3,
-          "added": 1,
-          "duplicates": 2,
-          "newest": "2026-12-28"
-        },
-        {
-          "date": "2026-12-28",
-          "fetched": 19,
-          "inWindow": 15,
-          "added": 7,
-          "duplicates": 4,
-          "newest": "2026-12-28"
-        }
-      ]
-    },
     "Air & Space Forces": {
       "url": "https://www.airandspaceforces.com/feed/",
       "runs": [
+        {
+          "date": "2026-12-31",
+          "fetched": 9,
+          "inWindow": 3,
+          "added": 0,
+          "duplicates": 1,
+          "newest": "2026-12-29"
+        },
         {
           "date": "2026-12-30",
           "fetched": 9,
@@ -117,60 +112,39 @@
         }
       ]
     },
-    "Defense News": {
-      "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml",
+    "The War Zone": {
+      "url": "https://www.twz.com/feed",
       "runs": [
         {
-          "date": "2026-12-30",
-          "fetched": 10,
-          "inWindow": 10,
+          "date": "2026-12-31",
+          "fetched": 21,
+          "inWindow": 9,
           "added": 3,
-          "duplicates": 5,
-          "newest": "2026-12-30"
+          "duplicates": 6,
+          "newest": "2026-12-31"
         },
-        {
-          "date": "2026-12-29",
-          "fetched": 10,
-          "inWindow": 10,
-          "added": 3,
-          "duplicates": 4,
-          "newest": "2026-12-29"
-        },
-        {
-          "date": "2026-12-28",
-          "fetched": 10,
-          "inWindow": 10,
-          "added": 7,
-          "duplicates": 0,
-          "newest": "2026-12-28"
-        }
-      ]
-    },
-    "Defense One": {
-      "url": "https://www.defenseone.com/rss/all/",
-      "runs": [
         {
           "date": "2026-12-30",
-          "fetched": 23,
-          "inWindow": 7,
-          "added": 3,
-          "duplicates": 4,
-          "newest": "2026-12-30"
-        },
-        {
-          "date": "2026-12-29",
-          "fetched": 23,
+          "fetched": 20,
           "inWindow": 6,
+          "added": 3,
+          "duplicates": 3,
+          "newest": "2026-12-30"
+        },
+        {
+          "date": "2026-12-29",
+          "fetched": 17,
+          "inWindow": 3,
           "added": 1,
-          "duplicates": 5,
-          "newest": "2026-12-29"
+          "duplicates": 2,
+          "newest": "2026-12-28"
         },
         {
           "date": "2026-12-28",
-          "fetched": 23,
-          "inWindow": 12,
-          "added": 12,
-          "duplicates": 0,
+          "fetched": 19,
+          "inWindow": 15,
+          "added": 7,
+          "duplicates": 4,
           "newest": "2026-12-28"
         }
       ]
@@ -178,6 +152,14 @@
     "USNI News": {
       "url": "https://news.usni.org/feed",
       "runs": [
+        {
+          "date": "2026-12-31",
+          "fetched": 30,
+          "inWindow": 11,
+          "added": 4,
+          "duplicates": 7,
+          "newest": "2026-12-31"
+        },
         {
           "date": "2026-12-30",
           "fetched": 30,
@@ -204,9 +186,91 @@
         }
       ]
     },
+    "Defense One": {
+      "url": "https://www.defenseone.com/rss/all/",
+      "runs": [
+        {
+          "date": "2026-12-31",
+          "fetched": 23,
+          "inWindow": 7,
+          "added": 2,
+          "duplicates": 5,
+          "newest": "2026-12-30"
+        },
+        {
+          "date": "2026-12-30",
+          "fetched": 23,
+          "inWindow": 7,
+          "added": 3,
+          "duplicates": 4,
+          "newest": "2026-12-30"
+        },
+        {
+          "date": "2026-12-29",
+          "fetched": 23,
+          "inWindow": 6,
+          "added": 1,
+          "duplicates": 5,
+          "newest": "2026-12-29"
+        },
+        {
+          "date": "2026-12-28",
+          "fetched": 23,
+          "inWindow": 12,
+          "added": 12,
+          "duplicates": 0,
+          "newest": "2026-12-28"
+        }
+      ]
+    },
+    "Defense News": {
+      "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml",
+      "runs": [
+        {
+          "date": "2026-12-31",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 6,
+          "duplicates": 4,
+          "newest": "2026-12-31"
+        },
+        {
+          "date": "2026-12-30",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 3,
+          "duplicates": 5,
+          "newest": "2026-12-30"
+        },
+        {
+          "date": "2026-12-29",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 3,
+          "duplicates": 4,
+          "newest": "2026-12-29"
+        },
+        {
+          "date": "2026-12-28",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 7,
+          "duplicates": 0,
+          "newest": "2026-12-28"
+        }
+      ]
+    },
     "GovConWire": {
       "url": "https://feeds.feedburner.com/govconwire",
       "runs": [
+        {
+          "date": "2026-12-31",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 0,
+          "duplicates": 7,
+          "newest": "2026-12-30"
+        },
         {
           "date": "2026-12-30",
           "fetched": 10,
@@ -237,6 +301,14 @@
       "url": "https://www.executivegov.com/feed/",
       "runs": [
         {
+          "date": "2026-12-31",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0,
+          "error": "HTTP 403"
+        },
+        {
           "date": "2026-12-30",
           "fetched": 0,
           "inWindow": 0,
@@ -260,11 +332,20 @@
           "duplicates": 0,
           "error": "HTTP 403"
         }
-      ]
+      ],
+      "flag": "0 items for 4 straight runs (HTTP 403)"
     },
     "U.S. Department of War": {
       "url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=10",
       "runs": [
+        {
+          "date": "2026-12-31",
+          "fetched": 10,
+          "inWindow": 8,
+          "added": 1,
+          "duplicates": 2,
+          "newest": "2026-12-31"
+        },
         {
           "date": "2026-12-30",
           "fetched": 10,
@@ -295,6 +376,14 @@
       "url": "https://defence-blog.com/feed/",
       "runs": [
         {
+          "date": "2026-12-31",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 8,
+          "duplicates": 2,
+          "newest": "2026-12-31"
+        },
+        {
           "date": "2026-12-30",
           "fetched": 10,
           "inWindow": 10,
@@ -323,6 +412,14 @@
     "SpaceNews": {
       "url": "https://spacenews.com/wp-json/wp/v2/posts?per_page=15&_fields=date,link,title,excerpt",
       "runs": [
+        {
+          "date": "2026-12-31",
+          "fetched": 15,
+          "inWindow": 15,
+          "added": 3,
+          "duplicates": 10,
+          "newest": "2026-12-31"
+        },
         {
           "date": "2026-12-30",
           "fetched": 15,

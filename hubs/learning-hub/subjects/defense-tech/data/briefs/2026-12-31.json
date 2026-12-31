@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-31",
+  "title": "U.S. Navy orders new Growler jamming pods in $548M Raytheon deal",
+  "big": "31 new stories. The new stories are led by space; the top five are about drones, electronic warfare, ground robots, budget and policy, space.",
+  "stories": [
+    {
+      "tag": "Electronic warfare & spectrum",
+      "h": "U.S. Navy orders new Growler jamming pods in $548M Raytheon deal",
+      "what": "The U.S. Navy has awarded Raytheon a $548.5 million contract to build 12 shipsets of an extended-frequency version of its newest radar-jamming pod for the EA-18G Growler, with two of the sets going to Australia, the U.S. Department of War said on Wednesday.",
+      "you": "The Navy has $548 million on EA-18G. A rival has to unseat that incumbent to win the next lot.",
+      "ref": "u-20261231-u-s-navy-orders-new-growler-jamming-pods-in-548m-r"
+    },
+    {
+      "tag": "Budget, policy & acquisition reform",
+      "h": "U.S. Army sets up $150M for WWII-era ammunition plant in Virginia",
+      "what": "The U.S. Army has awarded BAE Systems a contract worth up to $150 million for services and upgrades at the Radford Army Ammunition Plant in Virginia, the site that makes propellant for much of the American military's ammunition.",
+      "you": "",
+      "ref": "u-20261231-u-s-army-sets-up-150m-for-wwii-era-ammunition-plan"
+    },
+    {
+      "tag": "Drones & air autonomy",
+      "h": "U.S. Air Force buys more rescue helicopters used in Iran mission",
+      "what": "The U.S. Air Force has ordered six more HH-60W Jolly Green II combat rescue helicopters from Sikorsky under a $293.2 million contract change, adding to a fleet that flew into Iran this year to recover a downed American pilot. The U.S.",
+      "you": "The Air Force has $293.2 million on HH-60W. A rival has to unseat that incumbent to win the next lot.",
+      "ref": "u-20261231-u-s-air-force-buys-more-rescue-helicopters-used-in"
+    },
+    {
+      "tag": "Ground robotics",
+      "h": "US Army accepts first M1E3 Abrams prototype",
+      "what": "The U.S. Army has officially accepted the first M1E3 Abrams prototype from General Dynamics Land Systems, the service announced this week.",
+      "you": "",
+      "ref": "u-20261230-us-army-accepts-first-m1e3-abrams-prototype"
+    },
+    {
+      "tag": "Space",
+      "h": "Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast",
+      "what": "KYIV, Ukraine — Russia has begun using new electronic warfare systems that cut the satellite links Ukrainian drones rely on, Ukrainian officials said this week, adding another reason for Kyiv and its European partners to speed up development of an alternative…",
+      "you": "",
+      "ref": "u-20261231-slowed-by-spacex-jammed-by-russia-ukraine-and-alli"
+    }
+  ],
+  "watch": {
+    "h": "DoD ban on Chinese, Russian, Iranian and North Korean rare-earth magnets takes effect",
+    "why": "January 1. Suppliers without compliant magnets fall out of programs."
+  },
+  "idea": {
+    "h": "Low-cost interceptor drone",
+    "why": "An autonomous interceptor under $5k for Shahed-class and FPV drones. Ukraine proved the concept, and Japan, the Gulf and US bases are buying. The cost-exchange crisis is acute."
+  },
+  "clips": [],
+  "auto": true
+}
