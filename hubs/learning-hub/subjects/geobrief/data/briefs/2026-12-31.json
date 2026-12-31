@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-31",
+  "title": "Today in Geopolitics",
+  "big": "212 new stories. The new stories are led by terrorism and security; the top five are about economic sanctions, energy and resource geopolitics, global conflicts, global governance, regional politics.",
+  "stories": [
+    {
+      "tag": "Energy and Resource Geopolitics",
+      "h": "Oil Price Forecast — WTI ($81.12) $85 and Brent ($89.46) $92 Upside Targets on Iran Strike Risk",
+      "what": "Oil Price Forecast — WTI ($81.12) $85 and Brent ($89.46) $92 Upside Targets on Iran Strike Risk.",
+      "you": "Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.",
+      "ref": "u-20261231-oil-price-forecast-wti-81-12-85-and-brent-89-46-92"
+    },
+    {
+      "tag": "Regional Politics",
+      "h": "Year end: Western Slope election results highlighted by Hurd withstanding Blue Wave",
+      "what": "Year end: Western Slope election results highlighted by Hurd withstanding Blue Wave.",
+      "you": "Regional politics and elections can have significant effects on global affairs, trade, and security, making them important to monitor.",
+      "ref": "u-20261231-year-end-western-slope-election-results-highlighte"
+    },
+    {
+      "tag": "Economic Sanctions",
+      "h": "US military strikes and economic sanctions test China’s energy support for Cuba: Bloomberg",
+      "what": "US military strikes and economic sanctions test China's energy support for Cuba: Bloomberg.",
+      "you": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+      "ref": "u-20261230-us-military-strikes-and-economic-sanctions-test-ch"
+    },
+    {
+      "tag": "Global Conflicts",
+      "h": "China is preparing for a possible war over Taiwan, taking into account U.S. military intervention – Pentagon",
+      "what": "China is preparing for a possible war over Taiwan, taking into account U.S. military intervention – Pentagon.",
+      "you": "Understanding global conflicts helps predict their impact on international relations and global stability.",
+      "ref": "u-20261231-china-is-preparing-for-a-possible-war-over-taiwan-"
+    },
+    {
+      "tag": "Global Governance",
+      "h": "Analysis: China, Russia, Israel renew attacks on UN’s human rights budget",
+      "what": "Analysis: China, Russia, Israel renew attacks on UN's human rights budget.",
+      "you": "Global governance structures and agreements influence international cooperation and the ability to address global challenges.",
+      "ref": "u-20261231-analysis-china-russia-israel-renew-attacks-on-un-s"
+    }
+  ],
+  "watch": {
+    "h": "China to introduce new border control stamps",
+    "why": "January 1. New border control stamps will affect travel and immigration procedures between China and other countries."
+  },
+  "idea": {
+    "h": "Russia Fortifies Ukraine War Logistics",
+    "why": "Russia is strengthening air-defense shields and expanding spare-parts depots near the Ukrainian front, indicating preparations for a prolonged conflict. This logistical buildup could sustain Russian operations despite Western sanctions. The latest reports of Russia’s defensive and supply-chain enhancements come as the war enters another winter, highlighting Moscow’s intent to maintain combat readiness."
+  },
+  "auto": true
+}
