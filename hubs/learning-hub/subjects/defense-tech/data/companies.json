@@ -566,7 +566,7 @@
     "hq": "US",
     "status": "NYSE: LMT · backlog $230B",
     "edge": "PAC-3, THAAD, PrSM, F-35; Navy CCA control system",
-    "latest": "2026-12-29: Lockheed wins $100M deal to modernize F-35 maintenance software",
+    "latest": "2026-12-31: Lockheed Martin Tests Ramjet Missile For Army Maritime Strike Program",
     "src": "https://www.govconwire.com/articles/lockheed-martin-q2-2026-earnings-guidance"
   },
   {
@@ -697,7 +697,7 @@
     ],
     "about": "Commercial space launch and satellite services provider with major U.S. military contracts for satellite networks and launch services.",
     "aliases": [],
-    "latest": "2026-12-29: SpaceX planning 605-satellite lunar network",
+    "latest": "2026-12-31: Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast",
     "addedAt": "2026-12-28T21:51:06.570Z"
   },
   {
@@ -713,7 +713,7 @@
     ],
     "about": "Major defense contractor specializing in missile systems, air defense, and advanced sensors.",
     "aliases": [],
-    "latest": "2026-11-14: U.S. Navy switches next Growler jammer batch to extended-range version",
+    "latest": "2026-12-31: U.S. Navy orders new Growler jamming pods in $548M Raytheon deal",
     "addedAt": "2026-12-28T21:51:06.570Z"
   },
   {
@@ -771,5 +771,35 @@
     "aliases": [],
     "latest": "2026-12-30: This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army (Updated)",
     "addedAt": "2026-12-30T18:11:59.904Z"
+  },
+  {
+    "id": "bae-systems",
+    "name": "BAE Systems",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "primes",
+      "ground",
+      "strike",
+      "mfg"
+    ],
+    "about": "Major defense prime providing munitions, ammunition plant services, and other defense technologies",
+    "aliases": [],
+    "latest": "2026-12-31: U.S. Army sets up $150M for WWII-era ammunition plant in Virginia",
+    "addedAt": "2026-12-31T18:20:21.302Z"
+  },
+  {
+    "id": "sikorsky",
+    "name": "Sikorsky",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "primes",
+      "air"
+    ],
+    "about": "Helicopter manufacturer supplying HH-60W Jolly Green II combat rescue helicopters to the U.S. Air Force",
+    "aliases": [],
+    "latest": "2026-10-12: Sikorsky packs 4 Nomad drones into a single shipping container",
+    "addedAt": "2026-12-31T18:20:21.302Z"
   }
 ]

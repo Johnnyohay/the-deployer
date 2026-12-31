@@ -180,6 +180,19 @@
     "ref": "u-20261230-navy-issues-rfp-for-20-8b-spy-6-radar-production-i"
   },
   {
+    "id": "c-20270212-proposals-due-for-20-8b-spy-6-radar-production-idi",
+    "d": "2027-02-12",
+    "approx": false,
+    "title": "Proposals due for $20.8B SPY-6 Radar Production IDIQ MAC",
+    "why": "Determines which firms will compete for the Navy’s multi-billion-dollar SPY-6 radar production contract.",
+    "sectors": [
+      "sea",
+      "sensing",
+      "primes"
+    ],
+    "ref": "u-20261230-navy-issues-rfp-for-20-8b-spy-6-radar-production-i"
+  },
+  {
     "id": "c-cca2",
     "d": "2027-04-30",
     "approx": true,
@@ -211,6 +224,18 @@
     "sectors": [
       "space",
       "energy"
+    ],
+    "ref": "u-20261230-the-next-space-race-is-to-keep-satellites-working-"
+  },
+  {
+    "id": "c-20271215-space-force-plans-ussf-23-refueling-and-orbital-tu",
+    "d": "2027-12-15",
+    "approx": true,
+    "title": "Space Force plans USSF-23 refueling and orbital-tug demonstration",
+    "why": "Demonstrates on-orbit refueling and servicing capabilities critical for sustaining future satellite constellations.",
+    "sectors": [
+      "space",
+      "mfg"
     ],
     "ref": "u-20261230-the-next-space-race-is-to-keep-satellites-working-"
   },
