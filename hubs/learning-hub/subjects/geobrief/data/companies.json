@@ -33,7 +33,7 @@
     "aliases": [
       "PRC"
     ],
-    "latest": "2026-12-31: China is preparing for a possible war over Taiwan, taking into account U.S. military intervention – Pentagon"
+    "latest": "2027-01-01: China Reaffirms Support for Pakistan's Counterterrorism Efforts"
   },
   {
     "id": "russia",
@@ -65,7 +65,7 @@
     "aliases": [
       "EU"
     ],
-    "latest": "2026-12-30: European Union enforces regulation against deforestation"
+    "latest": "2027-01-01: European Union’s Deforestation Law Takes Effect for Coffee, Cocoa and Five Other Goods"
   },
   {
     "id": "united-nations",
@@ -171,7 +171,7 @@
     ],
     "about": "Iran is a regional power whose nuclear program, proxy networks, and oil exports keep it at the center of Middle East sanctions and security debates.",
     "aliases": [],
-    "latest": "2026-12-31: Oil Price Forecast — WTI ($81.12) $85 and Brent ($89.46) $92 Upside Targets on Iran Strike Risk"
+    "latest": "2027-01-01: Oil Price Forecast — WTI ($80.87, +5.9%) $86.11, Brent ($90.33, +7.1%) $94.80 Upside Targets on Iran Risk"
   },
   {
     "id": "north-korea",
@@ -300,7 +300,7 @@
     ],
     "about": "Federal Bureau of Investigation, the domestic intelligence and security service of the United States",
     "aliases": [],
-    "latest": "",
+    "latest": "2027-01-01: ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
     "addedAt": "2026-12-27T22:41:52.822Z"
   },
   {
@@ -342,7 +342,7 @@
     ],
     "about": "Brent crude oil benchmark, central to global energy pricing and sanctions policy.",
     "aliases": [],
-    "latest": "2026-12-31: Oil Price Forecast — WTI ($81.12) $85 and Brent ($89.46) $92 Upside Targets on Iran Strike Risk",
+    "latest": "2027-01-01: Oil Price Forecast — WTI ($80.87, +5.9%) $86.11, Brent ($90.33, +7.1%) $94.80 Upside Targets on Iran Risk",
     "addedAt": "2026-12-28T21:16:30.470Z"
   },
   {
@@ -356,7 +356,7 @@
     ],
     "about": "Country facing US regime change discussions and military action",
     "aliases": [],
-    "latest": "2026-12-31: Lowcountry organizers protest strikes on Cuba, advocate for end to US military intervention",
+    "latest": "2027-01-01: Between Ukraine, Iran and Cuba, Trump ends 2026 in multiple foreign policy challenges",
     "addedAt": "2026-12-29T18:26:03.555Z"
   },
   {
@@ -427,7 +427,7 @@
     ],
     "about": "West Texas Intermediate, a major global oil benchmark and energy market reference",
     "aliases": [],
-    "latest": "",
+    "latest": "2027-01-01: Oil Price Forecast — WTI ($80.87, +5.9%) $86.11, Brent ($90.33, +7.1%) $94.80 Upside Targets on Iran Risk",
     "addedAt": "2026-12-31T18:20:19.632Z"
   },
   {
@@ -441,7 +441,7 @@
     ],
     "about": "United States federal agency responsible for public security and border control",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-31: Department of Homeland Security Secretary visits US Coast Guard Helicopter Interdiction Tactical Squadron personnel",
     "addedAt": "2026-12-31T18:20:19.632Z"
   },
   {
@@ -483,5 +483,45 @@
     "aliases": [],
     "latest": "",
     "addedAt": "2026-12-31T18:20:19.632Z"
+  },
+  {
+    "id": "taliban",
+    "name": "Taliban",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "globalconflicts",
+      "terrorismandsecurity"
+    ],
+    "about": "Afghanistan's de facto ruling government since 2021, recognized as a key actor in Middle East geopolitics and security.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2027-01-01T18:39:55.117Z"
+  },
+  {
+    "id": "vodafone",
+    "name": "Vodafone",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "about": "Major multinational telecommunications company whose data breaches have raised cybersecurity and privacy concerns.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2027-01-01T18:39:55.117Z"
+  },
+  {
+    "id": "rogers",
+    "name": "Rogers",
+    "kind": "organization",
+    "type": "Organization",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "about": "Canadian telecommunications provider impacted by recent data breaches affecting customer privacy.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2027-01-01T18:39:55.117Z"
   }
 ]

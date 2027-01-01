@@ -93,5 +93,16 @@
       "internationalrelations"
     ],
     "ref": "u-20261231-hope-for-international-trade-war-resolutions-among"
+  },
+  {
+    "id": "c-20270105-oil-price-wti-on-jan-5-2027",
+    "d": "2027-01-05",
+    "approx": false,
+    "title": "Oil Price (WTI) on Jan 5, 2027",
+    "why": "Oil price movement on this date will reflect market reaction to Iran risk and potential U.S. military considerations.",
+    "sectors": [
+      "energyandresourcegeopoli"
+    ],
+    "ref": "u-20270101-oil-price-wti-on-jan-5-2027"
   }
 ]

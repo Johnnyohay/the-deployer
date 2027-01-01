@@ -2,10 +2,10 @@
   {
     "id": "globalconflicts",
     "heat": 5,
-    "state": "US military strikes on Cuba have occurred; Cuban-Americans celebrated while protests erupted in Britain, Grand Rapids, and San Marino. Argentina’s Milei offered help to “free Cuba,” Colombia’s De La Espriella applauded the action, and France’s Macron condemned it. World leaders remain split; US law still labels its Cuba policy an embargo, not a blockade.",
-    "money": "Key Players: US President Donald Trump and Ambassador Mike Waltz retain decision authority; Republican and Democratic members of Congress are pushing back; Mexico’s President Claudia Sheinbaum and Brazil lead diplomatic opposition; China publicly warns against action.",
-    "watch": "Trump’s final call on Cuba, any new US weapons claims, and the 48-hour congressional notification rule if intervention is ordered.",
-    "briefedAt": "2026-12-29T18:25:59.476Z"
+    "state": "US military strikes on Cuba continue; Cuban-Americans celebrated while protests erupted in Britain, the Lowcountry, and San Marino. Italy and France oppose the intervention, while Argentina’s Milei offered help to “free Cuba” and Colombia’s De La Espriella applauded it. US law still labels its Cuba policy an embargo, not a blockade.",
+    "money": "US President Donald Trump and Ambassador Mike Waltz retain decision authority. Republican and Democratic members of Congress are pushing back, with the 48-hour congressional notification rule still in force if further intervention is ordered. Mexico’s President Claudia Sheinbaum and Brazil lead diplomatic opposition; China publicly warns against action.",
+    "watch": "Congress may invoke its constitutional tool to block further strikes; any new US weapons claims or Trump’s final call on Cuba will trigger the next moves.",
+    "briefedAt": "2027-01-01T18:39:50.982Z"
   },
   {
     "id": "internationalrelations",
@@ -18,10 +18,10 @@
   {
     "id": "economicsanctions",
     "heat": 5,
-    "state": "US-China chip-export curbs remain in place and Trump has said he will sign the bill. China has warned of global economic chaos and is weighing a rare-earth export ban. The US and China extended their trade truce to July 2027. Trump signed a US ban on Chinese cars until 2042. US-China trade war escalates and could restart in 2027.",
+    "state": "US-China chip-export curbs remain in place and Trump has said he will sign the bill. China has warned of global economic chaos and is weighing a rare-earth export ban. The US and China extended their trade truce to July 2027. Trump signed a US ban on Chinese cars until 2042. Trump raised US auto tariffs on Canada to 35% on January 1, 2027, reigniting the US-Canada trade war.",
     "money": "Key Players: President Trump, Congress (both parties), Nvidia, AMD, Micron, MP Materials, USA Rare Earth, and China’s rare-earth export regulators.",
     "watch": "Trends to Watch: final status of the chip-export bill, China’s decision on rare-earth curbs, and any new U.S. or Chinese tariff or licensing moves.",
-    "briefedAt": "2026-12-31T18:20:19.249Z"
+    "briefedAt": "2027-01-01T18:39:50.598Z"
   },
   {
     "id": "terrorismandsecurity",
@@ -37,7 +37,7 @@
     "state": "On Dec. 28, 2026, the United States struck Cuba’s Havana port; Cuba severed diplomatic ties. UN Secretary-General António Guterres, UN human-rights chief, France, Germany, Britain, Norway, Mexico, Italy, Romania, Russia, China, and over 100 U.S.-based international law experts condemned the strikes as a violation of international law and the UN Charter. Trump officials continue to defend the action.",
     "money": "Key Players: United States (strikes and defense), Cuba (target and severed ties), UN Secretary-General António Guterres and UN human-rights chief (condemnations), China’s Wang Yi, Russia, France, Germany, Britain, Norway, Mexico, Italy, Romania (public statements against the strikes).",
     "watch": "Trends to Watch: next diplomatic moves by the UN Security Council or General Assembly on the Cuba strikes; possible further U.S. military action or Cuban response.",
-    "briefedAt": "2026-12-30T18:11:54.730Z"
+    "briefedAt": "2027-01-01T18:39:52.761Z"
   },
   {
     "id": "regionalpolitics",
@@ -58,25 +58,25 @@
   {
     "id": "cybersecurityandespionag",
     "heat": 5,
-    "state": "PowerSchool settled a New York data breach probe for $1.2 million. Baylor Scott & White Health breach affected almost 8 million Texans. MCBS agreed to pay $2.3 million to settle a data breach lawsuit. Hazel Health breach affected about 570,000 current and former CCSD students. Vail Resorts breach exposed personal info of 8.9 million guests. Zoho breach followed social engineering attack on two employees. France confirmed data breach at driving license agency and shut down national passport and ID site. ezTaxReturn breach impacted 2.6 million people. Google reported AI code stolen in Christmas cyber attack. Malta’s biggest bank partially resumed services after suspected cyber attack.",
+    "state": "PowerSchool settled a New York data breach probe for $1.2 million after exposing 1.48 million New Yorkers. Baylor Scott & White Health breach affected almost 8 million Texans. MCBS agreed to pay $2.3 million to settle a data breach lawsuit. Hazel Health breach affected about 570,000 current and former CCSD students. Vail Resorts breach exposed personal info of 8.9 million guests. Zoho breach followed social engineering attack on two employees. France confirmed data breach at driving license agency and shut down national passport and ID site. ezTaxReturn breach impacted 2.6 million people. Google reported AI code stolen in Christmas cyber attack. Malta’s biggest bank partially resumed services after suspected cyber attack. France’s passport and ID site remains offline after breach; Malta’s largest bank continues service recovery. Google’s stolen AI code and suspected AI use in Korea Customs Service breach signal evolving attack methods.",
     "money": "PowerSchool paid $1.2 million to settle New York probe. MCBS agreed to pay $2.3 million in settlement. Cooper Health received court approval for data breach settlement. New York AG secured $7 million in healthcare settlement and $1.4 million from breach affecting 595,372 residents. Yale New Haven Health agreed to pay $7 million.",
-    "watch": "France’s passport and ID site remains offline after breach; Malta’s largest bank continues service recovery. Google’s stolen AI code and suspected AI use in Korea Customs Service breach signal evolving attack methods.",
-    "briefedAt": "2026-12-31T18:20:19.092Z"
+    "watch": "Cyber attack affecting Hopkinsville Water Environment Authority payment systems. Data breach exposes abuse histories, mental health records of Oregon foster kids. Plaud discloses data breach compromising user recordings and AI transcripts.",
+    "briefedAt": "2027-01-01T18:39:51.251Z"
   },
   {
     "id": "migrationandrefugeecrisi",
     "heat": 5,
-    "state": "U.S. authorities charged a NorCal man with trafficking five victims including minors; Stockton man’s bail set at $1.8 million. FBI and Shelby County Sheriff arrested eight in Alabama; Johnston County deputies arrested two in North Carolina. Thailand arrested five of 14 suspects in a Rohingya trafficking case in Krabi and seized a second boat; a Chinese national was convicted in the Philippines. A Gheens woman accused of human trafficking cut off her ankle monitor and is wanted. A Lafourche Parish suspect also cut off his ankle monitor and disappeared. A sixth suspect was arrested in the Krabi case, eight remain at large. A human trafficking operation in San Diego County recovered 13 victims in two days. A Uwharrie Kush owner was charged with human trafficking. A woman convicted of human trafficking faces her fifth probation violation hearing. A man is suspected in a human trafficking and sham marriage case in Latvia. A German court found asylum seekers’ rights violated after months stranded at Frankfurt Airport. France removed Georgia from its list of safe countries. Concerns persist over adult asylum seekers claiming to be minors entering children’s care systems. The UK ministry confirmed a graphic warning to asylum seekers against child theft is fake. Reform Council forced the Home Office to reverse plans to house more asylum seekers.",
-    "money": "DV8 Kitchen and Natalie’s Sisters are running a leggings drive in Kentucky; Stillwater Regional Airport is lighting blue for awareness. Cadillac is hosting an event on child abuse and human trafficking prevention. Corning is holding an event targeting local misconceptions. Missouri will require human trafficking training under new 2027 laws. Massachusetts Senate passed a bill to combat trafficking at hotels and transportation hubs. Trump signed a bill protecting trafficking and online exploitation victims. New state laws affecting tattoo artists aim to help prevent trafficking.",
-    "watch": "January 9 awareness walk in Vista, CA and January 26 events in Missouri; Germany prepares talks on sharing police data that includes asylum seekers. China will introduce new border control stamps on January 1, 2027.",
-    "briefedAt": "2026-12-30T18:11:57.104Z"
+    "state": "U.S. authorities charged a NorCal man with trafficking five victims including minors; Stockton man’s bail set at $1.8 million. FBI and Shelby County Sheriff arrested eight in Alabama; Johnston County deputies arrested two in North Carolina. Thailand arrested five of 14 suspects in a Rohingya trafficking case in Krabi and seized a second boat; a Chinese national was convicted in the Philippines. A Gheens woman accused of human trafficking cut off her ankle monitor and is wanted. A Lafourche Parish suspect also cut off his ankle monitor and disappeared. A sixth suspect was arrested in the Krabi case, eight remain at large. A human trafficking operation in San Diego County recovered 13 victims in two days. A Uwharrie Kush owner was charged with human trafficking. A woman convicted of human trafficking faces her fifth probation violation hearing. A man is suspected in a human trafficking and sham marriage case in Latvia. A German court found asylum seekers’ rights violated after months stranded at Frankfurt Airport. France removed Georgia from its list of safe countries. Concerns persist over adult asylum seekers claiming to be minors entering children’s care systems. The UK ministry confirmed a graphic warning to asylum seekers against child theft is fake. Reform Council forced the Home Office to reverse plans to house more asylum seekers. DV8 Kitchen and Natalie’s Sisters are running a leggings drive in Kentucky; Stillwater Regional Airport is lighting blue for awareness. Cadillac is hosting an event on child abuse and human trafficking prevention. Corning is holding an event targeting local misconceptions. Missouri will require human trafficking training under new 2027 laws. Massachusetts Senate passed a bill to combat trafficking at hotels and transportation hubs. Trump signed a bill protecting trafficking and online exploitation victims. New state laws affecting tattoo artists aim to help prevent trafficking. January 9 awareness walk in Vista, CA and January 26 events in Missouri; Germany prepares talks on sharing police data that includes asylum seekers. China will introduce new border control stamps on January 1, 2027.",
+    "money": "Key Players: Brazilian Federal Police participated in an international operation that rescued 255 victims in Latin America. Iraq dismantled 252 human trafficking and migrant smuggling networks in 2026. A Shelby man was sentenced to 15-22.5 years for a teen human trafficking case.",
+    "watch": "Trends to Watch: UN warns of growing human trafficking risks targeting refugees; cases of sexually exploitative human trafficking of minors rise sharply in Belgium; Cambodian scam compound exposes AI's role in human trafficking.",
+    "briefedAt": "2027-01-01T18:39:52.440Z"
   },
   {
     "id": "environmentalgeopolitics",
     "heat": 5,
-    "state": "The EU Deforestation Regulation (EUDR) entered into force on 30 December 2026, banning imports of seven commodities—cocoa, coffee, soy, palm oil, rubber, timber and cattle—linked to post-2020 deforestation. Large and medium-sized companies must now prove traceability; small businesses gain a simplified regime from the same date. Deforestation in Brazil’s Amazon and Cerrado reached record lows in 2026, while Colombian Amazon loss rose by 8,896 hectares.",
-    "money": "Key Players: EU institutions enforcing the EUDR, West African cocoa and coffee producers facing traceability costs, Indonesian and Malaysian exporters preparing for audits, US exporters warning of $7.5 billion in at-risk trade, and European importers stockpiling commodities ahead of enforcement.",
-    "watch": "Trends to Watch: Malaysian court rulings on deforestation cases and the impact of simplified rules for small businesses starting 30 December 2026; possible price rises in coffee and chocolate if supply chains fail traceability tests.",
-    "briefedAt": "2026-12-30T18:11:55.667Z"
+    "state": "The EU Deforestation Regulation entered into force on 30 December 2026, banning imports of seven commodities—cocoa, coffee, soy, palm oil, rubber, timber and cattle—linked to post-2020 deforestation. Large and medium-sized companies must now prove traceability; small businesses gain a simplified regime from the same date. Deforestation in Brazil’s Amazon and Cerrado reached record lows in 2026, while Colombian Amazon loss rose by 8,896 hectares.",
+    "money": "EU institutions enforcing the EUDR, West African cocoa and coffee producers facing traceability costs, Indonesian and Malaysian exporters preparing for audits, US exporters warning of $7.5 billion in at-risk trade, and European importers stockpiling commodities ahead of enforcement.",
+    "watch": "Malaysian court rulings on deforestation cases and the impact of simplified rules for small businesses starting 30 December 2026; possible price rises in coffee and chocolate if supply chains fail traceability tests.",
+    "briefedAt": "2027-01-01T18:39:53.196Z"
   }
 ]
