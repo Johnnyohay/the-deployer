@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-01",
+  "title": "Today in Geopolitics",
+  "big": "111 new stories. The new stories are led by cybersecurity and espionage; the top five are about cybersecurity and espionage, economic sanctions, energy and resource geopolitics, global governance, international relations.",
+  "stories": [
+    {
+      "tag": "Energy and Resource Geopolitics",
+      "h": "Oil Price Forecast — WTI ($80.87, +5.9%) $86.11, Brent ($90.33, +7.1%) $94.80 Upside Targets on Iran Risk",
+      "what": "Oil Price Forecast — WTI ($80.87, +5.9%) $86.11, Brent ($90.33, +7.1%) $94.80 Upside Targets on Iran Risk.",
+      "you": "Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.",
+      "ref": "u-20270101-oil-price-forecast-wti-80-87-5-9-86-11-brent-90-33"
+    },
+    {
+      "tag": "Global Governance",
+      "h": "Op-Ed: International Law and the United States Invasion of Cuba",
+      "what": "Op-Ed: International Law and the United States Invasion of Cuba.",
+      "you": "Global governance structures and agreements influence international cooperation and the ability to address global challenges.",
+      "ref": "u-20261231-op-ed-international-law-and-the-united-states-inva"
+    },
+    {
+      "tag": "International Relations",
+      "h": "Between Ukraine, Iran and Cuba, Trump ends 2026 in multiple foreign policy challenges",
+      "what": "Between Ukraine, Iran and Cuba, Trump ends 2026 in multiple foreign policy challenges.",
+      "you": "International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.",
+      "ref": "u-20270101-between-ukraine-iran-and-cuba-trump-ends-2026-in-m"
+    },
+    {
+      "tag": "Economic Sanctions",
+      "h": "Trump raises US auto tariffs on Canada in trade war escalation | The Annapurna Express",
+      "what": "Trump raises US auto tariffs on Canada in trade war escalation | The Annapurna Express.",
+      "you": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+      "ref": "u-20270101-trump-raises-us-auto-tariffs-on-canada-in-trade-wa-lvr5"
+    },
+    {
+      "tag": "Cybersecurity and Espionage",
+      "h": "Cyber attack affecting Hopkinsville Water Environment Authority payment systems",
+      "what": "Cyber attack affecting Hopkinsville Water Environment Authority payment systems.",
+      "you": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+      "ref": "u-20270101-cyber-attack-affecting-hopkinsville-water-environm"
+    }
+  ],
+  "watch": {
+    "h": "China to introduce new border control stamps",
+    "why": "January 1. New border control stamps will affect travel and immigration procedures between China and other countries."
+  },
+  "idea": {
+    "h": "Iran Faces Internal and External Pressure",
+    "why": "Israeli officials describe Iran as a “wounded animal” while human-rights groups report hundreds of years of jail time handed down to Iranian activists. Russia’s growing ties with Afghanistan add another layer of regional complexity. These concurrent developments—Israeli strategic commentary, documented crackdowns on dissent, and shifting alliances—suggest Iran’s regional influence and internal stability are under renewed scrutiny."
+  },
+  "auto": true
+}

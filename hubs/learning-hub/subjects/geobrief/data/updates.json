@@ -1,5 +1,1277 @@
 [
   {
+    "id": "u-20270101-oil-price-forecast-wti-80-87-5-9-86-11-brent-90-33",
+    "d": "2027-01-01",
+    "title": "Oil Price Forecast — WTI ($80.87, +5.9%) $86.11, Brent ($90.33, +7.1%) $94.80 Upside Targets on Iran Risk",
+    "body": "Oil Price Forecast — WTI ($80.87, +5.9%) $86.11, Brent ($90.33, +7.1%) $94.80 Upside Targets on Iran Risk.",
+    "why": "Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.",
+    "sectors": [
+      "energyandresourcegeopoli"
+    ],
+    "type": "News",
+    "companies": [
+      "Iran",
+      "Brent",
+      "WTI"
+    ],
+    "src": {
+      "t": "TradingNEWS",
+      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWHBiSW5RbGlRaFlRRnVMVlVDQ2s0VWNTakVUd3VNbVRvMzJsYWxCaW5tWkFDLVFxMy1wblJ1MUV3N3ozay1KMmZ5dEctc3N5Rzhxc1kyVjMyRFhvRDZOUllwQTRoX2ZWNDUwSFh4T1RlbHpuYmRiQjl0WDhGZ0x3SFJCcEtkdElZMDg1N184QW5uZWYyaWZWT2IxcE1uSm1wZ1pRaUJxY3BPSUVzNGc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-between-ukraine-iran-and-cuba-trump-ends-2026-in-m",
+    "d": "2027-01-01",
+    "title": "Between Ukraine, Iran and Cuba, Trump ends 2026 in multiple foreign policy challenges",
+    "body": "Between Ukraine, Iran and Cuba, Trump ends 2026 in multiple foreign policy challenges.",
+    "why": "International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.",
+    "sectors": [
+      "internationalrelations"
+    ],
+    "type": "News",
+    "companies": [
+      "Iran",
+      "Cuba"
+    ],
+    "src": {
+      "t": "CBS News",
+      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbmt1NG9iaDRkMWk5eTBFdlFPY2d3elBoV1RGbzB3bzlTdHNuS3BnNkdTTTBUVVpmbS1zX1JuZXNnVDFrVUdFa0tzTlh6S18wNzFQRC02eFRlMjR3UHFQcTFXQmkySDZhLW91TTZuZHR0dE5oRExHbS1NWlYzUERubmN4UWpJdWZYUjZfTkdHV2tXSjh0MFU5STFxVEZMYzl0Rm5LYWhhaGhVYmc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-trump-weighs-military-actions-on-iran-and-foreign-",
+    "d": "2027-01-01",
+    "title": "Trump weighs military actions on Iran and foreign policy changes in Cuba",
+    "body": "Trump weighs military actions on Iran and foreign policy changes in Cuba.",
+    "why": "International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.",
+    "sectors": [
+      "internationalrelations"
+    ],
+    "type": "News",
+    "companies": [
+      "Iran",
+      "Cuba"
+    ],
+    "src": {
+      "t": "Fox News",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50T2RTNW5tODZtbENPTWhvMmszNm0wdndFQ0M0TmRDemgzRGFaT1QxdFpZNXlYdlB4b2t3cThwQy0yUjFqTFdGb0M1b1Y2cEdhd1pGc3JR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-trump-raises-us-auto-tariffs-on-canada-in-trade-wa-lvr5",
+    "d": "2027-01-01",
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation | The Annapurna Express",
+    "body": "Trump raises US auto tariffs on Canada in trade war escalation | The Annapurna Express.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [
+      "Annapurna Express"
+    ],
+    "src": {
+      "t": "Howl.Link",
+      "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1JMnZ2VkNEUktzTE1OS0xuNDdQZk1vX3N2TVlqOU84Zm1SaTFqUVNpZ2dqaUF3SnVudnVN?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Annapurna Express"
+    ]
+  },
+  {
+    "id": "u-20270101-cyber-attack-affecting-hopkinsville-water-environm",
+    "d": "2027-01-01",
+    "title": "Cyber attack affecting Hopkinsville Water Environment Authority payment systems",
+    "body": "Cyber attack affecting Hopkinsville Water Environment Authority payment systems.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "Conflict",
+    "companies": [
+      "Hopkinsville Water Environment Authority"
+    ],
+    "src": {
+      "t": "Hoptown Chronicle",
+      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjV0LVVxM3RXTDdEMy15Z2dUMmdKbXVfNjVpaFJGeXJCWkx1eHlYQ2RmUVdueDMtTzNQT19KSDFsQjkxbnhBNEVFZkpUeWMxUjNBQVBUYTZMSmVRbVNleHdCWkxvb1JqX3liMWlvN01tRlJhbXRJYzM5QnVKWE1aaXBxcFdfWkdnSUFoTG9IUjNYOEV2bkg1LW5qakpwa3Z0ZEk1bGlnSHQ5Yld4ZHc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Hopkinsville Water Environment Authority"
+    ]
+  },
+  {
+    "id": "u-20270101-hong-kong-customs-extends-free-trade-agreement-tra",
+    "d": "2027-01-01",
+    "title": "Hong Kong Customs Extends Free Trade Agreement Transhipment Facilitation Scheme",
+    "body": "Hong Kong Customs Extends Free Trade Agreement Transhipment Facilitation Scheme.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Diplomacy",
+    "companies": [
+      "Hong Kong Customs"
+    ],
+    "src": {
+      "t": "巴士的報",
+      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUmRwVGZJZ2l1RVdFVGEwSHQ3VmF5QjJ5VGsxMXFMUmk3NkZ5dGlFeVdBVkNIcFZ4R0lwYVd3TXpHNDdhVUpodGRkMUt2ZmdnMkZ1OXdVMkhrZ1NwdUt5ajRQa2IzamFON2FGZzFMSGNHTUpPQlM3VDVEYUFGdlBSdVFtZ21TWXBoQVhvUFJ2c3pYeTlfTkdIZ3NIVndzNUg4a1VuSVlZM0Npc2lIOG5MWnNyWVNHVGk2LUlubFB5UXdBS0xnRFVqQ1F4aw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Hong Kong Customs"
+    ]
+  },
+  {
+    "id": "u-20270101-a-big-fish-a-singing-soldier-and-wild-election-res",
+    "d": "2027-01-01",
+    "title": "A big fish, a singing soldier and wild election results: These are the Sun Journal’s most popular stories of 2026",
+    "body": "A big fish, a singing soldier and wild election results: These are the Sun Journal's most popular stories of 2026.",
+    "why": "Regional politics and elections can have significant effects on global affairs, trade, and security, making them important to monitor.",
+    "sectors": [
+      "regionalpolitics"
+    ],
+    "type": "Election",
+    "companies": [
+      "Sun Journal"
+    ],
+    "src": {
+      "t": "Sun Journal",
+      "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6a3pCWl9xTHBwNzc5TnJBV0N0cXU2Nkt0T0xLR3U3cUtUNlVMb240eGtwYlhoOFhyc1FJa1k3dHluNkRaRnl1WUZiYnp0RHM?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Sun Journal"
+    ]
+  },
+  {
+    "id": "u-20270101-us-raises-tariff-on-canadian-autos-intensifying-tr",
+    "d": "2027-01-01",
+    "title": "US raises tariff on Canadian autos, intensifying trade war",
+    "body": "US raises tariff on Canadian autos, intensifying trade war.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "Reuters",
+      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-i-haven-t-a-choice-why-sudan-s-refugees-risk-retur",
+    "d": "2027-01-01",
+    "title": "‘I haven’t a choice’: Why Sudan’s refugees risk returning to a war zone",
+    "body": "'I haven't a choice': Why Sudan's refugees risk returning to a war zone.",
+    "why": "Understanding global conflicts helps predict their impact on international relations and global stability.",
+    "sectors": [
+      "globalconflicts"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "The Irish Times",
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHVwQU5uWmxPdjhGOXo3czlWYi1QZF9kMVZPUmdZM1l4dWhTc1pMMjFvSk1tWFJ6YXMtZEhxYm5fN084NVQwclBUSUZoU2N4bzBBOTA2aEpxaEVIQ3ducWVkWTNHVzE0WHh3cmZuVkhGZEZjTlVvc2RtdjZiQ2VmZFJ2N0h2MklSZllaZXA4bHB2REZVdzdTbDF6NGhwaXpyT2Z2X2szMnJWLVVwUDA3Z3pGSFJxQS01SVE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-wrap-up-2026-trump-reshapes-u-s-foreign-policy-hig",
+    "d": "2027-01-01",
+    "title": "Wrap up 2026: Trump reshapes U.S. foreign policy, high-profile cases – The Hill | NEWSNATION",
+    "body": "Wrap up 2026: Trump reshapes U.S. foreign policy, high-profile cases – The Hill | NEWSNATION.",
+    "why": "International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.",
+    "sectors": [
+      "internationalrelations"
+    ],
+    "type": "News",
+    "companies": [
+      "The Hill"
+    ],
+    "src": {
+      "t": "The Hill",
+      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRjEtYndwOGlWdHhrTW1scjAtWFlhVnZsSDI1bjZ4TlJCY2UwUzBNRVB1OEd6YTBDalhocTdHVWItYUVJWU5rcHhMY0RQY2g0YzJMWTFPQm9LaUc2YVQwYmJXSTVlc01hbEgwTFZQcWh3OXozS3NuZFJkYXZBbzF1cE9LQVlWbmEtS0poRWpySFN0UWdpU2hybEdJRUw0aUtNZzl0RWtVZTR2cUNYd3FSa0F0c1laZVZNeC1wcmV3LTh2RDVQUVY4cVpn0gHPAUFVX3lxTE5ZVHFRZ3JwLTVCemhISnVSYzY2ZXJIbXBGMTRDdDVkMVl4anVaRGN6Slk0RnNKSWpXVXRuNS1RdTBDSURuUnpxaHR5MHptWXhnMG1mT1dQYTd1ZEVKSVRFZGFsOTVLekxWa3M3RWpBT3N2ZE03SVpXeGdDeDE2TlZ1MmpuNHhZYWxxZzFYTWw2b2t2Q2ozaVoyUy13andIdUV1a1dzcHJpTlYyR3NhalFnRlNpdUxaRmFPZW5RdFR0eEhnMXFydnBFTUpCblRmTQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "The Hill"
+    ]
+  },
+  {
+    "id": "u-20270101-trump-s-2026-foreign-policy-what-did-america-first",
+    "d": "2027-01-01",
+    "title": "Trump’s 2026 foreign policy: What did ‘America First’ actually achieve?",
+    "body": "Trump's 2026 foreign policy: What did 'America First' actually achieve?",
+    "why": "International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.",
+    "sectors": [
+      "internationalrelations"
+    ],
+    "type": "News",
+    "companies": [
+      "America First"
+    ],
+    "src": {
+      "t": "Modern Ghana",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXaXg5R3dnMHcwSHpQaGt4LXU2a1llT1kxQmxmT3RncGhkY05EeS00X3FUeUlBdW9ORnhuNnJsVnBZbkxTaHNzdnZjc2E0Q3A4RUktZlVIQk4walg3Y1FxLXVmeUJFd03SAVxBVV95cUxOT0xtNkRMTG9kSFRUakpsYWVNTWFLd282WmFXbHdmMm9DMHJ2WV9MWHlMV21LbDF4bVcyd0lwQnd1ZUdPOEFaS0t2S3l0d19XbXFONENqRGh2a2F5QQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "America First"
+    ]
+  },
+  {
+    "id": "u-20270101-trump-to-raise-tariffs-on-canadian-cars-reigniting",
+    "d": "2027-01-01",
+    "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+    "body": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "The New York Times",
+      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-trump-rings-in-2027-by-escalating-us-canada-trade-",
+    "d": "2027-01-01",
+    "title": "Trump Rings In 2027 by Escalating US-Canada Trade War. Why Could 35% Auto Tariffs Hurt American Carmakers?",
+    "body": "Trump Rings In 2027 by Escalating US-Canada Trade War. Why Could 35% Auto Tariffs Hurt American Carmakers?",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "Open Magazine",
+      "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcHY2OUdGbThSTXMxTzJueXIwejVDanNYOFNxUFpFcTZiQUdfLW4zOXZXQVBfMTF1YW5Udm1ZcnJrckl6RmNOQ2JkSDlCNEh4M0NUM3VrN1ZMODlKbWZ3QlczYXAxZF9wMTI3dkpmMXF4ZHpKem45aDhmTXA0T3ZBMFdHTnpXd3dTZlFIQ3pvUVJMSFpMaEtvSTRXRVp0czlXRXBhVU9iRFV6di0yempoNHB6MGZxNFVQQ0hleUFvaVRHNFFWSHV1eGFrdGxKV2JhM1VTeEZfcw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-escalating-foolish-trade-war-trump-jacks-up-tariff",
+    "d": "2027-01-01",
+    "title": "Escalating 'Foolish Trade War,' Trump Jacks Up Tariffs on Canadian Cars, Auto Parts to 35%",
+    "body": "Escalating 'Foolish Trade War,' Trump Jacks Up Tariffs on Canadian Cars, Auto Parts to 35%.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "Common Dreams",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oTkNLUGZaVGU0dmpwb3RoRkVSVWpaZk9vM1FYdUpOME5LaEdLbWNQNGRfMDV5VEE2c3JxSHQyTnJFVUtQWTNOR216dVlpOHU1QUFvQ0dOOWtzS2hCUWEzOWdmeXJyUGd0Zm9n?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Parts"
+    ]
+  },
+  {
+    "id": "u-20270101-trump-escalates-trade-war-with-canada-over-vehicle",
+    "d": "2027-01-01",
+    "title": "Trump escalates trade war with Canada over vehicle tariffs",
+    "body": "Trump escalates trade war with Canada over vehicle tariffs.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "France 24",
+      "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeURCZDdycVJ0U3RQWDZSZTRuTzZ2U2VKRUJKUUZWZXc1bzJjZGcxd3MzME1DSFJJWWpjR0wtX3pkSVdTNDBWN2xNQXpTM0tWMUlJcTRrQlNuaTZFYnhIQTdWdXBEaTRFSGFzNWR1d1lHMWRGTTczRjJYRnVNdnFsUXZOdFBmVG14dHlZSklaVQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-us-reignites-trade-war-with-canada-by-raising-tari",
+    "d": "2027-01-01",
+    "title": "US Reignites Trade War with Canada by Raising Tariffs on Canadian Vehicles",
+    "body": "US Reignites Trade War with Canada by Raising Tariffs on Canadian Vehicles.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "صحيفة مال",
+      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOGhiZWd1dzNUMkR0eFV3YTV1LUx5UEhvbHZjSWdDTEEtMnRTVDlUWlJfemxHN1pJcksyenlOblcwY0ZtRzVHOWI0cDZtY0NoaGtvSE41dzJta0d2Ql9lQWw4b1o5RGVGQWhuQk5uYmlBOW44UVZpSmlPbEhpZnpJeEpEbG9hcGpYSlAwQ1E5Uk54Wjhpbmc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-u-s-intensifies-trade-war-with-canada-raises-tarif",
+    "d": "2027-01-01",
+    "title": "U.S intensifies trade war with Canada, raises tariff on automobiles",
+    "body": "U.S intensifies trade war with Canada, raises tariff on automobiles.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "Peoples Gazette Nigeria",
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVFNaLU9LNm8tOXFZeVdiRTdLd01kM0tqWGd3NjgtWGI1Q2hLZy16TUpJRURobGhsYWFsWkJKOE9YT2hPUmwwS3psWFdMOUFrUzltLXlBeDY2WWlXeVFYVWJlRGsyVkRiXzJGb0ttQ2VjN09JLVNwTWVNcF9fUDVnVHFZQVNpb0NqNXpnQkJSTUJuZEti?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-nesdc-flags-trade-war-ai-chips-and-cyber-risks-to-",
+    "d": "2027-01-01",
+    "title": "NESDC flags trade war, AI Chips and cyber risks to Thai growth in 2027",
+    "body": "NESDC flags trade war, AI Chips and cyber risks to Thai growth in 2027.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "Nation Thailand",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iNVgxT1B2STYzZVlxQ3lvTzNHZV9KcUM5dXJXdVlqWkxXaFlHdTFTaXdELVBJZFRzVjVwc1c2UEJpZmRXNnprZnVlWXFBeW1qMDd6ZXZUX2FzWUM3SDkxUngzcUItU0k?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "NESDC"
+    ]
+  },
+  {
+    "id": "u-20270101-carney-hits-back-after-trump-reignites-trade-war",
+    "d": "2027-01-01",
+    "title": "Carney hits back after Trump reignites trade war",
+    "body": "Carney hits back after Trump reignites trade war.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "The Telegraph",
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkYyYjdRX1gwQlZ1RlpoTUhPUUZhdTB0NTM2VDBmMGZDMTN4UDZuSTdvbk9FbGhDbjVXVnBfeGI5OTYxb3hRX2JUdDYwaThJbjdNM00wX3NtU091Q2tIWHpnLVYwaHNFLTZsc0F1M1oxLWtGMUFETWZ1WGg4WXBBcXdkVTRCWnNicXVtRUtCVmR2aUlPSXpYVnV4UUEyZXRGSHJVa2xPdHo?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-why-has-the-us-raised-tariffs-on-canadian-cars-ins",
+    "d": "2027-01-01",
+    "title": "Why has the US raised tariffs on Canadian cars? Inside the escalating trade war",
+    "body": "Why has the US raised tariffs on Canadian cars? Inside the escalating trade war.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "Firstpost",
+      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWlZfMXl4d0JyR0dvelRIMklFVFRCYVNuYU4wdXBsWUJGSXRGUFhjYi1MYzZxd0ZmYzdXcjRCQWN0YnFhZk1uQjBRYzlGNGJtNVdpMlpfaEYxekFlT2YxdUp2X21DalA4eG1QTUxwaVkyQmx2VGtHemtxaDZGMjhkTk0zNW5TZUp1cy02TzgyYzBVYWFsU2FFT0xzRUF0WEd4TGJZMC1SUUgyaWdYUmxKMFR5cE9GVWhuWUFHZW1oSG5KUGtENlHSAcsBQVVfeXFMTm1vQ1pxY0c4S0pIVmhpR2htVjF6X1lqWjMzVGJvMndnanFMdkFjWlkwNTNtT0lGWDFYYm9GZ3NLUHJ6UGIycUVwR2xSQk1EZ2hvZUxfaEVSVDdtUXRuRi0wMWF2ZnhiclNxa25zejJvdjVLTGRJdUdFdElhajcwNW51eVF6RC1xSXY5YlpWYTdTdERxcjJ3NS0yV3FiVWtIa3B2THFGb3h0UlNTTExoY0Fybk04aWJlNjE3R1RBU0JNNDBrX1hKdkFEZG8?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-trump-raises-tariffs-on-canadian-vehicles-to-35-am",
+    "d": "2027-01-01",
+    "title": "Trump raises tariffs on Canadian vehicles to 35% amid escalating trade war",
+    "body": "Trump raises tariffs on Canadian vehicles to 35% amid escalating trade war.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "Apa.az",
+      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZEwwcnllVmdNQ2oxckZOWXJ5UnI3eU4zM0pWOHVnR1VWV3drS0F1UzNKUnFHUGQ0M2tZUUJmTldIMks2X3BkdGV5d0pWWjJPSk9rQnU3Z3RLd09rcVlnLUpPcl9uVEREU0hPZmd0ZWdiRUNyMlRtblJtcnhnVWdTa0VQc1pfU1F3REpUNkFWUDJpd1AzZ0J4MWpEU1gwZi1PaWtGVk9UdnQwdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-10-news-weekend-trump-raises-canadian-auto-tariffs",
+    "d": "2027-01-01",
+    "title": "10 News: Weekend | Trump Raises Canadian Auto Tariffs As Trade War Intensifies | 10 News",
+    "body": "10 News: Weekend | Trump Raises Canadian Auto Tariffs As Trade War Intensifies | 10 News.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "10.com.au",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EQ0xDVFhzcElZYXZSZ2piYlBsTDdSc1pJVC0wa1dyWHdKejZWSXB1WXZ1ZmlSQlpVbWRDc3QzcEFtbkd5cnRjX2FZUE14TWFkVmV1N0FkQ1NnMFJjcFRwa0l0eWtvUjFDRVl3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-how-trump-s-tariff-increase-to-35-per-cent-is-a-ta",
+    "d": "2027-01-01",
+    "title": "How Trump’s tariff increase to 35 per cent is a ‘tactic’ in the trade war: Lisa Raitt",
+    "body": "How Trump's tariff increase to 35 per cent is a 'tactic' in the trade war: Lisa Raitt.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "CTV News",
+      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVGRYVUZ4MW1BaFNGaTVlcVlZMDJ3WkVtMGFqTVpSSjVNelRuSW1Ud0JpMjk5ald4ZlFWMXZWWWFVaG5fNndaYmNJbkVJcXhvMlFXM1pjOXFGcWtaOFlCNDRmVjhhYzNReGoxTXRZSlpsenZ0Vll5WEpWWi04aWVIQ25sWU1QQjFIZ1ltdDMwN3JiMFRvYlNEaEl4XzRSbTV6UWU4YXlTNDBXZnpOdWZYV3A3Vi15dlZsNFFZTFpFUQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-china-reaffirms-support-for-pakistan-s-counterterr",
+    "d": "2027-01-01",
+    "title": "China Reaffirms Support for Pakistan's Counterterrorism Efforts",
+    "body": "China Reaffirms Support for Pakistan's Counterterrorism Efforts.",
+    "why": "Terrorism and security issues directly impact global safety and stability, and understanding them is vital for predicting potential threats.",
+    "sectors": [
+      "terrorismandsecurity"
+    ],
+    "type": "News",
+    "companies": [
+      "China"
+    ],
+    "src": {
+      "t": "thekabultribune.com",
+      "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hS2RHdTRPcTRWT080X0paMnpHUi12NWxzM3I2b2FFV3FWX3NQdkVwdWItUW15U3czc1I2QUl1M3Jhemo3SDdkOVV3aDRONm8?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-oil-price-wti-on-jan-5-2027",
+    "d": "2027-01-01",
+    "title": "Oil Price (WTI) on Jan 5, 2027",
+    "body": "Oil Price (WTI) on Jan 5, 2027.",
+    "why": "Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.",
+    "sectors": [
+      "energyandresourcegeopoli"
+    ],
+    "type": "News",
+    "companies": [
+      "WTI"
+    ],
+    "src": {
+      "t": "Robinhood",
+      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVWhtcDZVLVNsRkFCdnVuYnFsQ2tISkc0TkctUlN5UnRlU2RvT0tLRktvaW03bDlBd0hzUjRLMlptTUYtelJzb1Y2NF83cTJXOUE3aC1ZRkk3WlBfSERlZ25hcUdjZV9UdWxJdDBUdUhvaW1pdFk5bEJTWmlIanVLa3BSRm1FRDlxUUtHNTVXaURNTHFEN3FRekFSMVpXeW5rcm1nMDEzWQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-powerschool-to-pay-1-2-million-after-data-breach-e",
+    "d": "2027-01-01",
+    "title": "PowerSchool to pay $1.2 million after data breach exposed 1.48 million New Yorkers",
+    "body": "PowerSchool to pay $1.2 million after data breach exposed 1.48 million New Yorkers.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "WGRZ",
+      "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY2YxQlA4U015M3FDWXFiNWw4WUkzaGltZl9yX2l5MzdJLVd5Y1hyRnBPQVdvWnJ2QzJfaXNjZXBveHRnQ29ITlEzN2p6ZGYtR014aThmTDVKQ3duVXdNVGFaMzVjNElvODNDZEdBYU9ZV2I3ekUwcDFhR0ctei1Fc0MxUHpZdkM0eXE1dDdmU1pLREdlZEx1WDExQTd1Uy1qRXlTaEotVHN2eG9aLXNRVjlZZXhhbVE3Yzh4ZDJIVTBYLV9sUU5WU2pEQWNnRnMtMjJ6UE5Gel92cHA2QnVhQ0Y1alBCRng2?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "PowerSchool"
+    ]
+  },
+  {
+    "id": "u-20270101-threatsday-fbi-data-breach-record-openssh-fixes-ai",
+    "d": "2027-01-01",
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "body": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [
+      "FBI"
+    ],
+    "src": {
+      "t": "The Hacker News",
+      "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBMWZDNlBBa1dSTHBQYkNVM1FEZDRPQm9zVTRSQm9kRFY2XzR6aXAybG5LNU5RU3VBLWhuYUJfMy1sVkZKYWNsell6NUlCSmtsemtLOW40aGhEeHZMUHRCRGpDRS1tcFE2WW5lQVVzRlNKT1VSaHFGbFVsVGo?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "FBI"
+    ]
+  },
+  {
+    "id": "u-20270101-ny-secures-1-2-million-from-powerschool-after-data",
+    "d": "2027-01-01",
+    "title": "NY secures $1.2 million from PowerSchool after data breach affected millions of people",
+    "body": "NY secures $1.2 million from PowerSchool after data breach affected millions of people.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "WHEC.com",
+      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT2VCRjNvUUxQSHplTktoVWx6SHdEWmM5Q2kyRDlhc2xfNVNsMGhHS3I1WE1ObU9TQngtNVJ0ZWZSMzJxM2R5cnhUZXQ0aWJRRlpsbHJxX1Q0d0tGX0txZDFSdllFUXRBd2N4eTNqeXF6Z1VyenpTVDdOWDhOaGMtclpYMkZHYWZKM0F3bE1HQkdZbzFEejZGNFVMdlc4R0ZCRU16S012RV84TG5rY2hOcnY0WUw4RW8?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "PowerSchool"
+    ]
+  },
+  {
+    "id": "u-20270101-european-union-s-deforestation-law-takes-effect-fo",
+    "d": "2027-01-01",
+    "title": "European Union’s Deforestation Law Takes Effect for Coffee, Cocoa and Five Other Goods",
+    "body": "European Union's Deforestation Law Takes Effect for Coffee, Cocoa and Five Other Goods.",
+    "why": "Environmental geopolitics influences global cooperation, economic development, and security, highlighting the need to follow and understand these issues.",
+    "sectors": [
+      "environmentalgeopolitics"
+    ],
+    "type": "News",
+    "companies": [
+      "European Union"
+    ],
+    "src": {
+      "t": "immigration-analytics.com",
+      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQjAteEtEci1FMTRVVEg5b0w3QlBhM1FCa1BibkxNdHpHa0QwTHYxRnZHbnY1SFZEWk5FMmZyZUhiNzFwU253TVBObTBKSm40bmNrbnlVcDAyem1VWDdZN0hjd2pGWTF1dng4Z1Q3c01iYVViWUpIZlZCZU1zOHF2ajN4QjFEY3Zja3ZsZFpUT0NJOEsyUkstRE5ZdTdZWlpZdmh5VzRQbw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "European Union"
+    ]
+  },
+  {
+    "id": "u-20270101-eu-and-indonesia-launch-landmark-free-trade-agreem",
+    "d": "2027-01-01",
+    "title": "EU and Indonesia Launch Landmark Free Trade Agreement",
+    "body": "EU and Indonesia Launch Landmark Free Trade Agreement.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Diplomacy",
+    "companies": [],
+    "src": {
+      "t": "ClashReport",
+      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQalhtU25seF94NWp3c3NTRFY0dXdRTGFXb1JQcXNfMkJRazc5dHZJc0lQNHhxLWI4WUdjNExwcXZzWE85THNhMVZMeDl5SjNkTmZ3RTBxNzRzTjF6MWd1UTFONEpmUHNnOHZ1WmtYRTlkZDBLb2JMbFBjM2VZRGpQOTdiWFo3U05UUGFhTndhWC1KbmZpdmZ0SGFuRmFWemdJOEFCcHctYw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Launch",
+      "Free"
+    ]
+  },
+  {
+    "id": "u-20270101-india-uk-trade-agreement-scotch-whisky-british-car",
+    "d": "2027-01-01",
+    "title": "India-UK trade agreement: Scotch whisky, British car tariffs to drop starting January 1",
+    "body": "India-UK trade agreement: Scotch whisky, British car tariffs to drop starting January 1.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Diplomacy",
+    "companies": [],
+    "src": {
+      "t": "The Tribune",
+      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONDRuaTh6dll5eGxTMHRxS2pCTHJTWnJPQ0F2bFpsbm1LYlRkUk9OdTFQamdOUXBGRnFFVkk1cGVfRTctYXdCUVB0VWFfd2JIRGNYbEJxTk5mVzd4b0E4amZVWFJrZTNoelVXZDJmTlVhVHB0My1la2kxdXc3VnhuYktHVVR2OXZ0UFItVXQwa0xDRGJIWF9rZi1ROXFFczQ3MklzcFdfWm9hR3UzUjJ2MmdEaWVjSF9VcWlmNkQ3NEhpU2o4R1VjRNIBzAFBVV95cUxOdnlsMkpGc3VyUHZnRUZiZVB2TlJvZVFHMnppQlQ2RHotN1lJWlpLd2NPS1J2S2xWNFZ1dVZhUHBNUFJXZDZxeTlyWFYtbVFjVmR2M0pjbFV3clNONk1oRWFXNTdNYnNnTzhTQWlMNm4zVHF1czJfdzRfbE5NY3MxV2ZlWTVtSGtuR3pxcnp2NTJVVGg3SGVLeGY5QjY5MTJFZl9TaU1kWFRMR3k5d2tqMkdRbEN5RWh6WWR5dGhWV185ellPUmVPMFd1QVg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-uae-sierra-leone-trade-agreement-comes-into-force",
+    "d": "2027-01-01",
+    "title": "UAE-Sierra Leone trade agreement comes into force",
+    "body": "UAE-Sierra Leone trade agreement comes into force.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Diplomacy",
+    "companies": [],
+    "src": {
+      "t": "ARN News Centre",
+      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGo4OHQ1SExTRkpEMkFkUVdYWmR5eWtmekpQYjh3Sl8ybzFiTEtTUHloTkp0S1RLZ3FJSlFPbVVWN0xtMG9WRW0tTXhzUVpRWGpOS1gzN1lKNkdhbG1yTlJBTnJSdVVhcFg0dmxUcUV0SkZFOWF2UVZ3RUtzdzBrbzBiek5ZRURKc0p4dGQ1d0hQbmxmTzRxZg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-new-hospital-election-results-see-12-of-the-most-r",
+    "d": "2027-01-01",
+    "title": "New hospital, election results: See 12 of the most-read McKinney news stories from 2026",
+    "body": "New hospital, election results: See 12 of the most-read McKinney news stories from 2026.",
+    "why": "Regional politics and elections can have significant effects on global affairs, trade, and security, making them important to monitor.",
+    "sectors": [
+      "regionalpolitics"
+    ],
+    "type": "Election",
+    "companies": [],
+    "src": {
+      "t": "Community Impact",
+      "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGVYdTY3SGxZbkljOU9wb0l1VnNqSHRhSS1xY1R0QmtCSVJJYlpyQkVWeXRaQ0pNSVAyZTRUUndsX0ZrSnJFYVEwOFdlSktxOUpWbXBzSTlzZ0FQS3Z0NjVwWVZYcGRNeUF2c3NoVjNsXzNZZ3BzVTQyalN0aUJTcmRZcjEyV2xZdEdIaV8zd3pRZDRLNEhUR1BIVWhuUHRxWmNmNHEwdFpLeF9pRkdtYUszR0lxbGJNbUkxMnRWSUJEb0dtakNtekIyaGI?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-the-bar-for-american-military-intervention-has-bee",
+    "d": "2027-01-01",
+    "title": "The Bar for American Military Intervention Has Been Slipping for Decades",
+    "body": "The Bar for American Military Intervention Has Been Slipping for Decades.",
+    "why": "Understanding global conflicts helps predict their impact on international relations and global stability.",
+    "sectors": [
+      "globalconflicts"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "WSJ",
+      "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTjN5bUE5VXdFclRpRUN0bUJmTnBqUWxNUXRBMDYyZmw3a3BMbXpzVHB3UzNlTVphWXVvY3BCdGRCTGpNTVBZTlVkRGxyTW42LWRtNEdicVNTTXJYdHROOFc2X2s5YUZ6UzkyXzJfZlA2aWhMaTdMV1JVQ0wxUi1WT3BhZGpra2N5Y25TZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-weary-voters-a-weakened-france-an-unpredictable-us",
+    "d": "2027-01-01",
+    "title": "Weary voters, a weakened France, an unpredictable US: How Germany is navigating its foreign policy crisis",
+    "body": "Weary voters, a weakened France, an unpredictable US: How Germany is navigating its foreign policy crisis.",
+    "why": "International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.",
+    "sectors": [
+      "internationalrelations"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "DW.com",
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTmJ5aXpGVzAwa3VmU0xBU0dBdmxCUWNrdzJsOXM3d2I5RFhhbWJrZXhIMF9meTlELWRlWWQ2TDJ6SDduUXpqOVlGaHFNVlh1cXRrTm9NQ21ONWlRTzJwWU9fdkdfaU5DWU8zbFdtdFpWNDl1U0FsakdZRnc5VUpMd0FMSkp6TVE4VXp3SHhjMzQ2R2dx0gGUAUFVX3lxTE1UX1NqSzZJZjdzTXdaekxmWDdiYmxGSlVocVdyS2dEWDlXM0Z4WVRkaWZZZUdTWGU4TWczWDl4Y2U1QktROUZBZnhjVFVDZEtoSG9TRHJDYl84UXRXZGJLWngwTE9maU9BV2xROVlmR0pBVEJ4QXFpZDE1WlpTdHd3Zkw5NzZNcXBRYloyR2lESjhROWU?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-a-year-of-hardball-diplomacy-and-mass-evacuations-",
+    "d": "2027-01-01",
+    "title": "A year of hardball diplomacy and mass evacuations. Poland’s foreign policy in 2026",
+    "body": "A year of hardball diplomacy and mass evacuations. Poland's foreign policy in 2026.",
+    "why": "International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.",
+    "sectors": [
+      "internationalrelations"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Defence24.com",
+      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcFpHeFNHMUpvZlZ1UjFNSlFROFJ2TlpWM1g3cEtTS2FVa1hndFFtV0l1Q3RobG1Mc1NPbUt2R0x4UDhNeEZNUXlnR0hEYnlkVDZuWjc3ZzNVQmhlZ2R6YTREaGZvcHItbHU4NXdQa0FtLVN1UTRGX3FSbFVRVi04cDBMcUtjWWVGMUhKSGZQaXFiVnpoM3hRdy11WHRwSFh4dEtsMnR6QWNyb2ZtUnFWQUZYRnI?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-cbs-news-video-highlights-trump-s-foreign-policy-c",
+    "d": "2027-01-01",
+    "title": "CBS News video highlights Trump’s foreign policy challenges at end of 2026",
+    "body": "CBS News video highlights Trump's foreign policy challenges at end of 2026.",
+    "why": "International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.",
+    "sectors": [
+      "internationalrelations"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Tippah News",
+      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWFcyRDM3b3ktNHQ4M01SeWZ1b3I2dlppMmlVRy1KV2QzYkVqQ1IxbHlzU0xYU3VFUWh1TG1CUXlPN3F4MkN4UlVjeXZrSGxFbE9rNjlrTXI1aV9pU20wdlgwR053V3NFeFhORU1CM3BNaEhsTEVQX0k1VUZ1UGRlLTFoU2JtbXNoV3Z6TjJOQUZ6Q3ZTTzZtdmQxd1UtbnFqaXVmSFFjUHU3VzlKOFNUVA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "CBS News"
+    ]
+  },
+  {
+    "id": "u-20270101-who-s-really-in-charge-lawmaker-says-tech-billiona",
+    "d": "2027-01-01",
+    "title": "Who’s really in charge? Lawmaker says tech billionaires are steering US foreign policy | On Balance",
+    "body": "Who's really in charge? Lawmaker says tech billionaires are steering US foreign policy | On Balance.",
+    "why": "International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.",
+    "sectors": [
+      "internationalrelations"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "NewsNation",
+      "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN1NTRFZEZGFzYWRuZ0JyM2ZjVkdFNmMtZEhHSmV4MmY5UktqTGpCTGEzaVVMMGo2WjdnbWNhQ0dfb0RQZUNzc0I5X1pwN0tVSTVZNFVhOFE2d0xVcU4zalNGTldtY0dzZ2w0bmx0OW1LRUhfV1ZkVlZCU2FnWjU5NWFVZ1BFUkdhMy1wNlp2SVdHaHdXY0NhVmQyNTQ0cURSbTEybGJ5d2JlTHh4SmFTZldNUzlXbjg2LWhVY0J2WWF6eHlJNmx5dS1HQ3g5dzdpSmh5cVJ3dDI4ZU0xUVBFQW90dHJ0d9IB6wFBVV95cUxQRUN2OWU2MktpRG9nMkJ2LU5qUkh4T0tGMmpVNjA3bzlhY1lzeFZtdS1jMlFpdTNNMW9YUzItMU5qYUplMEx4ZldZSHVZdTU1VVg2LTRmczh1enRXUzhlOW90dzdnZ05BVzhEUks1a05YLTNzcmRrNkMyMk9kNXNjeTJleUdfeFJrQlVvOUJPbm92QVd0bTl4T2lNbGRUdWFYWFI3dndCZmpFeWtJTzJmUHk0NHpxcGJwUEFLQm1HZTY0YktZVndjRDlqTlo3UDBVdmIzWmYtbTJKeWtCX3hKN011eFowXzBRSnlr?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-donald-trump-s-foreign-policy-key-decisions-to-exp",
+    "d": "2027-01-01",
+    "title": "Donald Trump’s Foreign Policy: Key Decisions to Expect in 2027",
+    "body": "Donald Trump's Foreign Policy: Key Decisions to Expect in 2027.",
+    "why": "International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.",
+    "sectors": [
+      "internationalrelations"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "dukagjini.com",
+      "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd2drRkZLc2FkRVpFWmtTbXJQS01WaEFmQjR3ckFKVVdDYmx6aFNHZmVzU1pWTjMzc3VBcEx6Z0R1aGxDN2t0LW1fV0RNUS1PMUtFVDA3YkZqOUwtQUwzUGU2SWFFUGE1Q1BiWTdlYWtpN1FFUUo3VkNkbjBmeE95eFNiWGlIVWc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-the-taliban-embarrasses-the-central-intelligence-a",
+    "d": "2027-01-01",
+    "title": "The Taliban Embarrasses the Central Intelligence Agency… Again",
+    "body": "The Taliban Embarrasses the Central Intelligence Agency… Again.",
+    "why": "Terrorism and security issues directly impact global safety and stability, and understanding them is vital for predicting potential threats.",
+    "sectors": [
+      "terrorismandsecurity"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Middle East Forum",
+      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSU5qbWV0TWZoREN6T3dHeGNpeVBTanZxOXlUUkYtcW1UdGEteWxnX05OMExHUEhmZFI4RXlpOEZhUWtMSkt1b0t2TzVCT1c4SFN5c041QWNNWjljV2tIX3hvOUNRem9fMUdnSFJIN2kzRzFYcHNYd1ZjQlA5WkN1NUtPQXlod2xqNG1WaVctTFNwTUN3RU1jWmtBZ2RLUHc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Taliban",
+      "Central Intelligence Agency"
+    ]
+  },
+  {
+    "id": "u-20270101-bill-ackman-s-dire-warning-of-a-massive-cybersecur",
+    "d": "2027-01-01",
+    "title": "Bill Ackman’s Dire Warning of a ‘Massive’ Cybersecurity Threat Raises Major Concern for Retirees",
+    "body": "Bill Ackman's Dire Warning of a 'Massive' Cybersecurity Threat Raises Major Concern for Retirees.",
+    "why": "Terrorism and security issues directly impact global safety and stability, and understanding them is vital for predicting potential threats.",
+    "sectors": [
+      "terrorismandsecurity"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "FinanceBuzz",
+      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0bDFRNEJScHZYSkgwLWpuOW14UWI4Sjl5eFpjMWJVSWh1UzBZVnRQVUV1b2JrSFlnX0xzTVhDQ2RTYTI5UnBGMjhfd0ZqMzdfeXZXaGxjRDBPV3RudnV2QmYzcVpiOUdMV0lYbUc5QzA4a2xTOHpNRUN6ekpEdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-german-intelligence-agency-warns-ai-enables-cybera",
+    "d": "2027-01-01",
+    "title": "German Intelligence Agency Warns AI Enables Cyberattacks of Unprecedented Speed",
+    "body": "German Intelligence Agency Warns AI Enables Cyberattacks of Unprecedented Speed.",
+    "why": "Terrorism and security issues directly impact global safety and stability, and understanding them is vital for predicting potential threats.",
+    "sectors": [
+      "terrorismandsecurity"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "upday News",
+      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1BuYWxBNnhPeWMwdjgwdlVxMFVDYUpSaW5zSVFoZnZfdHd6MUZGNTM4Z2VEQ3FyN0pZNWxZeFlMQ1B0RFhBMWVPdjNlQW9wQXNSbGFFWlppVm9XejFCRDkwV1ozVS0ta1hhNk00cFFMNWhyYXZ1NVlBRjRySTdQVGJXVTRPVTQ1eXBoRm5PaFpTejd6ZzFMMUtab044ZXduc3ZMMVJDRkZMaHA1Mk1DdXpR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "German Intelligence Agency"
+    ]
+  },
+  {
+    "id": "u-20270101-u-n-human-rights-chief-warns-of-escalating-anti-lg",
+    "d": "2027-01-01",
+    "title": "U.N. human rights chief warns of escalating anti-LGBTQ+ violence",
+    "body": "U.N. human rights chief warns of escalating anti-LGBTQ+ violence.",
+    "why": "Global governance structures and agreements influence international cooperation and the ability to address global challenges.",
+    "sectors": [
+      "globalgovernance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "qnotescarolinas.com",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jbjlOQnNjcG9YZVBaZ01IX2ZBVDJlcUg5aXZWOGp3dmIzeENUVEUydjczSUlfbEd3VEE4UklzVDV2TEx3QV9oVkp1Mi16R3o2X3JlVklpMmU5SGU2QjFkSWQ2OWxKZ09pY2l3bTh3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-mixed-oil-price-movement-expect-a-hike-in-gasoline",
+    "d": "2027-01-01",
+    "title": "MIXED OIL PRICE MOVEMENT ⛽ Expect a hike in gasoline and a rollback in diesel prices for the first full week of January 2027, according to an industry source. READ: https://www.gmanetwork.com/news/money/economy/1014297/gasoline-seen-up-by-p1-80-per-liter-diesel-down-p1-80-in-first-full-week-of-new-year-2027-says-source/story/",
+    "body": "MIXED OIL PRICE MOVEMENT ⛽ Expect a hike in gasoline and a rollback in diesel prices for the first full week of January 2027, according to an industry source. READ: https://www.gmanetwork.com/news/money/economy/1014297/gasoline-seen-up-by-p1-80-per-liter-diesel-down-p1-80-in-first-full-week-of-new-year-2027-says-source/story/.",
+    "why": "Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.",
+    "sectors": [
+      "energyandresourcegeopoli"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Facebook",
+      "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT09TQjJMaHlaLW1CYTBJREUxNnNwWEFfUGpXTVZMX1JpT2pfN20wSGZVWHJxYXlIN2w5ZU80TlV1RTNreTY4R3hCMVM5Rk0wVVBxRmlPM2pDN3lJSHBjWkZ4ZTVla01QblRRS2F1VzV1MTh2N29obHdkcW9vdFE2SWl0dGNHT3NvdjUyQTN0Sk1HbGxmV0pFNDdFS1VORk41dG1tNzdRQl9QUkNwQU1uck9jb3M1Vzh6ckxWU3B6VVFNTmNueE5hZmVteEFMbzBLVGhvcA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-3-etfs-for-owning-cheniere-as-energy-security-resh",
+    "d": "2027-01-01",
+    "title": "3 ETFs For Owning Cheniere As Energy Security Reshapes LNG",
+    "body": "3 ETFs For Owning Cheniere As Energy Security Reshapes LNG.",
+    "why": "Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.",
+    "sectors": [
+      "energyandresourcegeopoli"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjFPcHplTW9iaS1ieHJaSUdlbWIwaC1OdFV4Nmo3MnJ0M2xnNTRGNHBuYUNKN1Q4QWFPa0c2YW5pbHBzc2F3aVBER01teXFKVnFoUHJ4X0VWQ2ZhVlA4T0FKRTlkZ1gtZUR6REFPbVFrY2Q4WTRPbmJJZzRuTHN2ZzNTQTFQaDRhQWREcFlsaw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Security"
+    ]
+  },
+  {
+    "id": "u-20270101-crude-oil-price-sharply-up-on-escalating-middle-ea",
+    "d": "2027-01-01",
+    "title": "Crude oil price sharply up on escalating Middle East tensions",
+    "body": "Crude oil price sharply up on escalating Middle East tensions.",
+    "why": "Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.",
+    "sectors": [
+      "energyandresourcegeopoli"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Business Standard",
+      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLW9fVG9pRjZjQTRybVFGdGtuVE1LUVJ6ZG9YQVNvYWN1YnZfZE5xRW9jejl4NTZ2XzdyRURuZDVQLUR4V2JMV2NrOW8zelNuZlBIaVE2RDhzYWZzanRRVURtSVNwVTNRM3ZSbFZtSjhBMVlhV3pZVUJCTHhQNVFzZ0xNR0pCWXFMOE5TNlluUnV5ODNGVGlSX2laRjhEUVlUWTM1bHNoR0hWLVdJMUIwWFdVRmNWV0tJTnl4eHQwekdNaEdOc1ZB0gHMAUFVX3lxTE1fMDdqME9KdGI3RTZHZG5FTE16UVllMmJwci1jT2F4WlI1eDc4enFnSS03MW5YTGJlcU1BdlFXeHdXdjgxbHZBdi1SVmVUbnhQTTROV3VDbENPTC1tZ1BnN3NFOWtiZFdJU1drR21WT241WDNlWDFPWHI2czUzQ0JVV2xqbVRWVXY3SmZJLW9yQ2pUQk1CVzRSZWs5OG5GeVhOZlhIRExfbjhTcmJ1ajgyZXdVb0JLM2RxZkxsX01Ka3FrYkFZcWVVcXAtcQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-iranian-minister-ready-for-new-strikes-oil-price-s",
+    "d": "2027-01-01",
+    "title": "Iranian minister ready for new strikes, oil price surges",
+    "body": "Iranian minister ready for new strikes, oil price surges.",
+    "why": "Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.",
+    "sectors": [
+      "energyandresourcegeopoli"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "www.mojkraj.hr",
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGRoZUVVUzFPS1N0aWotZlNqZThIaHJfOUR6OTFzSjVKNDlOdWJfNEFabk9ZTng3Q0NPbXpBYThwZTdyWWNBRUk0MElLT1VFTEFIdnhsYkxMeUE3bnlYZEJ4azBCNU1ETG9WNkNLSW9uOWZxQWxwYUlidXRHVUtoNjZiMGRrU2RBNnFZZE1qdG5SeG41?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-stock-markets-today-sensex-nifty-drop-in-early-tra",
+    "d": "2027-01-01",
+    "title": "Stock Markets Today: Sensex, Nifty drop in early trade on oil price surge",
+    "body": "Stock Markets Today: Sensex, Nifty drop in early trade on oil price surge.",
+    "why": "Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.",
+    "sectors": [
+      "energyandresourcegeopoli"
+    ],
+    "type": "Trade",
+    "companies": [],
+    "src": {
+      "t": "Rediff.com",
+      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRThIbkFLLUVvTWVNenpLYU8ybFVoZGNuM3ZDTjFWWHJlZWNhQVdhSVB6ZmZUU2FGTzFfQmRRbmI3VGxaZlU3TVg1ZmJuWWpnYm15Sm9HS2Rld0QzTDJqVE9OVEdQVllwNDY5cE9YWW9UNHZwTUpzLUNWRXVqWktvZFZ2WDIzS2JJWkFDSGFkNTd5VVBRT2trcXR6eHp0SUk3M3dRS1RfbC1DXzNqLTY3UFpR0gG0AUFVX3lxTE44cDZoRVRxYUxJbUV3blJhMmtLbmRUWVVjQ3VjSTc4X0xxVWJFSFRCdDBZNWFIX0xYazFScVQ4bl9Pd3ZsMHBjaXEtZUFKVUNLWThObmE2Mm83WGtCSzVtaktBaXhXeHpGZ003azlrQU1mX2loNi1vT3VsSFE3YjN1cjZqaWNsSDRIQ2dkd3lQT1BMbGtBZTFTdUpmN29KaUVLRmtkVDR4MWJJeVlJcGVqVXNWMA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-data-breach-exposes-abuse-histories-mental-health-",
+    "d": "2027-01-01",
+    "title": "Data breach exposes abuse histories, mental health records of Oregon foster kids",
+    "body": "Data breach exposes abuse histories, mental health records of Oregon foster kids.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "OregonLive.com",
+      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPalNvVE5BREpzaFRuTnhvc2RSR2V1anB4cmV0R0RQWko3Rl9FcjJYREJfa3JMSy0yWWlndXJNZU9sR3RVcXI4V3VaMUg1MlZGc2JMb2IweEdIWlhnaGJZUGNhM2hxeVJUYjc4RUZUMlZxdDg0ZWU2M2g1dzgxRWo2dnY5U2Z1bVlmT254Q3VXb3pjdTMtcUhMSFJWTWVIUVVIeEg1SXNxZUJtU2hEcU9TbE8yMXBrZm9FdTk0THN2RjhSVGxD?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-cybersecurity-expert-shares-best-ways-to-protect-d",
+    "d": "2027-01-01",
+    "title": "Cybersecurity expert shares best ways to protect data following BS&W data breach",
+    "body": "Cybersecurity expert shares best ways to protect data following BS&W data breach.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "kcentv.com",
+      "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZElGaldSQlVrR1F5Q2piUDVJaWEyVUVvaS1Mb1pqc201UmpzNGlwYUhGMHBPR3lHaEt3cUhZbkxlUm1KaUNSbUN5Q18wdGdGakttVDRFbU9XRnEyQk5DUTR0MnlhekJyNVRQTGs0dWxpR3M4MGVhdTVuVkF2bEVrZW5vQ1BFdUhUdzZLSFJwUTBfblVWaVhkazdBVVQ1RmI2bFZUWVpZX1pCMzQ5VWhkR1h0T0cwX1dFMC1hVzh2OVFIZUJKeGgtWG8xMjIxSlJMX2tESGN1U1ZwamUzZFZoQ1pCY2FJQ0FHZWdzRm40LXFrLVl4QjRmWE5n?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "BS&W"
+    ]
+  },
+  {
+    "id": "u-20270101-trihealth-warns-patients-of-data-breach-unclear-if",
+    "d": "2027-01-01",
+    "title": "TriHealth warns patients of data breach; unclear if personal information compromised",
+    "body": "TriHealth warns patients of data breach; unclear if personal information compromised.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "WLWT",
+      "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOG5zSV9Pa0FfNmE3aDNKS0paSzRfUk45Ul9ZZlMtLTFxM2VlNG5XVVZ6UnFYZ3phNThvR1Y3NWJLdVhCN3FkZmJ3aGdTNVk5X3ZFS0pIRWt3azNGQnk4MVlBVXJBLWVaNWd4MHYxTjMwLTVZcnVKNWp1M2Z0bkZDLTZfZ3A1dVk?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "TriHealth"
+    ]
+  },
+  {
+    "id": "u-20270101-plaud-says-data-breach-compromised-user-recordings",
+    "d": "2027-01-01",
+    "title": "Plaud says data breach compromised user recordings and AI transcripts",
+    "body": "Plaud says data breach compromised user recordings and AI transcripts.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "9to5Google",
+      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFNVZHhtWmkwOE5CSDVPaEVtem8xdXYtaTItSlFtcHRDZktoMi0yT1BBWjE2SUI3YnBUU3R1c3NON0hHdW4wVFRQRGxHOFlxUWY5dk56NkFkeTVMdkVFeXFka0tteUlHaHhVZHA5akwtOWNCcGp0QVl1U19YVDZmWnltZ1VzZ0dVMEVTSGRlNGVTeEpVN29jbHVqY3NsNEYzelJ4dzVOcw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-plaud-discloses-data-breach-says-recordings-transc",
+    "d": "2027-01-01",
+    "title": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+    "body": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "9to5Mac",
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTjU3Nk1DdUJJcGloMWMwXzFYMk5IbUJMZ3NVaEJ2ME5ScjV1U09kaGJCZGl4MGx3S2JqQjE1UWg1ZDdjWktmMlkxS0xYMy1odWhwVjhSQ041TThyNEdKWXI1UGc0eHZQdkd1NjlaNDNWanY4U0pBdld2WVlSd3NSR0dTYVpSSUtXc2RJdlNHcGEwYjJGYzNLM205Ny0tVVlvYTQ2THNvRUpYaU5aMU0tcmoyV2dGVVBiaWJjQ193?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-texas-megachurch-not-aware-of-data-breach-affectin",
+    "d": "2027-01-01",
+    "title": "Texas megachurch 'not aware' of data breach affecting members after church software incident",
+    "body": "Texas megachurch 'not aware' of data breach affecting members after church software incident.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Christian Post",
+      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNzNkb3ROSFJTQUt4WjJSUVVvbWF0N0JZLXZsTzhMTi1lU2Y1ODI0aHFobDRMSmk1dkhiZ0YwQldEWmltYTVVaml5bTZ2bURTM3BYdHNKZndoaTgzRDZaYlFhZVlzbDNaVDJtU1AtYlpITE1RREkzdWdhSlFIQjgwN3BMVFFUcllRQnJKdFRxY0xiaHVDNmVOeWNWUmFBWEo5MVE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-seven-ways-to-combat-human-trafficking-this-januar",
+    "d": "2027-01-01",
+    "title": "Seven Ways to Combat Human Trafficking this January",
+    "body": "Seven Ways to Combat Human Trafficking this January.",
+    "why": "Migration and refugee crises impact global stability, economies, and social cohesion, making them critical issues to understand and address.",
+    "sectors": [
+      "migrationandrefugeecrisi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "USCRI",
+      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hLXR4YnlvRzY0SmVIeXpEdFo2VUF0RXkybms0ejlGM3d2NDZlQ1ZrVnNfWE00dWlrTVRfcHFSb05qQlVFd3VuX0l2T0VVazI5UGpLc2JELXVud1VkRkc2OWFvaHpVaVVnSDZXZjNXQnl2YVhhcDJCMVljb09OZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-officers-share-rescue-story-for-human-trafficking-",
+    "d": "2027-01-01",
+    "title": "Officers share rescue story for Human Trafficking Awareness Month in January",
+    "body": "Officers share rescue story for Human Trafficking Awareness Month in January.",
+    "why": "Migration and refugee crises impact global stability, economies, and social cohesion, making them critical issues to understand and address.",
+    "sectors": [
+      "migrationandrefugeecrisi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "wtwcfox",
+      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOekZXTEZTdTI2M3pGVWkyVjhzalpoNlg3MHk3djJTWm5peFQ0dHQwNnZpNEtETC0takdqZjMtd2JUMlQzWUJVZzJ5bjdWWEM0OUxhU3VKZUh1OXNGTWZnYXFtVDF0US1RcE04dFZrSDk2LUxZdmJ5b25VYVhCR0F2bTdZUV9Mcy1uNzIwVzNRTE5KUE5Od0l2SnZnWlNMSW13dzdHZUNXTQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-pahrump-soroptimists-marking-human-trafficking-awa",
+    "d": "2027-01-01",
+    "title": "Pahrump Soroptimists marking Human Trafficking Awareness Month",
+    "body": "Pahrump Soroptimists marking Human Trafficking Awareness Month.",
+    "why": "Migration and refugee crises impact global stability, economies, and social cohesion, making them critical issues to understand and address.",
+    "sectors": [
+      "migrationandrefugeecrisi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Pahrump Valley Times",
+      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVHNOdERlYkZWQktfRnFZNGoxcGZzTmNLSjMyMVpRem5uOVRvcHlDRDZlOGpESVFxLWtObUtYUzhYM2o3QXJZQWN2Z1dpbmt1NC1ZOGpPVWVIMzM0aXRQaUEtV0Y4NVU0MEVqcG9vanBtcTJTaDVVVEk3eEVRcEFZZDZIU0pKUHBTTDJWcm1PTFpXalI2WG9jTWcwOA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-new-eu-deforestation-rules-reshape-global-coffee-a",
+    "d": "2027-01-01",
+    "title": "New EU Deforestation Rules Reshape Global Coffee and Chocolate Trade",
+    "body": "New EU Deforestation Rules Reshape Global Coffee and Chocolate Trade.",
+    "why": "Environmental geopolitics influences global cooperation, economic development, and security, highlighting the need to follow and understand these issues.",
+    "sectors": [
+      "environmentalgeopolitics"
+    ],
+    "type": "Trade",
+    "companies": [],
+    "src": {
+      "t": "GreekReporter.com",
+      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcjFBd0lmMEZncTkyRWVuMl9DU0xwQzVwdGR6QlRjb2ZobFJvU25yOUtuNVl3MFh2eUtJN2ZNc2JqYV9icjJUakZacEZqSm1vUFNJYWpHQWU5UzdyTGhLejNSdEZOaXpsb05fLTlOelZHSllvUFNZNE5ZSG1iQzZHSTRhdm5CRmFJ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "and"
+    ]
+  },
+  {
+    "id": "u-20270101-eu-deforestation-regulation-now-applies-indian-rub",
+    "d": "2027-01-01",
+    "title": "EU Deforestation Regulation now applies; Indian rubber, coffee need plot-level tracing",
+    "body": "EU Deforestation Regulation now applies; Indian rubber, coffee need plot-level tracing.",
+    "why": "Environmental geopolitics influences global cooperation, economic development, and security, highlighting the need to follow and understand these issues.",
+    "sectors": [
+      "environmentalgeopolitics"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Decode Civils",
+      "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPV1piaWZpbmlkM2xGRmo3WktWWWVSSFZvbmRDTC1rcVVXOEktUHFwSVR5aEF0RFZVTzVhb3REZ2dERHZBT1Y5MlctR3cyU2lXakc3bkFvRDh3V1hrcFdhWTlVNUNmaU1xeXplRmNEUl91Q1l3YlhoUnR0ZkhRRjFWQWxGbzg4TkRvUVRMUlRSR094bEVBLW01dVUzak95RWJMcEM0amxsQlVPeVFaQy16dVZRM0M1NG93Wm0tSktuWkRYaWZFV0ZUUFp5REJfLUtiWUFKZjd5enBXMXpBSzNuZUt6NjV2aFBfaVBJeFI5c3Zibi13RE81VDdFUkppUQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-uganda-maps-1-8-million-coffee-farms-as-eu-defores",
+    "d": "2027-01-01",
+    "title": "Uganda maps 1.8 million coffee farms as EU deforestation rules take effect",
+    "body": "Uganda maps 1.8 million coffee farms as EU deforestation rules take effect.",
+    "why": "Environmental geopolitics influences global cooperation, economic development, and security, highlighting the need to follow and understand these issues.",
+    "sectors": [
+      "environmentalgeopolitics"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "PML Daily",
+      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYXJQQ3p2ajhIRUY1TW9BeHI3aU9mSzdpZVJhZlhxQjV5TzFobkJJUzcwclBoQ3Z2U0JscExFWGRweWdFbTBtZEJOSDhEeC04cU9Ta2E1eWFSVXhyTERCMUNIQXY2MFY5dkpEVmhrRGM3bFJ6emNtcklVQ0RqQzRtbVFMeXdhYW5NLTMyWWJJNXBjMHM0TDV4N09BVEYzRU5SQUhxTDdmWEdONVBKMTROTF9aQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261231-oil-price-forecast-wti-81-12-85-and-brent-89-46-92",
     "d": "2026-12-31",
     "title": "Oil Price Forecast — WTI ($81.12) $85 and Brent ($89.46) $92 Upside Targets on Iran Strike Risk",
@@ -2127,6 +3399,930 @@
     "addedAt": "2026-12-31T18:19:34.568Z",
     "auto": true,
     "orgs": []
+  },
+  {
+    "id": "u-20261231-op-ed-international-law-and-the-united-states-inva",
+    "d": "2026-12-31",
+    "title": "Op-Ed: International Law and the United States Invasion of Cuba",
+    "body": "Op-Ed: International Law and the United States Invasion of Cuba.",
+    "why": "Global governance structures and agreements influence international cooperation and the ability to address global challenges.",
+    "sectors": [
+      "globalgovernance"
+    ],
+    "type": "Conflict",
+    "companies": [
+      "United States",
+      "Cuba"
+    ],
+    "src": {
+      "t": "St. John Source",
+      "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcUU0RWFIaWxFUjNTcHBYcUxNeUY5WVl0UmJsWG5hVk9FNG0wZ25XU2stX3RhakxMRElWbjlIQ2pBTTlabVFMNkx0dkJGcVJHQUhNdHROTWl5X1diNC1fa2JPOWNrM1pubEFTTlIxVVBaTjVBd2JheUxGVjRRVDRkUzEzMndKVENLRmdmNXhnYTFCY0pRY0dmTXdfRUNSX0ll?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-department-of-homeland-security-secretary-visits-u",
+    "d": "2026-12-31",
+    "title": "Department of Homeland Security Secretary visits US Coast Guard Helicopter Interdiction Tactical Squadron personnel",
+    "body": "Department of Homeland Security Secretary visits US Coast Guard Helicopter Interdiction Tactical Squadron personnel.",
+    "why": "Terrorism and security issues directly impact global safety and stability, and understanding them is vital for predicting potential threats.",
+    "sectors": [
+      "terrorismandsecurity"
+    ],
+    "type": "News",
+    "companies": [
+      "Homeland Security",
+      "Department of Homeland Security"
+    ],
+    "src": {
+      "t": "DVIDS",
+      "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRzMxUzRuUUFJWFJ6RUhSVlFqSFFueWszZTIyZWRBUF80aDFUZjNnNm5UWnIxTjM5c1JINDJRd2VXaFoteHI1YmxQclVjTjUyVElxXzJkQTJvZXJWLW9IZ05JS2tMSEVEbnlobDk0bURUVnpUNEM5Q0lLN2dyZFltUExTUUpNTkdSSDNSVXZMcjNvX0dqRmoyeDZWUF9Vd0t5YlFLaWtHYld3cXZjeHh3UEY0Q0lSaHBmQVdhZTl3aGJkTGxrZkJKT1dDUmtUZUlYT0NfcGFvQktqT1c4bmNCT3pxVkpRZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Department of Homeland Security"
+    ]
+  },
+  {
+    "id": "u-20261231-stock-market-declines-amidst-oil-price-surge-and-i",
+    "d": "2026-12-31",
+    "title": "Stock Market declines amidst oil price surge and Iran tensions",
+    "body": "Stock Market declines amidst oil price surge and Iran tensions.",
+    "why": "Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.",
+    "sectors": [
+      "energyandresourcegeopoli"
+    ],
+    "type": "News",
+    "companies": [
+      "Iran",
+      "Stock Market"
+    ],
+    "src": {
+      "t": "Nonstop Local News",
+      "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVGZqam0zWjltYmFuSU4zOElTQm5xM19aRGo2NFZhZXUzTGZhTEkzOXJoSGZMeGdXbkFQZGxBTEp5V0dpbmJVM205WVNlM0lWemNWWU1YeWp2cWxiLWMyR1dqOWQ5ZW1oWVRwamJPT3huMk1VbHZTbjItWWFMdDdEMmRDX0ZWSjNMbkdKY3FrS0hDd3JtVmwxVFhUY3J5V2FCMlRkV2w5MzlEMjVKYzZMdmRnYWVzMkVQREFwUURld2FQeVp3bS1XYncwdVl6WUhEaDJobA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Stock Market"
+    ]
+  },
+  {
+    "id": "u-20261231-norwegian-cruise-line-shares-fall-on-oil-price-sur",
+    "d": "2026-12-31",
+    "title": "Norwegian Cruise Line shares fall on oil price surge and Iran fears",
+    "body": "Norwegian Cruise Line shares fall on oil price surge and Iran fears.",
+    "why": "Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.",
+    "sectors": [
+      "energyandresourcegeopoli"
+    ],
+    "type": "News",
+    "companies": [
+      "Iran",
+      "Norwegian Cruise Line"
+    ],
+    "src": {
+      "t": "StreetInsider",
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQenl3dUFBTDJxRlp1US1RWGowUFhrSlQybHNLWXBVdXQtSThFMGJ5Q1FyTzRzTnRkQUJqbkZtbThEVUhRV0dXTWdWS0VJVDdvM1R0TmhRMmdocjNHbUk0Y2VHb1FtYmhRQ3lNWTNOeXhHWllPTFpWLUNsTUdhWHdzMExKVWw5UF9wRjlvaW1UZW5CaDFDTmlaNi0ta1hYVmhTNE1yWmVuSUxiMktjdkZJQmVncXE2ck15eUY5M2Z3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Norwegian Cruise Line"
+    ]
+  },
+  {
+    "id": "u-20261231-us-equity-markets-end-lower-amid-oil-price-surge-c",
+    "d": "2026-12-31",
+    "title": "US Equity Markets End Lower Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban",
+    "body": "US Equity Markets End Lower Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban.",
+    "why": "Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.",
+    "sectors": [
+      "energyandresourcegeopoli"
+    ],
+    "type": "Trade",
+    "companies": [
+      "China",
+      "US Equity Markets"
+    ],
+    "src": {
+      "t": "Moomoo",
+      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdWV5X0o2OVpGRklNZWQwSzMteS1yUS1lN2ZVVUpELVJkOTA3Q2dVRVRwWmxyLTJEc2RwSmVPT2NIQV9SUzR6OWZjSXBIcTZmempTZW95SDY0cjdrcW1ncHVjUVNWcjBJdGVNQmJucFl0V3d0dkx1WGZ3UjJqSTA1dEVnZmxEOXZwODhFSmRoZUxWdmM4RkM0WFNSbWRoMTA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "US Equity Markets"
+    ]
+  },
+  {
+    "id": "u-20261231-equifax-australia-data-breach-linked-to-attempted-",
+    "d": "2026-12-31",
+    "title": "Equifax Australia data breach linked to attempted A$1,000 loan fraud",
+    "body": "Equifax Australia data breach linked to attempted A$1,000 loan fraud.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [
+      "Equifax Australia"
+    ],
+    "src": {
+      "t": "Beinsure",
+      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVFBkT3VUN0FDaWt6QzBCN1oxYUthUVZUcVJQTUMtbERnb1lWRXEzUVlDZWpSNVpwSGM4WXlvSmcwWllnYm1ZRnVsR1VEWE8zZkltbjRwbnhBTHBkcFN0QTRXVGxNbTlIRkdvYklrdldqY1MycEJ4OEdKNHM5dXRUSVRKQ24zbDE5QURaUzdwQzVaM2UxUmVSUQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Equifax Australia"
+    ]
+  },
+  {
+    "id": "u-20261231-ambassador-bloomfield-calls-for-western-sanctions-",
+    "d": "2026-12-31",
+    "title": "Ambassador Bloomfield Calls for Western Sanctions on Iran, Rejects Military Intervention and Monarchical Claims",
+    "body": "Ambassador Bloomfield Calls for Western Sanctions on Iran, Rejects Military Intervention and Monarchical Claims.",
+    "why": "Understanding global conflicts helps predict their impact on international relations and global stability.",
+    "sectors": [
+      "globalconflicts"
+    ],
+    "type": "Diplomacy",
+    "companies": [
+      "Iran"
+    ],
+    "src": {
+      "t": "Iran Freedom",
+      "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWmtZY0lyMnhORm5fcTc4d2s1N3Jybmowd0o3U0VaNVpRS285STFaTWQwUHI4V0FvaWhZQk5EYWFrMkJMR3dBNXhMMmNNRTVncHlQd0o5UThpZDhOWmd4T2ZiMm9tUktLSjlpM0hlSi1wWWhmSzAzRjFvNlVrbEZuTFZNcG9VX3NyTUhDNTlVNnBGa0F6LWgxVjJaZHBGREt2Skdmd3ZwdnVKa3VDSE56ODZCNUN1SW45d1RpT3BFdU1nQW9ST1BudDA0RVhFcmhsMTZfWkVOUjBKS1hvenNFaDdNcW1aeXBNUkJXSVFPSGh6M2PSAfMBQVVfeXFMUFprWWNJcjJ4TkZuX3E3OHdrNTdycm5qMHdKN1NFWjVaUUtvOUkxWk1kMFByOFdBb2loWUJORGFhazJCTEd3QTV4TDJjTUU1Z3B5UHdKOVE4aWQ4TlpneE9mYjJvbVJLS0o5aTNIZUotcFloZkswM0YxbzZVa2xGbkxWTXBvVV9zck1IQzU5VTZwRmtBei1oMVYyWmRwRkRLdkpHZnd2cHZ1Smt1Q0hOejg2QjVDdUluOXdUaU9wRXVNZ0FvUk9QbnQwNEVYRXJobDE2X1pFTlIwSktYb3pzRWg3TXFtWnlwTVJCV0lRT0hoejNj?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-can-the-us-military-intervention-in-cuba-solve-a-l",
+    "d": "2026-12-31",
+    "title": "Can the US military intervention in Cuba solve a long-term problem?",
+    "body": "Can the US military intervention in Cuba solve a long-term problem?",
+    "why": "Understanding global conflicts helps predict their impact on international relations and global stability.",
+    "sectors": [
+      "globalconflicts"
+    ],
+    "type": "News",
+    "companies": [
+      "Cuba"
+    ],
+    "src": {
+      "t": "KPBS",
+      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmdpd0xVS2lFTnZ1dW1QVnRlYlBTMFVrV3dKZEVNLVNaNk5Cd0Q3ZkoxM0xnNkpGVG5XUDFmbGVRNXJOU0gyTWtoWGVRaUlhWkw5MUJlU2NDME5NX0xyelBDR2FJWFRZSndTVG5HaXlRTVZyWEdWd3pSQXNOTXFWQlN2dXZkRERzMzNZUnd2MFJmZ3hVMjA2MUhKdHNJYVdLOTZZcU5QYjQ5bzBNV2gzX3dB?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-trump-plans-higher-auto-tariffs-on-canada-escalati",
+    "d": "2026-12-31",
+    "title": "Trump plans higher auto tariffs on Canada, escalating trade war",
+    "body": "Trump plans higher auto tariffs on Canada, escalating trade war.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "Axios",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ynk0WUV3MHRNZ3BBYVhhcV84Q05pdkJRMHNKb3NlSHU3R29aZVFVeEVFcF9ScVl4VTBWV0tnZFM1T0h0NElxSkl1NWs0SFh0LU9jYUE1QlZWZ0w3Z1dqSTRjcmZmUWRB?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-trump-to-hit-canadian-cars-with-35-tariff-in-escal",
+    "d": "2026-12-31",
+    "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+    "body": "Trump to hit Canadian cars with 35% tariff in escalation of trade war.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "Financial Times",
+      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1hBTFhDNlRpN0NlTHNqVmpodTc2aFBWTUE5elMwM0xQUm9mcFZDcnJHRElpSkxRVGd2VXI1WmZQZnJaQUR3aExSMjRzZVIyMnhLdW5HQmczNlRMdExiaFcybzdXT0JPN0FsRncta2F5blItVTZyUVV4b21oaXNPN0tUZko?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-malawi-deregistration-of-human-rights-defenders-co",
+    "d": "2026-12-31",
+    "title": "Malawi: Deregistration of Human Rights Defenders Coalition amid escalating attacks on human rights defenders",
+    "body": "Malawi: Deregistration of Human Rights Defenders Coalition amid escalating attacks on human rights defenders.",
+    "why": "Global governance structures and agreements influence international cooperation and the ability to address global challenges.",
+    "sectors": [
+      "globalgovernance"
+    ],
+    "type": "News",
+    "companies": [
+      "Deregistration of Human Rights Defenders Coalition"
+    ],
+    "src": {
+      "t": "Front Line Defenders",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lTGdXbzB5SGlyUDVwTkhpenZBZEZ4b0lRc25IT3plMUdOSU1rU01vZk4zcHZkZzhCZFR6Y3NGTTlGbDJaT1o1aG5WZkVCNHBLczFUcVY4cHNtRkk?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Deregistration of Human Rights Defenders Coalition"
+    ]
+  },
+  {
+    "id": "u-20261231-how-cuba-accelerates-the-erosion-of-international-",
+    "d": "2026-12-31",
+    "title": "How Cuba Accelerates the Erosion of International Law",
+    "body": "How Cuba Accelerates the Erosion of International Law.",
+    "why": "Global governance structures and agreements influence international cooperation and the ability to address global challenges.",
+    "sectors": [
+      "globalgovernance"
+    ],
+    "type": "News",
+    "companies": [
+      "Cuba"
+    ],
+    "src": {
+      "t": "Medium",
+      "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcElwTHhNR2ZMc2hKM091WVJENWotTk5GX0FJeDVXblZfOTlfU1VncjJfekxid1JyRl9DcWp5aXc5NHk0Mm9JVGpTZFU4YmxGRC1XODhzSUttaVFCeDBrLWRrQ0E5WXpEeUtTS1VyNGRqTUtHZ19EbGVxWW1tejBjbElpVk5UN1lGU2h2eWh6VUw3QnNPMlVwQ3ZCamRjNkVT?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-apache-software-foundation-data-breach-exposed-bac",
+    "d": "2026-12-31",
+    "title": "Apache Software Foundation data breach exposed backups and credentials",
+    "body": "Apache Software Foundation data breach exposed backups and credentials.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [
+      "Apache Software Foundation"
+    ],
+    "src": {
+      "t": "CSO Online",
+      "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcEFVOUx5WmNhb2R3bk8zN1lZQ1R0dVZRNEJJTjVUTjRoSzktS3hybGFNX3ZHRl9jZlZmRmxEZG9JdUFrS2ZISHZ1ZW9QeWtfWjJTZjJfczJ0NmhHb0dqenR5c19UdHMwaDhzSjRib01WSHFlakszaUhuUnRwMzNSak42VV9kamRCdTQxcVo3TG5XTHVlWG5GaTV4MjV2MXFtZ25CM3dXTXd4SDJDZVJMeG9sdy1DNzEx?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Apache Software Foundation"
+    ]
+  },
+  {
+    "id": "u-20261231-idaho-fish-and-game-reports-data-breach-involving-",
+    "d": "2026-12-31",
+    "title": "Idaho Fish and Game reports data breach involving hunting, fishing license website",
+    "body": "Idaho Fish and Game reports data breach involving hunting, fishing license website.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [
+      "Idaho Fish"
+    ],
+    "src": {
+      "t": "KMVT",
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWFZtcC1yTDNSa2ZUVVdVTVhIWFpJcjRRUWJsZXN0U3F5eXRXTVV4QTBkc0JhSHcwM3VIWGNGbFR3eDl4ODF2dUJza0dmR2FEcm9oWFVLbElEeG9iVVVlTFRkTzEtc1otc2FKWE1BaXJudURLSzBXelZTT0FjN3EwUW1sYnoyQU1qRXVsZERJaVZGa2UxSkRUa2c3eVRuWDFSREpsRTBzM2Q5SVVpWW5fRDRLRWdJZUlIM0E?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Idaho Fish",
+      "Game"
+    ]
+  },
+  {
+    "id": "u-20261231-sharepoint-outages-due-to-possible-cyber-attack-tr",
+    "d": "2026-12-31",
+    "title": "SharePoint outages due to possible cyber attack trigger enhanced monitoring across Montana",
+    "body": "SharePoint outages due to possible cyber attack trigger enhanced monitoring across Montana.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "NonStop Local Billings",
+      "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQlhtNV95d0RGTms0VUZYX1ZKWWZmMGpnUlBnV1VzR2ZMZlZLbG5lMEpNQ3VXTjktbTl3ajl6dmVFYm0zTm1CWFJuRUlRemtQbXBScHJSNUxrVURIclo4TXZCRl9xRnVVZzlQa2lsOUFYNU5xN3Y4aTFCdDZFaUwzZWtLLUtJQlhyei1icTd0X0pDR2tVVksxbENRNDdJLWtnN1JfY3gyNkRoOU5KNllPaVhUa0NNaWhBNG9BU1dTZjY1UmZUbEJaQ3pkVVQyZFpkaTBVVEp1aXR0dGNYcS1KM3NTYko1TUpIaWotakFJblVkWGNSRTA1VHdYUEpDa28?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-apache-software-foundation-reveals-data-breach-say",
+    "d": "2026-12-31",
+    "title": "Apache Software Foundation reveals data breach, says attackers gained access to internal systems and backups",
+    "body": "Apache Software Foundation reveals data breach, says attackers gained access to internal systems and backups.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [
+      "Apache Software Foundation"
+    ],
+    "src": {
+      "t": "TechRadar",
+      "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMFN2MzJDdEZvNE40bWtObk5Rel85bnllbU5LWC03V29KVlppRzBxNzZzVDhWZENfb2pmWldpQVRtRnZRUU55NUQ3VlFiTVVyYVNPZDZ0ODE3dEF5cjE1MkR0V3RyZHVxZEZUbTZSTDVfeklUQ3l1eXFjUnhNX1VLV211dVp6UVJMbWdGQ3c0dTBOckhBcHZFdEozNWpTdm1Ld1NGVGdzLXE2eDVmc3hiWkN5UUF0OTJRTzJ4ZE9WTDZoNElTeFMydjFIMGpRTW45QlNFQ1NjRVRHZHVZc0Jz?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Apache Software Foundation"
+    ]
+  },
+  {
+    "id": "u-20261231-aussie-car-service-giant-hit-by-cyber-attack",
+    "d": "2026-12-31",
+    "title": "Aussie car service giant hit by cyber attack",
+    "body": "Aussie car service giant hit by cyber attack.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "Conflict",
+    "companies": [],
+    "src": {
+      "t": "Yahoo Finance Australia",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEk1blQxbUNtTE8tOEI0NF9wSzBHcmR3UWV6MVpRT3pIaENYUVJGaGdQV001Z1VvdVJ6Q3FISHZITWRGaDVobHRkR0loT3pXOUVxUUVxeWRuOFppN2pQQXRoa1VGYm1USHFCQ0NhZjFibDVJVVRoazBYTW5mTXJlTQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-baylor-scott-white-experiences-data-breach-dallas-",
+    "d": "2026-12-31",
+    "title": "Baylor Scott & White experiences data breach | Dallas News Live",
+    "body": "Baylor Scott & White experiences data breach | Dallas News Live.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [
+      "Baylor Scott & White"
+    ],
+    "src": {
+      "t": "FOX 4 News Dallas-Fort Worth",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4VDRKX05fNm5fcVA4MElySEg3dlpVWEJqMzBoeEZkNThhT1MtU2NnelQ3azNMSXZ3VUpaWFQwaHJzbkNNbVV4T3Z3d3VLMUdrekdvblV6WlRRaWRJVmlpVNIBZkFVX3lxTE4yeVNmSFc1R3hpUWVLbmZtWTRjckY3MnFra0dBdXhyelB2UUVqWEp1NFZHZjYzTVAwOXN3WDM2OW9oZDZXRVNZLS1XOFJxaWdleVhXeG9sX0kyNEpqTFd6UDhINkZxUQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Baylor Scott & White",
+      "Dallas News Live"
+    ]
+  },
+  {
+    "id": "u-20261231-t-rkiye-enacts-tariff-cuts-under-free-trade-agreem",
+    "d": "2026-12-31",
+    "title": "Türkiye Enacts Tariff Cuts Under Free Trade Agreement With Ukraine",
+    "body": "Türkiye Enacts Tariff Cuts Under Free Trade Agreement With Ukraine.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Diplomacy",
+    "companies": [],
+    "src": {
+      "t": "US Muslims",
+      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSUx5bmdHODdFZmcyRHo1NVIyUEtUQmJNOTctNnFGYklna3UwRU83MGt5clU0VUtFbzlvbktqYnRiUDZOZ2V1ZXVsWlh4RjFjSHNmNE44dGJ6cGNnVXBCb3MyVVhzX3dOV3d3c1lDM2JkVDY0dGxuTXZvaXBxWlBpcEE4NVJqOEZ3YUdEV1ZLUVNpRzBHUVBrU2VwTngwR254TmJHQ05NZ9IBtwFBVV95cUxNNFdTSEtDMzFjejhmb1hRMW8zM2llcEkyVTZjQ3JUaUVkUDhjSkd5Qi0xM05iRFBCNnJacGpwNmk5Mm54RzdlWE5Qd1o1UF9Oa3lPaVRpMUd0LXVkZlh6TDVEVlpvM3hjMURlVTdBZnhydHE0LUY5N1FvaTE1TjhpVGhid3ZLc1VvdTRHaktFU2l0MUtsQU9qOWlQMDcyYmRfVlY2ak5YS2tyaG5yZ21pdHFmXzgzWkU?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-mailbag-election-results-have-enriched-the-cultura",
+    "d": "2026-12-31",
+    "title": "Mailbag: Election results have enriched the cultural tapestry",
+    "body": "Mailbag: Election results have enriched the cultural tapestry.",
+    "why": "Regional politics and elections can have significant effects on global affairs, trade, and security, making them important to monitor.",
+    "sectors": [
+      "regionalpolitics"
+    ],
+    "type": "Election",
+    "companies": [],
+    "src": {
+      "t": "Los Angeles Times",
+      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcnFYRTJNajdEclpYcjZrMkpHdVdzNUlrb3VVTVdWTnp5a19VakNVcndxRWJnU1lfLWxYem03UjV1NUx3LTRjVlg5b2ZZd09nN3p1QkZtdE5WSm1hNXJ5UGwwODFUSmhLa0Q2MnRhSnZBOWNma0hQVDhOSnVTbmk1RHkxUFVTRVNIczFSXzJEa2ZWdTVKTmZWQy1lczVBLXJXTVNhZVg4RzBteDZpbldsMWYtczc1ZmtYazNJdWhiWGY?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-question-no-2786-strategies-for-strengthening-indi",
+    "d": "2026-12-31",
+    "title": "QUESTION NO- 2786 STRATEGIES FOR STRENGTHENING INDIAS FOREIGN POLICY",
+    "body": "QUESTION NO- 2786 STRATEGIES FOR STRENGTHENING INDIAS FOREIGN POLICY.",
+    "why": "International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.",
+    "sectors": [
+      "internationalrelations"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Ministry of External Affairs",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sYTkwVTJ0V3cwUkhrdy1HcHV4NC1tTE9wZldQUktrUkdrVmU5c21aeVp6Z0xhWFUyaThMNVhjNnFISWhHck5DTENySWx2T1R5OE5TWmpWWVNHYkFpU3VIa3BBVVJCR0k?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-syrian-army-us-led-coalition-delegation-discuss-co",
+    "d": "2026-12-31",
+    "title": "Syrian army, US-led coalition delegation discuss coordinating counterterrorism efforts",
+    "body": "Syrian army, US-led coalition delegation discuss coordinating counterterrorism efforts.",
+    "why": "Terrorism and security issues directly impact global safety and stability, and understanding them is vital for predicting potential threats.",
+    "sectors": [
+      "terrorismandsecurity"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Anadolu Ajansı",
+      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQkx2Q3V5Rmxwem9vcG9vZ1ZGb3NOWndtaTFaQm1IWGREQ2JBUlZoN21WZkZ5Q3V1aEpySlo4MV9YMGJnbTlFc1daMVZrZDFYSG1FNTBGSGd5Zy1pNHpzN1JfWlZpRmpXU2cyVURpeEpzMEJUMXJNaW9uZ3NhRUtjUjJ1RGFQeVJZT1FvamFzNGNLdGJiZDVENmd1UnBrMnhlOWY3Q3lCMThTeFlEaGxnR09lcVdQeWxmeS03aGlVTXQ2RFVXczlZd0lR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-ai-agents-could-start-committing-cybercrimes-witho",
+    "d": "2026-12-31",
+    "title": "AI Agents Could Start Committing Cybercrimes Without Human Instructions in 2027, Intelligence Agency Warns",
+    "body": "AI Agents Could Start Committing Cybercrimes Without Human Instructions in 2027, Intelligence Agency Warns.",
+    "why": "Terrorism and security issues directly impact global safety and stability, and understanding them is vital for predicting potential threats.",
+    "sectors": [
+      "terrorismandsecurity"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "www.techtimes.co.uk",
+      "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbENVQWU1Y0YyTGJ6bU9DbzhkSnFjTmpYUGNiYWE0SzhwUkFHX05PRExNT2FkVy00VFc5TWtYaEY3VmdjQkdIMUFObGNlelFwb0o3NVN5TkxvUnJ6QUxxRVRRZ0Fsdnh6TUc5eFFOQzNfZ0Z4ZGUydW5CaTdBcUc1a3J4bW5GVFNRLXpF?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Intelligence Agency"
+    ]
+  },
+  {
+    "id": "u-20261231-sustainable-development-with-a-little-help-from-sp",
+    "d": "2026-12-31",
+    "title": "Sustainable development with a little help from space",
+    "body": "Sustainable development with a little help from space.",
+    "why": "Global governance structures and agreements influence international cooperation and the ability to address global challenges.",
+    "sectors": [
+      "globalgovernance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "ESA",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeGFrcjQtSGtVUlpPSGxwZk92b0VUeEFRbDNXVU81eV9UMk9hUl9BVGNoaEtxNmdjOHJPQ3lBV1Q2QnZCQzMxM0NmaEtESzA1NHdXNFJJLTNZY1FZbVZmRnRYenZyU0RoM1dkSXZLbEFBNWFqbm5wTmx3czJNU2wtYmozWmRFQU5Ka0JpV3Nn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-growing-threat-of-illicit-gold-s-role-in-conflicts",
+    "d": "2026-12-31",
+    "title": "Growing threat of illicit gold’s role in conflicts, organised crime, human rights abuses and deforestation",
+    "body": "Growing threat of illicit gold's role in conflicts, organised crime, human rights abuses and deforestation.",
+    "why": "Global governance structures and agreements influence international cooperation and the ability to address global challenges.",
+    "sectors": [
+      "globalgovernance",
+      "environmentalgeopolitics"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Mighty Earth",
+      "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRHlpeU9pREtzcklqanRGVHFSRDJJWE1uRFRTSUVzRENJamtyS1drbzgwdVBvbmlOQmljTDllZDFoTHp4VV9Ray1ydkhXS25ZRGw2b2Q3czUwTVU1cGUtXzB6T1M0eHBaNTdmUDNlekVSeDNsQm94bVVyWmNJMXNwRnowUThCWHA0N3JOemkyMVVNRFV1d2xmUDdHNnNzNHF2Y0NfWHdFZ1IwcWtyTDVXYTFzeUhuVWJ5OHlEMTg4WjUtWHpydV9uV3Q2LWh0RjY4ZnA5cQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-canadian-dollar-declines-despite-oil-price-surge-h",
+    "d": "2026-12-31",
+    "title": "Canadian dollar declines despite oil price surge, heading for annual losses of 5%",
+    "body": "Canadian dollar declines despite oil price surge, heading for annual losses of 5%.",
+    "why": "Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.",
+    "sectors": [
+      "energyandresourcegeopoli"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Economies.com",
+      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZVdwT19VQVBFWEExYWpwb25tU1hLWUxodEp4X0h0LXJEcHlmTHRCRmhGUUNvME5HYk9tQl93a1dsTU5JS1hGbGhjeXU2czkxaDlGUzNmRTV5MmpLR1NMZkxYUXhlSVpvVlpZMGJxdHFNSWktZm1MamhfWnZKYXU5MWkzem1VZFktQ19odVpucVpsVGN3R21Qbm1aNUFzOFlCYzBSb0VOYlRLeXJybzRCaFVNODVTT0QxZDlEazFKNlp0OEU2bm8wWnRYeVBaZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-eu-braces-for-russian-gas-ban-that-s-set-to-redraw",
+    "d": "2026-12-31",
+    "title": "EU braces for Russian gas ban that's set to redraw global trade routes",
+    "body": "EU braces for Russian gas ban that's set to redraw global trade routes.",
+    "why": "Economic sanctions and trade policies significantly affect countries' economies and global markets, making them crucial to follow.",
+    "sectors": [
+      "economicsanctions"
+    ],
+    "type": "Trade",
+    "companies": [],
+    "src": {
+      "t": "Upstream Online",
+      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRkVib0dGYndFbkRHNEVTcGVOMmpYOGtVemdtR18wTjJLRU95NnZocGxoaDRRWDNidnAxb2h1R3VVTTlJenFqbFB1S1N3YWdyb0FhRnpxVDVsdWN0SHpSV1VQcWtQakVEYmRFTnRWN3cxSURLVEJKLUE3M1FNbW9JTXVuQjFCMHlXOExGUklFdU03cmc5M0UyNmQ0UGltWFVoc1B5amZVZVRxNU1hdFo5bnBhdlRMQ1JJb1JrUHZoMnd1NlRMdkh3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-data-breach-hits-platform-running-colorado-springs",
+    "d": "2026-12-31",
+    "title": "Data breach hits platform running Colorado Springs data center survey",
+    "body": "Data breach hits platform running Colorado Springs data center survey.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Colorado Springs Gazette",
+      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc0lzeW9DOXMzN01fYmZGRHVSRGltcU5hOHRNOVl0WlJ6VmtTMWw1OHpLM1ctMGNmZ3EtanNhamJ4WjMtbXlrWXNSWE5DRnQydFdTOEdlNVJjUVlseVZPMEU0dzQwdzZHZTFPMnVZRzhERzl6Rmw2ZmFrd1dfVEp1dmdBZDZVZUNSYkRPYjctcC1hLXR6OFhuN2F3VDhBc0kzWXhF?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-basecamp-just-had-a-data-breach-i-wish-more-compan",
+    "d": "2026-12-31",
+    "title": "Basecamp Just Had a Data Breach. I Wish More Companies Would Respond This Way",
+    "body": "Basecamp Just Had a Data Breach. I Wish More Companies Would Respond This Way.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Inc.com",
+      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeUZaRFRkNWNfWGxvaDRkWFFEWWdrZnk4V3o4anNXU0Q5Y1lHQTRlMDdLTGpqZ1AwMGcxY3c4ck1pOGZ5MEVhSFZKNldTTmZhMjhYVFg3SkRTMW5Ra05JYU1KYXlncHl2VWc0dmRobGU0R0RTR2JSV3Q3cWRPVF80WWQ3dkJYeHFxcVdOQnB0TDlySEM3WXVKeWM3ZTN4dFVpT0M1UF9jb290RWh0OV8yZVd1cFE3WkU?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-illinois-says-data-breach-may-have-exposed-about-2",
+    "d": "2026-12-31",
+    "title": "Illinois says data breach may have exposed about 25 records",
+    "body": "Illinois says data breach may have exposed about 25 records.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "WTHI-TV",
+      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVJ1OGJHbEVZUnlqZkVVRmVPVG1uai1uOU5iUnlhbVNiS3VYLTB3RDlpc2pXcUFNQ1NxWDFSaEpjLXRueFZHTTIzNnpXOTFYcWU1eFhMQVc4ZXBOYlRBb1F6WkR5ZnRDQ0tucWczcTRYMF9Xb3NnN0pqbnhxU2N5a0U0RXc1ZlJlTXoxYmt4MzVCbHdDV08tNFZn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-ecuador-cyberattack-halts-national-id-and-passport",
+    "d": "2026-12-31",
+    "title": "Ecuador cyberattack halts national ID and passport issuance as registry denies data breach",
+    "body": "Ecuador cyberattack halts national ID and passport issuance as registry denies data breach.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Biometric Update",
+      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ2RESXpPZjlpWWxDVDdkdkVkbEp0SDlsQTY5UXA0SVFQdktGSVQzQjVRSTQ1YkpuUC13NXRzZEM0M3Z0Uk1SSHF1MzNFd1h5TWR6MnlxNWdkV2t1dUFPY1FRWWtmOE5scTlCVlBDN21DWnFxenMtMFVuMkhreDZ5SUEyU0o5X3VlWmQ3S0VaNTZQei1wQU1yS2U0WEVYQzAyb2NqV1RjNWRONzRCM1BqeVE2MTMtTjlkT0dsVDlEVjVSS0xSdzdxYg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-delta-data-breach-leads-to-class-action-lawsuit-ov",
+    "d": "2026-12-31",
+    "title": "Delta data breach leads to class action lawsuit over negligence claims",
+    "body": "Delta data breach leads to class action lawsuit over negligence claims.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Top Class Actions",
+      "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOejdmakJLVTdVN2EyNFF3QjFQSDV6V2tfQWV4dWVUYVQ4eFhGc1JTQWc0OXpkZTl2MVgza08yZTNiSXczQTBfeW1aU1N1LUpmUWU1X0x3UmdxcXJtZUtpN0ZwTW9TUmpkdmZWOHE0Y1g2TUtJbUZwUHNocktSb0VfVS12SGt0c19Vd3BGVXA1YXpEZTZCSkFwbHJFbVNZZjJzOXRLRFZCaFFnVnN1R3MyNUFaYzI0dlVWZE1OUFZjTWNOQ3RtcDdIQm1qQWI?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Delta"
+    ]
+  },
+  {
+    "id": "u-20261231-basecamp-owner-reports-data-breach-after-mistakenl",
+    "d": "2026-12-31",
+    "title": "Basecamp Owner Reports Data Breach After Mistakenly Publishing Internal Key",
+    "body": "Basecamp Owner Reports Data Breach After Mistakenly Publishing Internal Key.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Gizmodo",
+      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUG81VV9oQi15NTZ2NGNaTjFaZDNjQ1ZNbEc3RE5EczNUeS1MMlVvbE5mRWc0aTJWaDFWUXIwMjY5TV9kbUxqV0lFQWVjbjZOa0ZUQ25GZ0FPQU1ZcjBuenJQZUExODZDXzZyeEJ4VnFxWTVzY2NsVzdhVDVFaTM3anY0LWlGbkZzcjVEVUdkamxPWFBENVlRc1NWRElzRWdtVHhVQklDaGFKQk5Xc3BRbVJaZmpRVmlJdVc2N3RrcmRyaVZST2g3SQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-inszoom-data-breach-firms-face-dec-31-deadline-on-",
+    "d": "2026-12-31",
+    "title": "INSZoom Data Breach: Firms Face Dec. 31 Deadline on Client Notices",
+    "body": "INSZoom Data Breach: Firms Face Dec. 31 Deadline on Client Notices.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "immigration-analytics.com",
+      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSjRabWx4VUJkRDJPLWllZkcyakVfTkoyZlRNUk5RR0VYLTNMc1l1dHBPQnJhSU1CRGRsc2RCNmNmcG4xVGZEeDBYNGVpNjhWMmtRSHN0azROZnRHM1VCSXczMEhxeWEwdEs5azRHU09KUGNrY1RVSnY1VGZVZGgtc2NPMEh2OTRh?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-bought-a-hunting-or-fishing-license-a-data-breach-",
+    "d": "2026-12-31",
+    "title": "Bought a Hunting or Fishing License? A Data Breach Has Hit at Least 7 States. Check If You're Affected",
+    "body": "Bought a Hunting or Fishing License? A Data Breach Has Hit at Least 7 States. Check If You're Affected.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "All About Cookies",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbTJKLWN5ZFQ3UEx3Y0YybHhaMnZ1RkFTUHA0ZktGUVZUeVlZTUgzNDZubHJqVDBHbW5CeHdKdE55OV93UmZtVGRpcS0xZXdDNnctaTdfOUExa0FGUlpZUlZ2U29ETzR0SWVxWTJsSVRuN2lzMDZFUDZQRHZHcnJUQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-chinese-asylum-seekers-fear-forced-return-by-beiji",
+    "d": "2026-12-31",
+    "title": "Chinese asylum seekers fear forced return by Beijing's Pacific island friend",
+    "body": "Chinese asylum seekers fear forced return by Beijing's Pacific island friend.",
+    "why": "Migration and refugee crises impact global stability, economies, and social cohesion, making them critical issues to understand and address.",
+    "sectors": [
+      "migrationandrefugeecrisi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "AFP.com",
+      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWWS1zQVRZUEVISWlOdGJFVk9KOW5oUkN4NUVMWjVjckdSVkppdXR3c19vUEVVSWNLNmt4bWNDSVBsNm9rNWE1Mk5mOA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-marco-lucido-workplace-law-posting-human-trafficki",
+    "d": "2026-12-31",
+    "title": "Marco Lucido, Workplace Law: Posting human trafficking notice",
+    "body": "Marco Lucido, Workplace Law: Posting human trafficking notice.",
+    "why": "Migration and refugee crises impact global stability, economies, and social cohesion, making them critical issues to understand and address.",
+    "sectors": [
+      "migrationandrefugeecrisi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Monterey Herald",
+      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUThJUWlvZmxhQ3VBV0dKWm9lbk92ZTZDMXJYWHd1VEE4a2E0WGdnZkJzQWJ1OEo2MnF6SlQ1LWo4UjdPNkphQWdsbTBxcW5SODI1c29qRjN5bFVsM2FLd2NxNGhkbDhXZGNZRTZUN045NnFiTlRmYjh1MU5WbDhHbDczZGxrREI2R2ktdVUwVVl4OWR2UkgxVURYUkJnRnlvMlB4bQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-federal-grant-delays-threaten-kentucky-human-traff",
+    "d": "2026-12-31",
+    "title": "Federal grant delays threaten Kentucky human trafficking services",
+    "body": "Federal grant delays threaten Kentucky human trafficking services.",
+    "why": "Migration and refugee crises impact global stability, economies, and social cohesion, making them critical issues to understand and address.",
+    "sectors": [
+      "migrationandrefugeecrisi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "WDRB",
+      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM0dBanB4cjIwcVZNM0Y1MEJfWE5kRVF0Uks3bERRNEpWTjlEZWkyWUtjNEFkbVkwbjFwUHdWWnNnNUdEbVE4OVRCTG9RMWpLV3d2eFZwT25RWHh4WkxfRlhFZVlOTlNkdmQtU1FwR2ZYajJYYlBGX0N3SFZRbnpVdkhOZ3BpbE56c3JLZThmT1JEem9IT19nR0JfcDJuaEdwb0pTcdIBuAFBVV95cUxOQnhoclZTUENleklzZW5hUDMyUW5Ra0NVc0MzM2cxaVNsYjZRbVFwY3FaX2E1dXJ0bHNfWHMwUllSQ29XSHZXSjNkazZKUFEwcUdLSE8xX0VjbjVmUkpYN2JpMm42YV81aFZfU0ZHbi1DbXVIZE9RUFU1Z0dDUG5iakg1Y182bzI1TDVYWHJkTVNDUDFEQnVFSE15aS1sNHdmS1hIZkhPdWpmRjVLc2JfQlA1bG03ZGtZ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-cambodian-scam-compound-exposes-ai-s-role-in-human",
+    "d": "2026-12-31",
+    "title": "Cambodian scam compound exposes AI's role in human trafficking",
+    "body": "Cambodian scam compound exposes AI's role in human trafficking.",
+    "why": "Migration and refugee crises impact global stability, economies, and social cohesion, making them critical issues to understand and address.",
+    "sectors": [
+      "migrationandrefugeecrisi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "The Business Journal",
+      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQalN0ZWFmck5rQ05hODYxaG9TQVRtUkpIR25qZ0xBMkZFREQ0T0VjMUpXUDhLWHMtbGhUazlUUXp3UV81WkYwUDBSVGVYcFNyLUNQR19sTVpOUXRnaWRlc3BpcnJqbW5xWXVFQVhXc1hCZmRBZlVlcERlQnhuczd3aERycnc5dw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-cases-of-sexually-exploitative-human-trafficking-o",
+    "d": "2026-12-31",
+    "title": "Cases of sexually exploitative human trafficking of minors rise sharply in Belgium",
+    "body": "Cases of sexually exploitative human trafficking of minors rise sharply in Belgium.",
+    "why": "Migration and refugee crises impact global stability, economies, and social cohesion, making them critical issues to understand and address.",
+    "sectors": [
+      "migrationandrefugeecrisi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "The Brussels Times",
+      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUjE4cnlXX3BaMzBQX1M3cGQ4QzU1Q1JBZ1pDVHBZdGt5bEVTRUdKU19tWHdqVG5pc1BCNnpkQXNCMndkUkhWek5fNWxSNjNscG9CYllsSUw5LWNyVURQcmpRY3dxcDRfbXZNS214NkQyVFh0bzJfczlGZWZ6MEpRRlhCNm56Y0dnVW43UWI2bzd1eHV0TjVhN1Vremd2QU1qS2RDN0dYeWxXaF9wNkpWV1d5MjZlOGpnRXg5VkZjeWktMVk2ZC1r?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-5k-run-to-raise-awareness-funds-for-kern-county-vi",
+    "d": "2026-12-31",
+    "title": "5K run to raise awareness, funds for Kern County victims of human trafficking",
+    "body": "5K run to raise awareness, funds for Kern County victims of human trafficking.",
+    "why": "Migration and refugee crises impact global stability, economies, and social cohesion, making them critical issues to understand and address.",
+    "sectors": [
+      "migrationandrefugeecrisi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Yahoo",
+      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOHpkYWM4YmJhSC1SVmdlM1o5OFY0R0VSSzk5cGVxVkdfY2VBN1ZBSHQwdnZwb3A4ZHE3QXVySEpVRDJUYjZsUTFGU2hGWE1PMmZOakt5aWE3Y2JtRXczWVZFVTlfYkZxY2VGSmU2bUwwNlBmM25wVVBRZENQNWpnUnh6ZTdDQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-eu-begins-enforcing-eudr-rules-to-tackle-deforesta",
+    "d": "2026-12-31",
+    "title": "EU begins enforcing EUDR rules to tackle deforestation",
+    "body": "EU begins enforcing EUDR rules to tackle deforestation.",
+    "why": "Environmental geopolitics influences global cooperation, economic development, and security, highlighting the need to follow and understand these issues.",
+    "sectors": [
+      "environmentalgeopolitics"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "logos-pres",
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZzRqVmR1RHc5Z3lQWlpWczQzaUEzU255T29YWWkteEdIQ1ZFWkNXODc3VVFvdUxUWEZmNmk3MVVxa3FyVThoSHgxQ2xBRE4yU1dyOHczMHRETGI4NjhJQVNzLTRMdzJ2TWJmczFxeDZrLUlnME9FM3BvbTdHQTNyUTk4Z2xTeGlHTVZ4bFU4eURhUFJXNlFralZKdkhMcktBb1NPRk5pYlhtQnhzZ29JMHlOeTk3WExqUnc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "EUDR"
+    ]
+  },
+  {
+    "id": "u-20261231-3-to-know-car-prices-expected-to-increase-fwc-data",
+    "d": "2026-12-31",
+    "title": "3 To Know: Car prices expected to increase; FWC data breach; more",
+    "body": "3 To Know: Car prices expected to increase; FWC data breach; more.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Marco Eagle",
+      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM05PQTVqcjcwOGVJcWJMbGZZWHp6cHdmY2I3VllRVncyVmoyMkhxNTR3VE9ZOUJtUVctMXdYTHhPejRGeXpJWHpmZnJ1UDdxSDJvem5xczQzNDVGZUk4RUlablNib3dXZzMzN0lpTDg5SXY4VWpJMkVSWFdGU2RMS21xRDA1d2d6OFZFU081cWdCRUNTWlRJNHFOcWhDYUFfZWY4WERDc3VIQnZWNmV2NkYxZFoyV0l1TnVQa0pUX0xOUWR6blkwZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "FWC"
+    ]
   },
   {
     "id": "u-20261230-iran-s-behran-oil-posts-record-48mn-month-as-engin",
@@ -6262,6 +8458,141 @@
     "orgs": [
       "Desk"
     ]
+  },
+  {
+    "id": "u-20261230-it-looks-like-a-war-zone-storm-damage-widespread-i",
+    "d": "2026-12-30",
+    "title": "'It looks like a war zone' Storm damage widespread in Pocahontas, Monroe counties as Mon Power sends in reinforcements",
+    "body": "'It looks like a war zone' Storm damage widespread in Pocahontas, Monroe counties as Mon Power sends in reinforcements.",
+    "why": "Understanding global conflicts helps predict their impact on international relations and global stability.",
+    "sectors": [
+      "globalconflicts"
+    ],
+    "type": "Conflict",
+    "companies": [
+      "Mon Power"
+    ],
+    "src": {
+      "t": "WV MetroNews",
+      "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVTVJYnBkSXVKbThmMHNOVkhaQzJJdFdGZzJyb2tKSEJUTlNaM0FMOEFnZGNVRlhQVlNHODExdkw4eHhLODk2TTVfOEg3NjBSSjRLWmxsYkMxVnowQjdEUVdjeGsyOTRWN3FwcHNrd3RBNFVYNTJ4Ukc1UmJiMVpxSGNJei1kUF9YLW9mbVF0aFZYaVoyLUxpUkMxbkdZRk9KR1VMdTYzeG56TnZoOHMwMjZWZDFJR1pNTTJ2am5ldmZ5ZWxvNHExb0U5LTlDNWJXOU9BY0lIQ1dxTkdfZk5BMWpCZFFtZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Mon Power"
+    ]
+  },
+  {
+    "id": "u-20261230-international-law-experts-confirm-the-illegality-o",
+    "d": "2026-12-30",
+    "title": "International law experts confirm the illegality of US strikes on Cuba",
+    "body": "International law experts confirm the illegality of US strikes on Cuba.",
+    "why": "Global governance structures and agreements influence international cooperation and the ability to address global challenges.",
+    "sectors": [
+      "globalgovernance"
+    ],
+    "type": "News",
+    "companies": [
+      "Cuba"
+    ],
+    "src": {
+      "t": "جريدة القدس",
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUNPOUk0dGRzSU9mYWluUGp3cThHa0U3b1B5cU9pT050eXYwRnYtSFNEYkwxNWdEeFcwNTY3YU9VdlhLVHVwZEJiWVczVFg5bDg5MzJHRnNpbEpsbFJvXzVBdXhTODd1Q0o0M3pybVRyQUZwQ0xFdHNUNXJHWkZwZEJWYTRjaERaczNIRG9SaF9ManNtRTgxRGRyWmhGSVAyNUktY1JodTU?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261230-trump-s-cuba-strategy-raises-questions-about-regim",
+    "d": "2026-12-30",
+    "title": "Trump’s Cuba strategy raises questions about regime change and military action",
+    "body": "Trump's Cuba strategy raises questions about regime change and military action.",
+    "why": "Regional politics and elections can have significant effects on global affairs, trade, and security, making them important to monitor.",
+    "sectors": [
+      "regionalpolitics"
+    ],
+    "type": "News",
+    "companies": [
+      "Cuba"
+    ],
+    "src": {
+      "t": "WPLG Local 10",
+      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeG1XWDA2enRpeHl4aUNXdmx2ZEJ4dUcwcmtDdE11cGtXRXBWem15dFRiMUFfQzZnYlZscXRINjI1UG9xWDd1d01CZnZaSno1YW5jWUplbFE5cUZYYUx5QjFRWXZ5N0pZRnZ0SF94QVF3cjdrSEJvWjZoLWdtQzQ1b2xHX0ZNQlJBYXFYNy16UW4zR2xxZTVPczZCMkZ4ZDlYZG10NEp4ZmhIUjBXdVlsdm5OUVZtU3RTc1lyaDlUcENfZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261230-idaho-fish-and-game-vendor-data-breach-may-affect-",
+    "d": "2026-12-30",
+    "title": "Idaho Fish and Game vendor data breach may affect multiple states",
+    "body": "Idaho Fish and Game vendor data breach may affect multiple states.",
+    "why": "Cybersecurity threats and espionage activities have significant implications for national security, individual privacy, and global stability.",
+    "sectors": [
+      "cybersecurityandespionag"
+    ],
+    "type": "News",
+    "companies": [
+      "Idaho Fish"
+    ],
+    "src": {
+      "t": "KBOI",
+      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQkluRWstTkU3UE9pWUlISEdBVDFkNjYwVUtFV253cXVIc1VIaVdJQVRzSFB6aUQ1emNuTzE1cldEUkpvY0pmUUNQd3M5bFMzVy1sVXpReHJTYnRuZzc2cl96SjBmVDRINW5TWUFPTVFONEFVblZtdXNiT1h5c3lHNDE2NjVnOUZQWm5mdXhHZUFYRGdzYVdtR18wcEg3OVU?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "Idaho Fish",
+      "Game"
+    ]
+  },
+  {
+    "id": "u-20261230-migration-policy-and-the-changing-boundaries-of-po",
+    "d": "2026-12-30",
+    "title": "Migration Policy and the Changing Boundaries of Political Cooperation in the European Parliament",
+    "body": "Migration Policy and the Changing Boundaries of Political Cooperation in the European Parliament.",
+    "why": "Migration and refugee crises impact global stability, economies, and social cohesion, making them critical issues to understand and address.",
+    "sectors": [
+      "migrationandrefugeecrisi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Human Rights Research Center | HRRC",
+      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYW5uUi0wblBla1VDSk5fUXVqa2lOUk5QVkdhTElDc1BpMkl5dEJMS1J2ODNlWVlvc3V0Z0lZTks3Q0NhR3hwVUFNVFdETlQwRGRPX2NpcFpUeHJTMFF5ekVra3hZaTdLQnlLdUw3QXQzbnc4Z3pBWjcyQmMxU21IZHh5N25Uam93MDY2RHBoLWtEU2FZdmxCMDY3ZzdXb0dhY0UwMnN0MWpXdUxiaFZFQzRZOXVtaUtyT2hfRnQyNXpLMGZFUGxORktSZkVYdkZyblJj?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": [
+      "European Parliament"
+    ]
+  },
+  {
+    "id": "u-20261230-colombian-amazon-faces-grave-danger-despite-histor",
+    "d": "2026-12-30",
+    "title": "Colombian Amazon faces grave danger despite historic drop in deforestation",
+    "body": "Colombian Amazon faces grave danger despite historic drop in deforestation.",
+    "why": "Environmental geopolitics influences global cooperation, economic development, and security, highlighting the need to follow and understand these issues.",
+    "sectors": [
+      "environmentalgeopolitics"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "IntelliNews",
+      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObkg1Zk9CV2VfVVZ4bWZWVGxsV2kzaEo4eGxQY3pVUUEzclNTd1A2NFhhb3l0c3JTUWtKRU8tVVRhUU9IZkdJSWNHUGx4OHB2SWpSaDVDYmp6UHZjSDlMRDF3UVBUVnBSUXpON1NqVjEtWXdEb295R1Y5ZDZBUm1GUGk5THVaUm5lVkdrNTkzcWhIWWxzTS13dUlPdk5fRVFiMW4yWkNaUk92bGJCZlNj?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
   },
   {
     "id": "u-20261229-protesters-from-britain-s-stop-the-war-coalition-d",
@@ -10772,6 +13103,50 @@
       "q": "news"
     },
     "addedAt": "2026-12-31T18:19:34.568Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261229-strikes-on-cuba-violated-international-law-un-secr",
+    "d": "2026-12-29",
+    "title": "Strikes on Cuba violated international law, UN secretary general condemns US attack",
+    "body": "Strikes on Cuba violated international law, UN secretary general condemns US attack.",
+    "why": "Global governance structures and agreements influence international cooperation and the ability to address global challenges.",
+    "sectors": [
+      "globalgovernance"
+    ],
+    "type": "Conflict",
+    "companies": [
+      "Cuba"
+    ],
+    "src": {
+      "t": "Channel 4",
+      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNFg1S3FUaFZJWnpZenJCMERvakhQQlRIMjRNdVEyWlJ5WlFJRHNqSkhwaWY0eGFRQThVUm8wdmg0czVaWTlzXzlpc3JkM1VQVUNpU3JJWXhnTW83aHJlTWxGZzNtNW9nYUhIRi1ZUDBUaENRaVh1MjhXckczSXpzUFFhVldIeUVpY2xRd0M3eTF1VzdJRFk4Vk5WdDRlT3FNQWpEamFaZEpJcFRBck9JOXNB?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261229-top-us-congressman-warns-trump-against-attacking-c",
+    "d": "2026-12-29",
+    "title": "Top US Congressman Warns Trump Against Attacking Cuba, Calls Military Intervention ‘Incredibly Stupid’",
+    "body": "Top US Congressman Warns Trump Against Attacking Cuba, Calls Military Intervention 'Incredibly Stupid.",
+    "why": "Understanding global conflicts helps predict their impact on international relations and global stability.",
+    "sectors": [
+      "globalconflicts"
+    ],
+    "type": "News",
+    "companies": [
+      "Cuba"
+    ],
+    "src": {
+      "t": "UG Diplomat",
+      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeWpXSXFfaGpyaTllR1o0S3VQVEE4NzUyTHZNelhOQkxWMWlBYUVNZEsyODNWVWdpZ3djQXJ0R2gzLXpKY2ZJME9mTVB4V1lUX3BQbTFGNkFncUItRERwQUEwNkRWWm9qczByY2tidERiX3ZBbWtvaWN3UU9sVTdRNlF1VEZoSXp6TjJTSmdEcGE3NGthc1FucUhibjF0Mk9XSDdoVTh2dmQ4eVNPaTZrdGI3QTd2ZVBXVWRYMy1EcWNrdVNiVVFlWW5EYXFyZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:03.049Z",
     "auto": true,
     "orgs": []
   },
