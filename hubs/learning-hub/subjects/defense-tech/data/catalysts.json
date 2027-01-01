@@ -155,6 +155,18 @@
     "ref": "u-20261228-from-congressional-investigations-to-a-new-drone-c"
   },
   {
+    "id": "c-20270115-space-force-to-demand-recoverable-satellites",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Space Force to demand recoverable satellites",
+    "why": "Cyber-attack lessons are pushing the service to prioritize satellites that can be recovered and reused.",
+    "sectors": [
+      "space",
+      "cyber"
+    ],
+    "ref": "u-20270101-cyberattacks-will-push-the-space-force-to-demand-r"
+  },
+  {
     "id": "c-meridian",
     "d": "2027-01-31",
     "approx": true,
@@ -191,6 +203,17 @@
       "primes"
     ],
     "ref": "u-20261230-navy-issues-rfp-for-20-8b-spy-6-radar-production-i"
+  },
+  {
+    "id": "c-20270215-ukraine-expects-first-swedish-gripens-to-arrive",
+    "d": "2027-02-15",
+    "approx": true,
+    "title": "Ukraine expects first Swedish Gripens to arrive",
+    "why": "Arrival of first Gripens will expand Ukraine’s fighter fleet and air-defense options.",
+    "sectors": [
+      "air"
+    ],
+    "ref": "u-20270101-zelenskyy-ukraine-negotiating-for-100-new-f-16-fig"
   },
   {
     "id": "c-cca2",
