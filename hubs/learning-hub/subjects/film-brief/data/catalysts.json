@@ -110,6 +110,28 @@
     "ref": "u-20261230-the-odyssey-begins-its-oscars-journey-this-weekend"
   },
   {
+    "id": "c-20270215-2027-grammy-awards",
+    "d": "2027-02-15",
+    "approx": true,
+    "title": "2027 Grammy Awards",
+    "why": "Alicia Keys and Conan O’Brien will host the ceremony.",
+    "sectors": [
+      "movieawards"
+    ],
+    "ref": "u-20270101-alicia-keys-to-host-2027-grammy-awards-alongside-c"
+  },
+  {
+    "id": "c-20270215-2027-oscars",
+    "d": "2027-02-15",
+    "approx": true,
+    "title": "2027 Oscars",
+    "why": "ABC’s early 2027 programming slate includes the Oscars.",
+    "sectors": [
+      "movieawards"
+    ],
+    "ref": "u-20270101-grammys-super-bowl-and-oscars-headline-abc-s-early"
+  },
+  {
     "id": "c-20270515-62nd-annual-cannes-film-festival",
     "d": "2027-05-15",
     "approx": true,

@@ -79,7 +79,7 @@
     "aliases": [
       "Oscars"
     ],
-    "latest": "2026-12-31: Academy Awards and Golden Globes: ‘The Odyssey’ Leads Hollywood’s 2027 Awards Race as Oscar Contenders Emerge"
+    "latest": "2027-01-01: 2017 Oscars Spotlight: Best Screenplay"
   },
   {
     "id": "cannes-film-festival",
@@ -92,7 +92,7 @@
     ],
     "about": "Prestigious international festival showcasing new films and awarding the Palme d’Or.",
     "aliases": [],
-    "latest": "2026-12-30: Cannes Film Festival 2012 - Day 2"
+    "latest": "2026-12-31: 2008 Cannes Film Festival - Photo Gallery"
   },
   {
     "id": "universal-pictures",
@@ -196,7 +196,7 @@
     "aliases": [
       "MCU"
     ],
-    "latest": "2026-12-27: ‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office"
+    "latest": "2026-12-31: Spider-Man: Brand New Day’s Historic Box Office Record Tied By MCU Rival"
   },
   {
     "id": "science-fiction",
@@ -277,7 +277,63 @@
     ],
     "about": "Upcoming Marvel superhero film crossing $700M domestic box office",
     "aliases": [],
-    "latest": "",
+    "latest": "2027-01-01: Avengers: Doomsday Matches $700M Box Office Record Only 1 Other Movie Has Achieved",
     "addedAt": "2026-12-31T18:20:35.635Z"
+  },
+  {
+    "id": "cinemark",
+    "name": "Cinemark",
+    "kind": "studio",
+    "type": "Studio",
+    "sectors": [
+      "boxofficetrends",
+      "moviestreaming"
+    ],
+    "about": "Major U.S. movie theater chain reporting record domestic box office performance.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2027-01-01T18:40:15.669Z"
+  },
+  {
+    "id": "disney-marvel",
+    "name": "Disney/Marvel",
+    "kind": "studio",
+    "type": "Studio",
+    "sectors": [
+      "movieproduction",
+      "boxofficetrends"
+    ],
+    "about": "Marvel Studios under Disney, producer of Avengers: Doomsday.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2027-01-01T18:40:15.669Z"
+  },
+  {
+    "id": "sundance-film-festival",
+    "name": "Sundance Film Festival",
+    "kind": "studio",
+    "type": "Studio",
+    "sectors": [
+      "filmfestivals",
+      "moviemarketing"
+    ],
+    "about": "Premier independent film festival relocating to Boulder, Colorado in 2027.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2027-01-01T18:40:15.669Z"
+  },
+  {
+    "id": "apothecary-diaries",
+    "name": "Apothecary Diaries",
+    "kind": "movie",
+    "type": "Movie",
+    "sectors": [
+      "boxofficetrends",
+      "moviestreaming"
+    ],
+    "about": "Japanese animated film that grossed 2.8 billion yen and is heading to U.S. release.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2027-01-01T18:40:15.669Z"
   }
 ]
