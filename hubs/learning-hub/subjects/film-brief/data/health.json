@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-31T18:19:35.567Z",
+ "checkedAt": "2027-01-01T18:39:05.461Z",
  "feeds": [
   {
    "name": "Deadline",
@@ -23,37 +23,37 @@
    "name": "Box Office Mojo",
    "url": "https://news.google.com/rss/search?q=site%3Aboxofficemojo.com%20(%22film%20production%22%20OR%20%22box%20office%22%20OR%20Oscars%20OR%20%22Sundance%20Film%20Festival%22%20OR%20Netflix%20OR%20%22visual%20effects%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 31
+   "recent": 82
   },
   {
    "name": "Screen International",
    "url": "https://news.google.com/rss/search?q=site%3Ascreendaily.com%20(%22film%20production%22%20OR%20%22box%20office%22%20OR%20Oscars%20OR%20%22Sundance%20Film%20Festival%22%20OR%20Netflix%20OR%20%22visual%20effects%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "items": 30,
-   "recent": 20
+   "items": 38,
+   "recent": 21
   },
   {
    "name": "Google News: Movie Production",
    "url": "https://news.google.com/rss/search?q=%22film%20production%22%20OR%20%22movie%20studios%22%20OR%20cinematography%20OR%20screenplay%20OR%20filmmaking%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 95
+   "recent": 90
   },
   {
    "name": "Google News: Box Office Trends",
    "url": "https://news.google.com/rss/search?q=%22box%20office%22%20OR%20%22movie%20tickets%22%20OR%20%22film%20revenue%22%20OR%20%22ticket%20sales%22%20OR%20%22movie%20ratings%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 60
+   "recent": 55
   },
   {
    "name": "Google News: Movie Awards",
    "url": "https://news.google.com/rss/search?q=Oscars%20OR%20%22Golden%20Globes%22%20OR%20BAFTAs%20OR%20%22film%20awards%22%20OR%20%22movie%20nominations%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 85
+   "recent": 83
   },
   {
    "name": "Google News: Film Festivals",
    "url": "https://news.google.com/rss/search?q=%22Sundance%20Film%20Festival%22%20OR%20%22Cannes%20Film%20Festival%22%20OR%20%22Toronto%20Film%20Festival%22%20OR%20%22film%20festivals%22%20OR%20%22movie%20premieres%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "items": 58,
-   "recent": 45
+   "items": 61,
+   "recent": 46
   },
   {
    "name": "Google News: Movie Streaming",
@@ -65,19 +65,19 @@
    "name": "Google News: Special Effects",
    "url": "https://news.google.com/rss/search?q=%22visual%20effects%22%20OR%20VFX%20OR%20CGI%20OR%20animation%20OR%20%22special%20effects%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 76
+   "recent": 81
   },
   {
    "name": "Google News: Movie Marketing",
    "url": "https://news.google.com/rss/search?q=%22movie%20trailers%22%20OR%20%22film%20marketing%22%20OR%20%22movie%20posters%22%20OR%20%22advertising%20campaigns%22%20OR%20%22promotional%20strategies%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 68
+   "recent": 69
   },
   {
    "name": "Google News: Film History",
    "url": "https://news.google.com/rss/search?q=%22classic%20movies%22%20OR%20%22old%20films%22%20OR%20%22movie%20history%22%20OR%20%22film%20preservation%22%20OR%20restoration%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 90
+   "recent": 85
   }
  ]
 }

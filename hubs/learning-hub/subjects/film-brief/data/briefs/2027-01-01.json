@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-01",
+  "title": "Today in the Movie Industry",
+  "big": "56 new stories. Most came from box office trends and film festivals; the top five are about box office trends, film festivals, movie awards, movie production, special effects.",
+  "stories": [
+    {
+      "tag": "Box Office Trends",
+      "h": "Avengers: Doomsday Matches $700M Box Office Record Only 1 Other Movie Has Achieved",
+      "what": "Avengers: Doomsday Matches $700M Box Office Record Only 1 Other Movie Has Achieved.",
+      "you": "Box office trends indicate the commercial success of movies and the overall health of the film industry.",
+      "ref": "u-20270101-avengers-doomsday-matches-700m-box-office-record-o"
+    },
+    {
+      "tag": "Film Festivals",
+      "h": "Sundance Film Festival 2027 to Boost Winter Tourism in Boulder Colorado",
+      "what": "Sundance Film Festival 2027 to Boost Winter Tourism in Boulder Colorado.",
+      "you": "Film festivals showcase new and emerging talent, and can launch the careers of filmmakers and actors.",
+      "ref": "u-20261231-sundance-film-festival-2027-to-boost-winter-touris"
+    },
+    {
+      "tag": "Movie Production",
+      "h": "2017 Oscars Spotlight: Best Screenplay",
+      "what": "2017 Oscars Spotlight: Best Screenplay.",
+      "you": "Understanding movie production helps to appreciate the effort and resources that go into creating a film.",
+      "ref": "u-20270101-2017-oscars-spotlight-best-screenplay"
+    },
+    {
+      "tag": "Movie Awards",
+      "h": "Cher's Revenge Dress At The 1986 Oscars Stunned The World, But Her Confidence Made It Iconic",
+      "what": "Cher's Revenge Dress At The 1986 Oscars Stunned The World, But Her Confidence Made It Iconic.",
+      "you": "Movie awards recognize excellence in filmmaking and can impact a movie's popularity and credibility.",
+      "ref": "u-20270101-cher-s-revenge-dress-at-the-1986-oscars-stunned-th"
+    },
+    {
+      "tag": "Special Effects",
+      "h": "Deadline Hollywood. . Obsession costume designer Blair James and makeup, hair and special effects department head Allie Shehorn discuss how Nikki’s (Inde Navarrette) fixation on Bear comes through in her changing appearance.",
+      "what": "Deadline Hollywood. . Obsession costume designer Blair James and makeup, hair and special effects department head Allie Shehorn discuss how Nikki's (Inde Navarrette) fixation on Bear comes through in her changing appearance.",
+      "you": "Advances in special effects are enabling the creation of more realistic and immersive movie experiences.",
+      "ref": "u-20261231-deadline-hollywood-obsession-costume-designer-blai"
+    }
+  ],
+  "watch": {
+    "h": "Astra Film Awards",
+    "why": "January 6. Brad Bird, Andy Garcia and Marlon Wayans are among the honorees at the Hollywood Creative Alliance’s Astra Film Awards."
+  },
+  "idea": {
+    "h": "",
+    "why": ""
+  },
+  "auto": true
+}
