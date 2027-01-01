@@ -1,11 +1,11 @@
 {
- "checkedAt": "2026-12-31T18:19:36.042Z",
+ "checkedAt": "2027-01-01T18:39:26.317Z",
  "feeds": [
   {
    "name": "Breaking Defense",
    "url": "https://breakingdefense.com/feed/",
    "items": 15,
-   "recent": 15
+   "recent": 12
   },
   {
    "name": "DefenseScoop",
@@ -22,14 +22,14 @@
   {
    "name": "The War Zone",
    "url": "https://www.twz.com/feed",
-   "items": 21,
-   "recent": 9
+   "items": 18,
+   "recent": 7
   },
   {
    "name": "Air & Space Forces",
    "url": "https://www.airandspaceforces.com/feed/",
    "items": 9,
-   "recent": 3
+   "recent": 2
   },
   {
    "name": "USNI News",
@@ -53,13 +53,13 @@
    "name": "Defense One",
    "url": "https://www.defenseone.com/rss/all/",
    "items": 23,
-   "recent": 7
+   "recent": 5
   },
   {
    "name": "U.S. Department of War",
    "url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=10",
    "items": 10,
-   "recent": 8
+   "recent": 6
   },
   {
    "name": "Defence Blog",

@@ -1,5 +1,166 @@
 [
   {
+    "id": "u-20270101-u-s-seizes-475m-in-iranian-crypto-for-terror-attac",
+    "d": "2027-01-01",
+    "title": "U.S. seizes $475M in Iranian crypto for terror attack victims",
+    "body": "The United States has seized nearly $475 million in cryptocurrency linked to Iran and is paying it out to American troops, contractors and families harmed by attacks that Washington blames on Tehran, U.S. Central Command said Thursday.",
+    "why": "",
+    "sectors": [
+      "adversary"
+    ],
+    "type": "Conflict & allies",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-seizes-475m-in-iranian-crypto-for-terror-attack-victims/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:26.317Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Central Command"
+    ]
+  },
+  {
+    "id": "u-20270101-ukraine-extends-fp-7-ballistic-missile-range-to-40",
+    "d": "2027-01-01",
+    "title": "Ukraine extends FP-7 ballistic missile range to 400 km",
+    "body": "Ukraine's Fire Point has extended the range of its FP-7 ballistic missile to 400 km (250 miles) and is now testing the longer-reaching version, company CEO Iryna Terekh said in a new interview.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "Fire Point"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/ukraine-extends-fp-7-ballistic-missile-range-to-400-km/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:26.317Z",
+    "auto": true,
+    "orgs": [
+      "Fire Point"
+    ]
+  },
+  {
+    "id": "u-20270101-cyberattacks-will-push-the-space-force-to-demand-r",
+    "d": "2027-01-01",
+    "title": "Cyberattacks will push the Space Force to demand recoverable satellites in 2027",
+    "body": "In 2022, at the onset of Russia's invasion of Ukraine, attackers breached the ground network that manages Viasat's KA-SAT service, demonstrating the operational consequences of an interdependent space infrastructure.",
+    "why": "",
+    "sectors": [
+      "space",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/cyberattacks-will-push-the-space-force-to-demand-recoverable-satellites-in-2027/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:26.317Z",
+    "auto": true,
+    "orgs": [
+      "Space Force",
+      "Viasat"
+    ]
+  },
+  {
+    "id": "u-20270101-ukrainian-drone-maker-teases-what-may-be-a-new-int",
+    "d": "2027-01-01",
+    "title": "Ukrainian drone maker teases what may be a new interceptor",
+    "body": "The founder of Ukrainian drone maker SkyFall has shown the public a new missile-like weapon for the first time, posting a photo of it just before New Year with a two-word caption that left everyone guessing about its purpose.",
+    "why": "",
+    "sectors": [
+      "air",
+      "missiledef"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/ukrainian-drone-maker-teases-what-may-be-a-new-interceptor/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:26.317Z",
+    "auto": true,
+    "orgs": [
+      "SkyFall"
+    ]
+  },
+  {
+    "id": "u-20270101-zelenskyy-ukraine-negotiating-for-100-new-f-16-fig",
+    "d": "2027-01-01",
+    "title": "Zelenskyy: Ukraine negotiating for 100 new F-16 fighter jets",
+    "body": "Ukraine is negotiating with the United States for 100 new F-16 fighter jets and expects its first Swedish Gripens to arrive in February, President Volodymyr Zelenskyy said in his New Year's address.",
+    "why": "",
+    "sectors": [
+      "global",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/zelenskyy-ukraine-negotiating-for-100-new-f-16-fighter-jets/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:26.317Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-ukraine-says-russia-broke-new-year-truce-more-than",
+    "d": "2027-01-01",
+    "title": "Ukraine says Russia broke New Year truce more than 5,700 times",
+    "body": "Russian forces have killed six civilians and wounded 15 others since a New Year ceasefire took effect, Ukraine's General Staff said Friday, counting 5,726 violations in the first 33 hours of a truce that was meant to silence the front for two days.",
+    "why": "",
+    "sectors": [
+      "global",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/ukraine-says-russia-broke-new-year-truce-more-than-5700-times/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:26.317Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270101-moog-test-fires-light-drone-killer-system-for-u-s-",
+    "d": "2027-01-01",
+    "title": "Moog test-fires light drone-killer system for U.S. Army",
+    "body": "American defense company Moog has test-fired a new air defense system that can switch between three different guns and ride on one of the U.S. Army's lightest trucks, aiming to protect infantry from drones.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "air",
+      "policy"
+    ],
+    "type": "Tech milestone",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/moog-test-fires-light-drone-killer-system-for-u-s-army/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:26.317Z",
+    "auto": true,
+    "orgs": [
+      "Moog",
+      "S. Army"
+    ]
+  },
+  {
     "id": "u-20261231-u-s-navy-orders-new-growler-jamming-pods-in-548m-r",
     "d": "2026-12-31",
     "title": "U.S. Navy orders new Growler jamming pods in $548M Raytheon deal",
@@ -491,6 +652,94 @@
     "auto": true,
     "orgs": [
       "U.S. Navy"
+    ]
+  },
+  {
+    "id": "u-20261231-army-eyeing-potential-1-6b-contract-for-3d-mapping",
+    "d": "2026-12-31",
+    "title": "Army eyeing potential $1.6B contract for 3D mapping operations and tech integration services",
+    "body": "The Army is planning for a single award task order contract worth up to $1.6 billion for operations and technology integration services to support a 3D high-speed and high-altitude mapping program, according to a draft solicitation and performance work…",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/31/army-3d-mapping-operations-task-order-contract/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:26.317Z",
+    "auto": true,
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261231-democrats-take-the-defense-budget-reins-2027-previ",
+    "d": "2026-12-31",
+    "title": "Democrats take the defense budget reins: 2027 preview",
+    "body": "Democrats exceeded expectations in the 2026 midterms. Now they have to prove they can govern.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:26.317Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261231-nasa-completes-report-on-proposed-space-academy",
+    "d": "2026-12-31",
+    "title": "NASA completes report on proposed Space Academy",
+    "body": "A NASA-led commission has completed a report on the proposed U.S. Space Academy, but the agency has yet to release details about its recommendations.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/nasa-completes-report-on-proposed-space-academy/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:26.317Z",
+    "auto": true,
+    "orgs": [
+      "NASA",
+      "Space Academy"
+    ]
+  },
+  {
+    "id": "u-20261231-trump-mulls-new-iran-strikes-while-pentagon-rework",
+    "d": "2026-12-31",
+    "title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba (Updated)",
+    "body": "As a tumultuous 2026 enters its last hours, President Donald Trump is reportedly considering a new wave of attacks on Iran, and U.S. aerial refueling tankers are headed back toward the Middle East.",
+    "why": "",
+    "sectors": [
+      "adversary",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
+      "q": "news"
+    },
+    "addedAt": "2027-01-01T18:39:26.317Z",
+    "auto": true,
+    "orgs": [
+      "Pentagon"
     ]
   },
   {

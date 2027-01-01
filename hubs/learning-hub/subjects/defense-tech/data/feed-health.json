@@ -1,9 +1,17 @@
 {
-  "updatedAt": "2026-12-31T18:19:36.042Z",
+  "updatedAt": "2027-01-01T18:39:26.317Z",
   "feeds": {
     "DefenseScoop": {
       "url": "https://defensescoop.com/feed/",
       "runs": [
+        {
+          "date": "2027-01-01",
+          "fetched": 10,
+          "inWindow": 3,
+          "added": 1,
+          "duplicates": 2,
+          "newest": "2026-12-31"
+        },
         {
           "date": "2026-12-31",
           "fetched": 10,
@@ -42,6 +50,14 @@
       "url": "https://breakingdefense.com/feed/",
       "runs": [
         {
+          "date": "2027-01-01",
+          "fetched": 15,
+          "inWindow": 12,
+          "added": 1,
+          "duplicates": 11,
+          "newest": "2026-12-31"
+        },
+        {
           "date": "2026-12-31",
           "fetched": 15,
           "inWindow": 15,
@@ -75,46 +91,17 @@
         }
       ]
     },
-    "Air & Space Forces": {
-      "url": "https://www.airandspaceforces.com/feed/",
-      "runs": [
-        {
-          "date": "2026-12-31",
-          "fetched": 9,
-          "inWindow": 3,
-          "added": 0,
-          "duplicates": 1,
-          "newest": "2026-12-29"
-        },
-        {
-          "date": "2026-12-30",
-          "fetched": 9,
-          "inWindow": 3,
-          "added": 0,
-          "duplicates": 1,
-          "newest": "2026-12-29"
-        },
-        {
-          "date": "2026-12-29",
-          "fetched": 9,
-          "inWindow": 2,
-          "added": 1,
-          "duplicates": 1,
-          "newest": "2026-12-29"
-        },
-        {
-          "date": "2026-12-28",
-          "fetched": 9,
-          "inWindow": 9,
-          "added": 7,
-          "duplicates": 0,
-          "newest": "2026-12-28"
-        }
-      ]
-    },
     "The War Zone": {
       "url": "https://www.twz.com/feed",
       "runs": [
+        {
+          "date": "2027-01-01",
+          "fetched": 18,
+          "inWindow": 7,
+          "added": 1,
+          "duplicates": 6,
+          "newest": "2026-12-31"
+        },
         {
           "date": "2026-12-31",
           "fetched": 21,
@@ -149,9 +136,64 @@
         }
       ]
     },
+    "Air & Space Forces": {
+      "url": "https://www.airandspaceforces.com/feed/",
+      "runs": [
+        {
+          "date": "2027-01-01",
+          "fetched": 9,
+          "inWindow": 2,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-29"
+        },
+        {
+          "date": "2026-12-31",
+          "fetched": 9,
+          "inWindow": 3,
+          "added": 0,
+          "duplicates": 1,
+          "newest": "2026-12-29"
+        },
+        {
+          "date": "2026-12-30",
+          "fetched": 9,
+          "inWindow": 3,
+          "added": 0,
+          "duplicates": 1,
+          "newest": "2026-12-29"
+        },
+        {
+          "date": "2026-12-29",
+          "fetched": 9,
+          "inWindow": 2,
+          "added": 1,
+          "duplicates": 1,
+          "newest": "2026-12-29"
+        },
+        {
+          "date": "2026-12-28",
+          "fetched": 9,
+          "inWindow": 9,
+          "added": 7,
+          "duplicates": 0,
+          "newest": "2026-12-28"
+        }
+      ],
+      "stale": true,
+      "flag": "stale: newest item 2026-12-29 is more than 2 days old"
+    },
     "USNI News": {
       "url": "https://news.usni.org/feed",
       "runs": [
+        {
+          "date": "2027-01-01",
+          "fetched": 30,
+          "inWindow": 11,
+          "added": 3,
+          "duplicates": 8,
+          "newest": "2027-01-01"
+        },
         {
           "date": "2026-12-31",
           "fetched": 30,
@@ -186,46 +228,63 @@
         }
       ]
     },
-    "Defense One": {
-      "url": "https://www.defenseone.com/rss/all/",
+    "ExecutiveGov": {
+      "url": "https://www.executivegov.com/feed/",
       "runs": [
         {
+          "date": "2027-01-01",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0,
+          "error": "HTTP 403"
+        },
+        {
           "date": "2026-12-31",
-          "fetched": 23,
-          "inWindow": 7,
-          "added": 2,
-          "duplicates": 5,
-          "newest": "2026-12-30"
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0,
+          "error": "HTTP 403"
         },
         {
           "date": "2026-12-30",
-          "fetched": 23,
-          "inWindow": 7,
-          "added": 3,
-          "duplicates": 4,
-          "newest": "2026-12-30"
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0,
+          "error": "HTTP 403"
         },
         {
           "date": "2026-12-29",
-          "fetched": 23,
-          "inWindow": 6,
-          "added": 1,
-          "duplicates": 5,
-          "newest": "2026-12-29"
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0,
+          "error": "HTTP 403"
         },
         {
           "date": "2026-12-28",
-          "fetched": 23,
-          "inWindow": 12,
-          "added": 12,
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
           "duplicates": 0,
-          "newest": "2026-12-28"
+          "error": "HTTP 403"
         }
-      ]
+      ],
+      "flag": "0 items for 5 straight runs (HTTP 403)"
     },
     "Defense News": {
       "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml",
       "runs": [
+        {
+          "date": "2027-01-01",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 0,
+          "duplicates": 10,
+          "newest": "2026-12-31"
+        },
         {
           "date": "2026-12-31",
           "fetched": 10,
@@ -260,84 +319,17 @@
         }
       ]
     },
-    "GovConWire": {
-      "url": "https://feeds.feedburner.com/govconwire",
-      "runs": [
-        {
-          "date": "2026-12-31",
-          "fetched": 10,
-          "inWindow": 10,
-          "added": 0,
-          "duplicates": 7,
-          "newest": "2026-12-30"
-        },
-        {
-          "date": "2026-12-30",
-          "fetched": 10,
-          "inWindow": 10,
-          "added": 6,
-          "duplicates": 1,
-          "newest": "2026-12-30"
-        },
-        {
-          "date": "2026-12-29",
-          "fetched": 10,
-          "inWindow": 10,
-          "added": 2,
-          "duplicates": 3,
-          "newest": "2026-12-29"
-        },
-        {
-          "date": "2026-12-28",
-          "fetched": 10,
-          "inWindow": 10,
-          "added": 7,
-          "duplicates": 0,
-          "newest": "2026-12-28"
-        }
-      ]
-    },
-    "ExecutiveGov": {
-      "url": "https://www.executivegov.com/feed/",
-      "runs": [
-        {
-          "date": "2026-12-31",
-          "fetched": 0,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0,
-          "error": "HTTP 403"
-        },
-        {
-          "date": "2026-12-30",
-          "fetched": 0,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0,
-          "error": "HTTP 403"
-        },
-        {
-          "date": "2026-12-29",
-          "fetched": 0,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0,
-          "error": "HTTP 403"
-        },
-        {
-          "date": "2026-12-28",
-          "fetched": 0,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0,
-          "error": "HTTP 403"
-        }
-      ],
-      "flag": "0 items for 4 straight runs (HTTP 403)"
-    },
     "U.S. Department of War": {
       "url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=10",
       "runs": [
+        {
+          "date": "2027-01-01",
+          "fetched": 10,
+          "inWindow": 6,
+          "added": 0,
+          "duplicates": 2,
+          "newest": "2026-12-31"
+        },
         {
           "date": "2026-12-31",
           "fetched": 10,
@@ -372,9 +364,107 @@
         }
       ]
     },
+    "GovConWire": {
+      "url": "https://feeds.feedburner.com/govconwire",
+      "runs": [
+        {
+          "date": "2027-01-01",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 0,
+          "duplicates": 7,
+          "newest": "2026-12-30"
+        },
+        {
+          "date": "2026-12-31",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 0,
+          "duplicates": 7,
+          "newest": "2026-12-30"
+        },
+        {
+          "date": "2026-12-30",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 6,
+          "duplicates": 1,
+          "newest": "2026-12-30"
+        },
+        {
+          "date": "2026-12-29",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 2,
+          "duplicates": 3,
+          "newest": "2026-12-29"
+        },
+        {
+          "date": "2026-12-28",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 7,
+          "duplicates": 0,
+          "newest": "2026-12-28"
+        }
+      ]
+    },
+    "Defense One": {
+      "url": "https://www.defenseone.com/rss/all/",
+      "runs": [
+        {
+          "date": "2027-01-01",
+          "fetched": 23,
+          "inWindow": 5,
+          "added": 1,
+          "duplicates": 4,
+          "newest": "2026-12-30"
+        },
+        {
+          "date": "2026-12-31",
+          "fetched": 23,
+          "inWindow": 7,
+          "added": 2,
+          "duplicates": 5,
+          "newest": "2026-12-30"
+        },
+        {
+          "date": "2026-12-30",
+          "fetched": 23,
+          "inWindow": 7,
+          "added": 3,
+          "duplicates": 4,
+          "newest": "2026-12-30"
+        },
+        {
+          "date": "2026-12-29",
+          "fetched": 23,
+          "inWindow": 6,
+          "added": 1,
+          "duplicates": 5,
+          "newest": "2026-12-29"
+        },
+        {
+          "date": "2026-12-28",
+          "fetched": 23,
+          "inWindow": 12,
+          "added": 12,
+          "duplicates": 0,
+          "newest": "2026-12-28"
+        }
+      ]
+    },
     "Defence Blog": {
       "url": "https://defence-blog.com/feed/",
       "runs": [
+        {
+          "date": "2027-01-01",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 6,
+          "duplicates": 4,
+          "newest": "2027-01-01"
+        },
         {
           "date": "2026-12-31",
           "fetched": 10,
@@ -412,6 +502,14 @@
     "SpaceNews": {
       "url": "https://spacenews.com/wp-json/wp/v2/posts?per_page=15&_fields=date,link,title,excerpt",
       "runs": [
+        {
+          "date": "2027-01-01",
+          "fetched": 15,
+          "inWindow": 15,
+          "added": 2,
+          "duplicates": 12,
+          "newest": "2027-01-01"
+        },
         {
           "date": "2026-12-31",
           "fetched": 15,

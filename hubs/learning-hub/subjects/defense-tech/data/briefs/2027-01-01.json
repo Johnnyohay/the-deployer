@@ -1,0 +1,52 @@
+{
+  "date": "2027-01-01",
+  "title": "Army eyeing potential $1.6B contract for 3D mapping operations and tech integration services",
+  "big": "11 new stories. The new stories are led by China, Russia and Iran; the top five are about China, Russia and Iran, drones, budget and policy, space, missiles and munitions.",
+  "stories": [
+    {
+      "tag": "Budget, policy & acquisition reform",
+      "h": "Army eyeing potential $1.6B contract for 3D mapping operations and tech integration services",
+      "what": "The Army is planning for a single award task order contract worth up to $1.6 billion for operations and technology integration services to support a 3D high-speed and high-altitude mapping program, according to a draft solicitation and performance work…",
+      "you": "",
+      "ref": "u-20261231-army-eyeing-potential-1-6b-contract-for-3d-mapping"
+    },
+    {
+      "tag": "Adversaries: China, Russia, Iran",
+      "h": "U.S. seizes $475M in Iranian crypto for terror attack victims",
+      "what": "The United States has seized nearly $475 million in cryptocurrency linked to Iran and is paying it out to American troops, contractors and families harmed by attacks that Washington blames on Tehran, U.S. Central Command said Thursday.",
+      "you": "",
+      "ref": "u-20270101-u-s-seizes-475m-in-iranian-crypto-for-terror-attac"
+    },
+    {
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "Ukraine extends FP-7 ballistic missile range to 400 km",
+      "what": "Ukraine's Fire Point has extended the range of its FP-7 ballistic missile to 400 km (250 miles) and is now testing the longer-reaching version, company CEO Iryna Terekh said in a new interview.",
+      "you": "",
+      "ref": "u-20270101-ukraine-extends-fp-7-ballistic-missile-range-to-40"
+    },
+    {
+      "tag": "Space",
+      "h": "Cyberattacks will push the Space Force to demand recoverable satellites in 2027",
+      "what": "In 2022, at the onset of Russia's invasion of Ukraine, attackers breached the ground network that manages Viasat's KA-SAT service, demonstrating the operational consequences of an interdependent space infrastructure.",
+      "you": "",
+      "ref": "u-20270101-cyberattacks-will-push-the-space-force-to-demand-r"
+    },
+    {
+      "tag": "Drones & air autonomy",
+      "h": "Ukrainian drone maker teases what may be a new interceptor",
+      "what": "The founder of Ukrainian drone maker SkyFall has shown the public a new missile-like weapon for the first time, posting a photo of it just before New Year with a two-word caption that left everyone guessing about its purpose.",
+      "you": "",
+      "ref": "u-20270101-ukrainian-drone-maker-teases-what-may-be-a-new-int"
+    }
+  ],
+  "watch": {
+    "h": "DoD ban on Chinese, Russian, Iranian and North Korean rare-earth magnets takes effect",
+    "why": "January 1. Suppliers without compliant magnets fall out of programs."
+  },
+  "idea": {
+    "h": "Tactical power and thermal systems for directed energy",
+    "why": "Batteries, power conditioning and cooling packs that let lasers and microwave weapons fire continuously on vehicles. Laser production has started (AeroVironment E-HEL) but fielding is slow (Iron Beam); power and cooling are the constraint."
+  },
+  "clips": [],
+  "auto": true
+}
