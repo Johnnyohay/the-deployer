@@ -34,17 +34,17 @@
     },
     {
      "kind": "story",
-     "title": "Senate Panel Releases $1.1T FY 2027 Defense Spending Bill",
-     "date": "2026-11-17",
-     "source": "ExecutiveGov",
-     "url": "https://www.executivegov.com/articles/senate-1-trillion-fy-2027-defense-appropriations-bill"
-    },
-    {
-     "kind": "story",
      "title": "Japanese Cabinet Approves Record $82 Billion Defense Budget Proposal",
      "date": "2026-12-29",
      "source": "USNI News",
      "url": "https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal"
+    },
+    {
+     "kind": "story",
+     "title": "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
+     "date": "2026-12-21",
+     "source": "Defense News",
+     "url": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/"
     },
     {
      "kind": "story",
@@ -99,6 +99,13 @@
    "readings": [
     {
      "kind": "story",
+     "title": "3rd MLR Transmits Radar Data Across the Pacific as Part of Project Dynamis",
+     "date": "2027-01-01",
+     "source": "USNI News",
+     "url": "https://news.usni.org/2027/01/01/3rd-mlr-transmits-radar-data-across-the-pacific-as-part-of-project-dynamis"
+    },
+    {
+     "kind": "story",
      "title": "DARPA to map out U.S. military’s scattered, multi-tiered supply chain with AI",
      "date": "2026-12-21",
      "source": "DefenseScoop",
@@ -110,13 +117,6 @@
      "date": "2026-12-15",
      "source": "GovConWire",
      "url": "https://www.govconwire.com/articles/greynoise-tradewinds-solutions-marketplace-awardable"
-    },
-    {
-     "kind": "story",
-     "title": "Air Force Wants New Portable Air Traffic Control Hub Called TACOS",
-     "date": "2026-12-14",
-     "source": "Air & Space Forces",
-     "url": "https://www.airandspaceforces.com/air-force-air-traffic-command-hub-tacos/"
     },
     {
      "kind": "story",

@@ -14,20 +14,20 @@
     "order": 2,
     "name": "Drones & air autonomy",
     "heat": 3,
-    "state": "SOCOM and the Marines fielded an autonomous drone-killer that reaches 200 mph to counter Shaheds. The Army opened an M-SHORAD Increment 4 solicitation for drone-killing systems. The Air Force raised the BQM-167A target-drone contract ceiling by $84.6 million with Kratos. Europe is accelerating its own CCA wingman programs for 2027.",
-    "money": "Where the money is: M-SHORAD Increment 4 procurement and the $300,000-per-kill prize remain the clearest near-term dollars for low-cost drone interceptors. Kratos’s $84.6 million BQM-167A extension shows recurring production revenue for jet-powered targets and their countermeasures.",
-    "watch": "What to watch: M-SHORAD Increment 4 down-select and prize-winner follow-on contracts; Europe’s 2027 CCA budget decisions and any U.S. or Gulf state orders for directed-energy systems like South Korea’s Cheongwang.",
-    "briefedAt": "2026-12-31T18:20:20.023Z"
+    "state": "SOCOM and the Marines fielded an autonomous drone-killer that reaches 200 mph to counter Shaheds. The Army opened an M-SHORAD Increment 4 solicitation for drone-killing systems. Moog test-fired a light drone-killer system on an Army platform. An Estonian inventor unveiled the Falceptor net-carrying interceptor concept. Ukraine’s SkyFall maker teased a new missile-like interceptor.",
+    "money": "M-SHORAD Increment 4 procurement and the $300,000-per-kill prize remain the clearest near-term dollars for low-cost drone interceptors. Kratos’s $84.6 million BQM-167A extension shows recurring production revenue for jet-powered targets and their countermeasures.",
+    "watch": "M-SHORAD Increment 4 down-select and prize-winner follow-on contracts; Europe’s 2027 CCA budget decisions and any U.S. or Gulf state orders for directed-energy systems like South Korea’s Cheongwang.",
+    "briefedAt": "2027-01-02T17:14:00.735Z"
   },
   {
     "id": "sea",
     "order": 3,
     "name": "Maritime & undersea autonomy",
     "heat": 2,
-    "state": "Navy leaders say 2027 will be pivotal for integrating unmanned systems with the fleet. EU is funding continental development for corvettes and unmanned surface vessels. Saildrone and six other firms were selected by NOAA to collect ocean data with uncrewed maritime systems. AE Industrial launched Pelion Defense with six facilities after acquiring Lake Shore Systems to add Navy shipbuilding capacity. American Rheinmetall and Port Tampa Bay unveiled a frigate shipyard partnership.",
-    "money": "EU-funded corvette and USV development programs; Pelion Defense's next shipyard acquisitions.",
-    "watch": "Navy gears up to advance MUSV integration with rest of the fleet: 2027 preview.",
-    "briefedAt": "2026-12-31T18:20:18.416Z"
+    "state": "Navy leaders still predict 2027 will be pivotal for integrating unmanned systems with the fleet. EU-funded corvette and USV programs and Pelion Defense’s next shipyard acquisitions remain active. The latest stories contain no new numbers or names on Saildrone, NOAA, AE Industrial, American Rheinmetall, or Port Tampa Bay.",
+    "money": "Where the money is: The Navy issued an RFP for a $20.8B SPY-6 radar production IDIQ. Raytheon won a $548.5M contract for 12 shipsets of EA-18G jamming pods. Lockheed Martin secured up to $100M for F-35 ODIN upgrades.",
+    "watch": "What to watch: Navy MUSV integration milestones and any new shipyard or USV contract awards tied to the 2027 timeline.",
+    "briefedAt": "2027-01-02T17:14:03.395Z"
   },
   {
     "id": "ground",
@@ -44,10 +44,10 @@
     "order": 5,
     "name": "Space",
     "heat": 2,
-    "state": "SpaceX is accelerating the military Space Data Network Backbone, diverting commercial Starlink resources and targeting full capability in 2027. China closed 2026 with a record 99 orbital launches and conducted an in-orbit missile test from a satellite in October. Saudi Arabia is cleared for a potential $12B purchase of U.S. missile-warning satellites; Italy launched six radar-imaging satellites on Vega C; Rocket Lab flew two Electron missions for imaging and cryogenic-propellant tests. Russia has begun using new electronic warfare systems that cut the satellite links Ukrainian drones rely on. The Pentagon confirmed China’s successful satellite refueling operation and advances in orbital maneuvering and space networks. The White House issued a National Space Security Strategy calling for more launch sites and an AI-enabled military network. DARPA is exploring mining asteroids for rocket propellant. SpaceX is planning a 605-satellite lunar network called Lunarlink.",
+    "state": "SpaceX is accelerating the military Space Data Network Backbone, diverting commercial Starlink resources and targeting full capability in 2027. China closed 2026 with a record 99 orbital launches and conducted an in-orbit missile test from a satellite in October. Saudi Arabia is cleared for a potential $12B purchase of U.S. missile-warning satellites; Italy launched six radar-imaging satellites on Vega C; Rocket Lab flew two Electron missions for imaging and cryogenic-propellant tests. Russia has begun using new electronic warfare systems that cut the satellite links Ukrainian drones rely on. The Pentagon confirmed China’s successful satellite refueling operation and advances in orbital maneuvering and space networks. The White House issued a National Space Security Strategy calling for more launch sites and an AI-enabled military network. DARPA is exploring mining asteroids for rocket propellant. SpaceX is planning a 605-satellite lunar network called Lunarlink. SpaceX holds the $2.29B MILNET backbone and $4.16B SB-AMTI contracts plus ongoing SDA tranche buys. Saudi Arabia’s $12B missile-warning satellite deal is the largest new foreign-military-sales opportunity. The European Commission awarded a $26.7 million contract for a quantum communications satellite.",
     "money": "SpaceX holds the $2.29B MILNET backbone and $4.16B SB-AMTI contracts plus ongoing SDA tranche buys. Saudi Arabia’s $12B missile-warning satellite deal is the largest new foreign-military-sales opportunity. The European Commission awarded a $26.7 million contract for a quantum communications satellite.",
     "watch": "SDA tranche awards and T2 Transport Layer launch cadence; outcome of the Chinese satellite-weapon test and any U.S. response; Saudi Arabia’s final decision on the $12B missile-warning purchase.",
-    "briefedAt": "2026-12-31T18:20:16.459Z"
+    "briefedAt": "2027-01-02T17:14:01.176Z"
   },
   {
     "id": "missiledef",
@@ -65,9 +65,9 @@
     "name": "Missiles, hypersonics & munitions",
     "heat": 2,
     "state": "Ukraine’s Fire Point has extended its FP-7 ballistic missile to 400 km and confirmed its first strike on Russian forces. Türkiye completed acceptance tests of Tayfun Block-2/3 and unveiled the F1 hybrid-rocket ballistic missile. Lockheed Martin flight-tested a ramjet-powered PrSM Increment 2 for the Army’s maritime strike program. The Department of War continues separate Army, Navy and Air Force hypersonic missile programs. Raytheon won a $692.4 million contract for four NASAMS fire units for Egypt.",
-    "money": "Where the money is: Raytheon secured $692.4 million for four NASAMS units to Egypt. The U.S. Air Force raised the BQM-167A target-drone contract ceiling by $84.6 million. Saudi Arabia received clearance for a potential $12 billion space-based missile-warning system. Denmark ordered Saab Arthur radars for SEK 700 million (~$66.5 million).",
-    "watch": "What to watch: Next flight tests of Lockheed Martin’s ramjet PrSM Increment 2 and the Army’s hypersonic programs; follow-on FP-7 production orders after the 400 km extension; Saudi Arabia’s $12 billion missile-warning satellite decision.",
-    "briefedAt": "2027-01-01T18:39:57.291Z"
+    "money": "Raytheon secured $692.4 million for four NASAMS units to Egypt. The U.S. Air Force raised the BQM-167A target-drone contract ceiling by $84.6 million. Saudi Arabia received clearance for a potential $12 billion space-based missile-warning system. Denmark ordered Saab Arthur radars for SEK 700 million (~$66.5 million).",
+    "watch": "Next flight tests of Lockheed Martin’s ramjet PrSM Increment 2 and the Army’s hypersonic programs; follow-on FP-7 production orders after the 400 km extension; Saudi Arabia’s $12 billion missile-warning satellite decision.",
+    "briefedAt": "2027-01-02T17:14:03.099Z"
   },
   {
     "id": "cuas",
@@ -182,19 +182,19 @@
     "order": 19,
     "name": "Allies & theaters",
     "heat": 2,
-    "state": "South Korea ordered more Cheongwang laser cannons at ~$1.50 per shot under a $124M contract. U.S. Navy awarded Raytheon a $548.5M contract for 12 shipsets of an extended-frequency Growler jamming pod. Japan approved a record $82.2B defense budget for FY2027. South Korea bought K2 tanks for its Marines in a $280M deal. Ukraine regained 1,200 square km from Russia in 2026.",
-    "money": "Where the money is: Raytheon’s $548.5M jamming-pod contract and Japan’s $82.2B budget headline near-term cash. South Korea’s $124M laser and $280M tank orders add production spend. EU funds for corvettes and unmanned surface vessels plus Poland’s TNT push create additional production spend.",
-    "watch": "What to watch: SpaceX’s military satellite work and European CCA push will test export demand and industrial scaling. MARTAC’s 92-foot drone boat debut in summer 2027 will test export demand and industrial scaling.",
-    "briefedAt": "2026-12-31T18:20:16.235Z"
+    "state": "US and Israel resumed large-scale airstrikes on Iran on Jan. 1, including a MOAB strike on Natanz uranium site. Russia reportedly used an extended-range Kinzhal on Ukraine Dec. 30; Ukraine regained 1,200 sq km from Russia in 2026. Ukraine is negotiating for 100 new F-16s and expects first Gripens in February; its FP-7 missile now reaches 400 km. Ukraine’s StarGate drone evacuated 10 soldiers; Russia has lost nearly twice as much gear as Ukraine since 2022.",
+    "money": "Raytheon’s $548.5M contract for 12 Growler jamming-pod shipsets remains the largest single award. Japan’s record $82.2B FY2027 budget and South Korea’s $124M laser and $280M K2 tank orders continue to drive production spend. Europe’s 2026 winners—BAE, Saab, ICEYE—show sustained rearmament cash.",
+    "watch": "Europe’s CCA push and SpaceX military satellite work will test export demand and industrial scaling. MARTAC’s 92-foot drone boat debut in summer 2027 will test export demand and industrial scaling.",
+    "briefedAt": "2027-01-02T17:14:01.271Z"
   },
   {
     "id": "adversary",
     "order": 20,
     "name": "Adversaries: China, Russia, Iran",
     "heat": 3,
-    "state": "China completed 99 orbital launches in 2026 and plans an uncrewed lunar landing and ascent test in 2027. The Pentagon reports China is pursuing a launch-on-warning nuclear posture and has tripled its nuclear stockpile since 2020, though warhead production has slowed. China’s Shiyan-32 spacecraft conducted orbital rendezvous and released a subsatellite; the Pentagon confirmed a successful satellite refueling operation. China is studying a sixth-generation carrier fighter and is poised to overtake Russia in arms exports.",
-    "money": "The U.S. Air Force ordered six more HH-60W rescue helicopters for $293.2 million. Russia cut armored-vehicle and artillery buys, saving 1.5 trillion rubles (~$18 billion). Bangladesh signed for Chinese J-10CE fighters; Turkey confirmed its S-400 systems have left, clearing the way for F-35 delivery.",
-    "watch": "China’s 2027 uncrewed lunar landing and ascent test; Pentagon report on China’s advances in orbital maneuvering and space networks; Russia’s continued Su-35S deliveries and new Kholm drone-spotting radar entering service.",
-    "briefedAt": "2026-12-31T18:20:16.977Z"
+    "state": "US and Israel resumed large-scale airstrikes on Iran on 1 Jan 2027, striking Natanz, Fordow and Isfahan nuclear sites and dropping a GBU-43 MOAB; Iran fired projectiles at RAF Akrotiri. Russia reportedly used an extended-range Kinzhal on Ukraine and lost nearly twice as much equipment as Ukraine since 2022. China’s Shiyan-32 performed orbital rendezvous and subsatellite release; Pentagon says China is moving to a launch-on-warning nuclear posture while warhead production has slowed after tripling its stockpile since 2020.",
+    "money": "US Air Force added six HH-60W rescue helicopters for $293.2 million. Russia cut armored-vehicle and artillery buys, saving 1.5 trillion rubles (~$18 billion). US seized $475 million in Iranian crypto for terror-attack victims.",
+    "watch": "Next US-Israel strike waves on Iran and any Iranian response; China’s 2027 uncrewed lunar landing and ascent test; Russia’s continued Su-35S deliveries and new Kholm radar entering service.",
+    "briefedAt": "2027-01-02T17:14:00.969Z"
   }
 ]
