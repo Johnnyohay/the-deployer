@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T18:39:12.606Z",
+ "updatedAt": "2027-01-02T17:13:24.476Z",
  "series": [
   {
    "id": "arts-entertainment-recreation-employment",
@@ -1797,7 +1797,7 @@
     "pct": 0.03
    },
    "notable": null,
-   "fetchedAt": "2027-01-01T18:39:12.350Z"
+   "fetchedAt": "2027-01-02T17:13:24.051Z"
   }
  ],
  "failed": []
