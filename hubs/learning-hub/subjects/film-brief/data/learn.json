@@ -99,26 +99,26 @@
      "source": "MUBI"
     }
    ],
-   "lesson": "A director decides how the story looks and sounds. They guide the actors and the crew.\n\nA producer finds the money and hires the people. They keep the schedule and the budget on track.\n\nA cinematographer chooses the camera and the lights. They work with the director to create the pictures.\n\nAn editor cuts the shots together. They shape the final story after filming ends.\n\nRecent stories show why these roles matter. A crew’s experience can raise or lower box-office numbers [Phys.org]. In the “Dunesday” report, crews fight to keep Hollywood working [CBS News]. Brad Bird’s long project proves a director’s vision can last decades [Facebook]. The New Jersey duo behind ‘Getar Hero’ shows producers and directors can come from anywhere [News India Times].\n\nThese four jobs form the core team on almost every film set.",
+   "lesson": "A movie is made by a team. Four main roles stand out.\n\nThe director decides what the film will look and feel like. They guide the actors and the camera crew. On set they call the shots.\n\nThe producer handles the business side. They raise money, hire the team, and keep the project on schedule and on budget.\n\nThe cinematographer, also called the director of photography, chooses the camera angles and lighting. Their work shapes the visual style of every scene.\n\nThe editor takes the raw footage and cuts it into the finished film. They decide which shots to keep and how to arrange them so the story flows.\n\nRecent stories show how these roles affect success. A skilled crew can lift box-office numbers [Phys.org]. The same crew can also fight to keep Hollywood alive during tough times [CBS News].\n\nIn short, the director leads the art, the producer leads the money, the cinematographer leads the camera, and the editor leads the final cut.",
    "check": [
     {
-     "q": "Who finds the money and hires the crew?",
+     "q": "Who raises the money and keeps the film on schedule?",
      "a": "The producer."
     },
     {
-     "q": "Which role cuts the shots together after filming?",
-     "a": "The editor."
+     "q": "Which role chooses camera angles and lighting?",
+     "a": "The cinematographer."
     },
     {
-     "q": "Who chooses the camera and lights?",
-     "a": "The cinematographer."
+     "q": "Who cuts the raw footage into the finished film?",
+     "a": "The editor."
     }
    ],
    "ask": [
-    "Which of these four roles would you like to learn about next?",
-    "Can you name one task a director does that is different from a producer?"
+    "How might a director’s vision change if the producer cuts the budget?",
+    "Why could an experienced cinematographer help a film earn more at the box office?"
    ],
-   "writtenAt": "2026-12-23T18:50:46.758Z",
+   "writtenAt": "2027-01-02T17:14:01.494Z",
    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
   },
   {
@@ -149,17 +149,17 @@
     },
     {
      "kind": "story",
+     "title": "\"Hollywood, Unapologetic!\" Filmmaking Essentials: Film Distribution - a Cast That Tweets Matters as Part of Your Distribution Strategy, and the New Hollywood Generation (TV Episode 2020) - Photos",
+     "date": "2027-01-01",
+     "source": "IMDb",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObm05d0dhNWQwcDFYU180cG5abkZzN2M3VHNlY1NNbkpGV2pyMmpsSWxoM2NFNzNLQ1VQWFdSanJVRm4wV0IzV2tpNlFqSDVTNlRQdk14Z1RrMmRhdlFZeHhVTUg0MVgyUXlYVzFNVDhVUHJZWkhjSHRrTXpSWmRhNF9OZVFWR1hqdHNxVU9IdkRQWFlKYW5Jb3hLbFY4TFdSbzNTbTItZlVqdXgzRXBR?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Oscar Volley: Will \"Best Original Screenplay\" thrill us or kill us? (...also, Happy New Year!)",
      "date": "2026-12-31",
      "source": "The Film Experience",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPczJTZkJCVkhVUzZ4TGxwY1BJalVpWU9OTF9GdU5neDZIV0JMX0huX01hT0kxVU1zaG9rS184VnIxZzB0NDJxTFNseU1pR0d2YTJ1M2VEekhDNXNweWlQMTU4eFhLanp2Zm1kYlRBOWFFV1d5dms2emI2ZEtBck5Ud3NLZllUMUZHZEU2bVhkLXduZ2RMaXc4aC1ubmM1LXdQM0I5aTBuOU5MdUdKakJn?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Academy Award for Best Cinematography 1990-1999",
-     "date": "2026-12-31",
-     "source": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rUFJIR0lZR2dBWUF6Y05zRGlHMjQ3cmNjNEZsbkJkYlV4dWFZMi01SGdCRjRLOUVNUndhNU1USmlOU01QZmY4Q0tmTW4yNUtibEo1elpjTEZzazZjQWdza0hIeE9rNlBXaU9ueG5IeVhYLVhi?oc=5"
     },
     {
      "kind": "story",
@@ -221,17 +221,17 @@
     },
     {
      "kind": "story",
-     "title": "Avengers: Doomsday Matches $700M Box Office Record Only 1 Other Movie Has Achieved",
-     "date": "2027-01-01",
-     "source": "Comic Book Resources",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVVHMU5mRDVqemUwb29LSHRGeUFLdXRBcmhQV2ZJamZ5NDdlTC1RMUROVnpzaEpBSFJaSVRFOFpSaFZZLWh2ZkRRT1dNOHhWSGVzZ2pjOXFNaHJLakVxVDdoTkRnR0d0RGhneTlFMjVqajhwbVAwRkVyNERxNU84bW94QlUyYUw3?oc=5"
+     "title": "‘Avengers: Doomsday’ Passes $1.75 Billion as 2027 Box Office Kicks Off With $161 Million Overall Weekend",
+     "date": "2027-01-02",
+     "source": "The Wrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-2027-box-office-kicks-off/"
     },
     {
      "kind": "story",
-     "title": "Saudi Arabian Box Office For 2027",
-     "date": "2027-01-01",
-     "source": "Box Office Mojo",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb2JQSGlWTUNDUUFFRVhodXFFZk9GT3RVNjBtcEhyc1NzVUpnU0dVeFo1QUFCeWF1bmtrbGJFU2FobFRHYWxiLTBxQ004c2VzSHh4TUpMdER5VGFidXM4V1VFakstM3VzRXZpMnRlekZtTVl4XzlOYVVjaXpGOEtzUzMtcUptSmRQQkNPeUtWVUsxNW9ZSU1RR01xcGZvWkQwdFUxYXVMUDI2akxzN0t4a0hqOFphUQ?oc=5"
+     "title": "2027 Kicks Off With $161M+ First Weekend, Best New Year’s Frame Since 2018 – Box Office",
+     "date": "2027-01-02",
+     "source": "Deadline",
+     "url": "https://deadline.com/2027/01/box-office-2027-first-weekend-doomsday-1237261351/"
     },
     {
      "kind": "story",
@@ -285,24 +285,24 @@
    "readings": [
     {
      "kind": "story",
-     "title": "Avengers: Doomsday Matches $700M Box Office Record Only 1 Other Movie Has Achieved",
-     "date": "2027-01-01",
-     "source": "Comic Book Resources",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVVHMU5mRDVqemUwb29LSHRGeUFLdXRBcmhQV2ZJamZ5NDdlTC1RMUROVnpzaEpBSFJaSVRFOFpSaFZZLWh2ZkRRT1dNOHhWSGVzZ2pjOXFNaHJLakVxVDdoTkRnR0d0RGhneTlFMjVqajhwbVAwRkVyNERxNU84bW94QlUyYUw3?oc=5"
+     "title": "‘Avengers: Doomsday’ Passes $1.75 Billion as 2027 Box Office Kicks Off With $161 Million Overall Weekend",
+     "date": "2027-01-02",
+     "source": "The Wrap",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-2027-box-office-kicks-off/"
     },
     {
      "kind": "story",
-     "title": "Saudi Arabian Box Office For 2027",
-     "date": "2027-01-01",
-     "source": "Box Office Mojo",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb2JQSGlWTUNDUUFFRVhodXFFZk9GT3RVNjBtcEhyc1NzVUpnU0dVeFo1QUFCeWF1bmtrbGJFU2FobFRHYWxiLTBxQ004c2VzSHh4TUpMdER5VGFidXM4V1VFakstM3VzRXZpMnRlekZtTVl4XzlOYVVjaXpGOEtzUzMtcUptSmRQQkNPeUtWVUsxNW9ZSU1RR01xcGZvWkQwdFUxYXVMUDI2akxzN0t4a0hqOFphUQ?oc=5"
+     "title": "2027 Kicks Off With $161M+ First Weekend, Best New Year’s Frame Since 2018 – Box Office",
+     "date": "2027-01-02",
+     "source": "Deadline",
+     "url": "https://deadline.com/2027/01/box-office-2027-first-weekend-doomsday-1237261351/"
     },
     {
      "kind": "story",
-     "title": "Albanian Box Office For 2027",
-     "date": "2027-01-01",
-     "source": "Box Office Mojo",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS0xqekRNakQ4THYzcG9PbWtNWk5LOVA2QldrLTNvaXlBS0dsUHpLVEZaRkZiYnhnNDgyTWZWOW9jcHItMm5ieGVucVFPODRiUDQ1WHdFUV84MjlVbGhwZndtbm9mbUdybUN6eXYycGtVbmp5emNYTHR6M1pOU1pJVlBvOHpzM1FlZDZVVVlR?oc=5"
+     "title": "'Spider-Man,' 'Odyssey' Lift U.K.-Ireland Box Office to $1.78 Billion",
+     "date": "2027-01-02",
+     "source": "Variety",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSW5kRm5oelF3dWgwSlJQeVRkNVQ2ZlNDMDI4S3g5RWQ5c3lGRE9Bb2tZREo0Rm9RZDZ6elRTYlFvU3Z2dWtUWHN4LXJzdXl4TlJ1TjhiRERzYXdzVEhUa09ncDBxcjNPWWFLQzAteGU2YTQ1azgyTjZhXy02UWRyY2JER1JsWVF1Vnk2YUo5cWdqY3d5c1B6NzEyZkNLVkZfSGpJUXdKTWxTdw?oc=5"
     },
     {
      "kind": "story",
@@ -356,24 +356,24 @@
    "readings": [
     {
      "kind": "story",
+     "title": "'Vettuvam' tamil movie trailers",
+     "date": "2027-01-02",
+     "source": "Movie Crow",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uc2VfZGRKYnoyTHZtc0ZDa255MjlpLW1OVzQwV0p4ZGdZSDZVWDBnc3ZsUkNXNUFFRFhJRm1lZXo4ZHBBNHVzNjhNVUFQWUN0ZnlVaGdrb0dLamUwaXZ3NWx5ZV9aa21yVVVDcktzcVg2Zk1JS1Aw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Andrew Klavan Reacts to These Upcoming Movie Trailers",
+     "date": "2027-01-01",
+     "source": "The Daily Wire",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNFpWeHdfNGxmU0FKd1FlQUZQSllEMkZhX2VMVFNsMExVZ1NQRl9OZFBmWHVhU1NxVUlPSHlicVhtYS1LVVk1NHJSMFpaR0lMSks4MXFzM3dCajVfSzduaTFJV1hCNXZ6NnJrYkNYdWducWVhdUVicWdHXzhCbXNZN2R3?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Law Roach reveals why he hasn't billed Zendaya in 10 years, says stylists deserve a share of film marketing...",
      "date": "2026-12-30",
      "source": "Firstpost",
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPXzEtc3A1c3c4eW9YNFZlU1FqbW5yWXMtcldSOW5UOTRRNEg2LV9ycnB0NEVwa0FLQ21QanNJNzhkREZCQmFlbHYwREphYkhzY1VvX1k3YVo2RHFhdUd6eXVtT1BkcC1yUFNVekxRSl96TXhJT3RuM09NYnFHSlBvQVJfRTdVRE4xSjZ5UkY3VTdkX0t6Wldld1NYWGcydGctQmFCejhsWUxDX055eE1udWVuUUdHQzhjRmhfdjlBb3BGVFBFeE1xVmxaeTEtQTBPRlotM0Y0VUVtMFRoZmF6aXhrZFFBUFV0bThNbnlvWm1jZWhPZUHSAfsBQVVfeXFMTVF6Y0VfTUdqUlcyX0JfWTlOR1BsOFFxZVNZMXFkRkFlTjZPZ0czdk4yTjNSZjEtdXBPUHBuWHZ1RVNiYjR0S2hPQ3RPYVlxbjZGdzcwb1ROUlRzbERWb19XS003OU5pbThfazZjWEtJZFNSUXYzdkhfdVJsNXFjcUdpMEczYVlZdHMwMS1ib2kwZVFSbzR2U3JjVnFfZnNZRC1jaU5DdFhGY2l1TzFEanR3THhQX28xeWZISXJvLW5EVVNFdkVUNTlSTElGM1BLRW45UTZzYTM0eElQNi1vdk5PUjJha1pVTGRqUzdXOWhHVjN0VVBkek5EMnc?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "All the major movie trailers released this month",
-     "date": "2026-12-29",
-     "source": "GadgetMatch",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUM3OUozSEV2OTRfdmhaY3Z0cDhSRXhHc1dPQ3hPQVZCWktFLUN0TzdFSF9FV1UzQnhXa3BER2lLaWg4bTM1RG1qNHpJdnNpcjEtRWZnd2xjMDk0YXVxNE1hUmNRUTNibnhUN256MzdoYWpSWmxNU081ejUzR2JUdGg1SDhlaC1OV1g1eWRZcFJrZlluX1lkcDlSRnNOVVJJdVE?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Film Marketing Takes the Stage with the Box Office Marketing Awards",
-     "date": "2026-12-29",
-     "source": "MIA | Mercato Internazionale Audiovisivo",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYWdxZU9FS2dENHRKaFdZekl2aWoyU3dpcDdodHdDcUtIWUtNaW9YYlFPYzc1MU9ZQlBfVXFMZ2NNdnJsYTBRdnZoRzZ5SnlCODBrTExvLUdZamxaZGpkbVBIUTdDUThLQjAyQzVnZjVaRVkxWGRuamIzQWNpejMwckUxckFLVVdnSE1KSXdrM1I1T0VXN0M4SWN6Tk8?oc=5"
     },
     {
      "kind": "story",
@@ -428,31 +428,31 @@
    "readings": [
     {
      "kind": "story",
-     "title": "Sundance Film Festival 2027 to Boost Winter Tourism in Boulder Colorado",
-     "date": "2026-12-31",
-     "source": "Travel And Tour World",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTERoN1JWOHo5Y2JZX3dRdll3Z3JOTHZkdkU1bV95eThwWWtRdWk2LXFuYkFTTzREemZSVW1hUm5Sa2J5NUdwQTE5ZHliWWdwckJvMXN3aHVwOGw3VjItWmdDeXkydnhXMkFmVWkzUEVUbmVlVE5SbDVZcE9lanJOUXRjZ04tc0tLNDNmdzVvcDlnVDRPR0wwMl9KQVV6ajRxQ1M2S0FrWXpabm0xQzVXMHE2M2ZWcl9wZy1DYQ?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "2007 Sundance Film Festival - \"Waitress\" Screening and Q&A",
-     "date": "2026-12-31",
-     "source": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GM2hvQllZVlRhY0YxZXVYYUVkSm1JNk1XeC1rNExpTDRTbWV3SnVCTy00ekdXUzQ2UTJwSUxyWFVudVJwbTZ3dW1sU2JXUk16UDQ2QmVEaDRhcGdnRVlEcTh3NXBlUERXSEUydUFUS1ktR254WmttQjJCQQ?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "The 2027 Sundance Film Festival Showcases A Powerful Lineup Of Black-Led Stories",
-     "date": "2026-12-30",
-     "source": "Forbes",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNDEtUFc1VDA3dFZ6UmgwS1daQVZyT0M0UGgzaWJ3cXpzUml4aGpwaFdsM2NyckNWMC0xTVFNYVdZNDlvUlczdnEwNVNyZkpDbHFFMkpMaHhDQVk4dXBHVHJUa3YtWXhQem5ac2R5REFvcE5PbG80OTJOUTRpN2R6TmJFZW9aSjFVTGpLaUdMcW9YTnI5RnVKeW5hR2NKSEYzV1ZialU2Y1l6dFBhdXFELXlXWGNQWjFLcVdnTzZzZE5IMm93dWV6dFlGdzFIcm1nZ2VV?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "2017 Oscars Spotlight: Best Screenplay",
+     "title": "Sundance Film Festival Performances 2023: Actors and Actresses (Images)",
      "date": "2027-01-01",
      "source": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlhSVjZQVlJHLXFzQS1HZzlFRE1XdTFJZ1FlWG5LelNHYk5Qb1pVUU1HdEtKYm5zakFJVGJrTUFvYTl6MU9NazQ3eTNfOG5TMlRoVVdzSldRbDBPdU42QUNsOV9KWHhQMWF6Tnp0SkY4ZldPOFRlRVg0Q1R5cmR5bQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jSUFleFFyODFnVURBbDNFS2V4MDFwZ3NNYnp0eWxtYUs1eXU0a2Z5MER6TjdjS3ZaUTNwSkp5UVZZTXF5S0dIOThvQS1yVERzNmxhUDRpRzVQdlVnVTNRSkp3QkxLcnFUR1RIdjNNdVYwMzZa?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "2015 Sundance Film Festival: Feature Film Awards",
+     "date": "2027-01-01",
+     "source": "IMDb",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTkpKS3Nxdkp6dTNpeENpTk9zekxzX1hSb3FOTW8zeF9ieDh2TTBzbjRHZkFZckFad0hOUklsWUpkMXNyOWlSYUpZQWZVOU1UbHdIQk5TT2VJU3Z2Y3lxTkg2N2ZWRGN6aE5UQmo1OVVURExQaFdfZDltLXVUeGlpY3JB?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "2007 Sundance Film Festival - The Future is Unwritten Premiere and Q&A",
+     "date": "2027-01-01",
+     "source": "IMDb",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVEtpRGNxN3JqdERrbVc1NjVvR0djejc2bVhjQUVSaWZJWnBiem9ULXRvSlhMOE8wTkJ6MHFWUGFKbVFkVVFqOWRSdzhzOVdKRlhpR3dLVmxLcDFzNDBqajdUVGVoY1Vmckl5T0tRMEh1UlQ4dUtuUUkzdk1BbFJqVmVsTFV6a09aOVE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Chris Rock Allegedly 'Still Refuses to Accept Will Smith's Oscars Apology' as Sources Say Their Rift Has Worsened",
+     "date": "2027-01-02",
+     "source": "Yahoo Lifestyle Canada",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb3FkYWZfNHNuS2lLVHM5WUxtbHBvWng5cXFndUJ3ZU1zb1ZETERsZEdqTVhLZGtpVzBmenBHQktqeHlRRXBYWXllLUw5YVRhTnJLNl9CaFU1cFVwMDVtdllFOUhlWkpydGtYVEI3UHo0eHp5Ym5nWUp5RzJYd185cUlB?oc=5"
     }
    ],
    "lesson": "A film festival is an organized event where new movies are screened and often compete for awards. Sundance is one famous example.\n\nFestivals can change a film’s path. A strong screening may lead to an acquisition deal. In an acquisition deal, a larger company buys the rights to release the film.\n\nAfter the deal, the film often gets a limited release. A limited release means the movie opens in only a few theaters first. This builds buzz before a wider release.\n\nAwards can raise a film’s status. An Oscar campaign is the effort to win Academy Awards. The campaign includes screenings, ads, and events for voters.\n\nSundance films have gone on to win Oscars. The path from festival to awards can lift both sales and cultural standing.\n\nRules also matter. The Oscars have strict rules in the music categories. These rules shape which films can compete each year.",

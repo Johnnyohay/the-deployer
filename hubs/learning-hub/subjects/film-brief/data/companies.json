@@ -79,7 +79,7 @@
     "aliases": [
       "Oscars"
     ],
-    "latest": "2027-01-01: 2017 Oscars Spotlight: Best Screenplay"
+    "latest": "2027-01-02: Chris Rock Allegedly 'Still Refuses to Accept Will Smith's Oscars Apology' as Sources Say Their Rift Has Worsened"
   },
   {
     "id": "cannes-film-festival",
@@ -92,7 +92,7 @@
     ],
     "about": "Prestigious international festival showcasing new films and awarding the Palme d’Or.",
     "aliases": [],
-    "latest": "2026-12-31: 2008 Cannes Film Festival - Photo Gallery"
+    "latest": "2027-01-01: \"Habemus Papam\" Photocall and Premiere - 64th Annual Cannes Film Festival"
   },
   {
     "id": "universal-pictures",
@@ -131,7 +131,7 @@
     ],
     "about": "Disney’s direct-to-consumer streaming platform that carries its film library and new releases.",
     "aliases": [],
-    "latest": "2026-12-31: ‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days"
+    "latest": "2027-01-01: 2026 U.S. Box Office Ends With $10.6B, +17% From ’25 Best Since 2019; Disney Led With $2.4B"
   },
   {
     "id": "industrial-light-magic",
@@ -196,7 +196,7 @@
     "aliases": [
       "MCU"
     ],
-    "latest": "2026-12-31: Spider-Man: Brand New Day’s Historic Box Office Record Tied By MCU Rival"
+    "latest": "2027-01-01: Marvel Cinematic Universe Racks Up $4.4B In 2026, More Than Some Studios; Reps 12% Of $35B+ Global B.O."
   },
   {
     "id": "science-fiction",
@@ -249,7 +249,7 @@
     ],
     "about": "Major Hollywood studio behind Avengers: Doomsday and multiple 2026 box-office hits",
     "aliases": [],
-    "latest": "2026-12-31: ‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days",
+    "latest": "2027-01-01: 2026 U.S. Box Office Ends With $10.6B, +17% From ’25 Best Since 2019; Disney Led With $2.4B",
     "addedAt": "2026-12-28T21:16:29.293Z"
   },
   {
@@ -263,7 +263,7 @@
     ],
     "about": "Comic book and film studio known for superhero franchises",
     "aliases": [],
-    "latest": "",
+    "latest": "2027-01-02: ‘Avengers: Doomsday’ Passes $1.75 Billion as 2027 Box Office Kicks Off With $161 Million Overall Weekend",
     "addedAt": "2026-12-31T18:20:35.635Z"
   },
   {
@@ -277,7 +277,7 @@
     ],
     "about": "Upcoming Marvel superhero film crossing $700M domestic box office",
     "aliases": [],
-    "latest": "2027-01-01: Avengers: Doomsday Matches $700M Box Office Record Only 1 Other Movie Has Achieved",
+    "latest": "2027-01-02: ‘Avengers: Doomsday’ Passes $1.75 Billion as 2027 Box Office Kicks Off With $161 Million Overall Weekend",
     "addedAt": "2026-12-31T18:20:35.635Z"
   },
   {
@@ -319,7 +319,7 @@
     ],
     "about": "Premier independent film festival relocating to Boulder, Colorado in 2027.",
     "aliases": [],
-    "latest": "",
+    "latest": "2027-01-01: Sundance Film Festival Performances 2023: Actors and Actresses (Images)",
     "addedAt": "2027-01-01T18:40:15.669Z"
   },
   {
@@ -335,5 +335,19 @@
     "aliases": [],
     "latest": "",
     "addedAt": "2027-01-01T18:40:15.669Z"
+  },
+  {
+    "id": "adria-arjona",
+    "name": "Adria Arjona",
+    "kind": "actor",
+    "type": "Actor",
+    "sectors": [
+      "movieproduction",
+      "filmfestivals"
+    ],
+    "about": "Actress known for roles in major films and upcoming projects including Sundance premieres.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2027-01-02T17:13:56.992Z"
   }
 ]
