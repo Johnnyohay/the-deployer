@@ -26,6 +26,13 @@
    "readings": [
     {
      "kind": "story",
+     "title": "Utah Chinese immersion students travel to Washington during Xi’s state visit",
+     "date": "2026-12-31",
+     "source": "kjzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdlRTN1h1eXNEYUp4ZGcwNGFlMDZpVDNHYkJEOWNFWlYzekk4eS1WNUh0bFYwWF8xRGxrLWlFeTN5RkxGeTZCMjNBTDduM0VlcmhxS2RldzJja3V5LVhFRm8zbnc5QWp3MWN4TmhmSE12ajdZYjFTQUVqLXFNNFF2VzBwSWcxdHlpRWNta291V0otOXJkc2tZTnJOenUtNzQ0amY1UUNNeG1ncmRVdGhtYnV1R3NlTVNKb1hJ?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Kentucky State Accreditation: All Sanctions Lifted",
      "date": "2026-12-28",
      "source": "HBCU Buzz",
@@ -40,39 +47,33 @@
     },
     {
      "kind": "story",
-     "title": "The Crude Imperative: The Petro-centric State of US Foreign Policy in the Middle East",
-     "date": "2026-12-28",
-     "source": "Palestine Chronicle",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWmFrRXNhRElwcEU4M3VJbzJRVDF6MTIwcndaUTZ5MFVXNDVhN2hCcnppQmw0dnVPWmNnUVItdkpTY0lkeDhrZFZTSDZ3MEpMMlZTTzdkTFRPbk56cENxbVEzbU9fM0l2LWdNdDdqS1EtQVdCVnNNX2dlWVo4RW1vajJFcjlVZS1NZFNFRmVUSVBleGtXQlU0SDd2UUJ0Q3dveW0xZDItNnE4c3VRMEFuT29lZGNrdDZWQ2xDMg?oc=5"
-    },
-    {
-     "kind": "story",
      "title": "Our Favorite Foreign Policy Charts and Maps of 2026",
      "date": "2026-12-30",
      "source": "Council on Foreign Relations",
      "url": "https://www.cfr.org/articles/our-favorite-foreign-policy-charts-and-maps-of-2026"
     }
    ],
-   "lesson": "States are the main actors on the world map. A state is a political unit that controls a defined area of land and the people inside it.\n\nSovereignty means a state has full control over its land and decisions without outside interference. When a state loses sovereignty, another actor can tell it what to do.\n\nTerritory is the land a state claims as its own. Borders mark where one state’s territory ends and another’s begins.\n\nA sphere of influence is a region where a powerful state expects to have the main say in political or economic matters. Other states usually accept this role.\n\nResources inside a state’s territory shape its interests. Oil, minerals, or farmland can make a state richer or more important to others.\n\nRecent stories show these ideas in action. The United States helps its citizens leave a war zone, showing it still protects its people abroad [ABC News]. Russia builds supply depots near Ukraine, protecting its sphere of influence [Laodong.vn]. Cuba’s government warns against outside military moves, defending its sovereignty [Left Voice].",
+   "lesson": "States are the main actors on the world map. A state is a political unit with a government, people, and defined borders.\n\nSovereignty means a state controls its own land and decisions without outside interference. No other country can tell it what to do inside its borders.\n\nTerritory is the land a state claims. Borders mark where one state’s territory ends and another begins.\n\nA sphere of influence is a region where a powerful state expects to have the main say in political or economic matters.\n\nResources inside a state’s territory shape its interests. Oil, minerals, and farmland affect what a state wants to protect or gain.\n\nThe Council on Foreign Relations map collection shows how borders and resources line up with state interests around the world [Council on Foreign Relations].\n\nA former US secretary of state argued that military action in Cuba would bring benefits, showing how one state can try to shape events inside another state’s territory [TodayPress.tv].\n\nWhen Utah students met Chinese officials during Xi’s visit, it illustrated how powerful states extend their influence beyond their own borders [kjzz.com].",
    "check": [
     {
      "q": "What does sovereignty mean for a state?",
-     "a": "It means the state controls its land and decisions without outside interference."
+     "a": "It means the state has full control over its land and decisions without outside interference."
     },
     {
-     "q": "How does a sphere of influence differ from sovereignty?",
-     "a": "A sphere of influence is where a strong state expects to lead; sovereignty is full control inside a state’s own borders."
+     "q": "How does territory affect a state’s interests?",
+     "a": "Resources inside its territory shape what the state wants to protect or gain."
     },
     {
-     "q": "Why do resources affect state interests?",
-     "a": "Resources inside a state’s territory can increase its wealth and importance to other states."
+     "q": "What is a sphere of influence?",
+     "a": "A region where a powerful state expects to have the main say in political or economic matters."
     }
    ],
    "ask": [
-    "Which current border dispute shows a state defending its sovereignty?",
-    "How might a new energy discovery change a small state’s sphere of influence?"
+    "Which resources inside a state’s borders most affect its foreign policy goals?",
+    "How can a sphere of influence change over time?",
+    "Why might a state challenge another state’s sovereignty?"
    ],
-   "writtenAt": "2026-12-23T18:23:12.635Z",
+   "writtenAt": "2027-01-02T17:14:06.870Z",
    "by": "grok-4-1-fast-non-reasoning on Grok (xAI)"
   },
   {
@@ -167,6 +168,13 @@
    "readings": [
     {
      "kind": "story",
+     "title": "EU and Indonesia begin provisional application of trade agreement",
+     "date": "2027-01-02",
+     "source": "Goa Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGZJc0t1cjNpZ1JQVkk2cW1YZE0zekdZbGhOeVA3MmRVOTN6Wk1tQmpkS1V3S3IteEVxdUVVRXBHVmhwOFVSeGVxMDYxRUhaOW5qdVBHUjU4MGRsclRIUE1iSEVpS2w4ZDJKZGh3SW5NSUNNUE9SU3haTTZacXI2YklXcm1MaG83V1NuSUxQTFV5VHJWb0E?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Trump raises US auto tariffs on Canada in trade war escalation | The Annapurna Express",
      "date": "2027-01-01",
      "source": "Howl.Link",
@@ -181,17 +189,10 @@
     },
     {
      "kind": "story",
-     "title": "US raises tariff on Canadian autos, intensifying trade war",
-     "date": "2027-01-01",
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "3 ETFs For Owning Cheniere As Energy Security Reshapes LNG",
-     "date": "2027-01-01",
-     "source": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjFPcHplTW9iaS1ieHJaSUdlbWIwaC1OdFV4Nmo3MnJ0M2xnNTRGNHBuYUNKN1Q4QWFPa0c2YW5pbHBzc2F3aVBER01teXFKVnFoUHJ4X0VWQ2ZhVlA4T0FKRTlkZ1gtZUR6REFPbVFrY2Q4WTRPbmJJZzRuTHN2ZzNTQTFQaDRhQWREcFlsaw?oc=5"
+     "title": "Modi Calls for Energy Security Measures as Iran War Flares Up",
+     "date": "2027-01-02",
+     "source": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaUNaU2psOEx4N0dsMmFjbVVzTkpaRkZWWjJDRDJPbEVIUmI0djAxajljVTllN21pZW1BU2pEUWpCNlFrdXVfVmpkbDl2VEJQcXc1MGRiZ0plaWoySEFPUUo3Wm1qdmpQekpYUjdyU0pyVk9rcTB5a2xORnByZ2RkVGktanE3dWxkclRRMWNkeGNkSmNHdHRhSE9nSHRqNTZPMGJyTkVZcGpKeXl5V1pISUpR?oc=5"
     }
    ],
    "lesson": "States use money and trade as tools of power.\n\nSanctions are measures that restrict trade, finance, or travel to pressure a government or group. The United States has used sanctions to limit Russia's oil sales since 2022.\n\nTariffs are taxes on imports. In January 2027 the United States raised tariffs on Canadian cars, widening a trade war [Reuters].\n\nEnergy security is a country's ability to get reliable energy supplies at reasonable prices without dangerous dependence. LNG exports from Cheniere Energy help Europe replace Russian gas and improve its energy security [Yahoo Finance].\n\nSupply chains are the networks that move goods from raw materials to finished products. Hong Kong's new trade rules make it easier for goods to pass through its ports without paying extra duties [巴士的報].\n\nWhen one state blocks another's access to markets or energy, the target state must find new buyers or new routes. This search can shift global trade patterns and raise prices for everyone.",
@@ -260,10 +261,10 @@
     },
     {
      "kind": "story",
-     "title": "Cyber attack affecting Hopkinsville Water Environment Authority payment systems",
-     "date": "2027-01-01",
-     "source": "Hoptown Chronicle",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjV0LVVxM3RXTDdEMy15Z2dUMmdKbXVfNjVpaFJGeXJCWkx1eHlYQ2RmUVdueDMtTzNQT19KSDFsQjkxbnhBNEVFZkpUeWMxUjNBQVBUYTZMSmVRbVNleHdCWkxvb1JqX3liMWlvN01tRlJhbXRJYzM5QnVKWE1aaXBxcFdfWkdnSUFoTG9IUjNYOEV2bkg1LW5qakpwa3Z0ZEk1bGlnSHQ5Yld4ZHc?oc=5"
+     "title": "The world is under a nuclear cyber attack, and we haven’t even begun to grasp its scope",
+     "date": "2027-01-02",
+     "source": "Calcalist Tech",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QTVBwNXRzb3prVGhjT2RCNWR5b0xRYlByUDhOZkNadHBrWTMwR19qT2R1ZFVYSk9ra2txWjZQU1lRSWNMN1hrTEg3ejhmYkpxbktGa1ptLWUwUTUwNURiY1k2bk04eTg?oc=5"
     }
    ],
    "lesson": "States fight each other directly in interstate wars. They also face threats from non-state actors.\n\nA cyber attack is a deliberate digital action that disrupts, spies on, or damages another country's networks or data. The recent Vodafone incident shows how one strike can hit millions of phones and services.\n\nA refugee is a person who flees their country because of war, persecution, or disaster and seeks safety elsewhere. Large refugee flows can strain neighboring states and become a security issue.\n\nA proxy war occurs when a state supports fighters inside another country instead of sending its own troops. Outsiders supply weapons, money, or training.\n\nStates respond with defense, diplomacy, and rules. They build cyber units, share intelligence, and sometimes sanction attackers. They also manage borders and aid to handle refugees. Finally, they try to stop outside powers from fueling proxy wars.\n\nThe Cuba debate shows states arguing over military action. Brazil and Mexico oppose intervention, fearing more refugees and regional unrest. The Tel Aviv riots remind us that internal violence can spill across borders and create sudden refugee needs.",
@@ -310,31 +311,31 @@
    "readings": [
     {
      "kind": "story",
-     "title": "A big fish, a singing soldier and wild election results: These are the Sun Journal’s most popular stories of 2026",
-     "date": "2027-01-01",
-     "source": "Sun Journal",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6a3pCWl9xTHBwNzc5TnJBV0N0cXU2Nkt0T0xLR3U3cUtUNlVMb240eGtwYlhoOFhyc1FJa1k3dHluNkRaRnl1WUZiYnp0RHM?oc=5"
+     "title": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+     "date": "2027-01-02",
+     "source": "Fox News",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUtxcDJSempnOWNoN2VMc3lLZXYweGpGWFFjNnYwcXoxeWlRazIyRnhoWEdDV3pZcThkd2YxaWx5NTVDUy1iWHRIZ0s3RGtOV19jXzI4ZjdPOTFfSTVzbUFWTUFvVmoyQTJWc1I3OXdiWEF6Q1ZGQzYzSzlRUzJUeS1TUkh5QzNPZlhEMkJCTFRMRVpnNXZJWGp4S1ZhU3lkUEkzWWF6b3PSAa4BQVVfeXFMTktCTEZXc0otYnA5MHpqUjgtUjR0azRtTEI5Wk1SU3pGZklzRmFvQ01mak1HRWdKNTVMSzZ2MXZuV0llbmNqb2t6Z0xLelBkbEdLT243QlZpMWsyTHR5WUZ4TjlRSnNvNEdfaFdNd2lsUkpUSURQYnRHdFNrejhDX1dyUmNCZG9YUzVhanFsOHZCY2QzV3NzcVkwbHc1eFVfaDhhMExrMVN4Y09Pal9n?oc=5"
     },
     {
      "kind": "story",
-     "title": "New hospital, election results: See 12 of the most-read McKinney news stories from 2026",
-     "date": "2027-01-01",
-     "source": "Community Impact",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGVYdTY3SGxZbkljOU9wb0l1VnNqSHRhSS1xY1R0QmtCSVJJYlpyQkVWeXRaQ0pNSVAyZTRUUndsX0ZrSnJFYVEwOFdlSktxOUpWbXBzSTlzZ0FQS3Z0NjVwWVZYcGRNeUF2c3NoVjNsXzNZZ3BzVTQyalN0aUJTcmRZcjEyV2xZdEdIaV8zd3pRZDRLNEhUR1BIVWhuUHRxWmNmNHEwdFpLeF9pRkdtYUszR0lxbGJNbUkxMnRWSUJEb0dtakNtekIyaGI?oc=5"
+     "title": "Why Targeting Iran’s Leadership Hasn’t Brought Regime Change",
+     "date": "2027-01-02",
+     "source": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd1pLZFRldWY3MFFkWDc0SDNzbHo0dzNuSXlaTkotUkE5WDNtQ0hncXlYQW1DOEpwcFJWSWNHYzRtMlQ4cVRPM2pvXzhCUWw1Sk5GSzZGcFkzOEtseDAzMXRDdmNPSEV0V1lsNnJmQk5IT3Z2bmJCLVd2b04zSjNXY1pWdUQ2MjZxNGJBeFByZ19qZE13dzlaSFNRQQ?oc=5"
     },
     {
      "kind": "story",
-     "title": "Year end: Western Slope election results highlighted by Hurd withstanding Blue Wave",
-     "date": "2026-12-31",
-     "source": "The Grand Junction Daily Sentinel",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNa05EUkxhQ0haOFlaa0xjSUpwMThWbkhQZ1ZYYXhiSFF5TnhpT2o1dERkcFowYTJtaG8xcE9wX0VqaUpoRVMyZkJjRUpBdmxKTjU5eDRlY29xRWY1a3RZRmtTengxZ3dDWVhRZTJKczVTQU1XZ0JxVGdmeDBlSE9HdXpiOXAwcmRna29Wc1JwRVpPb0tPYUNrQ0N1S2ZVNHFLVXN5blVHUm11cTJreXVwLTduNjlsZENZU3hwOW03LWR2UnZKNjlpcTZkdUtHZWRiXzVOQWI2dWdieXJNSV9LMmpPMEJFUXRGOEdMZ21tWk51cmVoUnd4TkNnRG9BTGRrQjBBYmlGdmpJZHN6ZkHSAZMCQVVfeXFMT2tzTDVHdUF5VlprVHljcUVKdlQ5bTJDVk1QRHExaGc0aTFwMzN5RkpHeWdBTzByNzBfaWlkVzUyWTNEbjVaSHdacE9NZjhJQXc2OHB4dzlrWF9lNVVvaGNvV29SNmlQNjBPcFh0WTFLTDNkVnphbEs3ZlFSNDZQUjFCdU5aZldIRk93TTlpMHgzbFhUd05pYlpQS0h0ZnVIbVpkZTA4blk2NmZpaWV1dGxId2RETzhXVFNuV01zX0stcFVnM1pqOXJ5LUtsSnlOSFV1S0lfcmlXSWtmYlRhT05iZUJJYjJ3RnRuMVJaSnRjbzJiVkJpYXlURXdrVy1YUHFHOWZvMTBmWm5TbjVCbzJiTHM?oc=5"
+     "title": "Israeli military official says regime change is not the goal of the renewed US-Israeli operations against Iran",
+     "date": "2027-01-02",
+     "source": "KOB 4",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZG1CX0xUb2hjQVBrd0tPMkFiaFdxVkw4N1VOTUJKeEtGUUFMWmhIZkV0SmNQSzJLT2kyWWo1M0pRZmQ1dnhoT3ZvbHRrYVByZkFqdXVzOFNXbjV1V29OeU9fZ09zY1NKYy0tLVpTZkUzY2puejU5Tk5ySHhOVjc0UW44VWJUWVVoT0VzQ3E4YllOOE9oeE5RWHJiczQzSW5CcHNNT0Q2eERzbjBxMDVaeWo1Z2xhMnpJT2pNeTJpdmJoZ1pHU3U5YVlKblgwZW9DOXVGMmZhM2Z4cXVQM3c?oc=5"
     },
     {
      "kind": "story",
-     "title": "Seven Ways to Combat Human Trafficking this January",
-     "date": "2027-01-01",
-     "source": "USCRI",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hLXR4YnlvRzY0SmVIeXpEdFo2VUF0RXkybms0ejlGM3d2NDZlQ1ZrVnNfWE00dWlrTVRfcHFSb05qQlVFd3VuX0l2T0VVazI5UGpLc2JELXVud1VkRkc2OWFvaHpVaVVnSDZXZjNXQnl2YVhhcDJCMVljb09OZw?oc=5"
+     "title": "Human trafficking often hides in plain sight",
+     "date": "2027-01-02",
+     "source": "Delaware Gazette",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTTJvc3lxUFA2MnZSUXdRLUlDVGl2elFEbFN0QXk2NWtNOXg0MUgwMjNOc1EyeWxvWW1CTzk4RDBTLUhCRDJJVEtXMXAwSW9FY1pCUzFwUTFuaGVBZGh3OS1oNHlXS3VrdnhnWEp4eG1PczFYd25PZDIyWlVFcGJqbG5nalBHNktreWo4?oc=5"
     }
    ],
    "lesson": "Regions shape global politics because events in one place affect many others.\n\nA regional security complex is a group of states whose security problems are so linked that one cannot be solved alone. The Balkans form one such complex. Serbia’s coming election shows how protests inside one country can draw in neighbors and outside powers.\n\nA buffer state lies between two stronger rivals and reduces direct clashes. Cuba has long played this role between the United States and any rival power. The recent sighting of a U.S. warship off its coast reminds us that buffer zones can quickly become flashpoints.\n\nA chokepoint is a narrow passage that controls movement of goods or forces. The Caribbean Sea has several such passages. Control of these routes can give one state leverage over trade and military reach.\n\nLocal politics become global when they touch security complexes, buffer zones, or chokepoints. Serbia’s protests could shift Balkan alignments. A change in Cuba could alter U.S. security calculations. Both cases show why outsiders watch these regions closely.",
@@ -402,10 +403,10 @@
     },
     {
      "kind": "story",
-     "title": "Reports Highlight Deepening Human Rights Crisis in Cuba",
-     "date": "2026-12-28",
-     "source": "VOA - Voice of America English News",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVC1XOUJpOFNaWWFqMWVsZlhZdjRZaW52UFpEaFlORlBFR1JWZEx6Ni1sQXN6ZVA5RlU0Nk9jWUVYRDg0RDFEWHNQYk4xZThnV18weUduOE9NdkJVRWFxNTc5QnlQS01EakJKVzM0NDkzZm5oaWZjeWNpY1BmT2h3Z0ZJVmM1NVUyazhMVHpyUURjTWFpaGdVbkRn0gGcAUFVX3lxTE1oU28xYkJTMThwR05ldVlJUVhldzNoVWk2MDMwVnpsVmZQa2FQOHlxb1BhbGVPME5OTlpNVG1OSkREMjJYT3VXQTRCUHVWVmRSTWI2V0R6X005Qmg2ZFZsazlrX3dFTHZOMHNjUkJ4Tm1ZdkJUdUhud3JDUGF0WDMwaGJnRUtPZVJFSFVEZ0l6TzQxeVdyTHRtTjB2cQ?oc=5"
+     "title": "Thousands Flee DR Congo Fighting As Burundi Faces Growing Refugee Crisis",
+     "date": "2027-01-02",
+     "source": "Trendsnafrica",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2dxek1ISEtXVTk3ci0teHRWN3RrV280WGVPOC1BQmdtTV94czc4ZmtuYzlfN0ZTY2lxVXF4eUdIUlc1ZTljc20yRnkxOVZlV1RzYWpBOUl5MUlsQzRGMmduT1VmNEoyMl9mOFRFSXJZcHVNdFd0alN2elVpT1ZRUnc3eUwwRWNkMFFJNjJLMlI1WHE2QXRUTm1VSEJLYS000gGoAUFVX3lxTFBXamVsclNVdTVFTzFQYTJCb3B4bTJMRWYycDhSY2dBUGFybDgzVDB4MU1aWm05WU5KZEpGcnc0aHo1MGs2RTVMUVJ5ZzZiQnRHbldBV0l0bFhtMUUyeWE0QjFkXzlCeE80VWstRW8td254UnFFSUVEZ2VPcXlRNEg4c2dkYkJiU0wxYjJJX21rNDlVNzRTOS16Rmx2LWRHWl9kOXRFbWgwTQ?oc=5"
     }
    ],
    "lesson": "Multilateralism means many states work together through shared rules instead of acting alone.\n\nThe United Nations Human Rights Council is one such body. It reviews how states treat people inside their borders. In December 2026 the Council will examine Sudan’s record [Dabanga Radio TV Online].\n\nInstitutional design is the way rules, voting rights, and penalties are written into an organization. The Council’s design lets it name new members to the Syria Commission of Inquiry [ANHA].\n\nHegemonic stability is the idea that one very strong state keeps order so others can trade and cooperate. When that state loses interest, rules may weaken.\n\nThe Council can call on Myanmar to obey an earlier court ruling [American Society of International Law]. Yet the Council has no army; it depends on states to enforce its words.\n\nSeattle’s decision to clear a park used by refugees shows how local rules can clash with global standards [PinkNews]. This gap between local action and global talk is a limit of institutional design.\n\nTaken together, these cases show that multilateral bodies set expectations but often lack strong tools to make states obey.",
@@ -465,17 +466,17 @@
     },
     {
      "kind": "story",
-     "title": "Oil Price Forecast — WTI ($80.87, +5.9%) $86.11, Brent ($90.33, +7.1%) $94.80 Upside Targets on Iran Risk",
-     "date": "2027-01-01",
-     "source": "TradingNEWS",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWHBiSW5RbGlRaFlRRnVMVlVDQ2s0VWNTakVUd3VNbVRvMzJsYWxCaW5tWkFDLVFxMy1wblJ1MUV3N3ozay1KMmZ5dEctc3N5Rzhxc1kyVjMyRFhvRDZOUllwQTRoX2ZWNDUwSFh4T1RlbHpuYmRiQjl0WDhGZ0x3SFJCcEtkdElZMDg1N184QW5uZWYyaWZWT2IxcE1uSm1wZ1pRaUJxY3BPSUVzNGc?oc=5"
+     "title": "India's Modi urges restraint in the Middle East, warns of risks to energy security, trade",
+     "date": "2027-01-02",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXBQT050RkxLQkNpTmZJWmZSaTB0dFZyLWxtaFlUcU5WT0ZGMHlYaGxucVVycEdWN04wdXJvemh6SExzMVdQdFpQb1k0WmR3d1JjMEFzVTZTYVc2d2QtdTJzVlI5V29oQmdQdDVEVHVBeGpIb3U0a3gxRVlqekJtNVh5YndaaC1GZ1JHeWJhMGF5WWo1a0ZaRmxnWnY0S05xek1ibzJvM0l2QUVJN1FXMDlHNVZ3aGVHWFJjZU1B?oc=5"
     },
     {
      "kind": "story",
-     "title": "Oil Price Forecast — WTI ($81.12) $85 and Brent ($89.46) $92 Upside Targets on Iran Strike Risk",
-     "date": "2026-12-31",
-     "source": "TradingNEWS",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVE1TY29rckJhSml3SWJVZ3pBZy1mZ1RkNjZrXzl3WS10MTE4V2xyeWNiVjc2U2g3clBJR19ieXN5ZjJ4Rm1XYzQzNG4zY2E4MVVSSzNnQ2Jpc28zQ2tCUXhOSDc5YWJfaElKVjBRRmM3QkJwZmZsNEFaLW1BcHRrb0VDTFF3eGw5b01OcXZIS0pwMUhHTWJ1T2pJbGE1RXQ3RnQzRHNPbWhTQWFDaGdrVw?oc=5"
+     "title": "3 Stocks Retail Investors Are Using To Hedge Oil Price Risk Now",
+     "date": "2027-01-02",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWFlemM1NG92c2ppd3ZLR3FSUnlxNGpOVWlvZU1nNUtxeDdGaC1RLW54UEZGSzNHUWV3RnFCT2xiYms0U1lnWUYycDVyWHJXYk81T1d5TXNCR2NLWVpDNV8tS0h1NW9JNVFJSmgyQkhBeTB5cmpmRmJmYkpqTEh6Qm9Ldi1EeUhmX2hYYmJnR29GUDR5aEdRTlRqa3ZCWnBnaVlJ?oc=5"
     }
    ],
    "lesson": "Numbers help test claims about power. Polarity describes how many strong states shape the system. One pole is unipolar. Two poles is bipolar. Three or more is multipolar.\n\nDecoupling means two economies reduce shared supply chains. Rare earth dependency means one country needs another for metals used in phones, cars, and weapons.\n\nLook at military spending. The United States spends more than the next nine states combined. China is second. This gap shows continued U.S. advantage, yet China’s fast rise narrows the distance.\n\nTrade-to-GDP measures how much a country buys and sells abroad compared with its total economy. High numbers mean tight links. Low numbers suggest decoupling has begun.\n\nEmissions data show who produces most carbon. China leads, followed by the United States and India. These figures matter when states set climate rules or energy sanctions.\n\nRecent stories test these ideas. EU deforestation rules require traders to prove supply chains are legal [HKTDC Research]. Firms that cannot prove this may lose European markets, pushing some suppliers to decouple from EU rules.\n\nOil price reports warn that Hormuz attacks could cut supply [FXEmpire]. If tankers avoid the strait, importers seek new routes, showing how one narrow waterway affects global energy.\n\nSolar projects in the Western Balkans aim to cut reliance on imported gas [pv magazine Global]. Local panels and batteries reduce rare earth dependency on outside suppliers.\n\nUse these datasets early. Compare yearly military budgets, trade shares, and emissions. Sudden jumps or drops often signal emerging risks before headlines appear.",
@@ -537,10 +538,10 @@
     },
     {
      "kind": "story",
-     "title": "‘I haven’t a choice’: Why Sudan’s refugees risk returning to a war zone",
-     "date": "2027-01-01",
-     "source": "The Irish Times",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHVwQU5uWmxPdjhGOXo3czlWYi1QZF9kMVZPUmdZM1l4dWhTc1pMMjFvSk1tWFJ6YXMtZEhxYm5fN084NVQwclBUSUZoU2N4bzBBOTA2aEpxaEVIQ3ducWVkWTNHVzE0WHh3cmZuVkhGZEZjTlVvc2RtdjZiQ2VmZFJ2N0h2MklSZllaZXA4bHB2REZVdzdTbDF6NGhwaXpyT2Z2X2szMnJWLVVwUDA3Z3pGSFJxQS01SVE?oc=5"
+     "title": "Iowa City protestors call for an end to U.S. military intervention in Cuba",
+     "date": "2027-01-02",
+     "source": "The Daily Iowan",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZGg3TmtkTExHd0hIRjUwN2twOE92UkMwS0ZQal9CQXB5OFJROUgwTE5LX3h2d2tIb1Z3eVpiT0twWnVsOTFwbG9UQ3B3d0c5dG5QZy0xU05RTVRGaXhKNmVIcG9fcFRTZC1aenVaZ2VsNjA2QWh6Ym4wTnBlNzUzdkFxWmdUQm1VZUVON1ctbFJ6Z05sUDliTTkyYzMzalB1RENsLU9HTjR6dE5F?oc=5"
     },
     {
      "kind": "story",
