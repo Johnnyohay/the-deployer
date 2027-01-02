@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T18:39:29.747Z",
+ "updatedAt": "2027-01-02T17:13:26.369Z",
  "series": [
   {
    "id": "us-defense-spending",
@@ -1304,7 +1304,7 @@
     "direction": "up",
     "sigma": 2.8
    },
-   "fetchedAt": "2027-01-01T18:39:29.479Z"
+   "fetchedAt": "2027-01-02T17:13:26.015Z"
   },
   {
    "id": "new-orders-for-defense-capital-goods",
@@ -3002,7 +3002,7 @@
     "pct": 22.14
    },
    "notable": null,
-   "fetchedAt": "2027-01-01T18:39:29.479Z"
+   "fetchedAt": "2027-01-02T17:13:26.015Z"
   }
  ],
  "failed": []

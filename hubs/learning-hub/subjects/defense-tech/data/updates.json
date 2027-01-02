@@ -1,5 +1,433 @@
 [
   {
+    "id": "u-20270102-french-troops-shoot-down-drone-over-romania-with-m",
+    "d": "2027-01-02",
+    "title": "French troops shoot down drone over Romania with Mistral missile",
+    "body": "French troops deployed in Romania shot down a drone with a Mistral air defense system on Saturday, nine minutes after people living near the Ukrainian border were warned by an emergency alert, Romania's Ministry of National Defense said.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air",
+      "missiledef"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/french-troops-shoot-down-drone-over-romania-with-mistral-missile/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": [
+      "Ministry of National Defense"
+    ]
+  },
+  {
+    "id": "u-20270102-us-israel-launch-large-scale-airstrikes-against-ir",
+    "d": "2027-01-02",
+    "title": "US, Israel Launch Large-Scale Airstrikes Against Iran; Massive ‘Mother of All Bombs’ Dropped",
+    "body": "The U.S. and Israel launched large-scale airstrikes across Iran on Jan. 1, resuming major combat operations that had been paused since a shaky ceasefire took hold in April, U.S. officials said.",
+    "why": "",
+    "sectors": [
+      "global",
+      "adversary",
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Israel Launch"
+    ],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": [
+      "Israel Launch"
+    ]
+  },
+  {
+    "id": "u-20270102-video-appears-to-show-drone-strike-on-us-embassy-i",
+    "d": "2027-01-02",
+    "title": "Video appears to show drone strike on US embassy in Baghdad",
+    "body": "Eyewitness video purportedly captured the moment an Iranian drone struck the U.S. embassy in Baghdad, causing a large explosion.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "Conflict & allies",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/video/2027/01/02/video-appears-to-show-drone-strike-on-us-embassy-in-baghdad/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270102-us-israel-launch-new-wave-of-strikes-on-iran-as-co",
+    "d": "2027-01-02",
+    "title": "US, Israel launch new wave of strikes on Iran, as conflict flares in new year",
+    "body": "US Central Command released videos of a MOAB being released over Iran.",
+    "why": "",
+    "sectors": [
+      "global",
+      "adversary",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": [
+      "US Central Command"
+    ]
+  },
+  {
+    "id": "u-20270102-us-israel-launch-new-airstrikes-against-iran-after",
+    "d": "2027-01-02",
+    "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+    "body": "U.S. and Israel struck targets in Iran on Friday in a major resumption of military hostilities after months of deadlocked talks over the Strait of Hormuz and Tehran's nuclear program.",
+    "why": "",
+    "sectors": [
+      "global",
+      "adversary",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270102-colossal-array-of-u-s-forces-resume-strikes-on-ira",
+    "d": "2027-01-02",
+    "title": "‘Colossal Array’ of U.S. Forces Resume Strikes on Iran, Trump Says; American Carrier Fighters Play Major Role",
+    "body": "An F/A-18E Super Hornet assigned to Strike Fighter Squadron (VFA) 211 launches from the flight deck of Nimitz-class aircraft carrier USS Theodore Roosevelt (CVN 71), Jan. 1, 2027. US Navy photo.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2027/01/02/colossal-array-of-u-s-forces-resume-strikes-on-iran-trump-says-american-carrier-fighters-play-major-role",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": [
+      "American",
+      "VFA",
+      "CVN",
+      "Navy"
+    ]
+  },
+  {
+    "id": "u-20270102-russia-reportedly-uses-extended-range-kinzhal-miss",
+    "d": "2027-01-02",
+    "title": "Russia reportedly uses extended-range Kinzhal missile on Ukraine",
+    "body": "Russia may have used an upgraded Kinzhal hypersonic missile with a longer range for the first time during a large attack on Ukraine on December 30, according to Ukrainian channels that track Russian missile and drone launches.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global",
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/russia-reportedly-uses-extended-range-kinzhal-missile-on-ukraine/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270102-ukraine-s-stargate-drone-evacuates-10-soldiers-fro",
+    "d": "2027-01-02",
+    "title": "Ukraine’s StarGate drone evacuates 10 soldiers from the front",
+    "body": "Ten Ukrainian soldiers have been flown off the battlefield by StarGate, a large six-rotor drone built to carry a wounded person on a stretcher, according to SkyFall, the Ukrainian company that makes it.",
+    "why": "",
+    "sectors": [
+      "air",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/ukraines-stargate-drone-evacuates-10-soldiers-from-the-front/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": [
+      "StarGate",
+      "SkyFall"
+    ]
+  },
+  {
+    "id": "u-20270102-estonian-inventor-unveils-falceptor-interceptor-dr",
+    "d": "2027-01-02",
+    "title": "Estonian inventor unveils Falceptor interceptor drone concept",
+    "body": "An Estonian inventor has unveiled a concept for a dart-shaped interceptor drone called Falceptor, which he says would bring down aerial threats with a net, a blast of 12-gauge birdshot or a high-speed collision, and then be recovered to fly again.",
+    "why": "The Army is screening commercial 12-gauge loads against small drones at Fort Benning. If one works, every infantry squad is a counter-drone customer and the shell is the product.",
+    "sectors": [
+      "cuas",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/estonian-inventor-unveils-falceptor-interceptor-drone-concept/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270102-israel-strikes-iran-s-largest-uranium-enrichment-s",
+    "d": "2027-01-02",
+    "title": "Israel strikes Iran’s largest uranium enrichment site",
+    "body": "Israel said Saturday that it was carrying out a large-scale strike on Iran's biggest uranium enrichment site, near the city of Natanz, accusing Tehran of secretly trying to bring the bombed facility back to life.",
+    "why": "",
+    "sectors": [
+      "global",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/israel-strikes-irans-largest-uranium-enrichment-site/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270102-oryx-russia-has-lost-nearly-twice-as-much-gear-as-",
+    "d": "2027-01-02",
+    "title": "Oryx: Russia has lost nearly twice as much gear as Ukraine",
+    "body": "Russia has lost nearly twice as much military equipment as Ukraine since the full-scale war began in February 2022, but the gap narrowed in 2026, when researchers documented more new losses on the Ukrainian side, according to year-end figures from the…",
+    "why": "",
+    "sectors": [
+      "global",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/oryx-russia-has-lost-nearly-twice-as-much-gear-as-ukraine/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270102-the-us-just-dropped-the-mother-of-all-bombs-on-ira",
+    "d": "2027-01-02",
+    "title": "The US just dropped the ‘mother of all bombs’ on Iran. Here’s what it does.",
+    "body": "The U.S. military confirmed on Friday that it dropped a GBU-43 Massive Ordnance Air Blast munition, or MOAB, during the opening hour of resuming Operation Epic Fury against Iran.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2027/01/02/the-us-just-dropped-the-mother-of-all-bombs-on-iran-heres-what-it-does/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270102-us-resumes-operation-epic-fury-with-strikes-on-ira",
+    "d": "2027-01-02",
+    "title": "US resumes Operation Epic Fury with strikes on Iran",
+    "body": "The U.S. and Israel resumed the military campaign against Iran with airstrikes and missile attacks on a series of targets around the country. (edited).",
+    "why": "",
+    "sectors": [
+      "strike",
+      "adversary",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/video/2027/01/02/us-resumes-operation-epic-fury-with-strikes-on-iran/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270102-us-drops-mother-of-all-bombs-on-target-in-iran",
+    "d": "2027-01-02",
+    "title": "US drops ‘Mother of All Bombs’ on target in Iran",
+    "body": "In renewed strikes on Iran, the U.S. deployed it's largest non-nuclear bomb, the Massive Ordnance Air Blast weapon, commonly referred to as the 'Mother of All Bombs,' on Farsi Island off the coast of Iran.",
+    "why": "",
+    "sectors": [
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/video/2027/01/02/us-drops-mother-of-all-bombs-on-target-in-iran-2/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270102-2026-in-review-ideas",
+    "d": "2027-01-02",
+    "title": "2026 in review: Ideas",
+    "body": "Here are some of the most compelling commentaries of the past year. Find the rest of our 2026 in review lists here: Policy | Business | Tech | Army | Navy | Air Force | Marine Corps | Space Force | Defense Systems | Threats.",
+    "why": "",
+    "sectors": [
+      "space",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/ideas/2027/01/2026-review-ideas/417997/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": [
+      "Army",
+      "Navy",
+      "Air Force",
+      "Marine Corps",
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20270102-iran-reportedly-targets-british-air-base-in-cyprus",
+    "d": "2027-01-02",
+    "title": "Iran reportedly targets British air base in Cyprus",
+    "body": "Two projectiles were intercepted over Britain's RAF Akrotiri air base in Cyprus on Saturday and a third fell into the sea, the Cypriot government said, after residents heard three loud explosions and a nearby village was evacuated.",
+    "why": "",
+    "sectors": [
+      "adversary",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/iran-reportedly-targets-british-air-base-in-cyprus/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270102-iran-says-all-three-of-its-main-nuclear-sites-hit-",
+    "d": "2027-01-02",
+    "title": "Iran says all three of its main nuclear sites hit in one day",
+    "body": "Iran says U.S. and Israeli strikes hit its three best-known nuclear sites on Saturday, with the underground plant at Fordow and the Isfahan complex attacked early in the morning and the uranium enrichment center at Natanz struck around midday.",
+    "why": "",
+    "sectors": [
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/iran-says-all-three-of-its-main-nuclear-sites-hit-in-one-day/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20270102-u-s-spy-plane-circles-russia-s-kaliningrad-exclave",
+    "d": "2027-01-02",
+    "title": "U.S. spy plane circles Russia’s Kaliningrad exclave for hours",
+    "body": "A U.S. Army spy jet spent more than two and a half hours circling Russia's Kaliningrad exclave on Saturday, making one full loop around the heavily armed territory and most of a second, according to flight-tracking data reviewed by The Defence Blog.",
+    "why": "",
+    "sectors": [
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-spy-plane-circles-russias-kaliningrad-exclave-for-hours/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Army",
+      "The Defence Blog"
+    ]
+  },
+  {
+    "id": "u-20270102-u-s-file-says-iran-paused-some-plots-against-trump",
+    "d": "2027-01-02",
+    "title": "U.S. file says Iran paused some plots against Trump",
+    "body": "The White House has released a declassified intelligence report that says Iran is pursuing a range of lethal plots against President Donald Trump, his family and other senior American officials, including one involving drones aimed at his hotel during a…",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-file-says-iran-paused-some-plots-against-trump/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20270101-u-s-seizes-475m-in-iranian-crypto-for-terror-attac",
     "d": "2027-01-01",
     "title": "U.S. seizes $475M in Iranian crypto for terror attack victims",
@@ -158,6 +586,104 @@
     "orgs": [
       "Moog",
       "S. Army"
+    ]
+  },
+  {
+    "id": "u-20270101-u-s-israel-launch-new-strikes-on-iran-updated",
+    "d": "2027-01-01",
+    "title": "U.S., Israel Launch New Strikes On Iran (Updated)",
+    "body": "The U.S. has launched a new wave of airstrikes against multiple targets in Iran, U.S. President Donald Trump announced Friday evening on his Truth Social site. Axios stated that the attack was launched along with Israel .",
+    "why": "",
+    "sectors": [
+      "global",
+      "adversary",
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Truth Social"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": [
+      "Truth Social"
+    ]
+  },
+  {
+    "id": "u-20270101-3rd-mlr-transmits-radar-data-across-the-pacific-as",
+    "d": "2027-01-01",
+    "title": "3rd MLR Transmits Radar Data Across the Pacific as Part of Project Dynamis",
+    "body": "U.S. Marine Corps Sgt. Jeffery Yates, left, and Sgt. Jermey Martinez, both surveillance sensor operators with 3rd Marine Littoral Regiment, 3rd Marine Division, prepare a heavy ground-based maritime sensor to transfer data for Exercise Steel Knight 26 at…",
+    "why": "",
+    "sectors": [
+      "sensing",
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2027/01/01/3rd-mlr-transmits-radar-data-across-the-pacific-as-part-of-project-dynamis",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Marine Corps"
+    ]
+  },
+  {
+    "id": "u-20270101-usni-news-western-pacific-pulse-jan-1-2027",
+    "d": "2027-01-01",
+    "title": "USNI News Western Pacific Pulse: Jan. 1, 2027",
+    "body": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2027/01/01/usni-news-western-pacific-pulse-jan-1-2027",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": [
+      "USNI News Western Pacific"
+    ]
+  },
+  {
+    "id": "u-20270101-2026-in-review-defense-systems",
+    "d": "2027-01-01",
+    "title": "2026 in review: Defense Systems",
+    "body": "Here are some of the most compelling defense systems stories of the past year. Find the rest of our 2026 in review lists here: Policy | Business | Tech | Army | Navy | Air Force | Marine Corps | Space Force | Ideas | Threats.",
+    "why": "",
+    "sectors": [
+      "space",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/technology/2027/01/2026-review-defense-systems/417996/",
+      "q": "news"
+    },
+    "addedAt": "2027-01-02T17:13:19.621Z",
+    "auto": true,
+    "orgs": [
+      "Army",
+      "Navy",
+      "Air Force",
+      "Marine Corps",
+      "Space Force"
     ]
   },
   {

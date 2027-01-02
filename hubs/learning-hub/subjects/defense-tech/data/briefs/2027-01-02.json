@@ -1,0 +1,52 @@
+{
+  "date": "2027-01-02",
+  "title": "French troops shoot down drone over Romania with Mistral missile",
+  "big": "23 new stories. The new stories are led by allies; the top five are about drones, counter-drone, allies, ships, missiles and munitions.",
+  "stories": [
+    {
+      "tag": "Missiles, hypersonics & munitions",
+      "h": "French troops shoot down drone over Romania with Mistral missile",
+      "what": "French troops deployed in Romania shot down a drone with a Mistral air defense system on Saturday, nine minutes after people living near the Ukrainian border were warned by an emergency alert, Romania's Ministry of National Defense said.",
+      "you": "",
+      "ref": "u-20270102-french-troops-shoot-down-drone-over-romania-with-m"
+    },
+    {
+      "tag": "Allies & theaters",
+      "h": "US, Israel Launch Large-Scale Airstrikes Against Iran; Massive ‘Mother of All Bombs’ Dropped",
+      "what": "The U.S. and Israel launched large-scale airstrikes across Iran on Jan. 1, resuming major combat operations that had been paused since a shaky ceasefire took hold in April, U.S. officials said.",
+      "you": "",
+      "ref": "u-20270102-us-israel-launch-large-scale-airstrikes-against-ir"
+    },
+    {
+      "tag": "Drones & air autonomy",
+      "h": "Video appears to show drone strike on US embassy in Baghdad",
+      "what": "Eyewitness video purportedly captured the moment an Iranian drone struck the U.S. embassy in Baghdad, causing a large explosion.",
+      "you": "",
+      "ref": "u-20270102-video-appears-to-show-drone-strike-on-us-embassy-i"
+    },
+    {
+      "tag": "Maritime & undersea autonomy",
+      "h": "‘Colossal Array’ of U.S. Forces Resume Strikes on Iran, Trump Says; American Carrier Fighters Play Major Role",
+      "what": "An F/A-18E Super Hornet assigned to Strike Fighter Squadron (VFA) 211 launches from the flight deck of Nimitz-class aircraft carrier USS Theodore Roosevelt (CVN 71), Jan. 1, 2027. US Navy photo.",
+      "you": "",
+      "ref": "u-20270102-colossal-array-of-u-s-forces-resume-strikes-on-ira"
+    },
+    {
+      "tag": "Counter-drone & directed energy",
+      "h": "Estonian inventor unveils Falceptor interceptor drone concept",
+      "what": "An Estonian inventor has unveiled a concept for a dart-shaped interceptor drone called Falceptor, which he says would bring down aerial threats with a net, a blast of 12-gauge birdshot or a high-speed collision, and then be recovered to fly again.",
+      "you": "The Army is screening commercial 12-gauge loads against small drones at Fort Benning. If one works, every infantry squad is a counter-drone customer and the shell is the product.",
+      "ref": "u-20270102-estonian-inventor-unveils-falceptor-interceptor-dr"
+    }
+  ],
+  "watch": {
+    "h": "Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview",
+    "why": "Around January 15. The region is expected to test US commitment to deliver air defense, missiles and drone platforms deals to the Arab Gulf States."
+  },
+  "idea": {
+    "h": "Low-cost jet-drone interceptor",
+    "why": "Build a reusable, sub-$50k turbojet-powered interceptor that can be air-dropped or ground-launched to kill jet-powered drones at 300–500 km/h. Package it with a mobile C2 node that fuses radar, acoustic, and optical tracks to cue the interceptor swarm. Pentagon just posted a $300k prize for jet-drone interceptors and CX2’s $100M Army award shows the services are willing to fund non-traditional vendors; the Cuba strike proved massed jet-drones are now a near-peer threat."
+  },
+  "clips": [],
+  "auto": true
+}
