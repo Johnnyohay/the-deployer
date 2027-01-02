@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "title": "Today in Geopolitics",
+  "big": "71 new stories. The new stories are led by energy and resource geopolitics; the top five are about energy and resource geopolitics, global governance, international relations, regional politics, terrorism and security.",
+  "stories": [
+    {
+      "tag": "Energy and Resource Geopolitics",
+      "h": "Morgan Stanley has a blunt oil price message as Iran war heats up",
+      "what": "Morgan Stanley has a blunt oil price message as Iran war heats up.",
+      "you": "Energy and resource geopolitics play a critical role in shaping international relations, economies, and environmental policies.",
+      "ref": "u-20270102-morgan-stanley-has-a-blunt-oil-price-message-as-ir"
+    },
+    {
+      "tag": "Terrorism and Security",
+      "h": "Department of Homeland Security warns of potential attacks amid Iran operation",
+      "what": "Department of Homeland Security warns of potential attacks amid Iran operation.",
+      "you": "Terrorism and security issues directly impact global safety and stability, and understanding them is vital for predicting potential threats.",
+      "ref": "u-20270101-department-of-homeland-security-warns-of-potential"
+    },
+    {
+      "tag": "Global Governance",
+      "h": "Civilians will bear the brunt of Iran war, UN human rights chief says",
+      "what": "Civilians will bear the brunt of Iran war, UN human rights chief says.",
+      "you": "Global governance structures and agreements influence international cooperation and the ability to address global challenges.",
+      "ref": "u-20270102-civilians-will-bear-the-brunt-of-iran-war-un-human"
+    },
+    {
+      "tag": "Regional Politics",
+      "h": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+      "what": "Israel braces for prolonged Iran war but rules out regime change as military objective.",
+      "you": "Regional politics and elections can have significant effects on global affairs, trade, and security, making them important to monitor.",
+      "ref": "u-20270102-israel-braces-for-prolonged-iran-war-but-rules-out"
+    },
+    {
+      "tag": "International Relations",
+      "h": "Cuba, Iran and The ‘Colossal Blunder’ of Trump’s Foreign Policy ft. Richard Haass",
+      "what": "Cuba, Iran and The 'Colossal Blunder' of Trump's Foreign Policy ft. Richard Haass.",
+      "you": "International relations shape global decisions, and staying informed helps anticipate shifts in power dynamics and cooperation.",
+      "ref": "u-20270101-cuba-iran-and-the-colossal-blunder-of-trump-s-fore"
+    }
+  ],
+  "watch": {
+    "h": "Oil Price (WTI) on Jan 5, 2027",
+    "why": "January 5. Oil price movement on this date will reflect market reaction to Iran risk and potential U.S. military considerations."
+  },
+  "idea": {
+    "h": "EU Deforestation Regulation Takes Effect",
+    "why": "The EU’s new deforestation rules are now active, requiring companies to prove that seven key commodities are not linked to deforestation. This creates immediate compliance costs and supply-chain shifts for pulp, paper, and hygiene industries worldwide. Stories today highlight the regulation’s launch and the U.S. warning that $7.5 billion in trade could be at risk, underscoring the policy’s global reach and the urgency for firms to adapt sourcing practices."
+  },
+  "auto": true
+}
